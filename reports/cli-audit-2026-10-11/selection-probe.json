@@ -1,0 +1,873 @@
+[
+  {
+    "case": "house",
+    "input": "12 Cầu Giấy, Hà Nội",
+    "candidate": 1,
+    "result": {
+      "slot": {
+        "address_name": "12 Cầu Giấy",
+        "requested_name": "12 Cầu Giấy",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "12 Cầu Giấy, Hà Nội",
+        "formatted": "12 Cầu Giấy, Phường Nghĩa Đô, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.04326295800007,
+          "lng": 105.79352741900004
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Phường Nghĩa Đô",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAkPZCIwcQgcUwNTBxZkXfPTzNn8WAUNf1cN9s9URvT1-4JZCVYEHVNRAQcZXgBbAB0EBQVVFVlQBlcDBglcBFMAXwRXCAZSAlMOdQIORlcWXQ",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": true,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "extracted"
+      },
+      "tool_status": "SUCCESS"
+    },
+    "seconds": 0.22216559999651508
+  },
+  {
+    "case": "house",
+    "input": "12 Cầu Giấy, Hà Nội",
+    "candidate": 2,
+    "result": {
+      "slot": {
+        "address_name": "12 Cầu Giấy",
+        "requested_name": "12 Cầu Giấy",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "12 Cầu Giấy, Hà Nội",
+        "formatted": "12 Cầu Giấy, Phường Yên Hòa, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.022937856000055,
+          "lng": 105.79807534400004
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Phường Yên Hòa",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAkPZCIwcQgfUgJVBxZkXfPTzNn8WAUNaPPPXEZ9pYIEAw1QA0oFAVFbBgUVUwRSAh0EAABYHFJUGFUUCQBSB1UBUgBVCAZWCSJUXxAHDgk",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": true,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "extracted"
+      },
+      "tool_status": "SUCCESS"
+    },
+    "seconds": 0.0332161000042106
+  },
+  {
+    "case": "typo",
+    "input": "12 Cầu Giấyy, Hà Nọi",
+    "candidate": 1,
+    "result": {
+      "slot": {
+        "address_name": "12 Cầu Giấyy, Hà Nọi",
+        "requested_name": "12 Cầu Giấyy, Hà Nọi",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "12 Cầu Giấyy, Hà Nọi",
+        "formatted": "12 Cầu Giấyy, Hà Nọi, Phường Yên Nghĩa, Thành phố Hà Nội",
+        "coords": {
+          "lat": 20.95644014100003,
+          "lng": 105.72926759700005
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Phường Yên Nghĩa",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAkPYywrDwIdInEhdh4CAHBVGVVScFEW9aCEifUVJfPHTRYlWwUVcYLYll0WXQBSHBQBAwFXHVNVB1IdAQBWCVcFUx5SCg9QBFMAClRSBQIdUwkkU0FHUA5Y",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": true,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "extracted"
+      },
+      "tool_status": "SUCCESS"
+    },
+    "seconds": 0.036375799994857516
+  },
+  {
+    "case": "typo",
+    "input": "12 Cầu Giấyy, Hà Nọi",
+    "candidate": 2,
+    "result": {
+      "slot": {
+        "address_name": "12 Cầu Giấyy, Hà Nọi",
+        "requested_name": "12 Cầu Giấyy, Hà Nọi",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "12 Cầu Giấyy, Hà Nọi",
+        "formatted": "12 Cầu Giấyy, Hà Nọi, Phường Khương Đình, Thành phố Hà Nội",
+        "coords": {
+          "lat": 20.9840704080687,
+          "lng": 105.815674960613
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Phường Khương Đình",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAlSCTMtfAgcMgsyBRltb3YxYTggYzppCnOmhghSRmQcGGIQ8cVWW0MsXVvM3bUPEmXVjpoWDSqAjMNDEWQK8cZbRnOEgpEXEiNcUkMg1IiOCQlZAB0aDA1XHVVRAlIVAQZdBV0EVgVLAAdXBFMBClVSAwMeXXQDXl5RDg4",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": true,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "extracted"
+      },
+      "tool_status": "SUCCESS"
+    },
+    "seconds": 0.03261120000388473
+  },
+  {
+    "case": "airport",
+    "input": "sảnh A tầng 2 nhà ga T2 sân bay Nội Bài",
+    "candidate": 1,
+    "result": {
+      "slot": {
+        "address_name": "Trạm Xử Lý Nước Thải Nhà Ga T2",
+        "requested_name": "sảnh A tầng 2 nhà ga T2 sân bay",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "sảnh A tầng 2 nhà ga T2 sân bay Nội Bài",
+        "formatted": "Trạm Xử Lý Nước Thải Nhà Ga T2, Xã Nội Bài, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.2218425069561,
+          "lng": 105.778935402632
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Xã Nội Bài",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAlSCTMtfAgZMX1XZHpwBWUoaFFRACodCmQX09yUCxA92Y3PEij2jkMs84LM3akBEnlc1I_AREIvXqGNEXcEEjIHXQtXCRhQAFUNB1FXBQQUUwRTCRwEABtUGlpYBVcZAQJTAVQOIFEJS1NZCQ",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": true,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "extracted"
+      },
+      "tool_status": "SUCCESS"
+    },
+    "seconds": 0.036422099998162594
+  },
+  {
+    "case": "airport",
+    "input": "sảnh A tầng 2 nhà ga T2 sân bay Nội Bài",
+    "candidate": 2,
+    "result": {
+      "slot": {
+        "address_name": "Bãi Trông Oto Ngày Và Đêm Cạnh Nhà Ga T2 Nội Bài",
+        "requested_name": "sảnh A tầng 2 nhà ga T2 sân bay",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "sảnh A tầng 2 nhà ga T2 sân bay Nội Bài",
+        "formatted": "Bãi Trông Oto Ngày Và Đêm Cạnh Nhà Ga T2 Nội Bài, Xã Nội Bài, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.2196791,
+          "lng": 105.7814966
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Xã Nội Bài",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAlSCTMtfAgbXwtWV0xSBxhaGQcCG1ZIBARIC1QEBR1XXAJaBgANAgBbBwIWJPHBWw1gR_bXQwVBeRZCEX4C8cZMRmammBamoqefXkMh1IiMCFpCfEX3lRUkTEI1BEJj0Iv8W0Z3pZAMAw1QA0oHAlpUAgscXQNSBwMDDQRXFFRXDSRMXUMACV0",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": true,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "extracted"
+      },
+      "tool_status": "SUCCESS"
+    },
+    "seconds": 0.03914319999603322
+  },
+  {
+    "case": "hospital",
+    "input": "cổng cấp cứu Bệnh viện Bạch Mai, Hà Nội",
+    "candidate": 1,
+    "result": {
+      "slot": {
+        "address_name": "Cổng Cấp Cứu Bệnh Viện Bạch Mai Đường Giải Phóng",
+        "requested_name": "cổng cấp cứu Bệnh viện Bạch Mai",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "cổng cấp cứu Bệnh viện Bạch Mai, Hà Nội",
+        "formatted": "Cổng Cấp Cứu Bệnh Viện Bạch Mai Đường Giải Phóng, Phường Kim Liên, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.002032416000077,
+          "lng": 105.84110203300008
+        },
+        "components": {
+          "detail": null,
+          "street": "Đường Giải Phóng",
+          "ward": "Phường Kim Liên",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAkPdi02Z2tyNn0rfHkOdgxbaSBWc1RoCXZXAFcMVgsm2Y33XAMVcILYkEINJdPZm1gUd9TYqgwJFjRE0IviXEZ3h4rEW15CfwVcE6fy84LM3a8MVQ1zXNTZjgtBZgrugl4CCV0HVx5VCARSAVYBAlVSBQIdUQVZAx0BGw1XHFNRBFIeAgBVAlYNXXYEVEUHCV_xo6XS1ImwCFVCdUTVj5YKDTIJ9dFDVg",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": true,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": true,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "extracted"
+      },
+      "tool_status": "SUCCESS"
+    },
+    "seconds": 0.03446830000029877
+  },
+  {
+    "case": "hospital",
+    "input": "cổng cấp cứu Bệnh viện Bạch Mai, Hà Nội",
+    "candidate": 2,
+    "result": {
+      "slot": {
+        "address_name": "Cổng Cấp Cứu Bệnh Viện Thanh Nhàn Phố Thanh Nhàn",
+        "requested_name": "cổng cấp cứu Bệnh viện",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "cổng cấp cứu Bệnh viện Bạch Mai, Hà Nội",
+        "formatted": "Cổng Cấp Cứu Bệnh Viện Thanh Nhàn Phố Thanh Nhàn, Phường Bạch Mai, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.00283693700004,
+          "lng": 105.85884000400006
+        },
+        "components": {
+          "detail": null,
+          "street": "Phố Thanh Nhàn",
+          "ward": "Phường Bạch Mai",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAkPdi02Z2tyNn0rfHkODAIiGFtSA1sVAHQjcV8AVQsm2Y33XAMVcILYkEINJdPZm1gUd9TYqgwJFjRE0IviXEZhDlELUBYsWqeVXUMyXdOW9xI2WkxaXRUtRaHBWFkWAwFLAlYHXgNTAQVVAlQFA1dZBAIYSApXChUABQVTGVJRBlIbCnYEXhVQXQs1UNfZo0RhWwIMXRJjDvHCXA",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": true,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": true,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "extracted"
+      },
+      "tool_status": "SUCCESS"
+    },
+    "seconds": 0.03557329999603098
+  },
+  {
+    "case": "mall",
+    "input": "Vincom Mega Mall Royal City",
+    "candidate": 1,
+    "result": {
+      "slot": {
+        "address_name": "Vincom Mega Mall Royal City",
+        "requested_name": "Vincom Mega Mall Royal City",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": true,
+        "customer_composed": false,
+        "raw": "Vincom Mega Mall Royal City",
+        "formatted": "Vincom Mega Mall Royal City, Phường Thanh Xuân, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.00199341800004,
+          "lng": 105.81511317000007
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Phường Thanh Xuân",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAkPYywrDwIbVgVVAxRycAZVGlAiBlsWZ1kLUQlYRn0AX1dCfwVZX0MwWktMChIhW1lNDg5RHExRBlMUCANRA14FVgBVDA1TAlEbC1JXBAMeVwVSAh0EBQJYawMNRQcWCg",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": true,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": true,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "extracted"
+      },
+      "tool_status": "SUCCESS"
+    },
+    "seconds": 0.036936600001354236
+  },
+  {
+    "case": "mall",
+    "input": "Vincom Mega Mall Royal City",
+    "candidate": 2,
+    "result": {
+      "slot": {
+        "address_name": "Vinpearlland Bowling Vincom Mega Mall Royal City",
+        "requested_name": "Vincom Mega Mall Royal City",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": true,
+        "customer_composed": false,
+        "raw": "Vincom Mega Mall Royal City",
+        "formatted": "Vinpearlland Bowling Vincom Mega Mall Royal City, Phường Thanh Xuân, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.002944872000057,
+          "lng": 105.81517909800004
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Phường Thanh Xuân",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAkPYywrDwEZIAZVcGgAcAxaG1FWAScWZ1kLQgNUFFwJWVgGEiZaRA8LW1UNMFsMUUJZFXgGSgNBewNBXRA3XR9UChAmUUIbCV8HAk1SBQAUUgZaBR8EBQVTGFVaB1IYHwhUB1cCXwBcAAZSAlQBCCUDWUFIXQk",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": true,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": true,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "extracted"
+      },
+      "tool_status": "SUCCESS"
+    },
+    "seconds": 0.03231590000359574
+  },
+  {
+    "case": "foreign",
+    "input": "sân bay Changi, Singapore",
+    "candidate": 1,
+    "result": {
+      "slot": {
+        "address_name": "Khách Sạn Bay",
+        "requested_name": "sân bay Changi, Singapore",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "sân bay Changi, Singapore",
+        "formatted": "Khách Sạn Bay, Phường Ba Đình, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.0419909320637,
+          "lng": 105.846941457666
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Phường Ba Đình",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAlSCTMtfAhkEhxQCxxHRVwBRhNRRg1UCnsN8cdWDhA22YzDXER3UhpZDgAcSAJWAxQNBQxQH1JXBVUWAABQHF4BUAlRCQJXBVIDBVgkVF5eAwlZ",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": true,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "extracted"
+      },
+      "tool_status": "SUCCESS"
+    },
+    "seconds": 0.03421359999629203
+  },
+  {
+    "case": "foreign",
+    "input": "sân bay Changi, Singapore",
+    "candidate": 2,
+    "result": {
+      "slot": {
+        "address_name": "Hải Sản Bay",
+        "requested_name": "sân bay Changi, Singapore",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "sân bay Changi, Singapore",
+        "formatted": "Hải Sản Bay, Phường Nghĩa Đô, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.0365906347292,
+          "lng": 105.803641229868
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Phường Nghĩa Đô",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAlSCTMtfAhiUXAkcGcMe3RQHjYnZVIYCniEiMVcRmOEgpUMEiZUSlhZBwMDVgFUBxQEAwZXGlBYBFkcAQVLClYGUARUCgRbClINCCUDWUFIXQk",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": true,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "extracted"
+      },
+      "tool_status": "SUCCESS"
+    },
+    "seconds": 0.03417749999789521
+  },
+  {
+    "case": "fake",
+    "input": "số 999999 đường Không Tồn Tại XYZ, Hà Nội",
+    "candidate": 1,
+    "result": {
+      "slot": {
+        "address_name": "số 999999 đường Không Tồn Tại XYZ",
+        "requested_name": "số 999999 đường Không Tồn Tại XYZ",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "số 999999 đường Không Tồn Tại XYZ, Hà Nội",
+        "formatted": "số 999999 đường Không Tồn Tại XYZ, Phường Xuân Đỉnh, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.0784251,
+          "lng": 105.7879362
+        },
+        "components": {
+          "detail": "759",
+          "street": "Nguyễn Hoàng Tôn, Tay Ho",
+          "ward": "Phường Xuân Đỉnh",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAldCSImcWBoNWFYCxxQAAYHTwBMBgcZCB1RVFIHSwhWDwFPAAEBC1FRBlMaXgdWCRoBDBUtShcY19moXxAtXaWVCFdFbPXWXERhUhpCfV0WXQBTHB0DDQFRGFNaB1IYHwddBV8GUAJeflcOQQEOBFZbDnxKE0uDiahaFX0M7sIPUUJ58oQLHkZhB0lFcFk",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": true,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "extracted"
+      },
+      "tool_status": "SUCCESS"
+    },
+    "seconds": 0.03185279999888735
+  },
+  {
+    "case": "fake",
+    "input": "số 999999 đường Không Tồn Tại XYZ, Hà Nội",
+    "candidate": 2,
+    "result": {
+      "slot": {
+        "address_name": "số 999999 đường Không Tồn Tại XYZ",
+        "requested_name": "số 999999 đường Không Tồn Tại XYZ",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "số 999999 đường Không Tồn Tại XYZ, Hà Nội",
+        "formatted": "số 999999 đường Không Tồn Tại XYZ, Phường Đông Ngạc, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.0836465,
+          "lng": 105.77573
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Phường Đông Ngạc",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAlSCTMtfAhPVFRQAEkDVBhRHVFSG1YZBgZIC1VQUB0AAAVXAQUGVgFbVAoWMkAXXEoUYfbBQEIy19mAUBAqRgkVMvPRVhY28cRcCFhQBBwdXgFUBhsBDgRTGExWAVcaAgsjUwpGAwte",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": true,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "extracted"
+      },
+      "tool_status": "SUCCESS"
+    },
+    "seconds": 0.03347529999882681
+  },
+  {
+    "case": "crm",
+    "input": "nhà tôi",
+    "candidate": 1,
+    "result": {
+      "slot": {
+        "address_name": "Hải Sản Nhà Tôi",
+        "requested_name": "nhà tôi",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "nhà tôi",
+        "formatted": "Hải Sản Nhà Tôi, Phường Giảng Võ, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.0310366418821,
+          "lng": 105.821200311184
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Phường Giảng Võ",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAlSCTMtfAgeU34tcWZ7d3Q7HlA3AyFvCniEiMVcRmOEgpUMEipd8MNCYfGZDwlZABwaBQZSHVFXAFYcCQhXA10EVgVLAARTAFQFAFJTBAoZXXQDXl5RDg4",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": true,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "extracted"
+      },
+      "tool_status": "SUCCESS"
+    },
+    "seconds": 0.03494389999832492
+  },
+  {
+    "case": "crm",
+    "input": "nhà tôi",
+    "candidate": 2,
+    "result": {
+      "slot": {
+        "address_name": "Nhà Hàng Nhà Tôi",
+        "requested_name": "nhà tôi",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "nhà tôi",
+        "formatted": "Nhà Hàng Nhà Tôi, Phường Hồng Hà, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.054475,
+          "lng": 105.837457
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Phường Hồng Hà",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAlSCTMtfAhkEhxTWx1aQ1kPXxVTXwVDCn4N8cYVLvPFVlFCfAz2k0M29oZEXQlQAwMEAAFXGldaB1IYHwhWBVIAUQsjWVoRV18O",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": true,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "extracted"
+      },
+      "tool_status": "SUCCESS"
+    },
+    "seconds": 0.03488239999569487
+  },
+  {
+    "case": "name_comparison",
+    "input": "Lăng Chủ tịch Hồ Chí Minh",
+    "result": {
+      "slot": {
+        "address_name": null,
+        "requested_name": null,
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": false,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "Lăng Chủ tịch Hồ Chí Minh",
+        "formatted": null,
+        "coords": null,
+        "components": {},
+        "note": null,
+        "place_id": null,
+        "gate_id": null,
+        "location_precision": "unknown",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": false,
+        "clarification_kind": "out_of_area",
+        "candidates": [],
+        "status": "needs_clarification"
+      },
+      "tool_status": "NOT_FOUND"
+    }
+  },
+  {
+    "case": "name_comparison",
+    "input": "Lăng Chủ tịch Hồ Chí Minh, Hà Nội",
+    "result": {
+      "slot": {
+        "address_name": null,
+        "requested_name": null,
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": false,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "Lăng Chủ tịch Hồ Chí Minh, Hà Nội",
+        "formatted": null,
+        "coords": null,
+        "components": {},
+        "note": null,
+        "place_id": null,
+        "gate_id": null,
+        "location_precision": "unknown",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": false,
+        "clarification_kind": "ab",
+        "candidates": [
+          {
+            "ref_id": "auto:RAkPYywrDwUVXgVWC253cw0nFSNSdFsWffTmXAEVNliEg5FCcQzUiMRCYdOW7VEKEmXVjqZDbgqim0JgWF4NCV0HVx5VCwBVC1IMAlpSBQIdUglTAhgaDQZWHFZXD1MYAQBVAlMOIFEJS1NZCQ",
+            "name": "Lăng Phủ Chủ Tịch Hồ Chí Minh",
+            "formatted": "Lăng Phủ Chủ Tịch Hồ Chí Minh, Phường Ba Đình, Thành phố Hà Nội",
+            "components": {
+              "detail": null,
+              "street": null,
+              "ward": "Phường Ba Đình",
+              "province_city": "Thành phố Hà Nội",
+              "district": null
+            },
+            "city": "Thành phố Hà Nội",
+            "entry_points": [],
+            "distance": 0.266222269069814,
+            "source": "vietmap_v4"
+          },
+          {
+            "ref_id": "auto:RAlSCTMtfAhJUAQGAR1SDRgGG1pTG1ZLBQlICgMMBB0HWQ5VBFZQBlsGBwQWKvbhXEoUdl2ClsVBYoOWulMNEi7U3aNFe16hn0R4Wg0KDgkfVxxSARsMDAJQFlNRA0wVAgRTBFACXXYEVEUHCV8",
+            "name": "Lăng Chủ Tịch Hồ Chí Minh",
+            "formatted": "Lăng Chủ Tịch Hồ Chí Minh, Phường Ba Đình, Thành phố Hà Nội",
+            "components": {
+              "detail": null,
+              "street": null,
+              "ward": "Phường Ba Đình",
+              "province_city": "Thành phố Hà Nội",
+              "district": null
+            },
+            "city": "Thành phố Hà Nội",
+            "entry_points": [],
+            "distance": 0.31753334727189214,
+            "source": "vietmap_v4"
+          }
+        ],
+        "status": "needs_clarification"
+      },
+      "tool_status": "AMBIGUOUS"
+    }
+  },
+  {
+    "case": "name_comparison",
+    "input": "bệnh viện 108, Hà Nội",
+    "result": {
+      "slot": {
+        "address_name": null,
+        "requested_name": null,
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": false,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "bệnh viện 108, Hà Nội",
+        "formatted": null,
+        "coords": null,
+        "components": {},
+        "note": null,
+        "place_id": null,
+        "gate_id": null,
+        "location_precision": "unknown",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": false,
+        "clarification_kind": "ab",
+        "candidates": [
+          {
+            "ref_id": "auto:RAlSCTMtfAhOVgUGVx0AURhQFFYFG1YUA1JIC1MNAB1SCFJQBgUNV1EDBFEWMtPYn10UYV2CluFBdIOWtl4NEjBch4viVhZTAlwOCFFTGwIcXgdbARYFBQBNFVdYB1UVBwsjUwpGAwte",
+            "name": "Tập Thể Bệnh Viện 108",
+            "formatted": "Tập Thể Bệnh Viện 108, Phường Hai Bà Trưng, Thành phố Hà Nội",
+            "components": {
+              "detail": null,
+              "street": null,
+              "ward": "Phường Hai Bà Trưng",
+              "province_city": "Thành phố Hà Nội",
+              "district": null
+            },
+            "city": "Thành phố Hà Nội",
+            "entry_points": [],
+            "distance": 3.1826552727939927,
+            "source": "vietmap_v4"
+          },
+          {
+            "ref_id": "auto:RAlSCTMtfAgfI3w1cxRlfn4pZyMrby1rCnOhsQhSRmQMVhYg09-yXQtCY1vM3bUMEhwEDQ5YH1NPBlMaCQVcC1IAVQdXDA1TAlEbC1VSBwoYUgRSCxkNDnMCQREEDVk",
+            "name": "Căng Tin Bệnh Viện 108",
+            "formatted": "Căng Tin Bệnh Viện 108, Phường Hai Bà Trưng, Thành phố Hà Nội",
+            "components": {
+              "detail": null,
+              "street": null,
+              "ward": "Phường Hai Bà Trưng",
+              "province_city": "Thành phố Hà Nội",
+              "district": null
+            },
+            "city": "Thành phố Hà Nội",
+            "entry_points": [],
+            "distance": 3.3293855953776235,
+            "source": "vietmap_v4"
+          }
+        ],
+        "status": "needs_clarification"
+      },
+      "tool_status": "AMBIGUOUS"
+    }
+  },
+  {
+    "case": "name_comparison",
+    "input": "Bệnh viện Trung ương Quân đội 108, Hà Nội",
+    "result": {
+      "slot": {
+        "address_name": "Khu Tập Thể Bệnh Viện Trung Ương Quân Đội 108",
+        "requested_name": "Bệnh viện Trung ương Quân đội 108",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": true,
+        "customer_composed": false,
+        "raw": "Bệnh viện Trung ương Quân đội 108, Hà Nội",
+        "formatted": "Khu Tập Thể Bệnh Viện Trung Ương Quân Đội 108, Phường Hai Bà Trưng, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.01461555900005,
+          "lng": 105.86264271300007
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Phường Hai Bà Trưng",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAkPZSoueXNqIwhTBWkBdgAmGSAkBycUdAEgCS1dExAx2YzPQkRhW4LZthJvh4nlXEUUY1yCluUPFjZfRF4CEqCaoJELXxYzR6eXXUOmpdOW_1tCAx0MDg5RHExRB1YbAAVQB18FVgBVDQ1TAlEbC1VQAwYfUQNRAh0EBQJYawMNRQcWCg",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": true,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": true,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "extracted"
+      },
+      "tool_status": "SUCCESS"
+    }
+  }
+]

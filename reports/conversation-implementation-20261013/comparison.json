@@ -1,0 +1,117 @@
+{
+  "measurement": "offline synthetic text comparison; not audio duration or provider latency",
+  "cases": {
+    "two_questions_then_yes": [
+      {
+        "input": "Có 5 người thì đi xe nào?",
+        "before": "Dạ với 5 người, mình có thể đi ô tô bảy chỗ, tối đa 7 hành khách ạ. Dạ có phải mình muốn đón tại 120 Lê Duẩn, Hà Nội không ạ? Mình có muốn chọn ô tô bảy chỗ không ạ?",
+        "after": "Dạ với 5 người, mình có thể đi ô tô bảy chỗ, tối đa 7 hành khách ạ. Điểm đón của mình là 120 Lê Duẩn, Hà Nội, đúng không ạ?",
+        "before_question_marks": 2,
+        "after_question_marks": 1,
+        "before_word_units": 42,
+        "after_word_units": 31,
+        "after_answered_questions": 1
+      },
+      {
+        "input": "Vâng",
+        "before": "Dạ mình đồng ý với phần xác nhận đang chờ hay với gợi ý vừa rồi ạ? Mình nói rõ nội dung giúp em ạ.",
+        "after": "Dạ em đã ghi nhận điểm đón tại 120 Lê Duẩn rồi ạ. Mình muốn xe chở đến đâu ạ?",
+        "before_question_marks": 1,
+        "after_question_marks": 1,
+        "before_word_units": 25,
+        "after_word_units": 20,
+        "after_answered_questions": 0
+      }
+    ],
+    "repeat": [
+      {
+        "input": "Có 5 người thì đi xe nào?",
+        "before": "Dạ với 5 người, mình có thể đi ô tô bảy chỗ, tối đa 7 hành khách ạ. Dạ có phải mình muốn đón tại 120 Lê Duẩn, Hà Nội không ạ? Mình có muốn chọn ô tô bảy chỗ không ạ?",
+        "after": "Dạ với 5 người, mình có thể đi ô tô bảy chỗ, tối đa 7 hành khách ạ. Điểm đón của mình là 120 Lê Duẩn, Hà Nội, đúng không ạ?",
+        "before_question_marks": 2,
+        "after_question_marks": 1,
+        "before_word_units": 42,
+        "after_word_units": 31,
+        "after_answered_questions": 1
+      },
+      {
+        "input": "Nói lại giúp tôi",
+        "before": "Dạ gần mình có mốc nào dễ tìm ạ?",
+        "after": "Điểm đón của mình là 120 Lê Duẩn, Hà Nội, đúng không ạ?",
+        "before_question_marks": 1,
+        "after_question_marks": 1,
+        "before_word_units": 9,
+        "after_word_units": 13,
+        "after_answered_questions": 0
+      }
+    ],
+    "multiple_state_questions": [
+      {
+        "input": "Điểm đón ở đâu và giờ đón lúc mấy giờ?",
+        "before": "Dạ mình chưa cung cấp điểm đón ạ. Dạ mình cho em xin địa chỉ hoặc mốc cụ thể nơi đón ạ?",
+        "after": "Dạ mình chưa cung cấp điểm đón ạ. Dạ thời gian mình đã chọn là thời gian đón chưa xác định ạ. Dạ mình cho em xin địa chỉ hoặc mốc cụ thể nơi đón ạ?",
+        "before_question_marks": 1,
+        "after_question_marks": 1,
+        "before_word_units": 22,
+        "after_word_units": 36,
+        "after_answered_questions": 2
+      }
+    ],
+    "multiple_domains": [
+      {
+        "input": "Xe 4 chỗ chở mấy người và chuyến đi mất bao lâu?",
+        "before": "Dạ ô tô bốn chỗ tối đa 4 hành khách ạ. Dạ mình cho em xin địa chỉ hoặc mốc cụ thể nơi đón ạ? Mình có muốn chọn ô tô bốn chỗ không ạ?",
+        "after": "Dạ ô tô bốn chỗ tối đa 4 hành khách ạ. Dạ hiện tại em chưa ước tính được quãng đường và thời gian cho tuyến này ạ. Dạ mình cho em xin địa chỉ hoặc mốc cụ thể nơi đón ạ?",
+        "before_question_marks": 2,
+        "after_question_marks": 1,
+        "before_word_units": 35,
+        "after_word_units": 42,
+        "after_answered_questions": 2
+      }
+    ],
+    "question_mark_on_request": [
+      {
+        "input": "Chọn xe 7 chỗ, đón tôi tại Ga Hà Nội được không?",
+        "before": "Dạ hiện tại em chưa có thông tin đã xác nhận về quy định này ạ. Dạ mình cho em xin địa chỉ hoặc mốc cụ thể nơi đón ạ?",
+        "after": "Dạ có phải mình muốn đón tại Lê Duẩn, Văn Miếu, Hà Nội không ạ?",
+        "before_question_marks": 1,
+        "after_question_marks": 1,
+        "before_word_units": 30,
+        "after_word_units": 15,
+        "after_answered_questions": 0
+      }
+    ],
+    "passenger_statement_question": [
+      {
+        "input": "Tôi đi 5 người, xe nào phù hợp?",
+        "before": "Dạ tổng đài hỗ trợ ô tô bốn chỗ và ô tô bảy chỗ ạ. Dạ mình cho em xin địa chỉ hoặc mốc cụ thể nơi đón ạ? Mình có muốn chọn ô tô bảy chỗ không ạ?",
+        "after": "Dạ với 5 người, mình có thể đi ô tô bảy chỗ, tối đa 7 hành khách ạ. Dạ mình cho em xin địa chỉ hoặc mốc cụ thể nơi đón ạ?",
+        "before_question_marks": 2,
+        "after_question_marks": 1,
+        "before_word_units": 39,
+        "after_word_units": 32,
+        "after_answered_questions": 1
+      }
+    ],
+    "many_details": [
+      {
+        "input": "Đón tôi tại Ga Hà Nội, đến Bệnh viện E, chọn xe 7 chỗ, đi 5 người, đi ngay, ghi chú có vali, giá bao nhiêu?",
+        "before": "Dạ hiện tại em chưa có thông tin đã xác nhận về quy định này ạ. Dạ có phải mình muốn đón tại Lê Duẩn, Văn Miếu, Hà Nội không ạ?",
+        "after": "Dạ hiện tại em chưa có thông tin đã xác nhận về quy định này ạ. Điểm đón của mình là Lê Duẩn, Văn Miếu, Hà Nội, đúng không ạ?",
+        "before_question_marks": 1,
+        "after_question_marks": 1,
+        "before_word_units": 31,
+        "after_word_units": 30,
+        "after_answered_questions": 1
+      }
+    ]
+  },
+  "live_acceptance": {
+    "status": "not_measured",
+    "reason": "No labeled audio/paired baseline recording or controlled microphone/speaker setup in this run",
+    "median_audio_reduction_target": 0.2,
+    "useful_audio_p95_max_increase_target": 0.1,
+    "median_audio_reduction": null,
+    "useful_audio_p95_increase": null
+  }
+}

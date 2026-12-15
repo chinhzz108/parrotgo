@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-label="Minh họa hội thoại đặt xe">
+ <rect x="30" y="20" width="500" height="434" rx="16" fill="white" stroke="#dce7e0"/>
+ <g font-family="Inter, Segoe UI, sans-serif" fill="#17362b">
+  <circle cx="68" cy="60" r="7" fill="#16834b"/><text x="87" y="66" font-size="16" font-weight="600">ParrotGo</text><text x="472" y="66" font-size="13" text-anchor="end" fill="#50645b">02:15</text>
+  <path d="M54 90h452" stroke="#e2eae5"/><text x="56" y="124" font-size="18" font-weight="600">Hội thoại</text>
+  <rect x="98" y="146" width="386" height="98" rx="10" fill="#edf7f0"/>
+  <text x="118" y="174" font-size="13" fill="#50645b">BẠN</text><text x="118" y="202" font-size="16">Tôi muốn đi từ Nhà hát Lớn Hà Nội</text><text x="118" y="226" font-size="16">đến sân bay Nội Bài.</text>
+  <rect x="56" y="260" width="398" height="98" rx="10" fill="#fafcfb" stroke="#e2eae5"/>
+  <text x="76" y="288" font-size="13" fill="#16834b">PARROTGO</text><text x="76" y="316" font-size="16">Bạn muốn đặt ô tô 4 chỗ hay 7 chỗ?</text><text x="76" y="340" font-size="14" fill="#50645b">Bạn có thể nói hoặc nhập nội dung.</text>
+  <rect x="56" y="386" width="448" height="44" rx="8" fill="white" stroke="#ccded2"/><text x="76" y="414" font-size="14" fill="#50645b">Nhập nội dung…</text><text x="482" y="414" font-size="16" fill="#16834b" text-anchor="end">→</text>
+ </g>
+</svg>

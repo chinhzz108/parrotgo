@@ -1,0 +1,511 @@
+<!doctype html><meta charset="utf-8"><title>Case evidence</title><style>body{font:15px system-ui;max-width:1050px;margin:2rem auto}article{border-bottom:1px solid #ccc;padding:1rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><h1>correction_10_vehicle_known</h1><p>FAIL · synthetic text, no audio</p><article><h2>1. say</h2><p><b>Khách:</b> Cho tôi xe 4 chỗ.</p><p><b>Bot:</b> Xe đón mình ở đâu ạ?</p><details><summary>State / SQLite / assertion</summary><pre>{
+  &quot;failures&quot;: [],
+  &quot;slot_diff&quot;: {
+    &quot;vehicle_type&quot;: {
+      &quot;before&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;after&quot;: {
+        &quot;value&quot;: &quot;oto_4_cho&quot;,
+        &quot;status&quot;: &quot;extracted&quot;
+      }
+    }
+  },
+  &quot;state&quot;: {
+    &quot;nlu_engine&quot;: &quot;legacy&quot;,
+    &quot;turn_nlu_engine&quot;: &quot;legacy&quot;,
+    &quot;input_event&quot;: &quot;user&quot;,
+    &quot;preunderstood&quot;: null,
+    &quot;resume_offer_context&quot;: null,
+    &quot;session_choice&quot;: null,
+    &quot;turn_pending_edits&quot;: [],
+    &quot;turn_question_tasks&quot;: [],
+    &quot;turn_references&quot;: [],
+    &quot;nlu_diagnostics&quot;: {},
+    &quot;addressbridge_mode&quot;: &quot;on&quot;,
+    &quot;addressbridge_version&quot;: &quot;88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c&quot;,
+    &quot;address_progress&quot;: {},
+    &quot;pending_address_edits&quot;: [],
+    &quot;dialogue_failures&quot;: {},
+    &quot;end_after_support_silence&quot;: false,
+    &quot;pending_location_query&quot;: null,
+    &quot;address_dispute&quot;: false,
+    &quot;input_source&quot;: &quot;text&quot;,
+    &quot;unsupported_vehicle&quot;: null,
+    &quot;address_role_needed&quot;: null,
+    &quot;pending_address_phrase&quot;: null,
+    &quot;outing_state&quot;: null,
+    &quot;outing_event&quot;: null,
+    &quot;session_id&quot;: &quot;62d53dd0-719d-4a4d-b605-74a02a16afce&quot;,
+    &quot;customer_phone&quot;: &quot;0900000000&quot;,
+    &quot;customer_name&quot;: &quot;Synthetic test&quot;,
+    &quot;session_city&quot;: null,
+    &quot;timezone&quot;: &quot;Asia/Ho_Chi_Minh&quot;,
+    &quot;turn_received_at&quot;: &quot;2026-10-16T10:00:00+07:00&quot;,
+    &quot;crm_profile&quot;: {
+      &quot;phone&quot;: &quot;0900000000&quot;,
+      &quot;name&quot;: &quot;Synthetic test&quot;,
+      &quot;total_trips&quot;: 0,
+      &quot;created_at&quot;: &quot;2026-10-16 16:47:51&quot;,
+      &quot;home_address&quot;: null,
+      &quot;work_address&quot;: null,
+      &quot;frequent_destinations&quot;: []
+    },
+    &quot;messages&quot;: [
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;Cho tôi xe 4 chỗ.&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Xe đón mình ở đâu ạ?&quot;
+      }
+    ],
+    &quot;user_current_input&quot;: &quot;Cho tôi xe 4 chỗ.&quot;,
+    &quot;intents&quot;: [
+      &quot;provide_info&quot;
+    ],
+    &quot;primary_intent&quot;: &quot;provide_info&quot;,
+    &quot;turn_extracted_slots&quot;: [
+      {
+        &quot;slot_name&quot;: &quot;vehicle_type&quot;,
+        &quot;value&quot;: &quot;oto_4_cho&quot;,
+        &quot;source_text&quot;: &quot;Cho tôi xe 4 chỗ.&quot;,
+        &quot;metadata&quot;: {
+          &quot;operation&quot;: &quot;replace&quot;
+        }
+      }
+    ],
+    &quot;turn_addressed_slots&quot;: [
+      &quot;vehicle_type&quot;
+    ],
+    &quot;clarification_response&quot;: null,
+    &quot;awaiting_support_choice&quot;: false,
+    &quot;support_resume_action&quot;: null,
+    &quot;map_service_result&quot;: null,
+    &quot;qa_response&quot;: null,
+    &quot;turn_questions&quot;: [],
+    &quot;conversation_control&quot;: null,
+    &quot;presented_question&quot;: {
+      &quot;text&quot;: &quot;Xe đón mình ở đâu ạ?&quot;,
+      &quot;action&quot;: {
+        &quot;action_type&quot;: &quot;ask_slot&quot;,
+        &quot;target_slots&quot;: [
+          &quot;pickup&quot;
+        ],
+        &quot;metadata&quot;: {
+          &quot;has_pending_suggestion&quot;: false
+        }
+      },
+      &quot;booking_revision&quot;: 1,
+      &quot;response_id&quot;: &quot;e30937aea8db49069bf233c48fbb65d0&quot;
+    },
+    &quot;deferred_suggestion&quot;: null,
+    &quot;response_plan&quot;: [
+      {
+        &quot;kind&quot;: &quot;question&quot;,
+        &quot;text&quot;: &quot;Xe đón mình ở đâu ạ?&quot;,
+        &quot;response_id&quot;: &quot;e30937aea8db49069bf233c48fbb65d0&quot;
+      }
+    ],
+    &quot;speech_rate&quot;: 1.0,
+    &quot;resume_after_answer&quot;: false,
+    &quot;pending_suggestion&quot;: null,
+    &quot;suggestion_resume_action&quot;: null,
+    &quot;suggestion_reply_polarity&quot;: null,
+    &quot;turn_suggestion_resolution&quot;: null,
+    &quot;nlu_error&quot;: null,
+    &quot;nlu_retry_count&quot;: 0,
+    &quot;nlu_resume_action&quot;: null,
+    &quot;map_retry_count&quot;: 0,
+    &quot;persistence_error&quot;: null,
+    &quot;tool_status&quot;: null,
+    &quot;booking_slots&quot;: {
+      &quot;pickup&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: null,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;destination&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: null,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;pickup_time&quot;: {
+        &quot;value&quot;: null,
+        &quot;raw&quot;: null,
+        &quot;anchored_at&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;vehicle_type&quot;: {
+        &quot;value&quot;: &quot;oto_4_cho&quot;,
+        &quot;status&quot;: &quot;extracted&quot;
+      },
+      &quot;stopovers&quot;: [],
+      &quot;passengers&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;general_note&quot;: null,
+      &quot;distance_km&quot;: null,
+      &quot;duration_minutes&quot;: null
+    },
+    &quot;current_focus&quot;: &quot;pickup&quot;,
+    &quot;last_bot_action&quot;: {
+      &quot;action_type&quot;: &quot;ask_slot&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;turn_previous_action&quot;: {
+      &quot;action_type&quot;: &quot;ask_slot&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {}
+    },
+    &quot;fallback_count&quot;: 0,
+    &quot;slot_retry_counts&quot;: {},
+    &quot;pending_modify_target&quot;: false,
+    &quot;handoff_reason&quot;: null,
+    &quot;booking_revision&quot;: 1,
+    &quot;ready_to_book&quot;: false,
+    &quot;booking_status&quot;: &quot;collecting&quot;,
+    &quot;booking_id&quot;: null,
+    &quot;final_response_text&quot;: &quot;Xe đón mình ở đâu ạ?&quot;,
+    &quot;is_terminal&quot;: false,
+    &quot;turn_index&quot;: 1
+  },
+  &quot;database&quot;: {
+    &quot;count&quot;: 0,
+    &quot;bookings&quot;: [],
+    &quot;messages&quot;: 1
+  }
+}</pre></details></article><article><h2>2. say</h2><p><b>Khách:</b> Xe bốn chỗ chở mấy người, cho tôi xe 7 chỗ.</p><p><b>Bot:</b> Dạ ô tô bốn chỗ tối đa 4 hành khách ạ. Dạ ô tô bảy chỗ tối đa 7 hành khách ạ. Xe đón mình ở đâu ạ?</p><details><summary>State / SQLite / assertion</summary><pre>{
+  &quot;failures&quot;: [
+    {
+      &quot;code&quot;: &quot;expected:state.booking_slots.vehicle_type.value:eq&quot;,
+      &quot;reason&quot;: &quot;state.booking_slots.vehicle_type.value must eq oto_7_cho&quot;,
+      &quot;expected&quot;: &quot;oto_7_cho&quot;,
+      &quot;actual&quot;: &quot;oto_4_cho&quot;,
+      &quot;event&quot;: 1
+    }
+  ],
+  &quot;slot_diff&quot;: {},
+  &quot;state&quot;: {
+    &quot;nlu_engine&quot;: &quot;legacy&quot;,
+    &quot;turn_nlu_engine&quot;: &quot;legacy&quot;,
+    &quot;input_event&quot;: &quot;user&quot;,
+    &quot;preunderstood&quot;: null,
+    &quot;resume_offer_context&quot;: null,
+    &quot;session_choice&quot;: null,
+    &quot;turn_pending_edits&quot;: [],
+    &quot;turn_question_tasks&quot;: [],
+    &quot;turn_references&quot;: [],
+    &quot;nlu_diagnostics&quot;: {},
+    &quot;addressbridge_mode&quot;: &quot;on&quot;,
+    &quot;addressbridge_version&quot;: &quot;88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c&quot;,
+    &quot;address_progress&quot;: {},
+    &quot;pending_address_edits&quot;: [],
+    &quot;dialogue_failures&quot;: {},
+    &quot;end_after_support_silence&quot;: false,
+    &quot;pending_location_query&quot;: null,
+    &quot;address_dispute&quot;: false,
+    &quot;input_source&quot;: &quot;text&quot;,
+    &quot;unsupported_vehicle&quot;: null,
+    &quot;address_role_needed&quot;: null,
+    &quot;pending_address_phrase&quot;: null,
+    &quot;outing_state&quot;: null,
+    &quot;outing_event&quot;: null,
+    &quot;session_id&quot;: &quot;62d53dd0-719d-4a4d-b605-74a02a16afce&quot;,
+    &quot;customer_phone&quot;: &quot;0900000000&quot;,
+    &quot;customer_name&quot;: &quot;Synthetic test&quot;,
+    &quot;session_city&quot;: null,
+    &quot;timezone&quot;: &quot;Asia/Ho_Chi_Minh&quot;,
+    &quot;turn_received_at&quot;: &quot;2026-10-16T10:00:00+07:00&quot;,
+    &quot;crm_profile&quot;: {
+      &quot;phone&quot;: &quot;0900000000&quot;,
+      &quot;name&quot;: &quot;Synthetic test&quot;,
+      &quot;total_trips&quot;: 0,
+      &quot;created_at&quot;: &quot;2026-10-16 16:47:51&quot;,
+      &quot;home_address&quot;: null,
+      &quot;work_address&quot;: null,
+      &quot;frequent_destinations&quot;: []
+    },
+    &quot;messages&quot;: [
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;Cho tôi xe 4 chỗ.&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Xe đón mình ở đâu ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;Xe bốn chỗ chở mấy người, cho tôi xe 7 chỗ.&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ ô tô bốn chỗ tối đa 4 hành khách ạ. Dạ ô tô bảy chỗ tối đa 7 hành khách ạ. Xe đón mình ở đâu ạ?&quot;
+      }
+    ],
+    &quot;user_current_input&quot;: &quot;Xe bốn chỗ chở mấy người, cho tôi xe 7 chỗ.&quot;,
+    &quot;intents&quot;: [
+      &quot;ask_question&quot;
+    ],
+    &quot;primary_intent&quot;: &quot;ask_question&quot;,
+    &quot;turn_extracted_slots&quot;: [],
+    &quot;turn_addressed_slots&quot;: [],
+    &quot;clarification_response&quot;: null,
+    &quot;awaiting_support_choice&quot;: false,
+    &quot;support_resume_action&quot;: null,
+    &quot;map_service_result&quot;: null,
+    &quot;qa_response&quot;: {
+      &quot;category&quot;: &quot;static_faq&quot;,
+      &quot;success&quot;: true,
+      &quot;answer_text&quot;: &quot;Dạ ô tô bốn chỗ tối đa 4 hành khách ạ. Dạ ô tô bảy chỗ tối đa 7 hành khách ạ.&quot;,
+      &quot;source&quot;: &quot;vehicle_capacity_config&quot;,
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;vehicle_advice&quot;,
+        &quot;answered_vehicles&quot;: [
+          &quot;oto_4_cho&quot;,
+          &quot;oto_7_cho&quot;
+        ],
+        &quot;suitable_vehicles&quot;: [
+          &quot;oto_4_cho&quot;,
+          &quot;oto_7_cho&quot;
+        ],
+        &quot;advice_passengers&quot;: null,
+        &quot;suggestion_eligible&quot;: true,
+        &quot;answers&quot;: [
+          {
+            &quot;category&quot;: &quot;static_faq&quot;,
+            &quot;success&quot;: true,
+            &quot;answer_text&quot;: &quot;Dạ ô tô bốn chỗ tối đa 4 hành khách ạ. Dạ ô tô bảy chỗ tối đa 7 hành khách ạ.&quot;,
+            &quot;source&quot;: &quot;vehicle_capacity_config&quot;,
+            &quot;metadata&quot;: {
+              &quot;type&quot;: &quot;vehicle_advice&quot;,
+              &quot;answered_vehicles&quot;: [
+                &quot;oto_4_cho&quot;,
+                &quot;oto_7_cho&quot;
+              ],
+              &quot;suitable_vehicles&quot;: [
+                &quot;oto_4_cho&quot;,
+                &quot;oto_7_cho&quot;
+              ],
+              &quot;advice_passengers&quot;: null,
+              &quot;suggestion_eligible&quot;: true
+            },
+            &quot;question&quot;: &quot;Xe bốn chỗ chở mấy người, cho tôi xe 7 chỗ.&quot;
+          }
+        ]
+      },
+      &quot;question&quot;: &quot;Xe bốn chỗ chở mấy người, cho tôi xe 7 chỗ.&quot;
+    },
+    &quot;turn_questions&quot;: [
+      &quot;Xe bốn chỗ chở mấy người, cho tôi xe 7 chỗ.&quot;
+    ],
+    &quot;conversation_control&quot;: null,
+    &quot;presented_question&quot;: {
+      &quot;text&quot;: &quot;Xe đón mình ở đâu ạ?&quot;,
+      &quot;action&quot;: {
+        &quot;action_type&quot;: &quot;ask_slot&quot;,
+        &quot;target_slots&quot;: [
+          &quot;pickup&quot;
+        ],
+        &quot;metadata&quot;: {
+          &quot;has_pending_suggestion&quot;: false
+        }
+      },
+      &quot;booking_revision&quot;: 1,
+      &quot;response_id&quot;: &quot;c0d25b6b854143ed9295fe0dba3c15a1&quot;
+    },
+    &quot;deferred_suggestion&quot;: {
+      &quot;kind&quot;: &quot;vehicle&quot;,
+      &quot;options&quot;: [
+        &quot;oto_4_cho&quot;,
+        &quot;oto_7_cho&quot;
+      ],
+      &quot;target_slot&quot;: &quot;vehicle_type&quot;,
+      &quot;place_name&quot;: null,
+      &quot;formatted_address&quot;: null,
+      &quot;created_turn&quot;: 2,
+      &quot;target_value&quot;: &quot;oto_4_cho&quot;
+    },
+    &quot;response_plan&quot;: [
+      {
+        &quot;kind&quot;: &quot;answer&quot;,
+        &quot;text&quot;: &quot;Dạ ô tô bốn chỗ tối đa 4 hành khách ạ. Dạ ô tô bảy chỗ tối đa 7 hành khách ạ.&quot;,
+        &quot;question&quot;: &quot;Xe bốn chỗ chở mấy người, cho tôi xe 7 chỗ.&quot;,
+        &quot;response_id&quot;: &quot;c0d25b6b854143ed9295fe0dba3c15a1&quot;
+      },
+      {
+        &quot;kind&quot;: &quot;question&quot;,
+        &quot;text&quot;: &quot;Xe đón mình ở đâu ạ?&quot;,
+        &quot;response_id&quot;: &quot;c0d25b6b854143ed9295fe0dba3c15a1&quot;
+      }
+    ],
+    &quot;speech_rate&quot;: 1.0,
+    &quot;resume_after_answer&quot;: false,
+    &quot;pending_suggestion&quot;: null,
+    &quot;suggestion_resume_action&quot;: null,
+    &quot;suggestion_reply_polarity&quot;: null,
+    &quot;turn_suggestion_resolution&quot;: null,
+    &quot;nlu_error&quot;: null,
+    &quot;nlu_retry_count&quot;: 0,
+    &quot;nlu_resume_action&quot;: null,
+    &quot;map_retry_count&quot;: 0,
+    &quot;persistence_error&quot;: null,
+    &quot;tool_status&quot;: null,
+    &quot;booking_slots&quot;: {
+      &quot;pickup&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: null,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;destination&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: null,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;pickup_time&quot;: {
+        &quot;value&quot;: null,
+        &quot;raw&quot;: null,
+        &quot;anchored_at&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;vehicle_type&quot;: {
+        &quot;value&quot;: &quot;oto_4_cho&quot;,
+        &quot;status&quot;: &quot;extracted&quot;
+      },
+      &quot;stopovers&quot;: [],
+      &quot;passengers&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;general_note&quot;: null,
+      &quot;distance_km&quot;: null,
+      &quot;duration_minutes&quot;: null
+    },
+    &quot;current_focus&quot;: &quot;pickup&quot;,
+    &quot;last_bot_action&quot;: {
+      &quot;action_type&quot;: &quot;ask_slot&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;turn_previous_action&quot;: {
+      &quot;action_type&quot;: &quot;ask_slot&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;fallback_count&quot;: 0,
+    &quot;slot_retry_counts&quot;: {},
+    &quot;pending_modify_target&quot;: false,
+    &quot;handoff_reason&quot;: null,
+    &quot;booking_revision&quot;: 1,
+    &quot;ready_to_book&quot;: false,
+    &quot;booking_status&quot;: &quot;collecting&quot;,
+    &quot;booking_id&quot;: null,
+    &quot;final_response_text&quot;: &quot;Dạ ô tô bốn chỗ tối đa 4 hành khách ạ. Dạ ô tô bảy chỗ tối đa 7 hành khách ạ. Xe đón mình ở đâu ạ?&quot;,
+    &quot;is_terminal&quot;: false,
+    &quot;turn_index&quot;: 2
+  },
+  &quot;database&quot;: {
+    &quot;count&quot;: 0,
+    &quot;bookings&quot;: [],
+    &quot;messages&quot;: 2
+  }
+}</pre></details></article>

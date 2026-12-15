@@ -1,0 +1,183 @@
+name: Build and Publish Docker Image to GitHub Packages (GHCR)
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - master
+    tags:
+      - 'v*.*.*'
+  workflow_dispatch:
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+env:
+  REGISTRY: ghcr.io
+  IMAGE_NAME: ${{ github.repository }}
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      LLM_MODE: mock
+      MAP_MODE: mock
+      RAG_ENABLED: 'false'
+      ADDRESSBRIDGE_MODE: 'off'
+      PERSISTENT_DB_PATH: .tmp/ci/bookings.sqlite3
+      ADMISSION_DB_PATH: .tmp/ci/admission.sqlite3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/chroma/onnx_models
+          key: rag-onnx-${{ runner.os }}-${{ hashFiles('requirements.txt') }}
+      - name: Install test environment
+        run: |
+          python -m venv .venv
+          .venv/bin/python -m pip install -r requirements.txt
+          .venv/bin/python -m pip install -e . --no-deps
+          mkdir -p .tmp/ci reports/ci
+      - name: Check change reports
+        if: github.event_name == 'pull_request' || (github.event_name == 'push' && github.ref_type == 'branch')
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: .venv/bin/python scripts/check_change_reports.py --base "$BASE_SHA"
+      - name: Scan tracked files for credentials and image data leaks
+        run: .venv/bin/python scripts/check_secrets.py .
+      - name: Test offline behavior and JavaScript
+        run: |
+          .venv/bin/python -m pytest -q -p no:cacheprovider --basetemp=.tmp/ci/pytest --junitxml=reports/ci/pytest.xml
+          node tests/test_dashboard_events.cjs
+          node tests/test_dashboard_refresh.cjs
+          node tests/test_dashboard_customer.cjs
+          node tests/test_customer_account.cjs
+          node tests/test_call_start.cjs
+          node tests/test_booking_result.cjs
+          node tests/test_dashboard_actions.cjs
+          node tests/test_dashboard_admin.cjs
+          node tests/test_page_transition.cjs
+          node --check src/web/static/js/app.js
+          node --check src/web/static/js/dashboard.js
+          node --check src/web/static/js/dashboard_customer.js
+          node --check src/web/static/js/customer_account.js
+          node --check src/web/static/js/dashboard_admin.js
+          node --check src/web/static/js/motion.js
+          node --check src/web/static/js/page-transition.js
+      - name: Test text robustness smoke against reviewed baseline
+        continue-on-error: true
+        run: |
+          set +e
+          .venv/bin/python -m src.testing.robustness run --profile smoke --run-id smoke --output reports/ci/robustness
+          result=$?
+          set -e
+          if [ "$result" -gt 2 ]; then exit "$result"; fi
+          .venv/bin/python -m src.testing.robustness compare --baseline src/testing/robustness/baseline.smoke.v1.json --current reports/ci/robustness/smoke --gate-safety | tee reports/ci/robustness-compare.json
+      # PR-08E: the full comparison above stays non-blocking until main's 10 BLOCKED cancel_pending cases are
+      # fixed; safety failures (or a missing comparison) always block.
+      - name: Block on robustness safety failures
+        if: always()
+        run: |
+          .venv/bin/python - <<'PY'
+          import json, sys
+          try:
+              result = json.load(open('reports/ci/robustness-compare.json', encoding='utf-8'))
+          except (OSError, ValueError) as error:
+              sys.exit(f'robustness comparison unavailable: {error}')
+          failures = result.get('safety_failures')
+          if failures is None or failures:
+              sys.exit(f'robustness safety failures: {failures}')
+          print('robustness safety gate: 0 safety failures')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: test-results-${{ github.run_id }}
+          path: reports/ci/
+
+  build-and-push:
+    needs: tests
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up QEMU
+        uses: docker/setup-qemu-action@v3
+
+      - name: Validate supplied hold music
+        run: |
+          if [ -f assets/audio/hold.wav ]; then
+            python -m src.cli.production check-audio --path assets/audio/hold.wav
+          else
+            echo '::warning::assets/audio/hold.wav has not been supplied. Live dashboard deployment remains blocked until valid audio is included.'
+          fi
+
+      - name: Set up Docker Buildx
+        uses: docker/setup-buildx-action@v3
+
+      - name: Log in to GitHub Container Registry (GHCR)
+        uses: docker/login-action@v3
+        with:
+          registry: ${{ env.REGISTRY }}
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Extract Docker metadata (tags, labels)
+        id: meta
+        uses: docker/metadata-action@v5
+        with:
+          images: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
+          tags: |
+            type=ref,event=branch
+            type=semver,pattern={{version}}
+            type=sha,format=short
+            type=raw,value=latest,enable={{is_default_branch}}
+
+      - name: Build and push Docker image
+        id: build
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          push: true
+          platforms: linux/amd64
+          tags: ${{ steps.meta.outputs.tags }}
+          labels: ${{ steps.meta.outputs.labels }}
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      - name: Promote tested main image for VPS polling
+        if: github.ref == 'refs/heads/main'
+        env:
+          IMAGE: ${{ env.REGISTRY }}/${{ env.IMAGE_NAME }}
+          DIGEST: ${{ steps.build.outputs.digest }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          current=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq '.object.sha')
+          if [ "$current" != "$GITHUB_SHA" ]; then
+            echo 'A newer main commit exists; do not promote this older release.'
+            exit 0
+          fi
+          docker run --rm --entrypoint python "$IMAGE@$DIGEST" -m src.cli.production check-audio --path /app/assets/audio/hold.wav
+          docker buildx imagetools create --tag "$IMAGE:deploy-main" "$IMAGE@$DIGEST"

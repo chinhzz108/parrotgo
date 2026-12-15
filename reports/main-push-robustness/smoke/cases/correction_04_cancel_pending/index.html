@@ -1,0 +1,318 @@
+<!doctype html><meta charset="utf-8"><title>Case evidence</title><style>body{font:15px system-ui;max-width:1050px;margin:2rem auto}article{border-bottom:1px solid #ccc;padding:1rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><h1>correction_04_cancel_pending</h1><p>BLOCKED · synthetic text, no audio</p><article><h2>1. say</h2><p><b>Khách:</b> Tôi muốn hủy yêu cầu đặt xe.</p><p><b>Bot:</b> Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?</p><details><summary>State / SQLite / assertion</summary><pre>{
+  &quot;failures&quot;: [],
+  &quot;slot_diff&quot;: {
+    &quot;pickup&quot;: {
+      &quot;before&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: null,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;after&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;Tôi muốn hủy yêu cầu đặt xe&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      }
+    },
+    &quot;pickup_time&quot;: {
+      &quot;before&quot;: {
+        &quot;value&quot;: null,
+        &quot;raw&quot;: null,
+        &quot;anchored_at&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;after&quot;: {
+        &quot;value&quot;: &quot;now&quot;,
+        &quot;raw&quot;: null,
+        &quot;anchored_at&quot;: null,
+        &quot;status&quot;: &quot;extracted&quot;
+      }
+    }
+  },
+  &quot;state&quot;: {
+    &quot;nlu_engine&quot;: &quot;legacy&quot;,
+    &quot;turn_nlu_engine&quot;: &quot;legacy&quot;,
+    &quot;input_event&quot;: &quot;user&quot;,
+    &quot;preunderstood&quot;: null,
+    &quot;resume_offer_context&quot;: null,
+    &quot;session_choice&quot;: null,
+    &quot;turn_pending_edits&quot;: [],
+    &quot;turn_question_tasks&quot;: [],
+    &quot;turn_references&quot;: [],
+    &quot;nlu_diagnostics&quot;: {},
+    &quot;addressbridge_mode&quot;: &quot;on&quot;,
+    &quot;addressbridge_version&quot;: &quot;88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c&quot;,
+    &quot;address_progress&quot;: {},
+    &quot;pending_address_edits&quot;: [],
+    &quot;dialogue_failures&quot;: {},
+    &quot;end_after_support_silence&quot;: false,
+    &quot;pending_location_query&quot;: null,
+    &quot;address_dispute&quot;: false,
+    &quot;input_source&quot;: &quot;text&quot;,
+    &quot;unsupported_vehicle&quot;: null,
+    &quot;address_role_needed&quot;: null,
+    &quot;pending_address_phrase&quot;: null,
+    &quot;outing_state&quot;: null,
+    &quot;outing_event&quot;: null,
+    &quot;session_id&quot;: &quot;b4c8de37-b7ee-4c6f-9672-513f7fb5b884&quot;,
+    &quot;customer_phone&quot;: &quot;0900000000&quot;,
+    &quot;customer_name&quot;: &quot;Synthetic test&quot;,
+    &quot;session_city&quot;: null,
+    &quot;timezone&quot;: &quot;Asia/Ho_Chi_Minh&quot;,
+    &quot;turn_received_at&quot;: &quot;2026-10-16T10:00:00+07:00&quot;,
+    &quot;crm_profile&quot;: {
+      &quot;phone&quot;: &quot;0900000000&quot;,
+      &quot;name&quot;: &quot;Synthetic test&quot;,
+      &quot;total_trips&quot;: 0,
+      &quot;created_at&quot;: &quot;2026-10-16 16:47:50&quot;,
+      &quot;home_address&quot;: null,
+      &quot;work_address&quot;: null,
+      &quot;frequent_destinations&quot;: []
+    },
+    &quot;messages&quot;: [
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;Tôi muốn hủy yêu cầu đặt xe.&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;
+      }
+    ],
+    &quot;user_current_input&quot;: &quot;Tôi muốn hủy yêu cầu đặt xe.&quot;,
+    &quot;intents&quot;: [
+      &quot;provide_info&quot;
+    ],
+    &quot;primary_intent&quot;: &quot;provide_info&quot;,
+    &quot;turn_extracted_slots&quot;: [
+      {
+        &quot;slot_name&quot;: &quot;pickup&quot;,
+        &quot;value&quot;: &quot;Tôi muốn hủy yêu cầu đặt xe.&quot;,
+        &quot;source_text&quot;: &quot;Tôi muốn hủy yêu cầu đặt xe.&quot;,
+        &quot;metadata&quot;: {
+          &quot;operation&quot;: &quot;replace&quot;,
+          &quot;raw_full&quot;: &quot;Tôi muốn hủy yêu cầu đặt xe.&quot;
+        }
+      }
+    ],
+    &quot;turn_addressed_slots&quot;: [
+      &quot;pickup&quot;
+    ],
+    &quot;clarification_response&quot;: null,
+    &quot;awaiting_support_choice&quot;: false,
+    &quot;support_resume_action&quot;: null,
+    &quot;map_service_result&quot;: {
+      &quot;addresses&quot;: {
+        &quot;pickup&quot;: {
+          &quot;address_name&quot;: null,
+          &quot;resolution_provenance&quot;: [],
+          &quot;requested_name&quot;: null,
+          &quot;input_level&quot;: &quot;place&quot;,
+          &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+          &quot;service_area_allowed&quot;: false,
+          &quot;needs_pickup_detail&quot;: false,
+          &quot;customer_composed&quot;: false,
+          &quot;raw&quot;: &quot;Tôi muốn hủy yêu cầu đặt xe&quot;,
+          &quot;formatted&quot;: null,
+          &quot;coords&quot;: null,
+          &quot;components&quot;: {},
+          &quot;note&quot;: null,
+          &quot;place_id&quot;: null,
+          &quot;gate_id&quot;: null,
+          &quot;location_precision&quot;: &quot;unknown&quot;,
+          &quot;is_mega_poi&quot;: false,
+          &quot;default_point_used&quot;: false,
+          &quot;gate_resolved&quot;: false,
+          &quot;requires_confirmation&quot;: false,
+          &quot;clarification_kind&quot;: null,
+          &quot;candidates&quot;: [],
+          &quot;status&quot;: &quot;needs_clarification&quot;
+        }
+      },
+      &quot;stopover_operation&quot;: null
+    },
+    &quot;qa_response&quot;: null,
+    &quot;turn_questions&quot;: [],
+    &quot;conversation_control&quot;: null,
+    &quot;presented_question&quot;: {
+      &quot;text&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;,
+      &quot;action&quot;: {
+        &quot;action_type&quot;: &quot;clarify_address&quot;,
+        &quot;target_slots&quot;: [
+          &quot;pickup&quot;
+        ],
+        &quot;metadata&quot;: {
+          &quot;type&quot;: &quot;narrow&quot;,
+          &quot;no_progress&quot;: 0,
+          &quot;has_pending_suggestion&quot;: false
+        }
+      },
+      &quot;booking_revision&quot;: 1,
+      &quot;response_id&quot;: &quot;ce04ef466ed74e5c8757b1f75e8425eb&quot;
+    },
+    &quot;deferred_suggestion&quot;: null,
+    &quot;response_plan&quot;: [
+      {
+        &quot;kind&quot;: &quot;question&quot;,
+        &quot;text&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;,
+        &quot;response_id&quot;: &quot;ce04ef466ed74e5c8757b1f75e8425eb&quot;
+      }
+    ],
+    &quot;speech_rate&quot;: 1.0,
+    &quot;resume_after_answer&quot;: false,
+    &quot;pending_suggestion&quot;: null,
+    &quot;suggestion_resume_action&quot;: null,
+    &quot;suggestion_reply_polarity&quot;: null,
+    &quot;turn_suggestion_resolution&quot;: null,
+    &quot;nlu_error&quot;: null,
+    &quot;nlu_retry_count&quot;: 0,
+    &quot;nlu_resume_action&quot;: null,
+    &quot;map_retry_count&quot;: 0,
+    &quot;persistence_error&quot;: null,
+    &quot;tool_status&quot;: &quot;NOT_FOUND&quot;,
+    &quot;booking_slots&quot;: {
+      &quot;pickup&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;Tôi muốn hủy yêu cầu đặt xe&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      },
+      &quot;destination&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: null,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;pickup_time&quot;: {
+        &quot;value&quot;: &quot;now&quot;,
+        &quot;raw&quot;: null,
+        &quot;anchored_at&quot;: null,
+        &quot;status&quot;: &quot;extracted&quot;
+      },
+      &quot;vehicle_type&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;stopovers&quot;: [],
+      &quot;passengers&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;general_note&quot;: null,
+      &quot;distance_km&quot;: null,
+      &quot;duration_minutes&quot;: null
+    },
+    &quot;current_focus&quot;: &quot;pickup&quot;,
+    &quot;last_bot_action&quot;: {
+      &quot;action_type&quot;: &quot;clarify_address&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;narrow&quot;,
+        &quot;no_progress&quot;: 0,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;turn_previous_action&quot;: {
+      &quot;action_type&quot;: &quot;ask_slot&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {}
+    },
+    &quot;fallback_count&quot;: 0,
+    &quot;slot_retry_counts&quot;: {},
+    &quot;pending_modify_target&quot;: false,
+    &quot;handoff_reason&quot;: null,
+    &quot;booking_revision&quot;: 1,
+    &quot;ready_to_book&quot;: false,
+    &quot;booking_status&quot;: &quot;collecting&quot;,
+    &quot;booking_id&quot;: null,
+    &quot;final_response_text&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;,
+    &quot;is_terminal&quot;: false,
+    &quot;turn_index&quot;: 1
+  },
+  &quot;database&quot;: {
+    &quot;count&quot;: 0,
+    &quot;bookings&quot;: [],
+    &quot;messages&quot;: 1
+  }
+}</pre></details></article>

@@ -1,0 +1,13 @@
+{
+  "report_errors": [],
+  "broken_links": [],
+  "invalid_line_anchors": [],
+  "new_file_whitespace_errors": [],
+  "git_diff_check_exit": 0,
+  "runtime_and_existing_tests_unchanged": true,
+  "probe_count": 19,
+  "final_pytest": "151 passed in 22.15s",
+  "sdk": "local LiveKit 1.8.6; production not checked",
+  "live_provider_calls": false,
+  "probe_script_copy_matches": true
+}

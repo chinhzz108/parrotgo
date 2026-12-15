@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="56" time="22.188" timestamp="2026-10-14T13:44:18.140650+07:00" hostname="vanuoc"><testcase classname="tests.test_production_features" name="test_capacity_atomic_restart_old_accounts_and_shared_phone" time="2.029" /><testcase classname="tests.test_production_features" name="test_auth_profile_csrf_ownership_and_production_no_demo" time="0.463" /><testcase classname="tests.test_production_features" name="test_customer_oauth_state_and_cookie" time="0.240" /><testcase classname="tests.test_production_features" name="test_identity_crm_and_booking_contact_snapshot" time="0.334"><failure message="src.db.sqlite_manager.PersistenceError: Error persisting turn: 'turn_received_at'">self = &lt;src.db.sqlite_manager.SQLiteManager object at 0x000001BF72331480&gt;
+state = {'session_id': 'a7cdb2f9-dcf2-4f51-be6d-d4ca7261438f', 'turn_index': 1, 'customer_phone': '0900000000', 'customer_name': 'Customer', ...}
+latency_ms = None
+
+    def persist_turn(self, state: ParrotGoGraphState, latency_ms: Optional[float] = None) -&gt; Dict[str, Any]:
+        """Commit entire turn into SQLite in one transaction."""
+        session_id = state["session_id"]
+        turn_index = state["turn_index"]
+        contact_phone = state["customer_phone"]
+        phone = 'google:' + self.account_id if self.account_id else contact_phone
+        name = state["customer_name"]
+        user_input = state["user_current_input"]
+        bot_response = state["final_response_text"]
+        intents = state.get("intents", [])
+        action = state.get("last_bot_action") or {}
+        booking_status = state.get("booking_status", "collecting")
+        slots = state["booking_slots"]
+    
+        payload_hash = self.compute_turn_payload_hash(
+            session_id=session_id,
+            turn_index=turn_index,
+            user_input=user_input,
+            bot_response=bot_response,
+            intents=intents,
+            action=action,
+            booking_status=booking_status,
+        )
+    
+        conn = self.get_connection()
+        try:
+            with conn:
+                # 1. Verify session exists
+                sess_cur = conn.execute(
+                    "SELECT session_id, customer_phone FROM call_sessions WHERE session_id = ?;",
+                    (session_id,),
+                )
+                sess = sess_cur.fetchone()
+                if not sess:
+                    raise PersistenceError(f"Session {session_id} not found")
+                if sess["customer_phone"] != phone:
+                    raise PersistenceError(f"Session customer mismatch: {sess['customer_phone']} != {phone}")
+    
+                # 2. Check if (session_id, turn_index) already recorded
+                existing_msg = conn.execute(
+                    "SELECT payload_hash FROM session_messages WHERE session_id = ? AND turn_index = ?;",
+                    (session_id, turn_index),
+                ).fetchone()
+    
+                if existing_msg:
+                    if existing_msg["payload_hash"] == payload_hash:
+                        # Replay idempotent
+                        book_cur = conn.execute(
+                            "SELECT booking_id FROM bookings WHERE session_id = ?;",
+                            (session_id,),
+                        ).fetchone()
+                        return {"booking_id": book_cur["booking_id"] if book_cur else None}
+                    else:
+                        raise PersistenceError(f"Conflict: Turn {turn_index} already committed with different payload")
+    
+                now_ts = now_iso(state.get("timezone", "Asia/Ho_Chi_Minh"))
+    
+                # 3. Insert session_messages
+                conn.execute(
+                    """
+                    INSERT INTO session_messages (
+                        session_id, turn_index, turn_received_at, user_input, bot_response,
+                        intents_json, action_json, payload_hash, created_at
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?);
+                    """,
+                    (
+                        session_id,
+                        turn_index,
+&gt;                       state["turn_received_at"],
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^
+                        user_input,
+                        bot_response,
+                        json.dumps(intents, ensure_ascii=False),
+                        json.dumps(action, ensure_ascii=False),
+                        payload_hash,
+                        now_ts,
+                    ),
+                )
+E               KeyError: 'turn_received_at'
+
+src\db\sqlite_manager.py:338: KeyError
+
+The above exception was the direct cause of the following exception:
+
+store = &lt;src.db.dashboard_store.DashboardStore object at 0x000001BF72331350&gt;
+
+    def test_identity_crm_and_booking_contact_snapshot(store):
+        from src.cli.runner import SessionRunner
+        a, _, _ = identity(store, 'a'); b, _, _ = identity(store, 'b')
+        runners = [SessionRunner('0900000000','Customer',db_path=store.db_path,account_id=key) for key in (a,b)]
+        for runner in runners: runner.start_new_session()
+        with store._connection(write=True) as conn:
+            conn.execute('UPDATE customers SET total_trips=7 WHERE phone=?', ('google:'+a,))
+        assert runners[0].db.get_customer_crm_profile('0900000000')['total_trips'] == 7
+        assert runners[1].db.get_customer_crm_profile('0900000000')['total_trips'] == 0
+        state = {'session_id':runners[0].session_id,'turn_index':1,'customer_phone':'0900000000','customer_name':'Customer','user_current_input':'Confirm','final_response_text':'Booked','booking_status':'booked','booking_slots':{'vehicle_type':{'value':'oto_4_cho'},'pickup_time':{'value':'2026-12-01T08:00:00+07:00'},'destination':{}},'booking_revision':1}
+&gt;       result = runners[0].db.persist_turn(state)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_production_features.py:123: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = &lt;src.db.sqlite_manager.SQLiteManager object at 0x000001BF72331480&gt;
+state = {'session_id': 'a7cdb2f9-dcf2-4f51-be6d-d4ca7261438f', 'turn_index': 1, 'customer_phone': '0900000000', 'customer_name': 'Customer', ...}
+latency_ms = None
+
+    def persist_turn(self, state: ParrotGoGraphState, latency_ms: Optional[float] = None) -&gt; Dict[str, Any]:
+        """Commit entire turn into SQLite in one transaction."""
+        session_id = state["session_id"]
+        turn_index = state["turn_index"]
+        contact_phone = state["customer_phone"]
+        phone = 'google:' + self.account_id if self.account_id else contact_phone
+        name = state["customer_name"]
+        user_input = state["user_current_input"]
+        bot_response = state["final_response_text"]
+        intents = state.get("intents", [])
+        action = state.get("last_bot_action") or {}
+        booking_status = state.get("booking_status", "collecting")
+        slots = state["booking_slots"]
+    
+        payload_hash = self.compute_turn_payload_hash(
+            session_id=session_id,
+            turn_index=turn_index,
+            user_input=user_input,
+            bot_response=bot_response,
+            intents=intents,
+            action=action,
+            booking_status=booking_status,
+        )
+    
+        conn = self.get_connection()
+        try:
+            with conn:
+                # 1. Verify session exists
+                sess_cur = conn.execute(
+                    "SELECT session_id, customer_phone FROM call_sessions WHERE session_id = ?;",
+                    (session_id,),
+                )
+                sess = sess_cur.fetchone()
+                if not sess:
+                    raise PersistenceError(f"Session {session_id} not found")
+                if sess["customer_phone"] != phone:
+                    raise PersistenceError(f"Session customer mismatch: {sess['customer_phone']} != {phone}")
+    
+                # 2. Check if (session_id, turn_index) already recorded
+                existing_msg = conn.execute(
+                    "SELECT payload_hash FROM session_messages WHERE session_id = ? AND turn_index = ?;",
+                    (session_id, turn_index),
+                ).fetchone()
+    
+                if existing_msg:
+                    if existing_msg["payload_hash"] == payload_hash:
+                        # Replay idempotent
+                        book_cur = conn.execute(
+                            "SELECT booking_id FROM bookings WHERE session_id = ?;",
+                            (session_id,),
+                        ).fetchone()
+                        return {"booking_id": book_cur["booking_id"] if book_cur else None}
+                    else:
+                        raise PersistenceError(f"Conflict: Turn {turn_index} already committed with different payload")
+    
+                now_ts = now_iso(state.get("timezone", "Asia/Ho_Chi_Minh"))
+    
+                # 3. Insert session_messages
+                conn.execute(
+                    """
+                    INSERT INTO session_messages (
+                        session_id, turn_index, turn_received_at, user_input, bot_response,
+                        intents_json, action_json, payload_hash, created_at
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?);
+                    """,
+                    (
+                        session_id,
+                        turn_index,
+                        state["turn_received_at"],
+                        user_input,
+                        bot_response,
+                        json.dumps(intents, ensure_ascii=False),
+                        json.dumps(action, ensure_ascii=False),
+                        payload_hash,
+                        now_ts,
+                    ),
+                )
+    
+                # 4. Insert audit_trail
+                rule_name = action.get("action_type", "unknown")
+                decision_payload = {
+                    "ready_to_book": state.get("ready_to_book", False),
+                    "pending_modify_target": state.get("pending_modify_target", False),
+                    "fallback_count": state.get("fallback_count", 0),
+                    "booking_revision": state.get("booking_revision", 0),
+                    "handoff_reason": state.get("handoff_reason"),
+                    "nlu_error": state.get("nlu_error"),
+                    "nlu_retry_count": state.get("nlu_retry_count", 0),
+                }
+                conn.execute(
+                    """
+                    INSERT INTO audit_trail (
+                        session_id, turn_index, rule_triggered, action_selected,
+                        decision_json, latency_ms, created_at
+                    ) VALUES (?, ?, ?, ?, ?, ?, ?);
+                    """,
+                    (
+                        session_id,
+                        turn_index,
+                        rule_name,
+                        rule_name,
+                        json.dumps(decision_payload, ensure_ascii=False),
+                        latency_ms,
+                        now_ts,
+                    ),
+                )
+    
+                # 5. Update call_sessions
+                ended_at = now_ts if state.get("is_terminal") else None
+                conn.execute(
+                    """
+                    UPDATE call_sessions SET
+                        session_city = ?,
+                        booking_status = ?,
+                        fallback_count = ?,
+                        ended_at = COALESCE(?, ended_at)
+                    WHERE session_id = ?;
+                    """,
+                    (
+                        state.get("session_city"),
+                        booking_status,
+                        state.get("fallback_count", 0),
+                        ended_at,
+                        session_id,
+                    ),
+                )
+    
+                # 6. Handle booking if status is booked
+                booking_id = state.get("booking_id")
+                if booking_status == "booked":
+                    # Check if booking already exists for session
+                    existing_booking = conn.execute(
+                        "SELECT booking_id FROM bookings WHERE session_id = ?;",
+                        (session_id,),
+                    ).fetchone()
+    
+                    if not existing_booking:
+                        if not booking_id:
+                            booking_id = str(uuid.uuid4())
+                        v_type = slots["vehicle_type"]["value"]
+                        p_time = slots["pickup_time"]["value"]
+                        slots_str = json.dumps(slots, ensure_ascii=False)
+                        rev = state.get("booking_revision", 0)
+    
+                        conn.execute(
+                            """
+                            INSERT INTO bookings (
+                                booking_id, session_id, customer_phone, customer_name,
+                                vehicle_type, pickup_time, slots_json, booking_revision,
+                                status, dispatch_status, created_at
+                            ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'confirmed', 'not_integrated', ?);
+                            """,
+                            (
+                                booking_id,
+                                session_id,
+                                phone,
+                                name,
+                                v_type,
+                                p_time,
+                                slots_str,
+                                rev,
+                                now_ts,
+                            ),
+                        )
+    
+                        # Increment total_trips
+                        conn.execute(
+                            "UPDATE customers SET total_trips = total_trips + 1, updated_at = ? WHERE phone = ?;",
+                            (now_ts, phone),
+                        )
+    
+                        # Upsert favorite destination
+                        dest = slots.get("destination", {})
+                        dest_key = dest.get("place_id") or dest.get("formatted") or dest.get("raw")
+                        if dest_key:
+                            dest_json_str = json.dumps(dest, ensure_ascii=False)
+                            label = dest.get("formatted") or dest.get("raw") or "Điểm đến"
+                            conn.execute(
+                                """
+                                INSERT INTO customer_favorites (phone, label, address_key, address_json, frequency, last_used)
+                                VALUES (?, ?, ?, ?, 1, ?)
+                                ON CONFLICT(phone, label, address_key) DO UPDATE SET
+                                    frequency = customer_favorites.frequency + 1,
+                                    last_used = excluded.last_used,
+                                    address_json = excluded.address_json;
+                                """,
+                                (phone, label, str(dest_key), dest_json_str, now_ts),
+                            )
+                    else:
+                        booking_id = existing_booking["booking_id"]
+    
+                if self.account_id and booking_id:
+                    conn.execute('UPDATE bookings SET account_id=?,contact_phone=COALESCE(contact_phone,?) WHERE booking_id=?', (self.account_id, contact_phone, booking_id))
+                conn.commit()
+                return {"booking_id": booking_id}
+        except Exception as e:
+            conn.rollback()
+&gt;           raise PersistenceError(f"Error persisting turn: {e}") from e
+E           src.db.sqlite_manager.PersistenceError: Error persisting turn: 'turn_received_at'
+
+src\db\sqlite_manager.py:467: PersistenceError</failure></testcase><testcase classname="tests.test_production_features" name="test_text_queue_retry_handoff_and_owner_fencing" time="0.222" /><testcase classname="tests.test_production_features" name="test_full_export_over_1000_transcripts_and_legacy_repeat" time="0.323" /><testcase classname="tests.test_production_features" name="test_audio_and_backup_rotation_restore" time="0.776" /><testcase classname="tests.test_dashboard_api" name="test_auth_allowlist_csrf_origin_expiry" time="0.288" /><testcase classname="tests.test_dashboard_api" name="test_claim_idempotency_atomic_and_token_blocked_before_ack" time="0.302" /><testcase classname="tests.test_dashboard_api" name="test_parallel_claim_api_one_winner" time="0.273" /><testcase classname="tests.test_dashboard_api" name="test_customer_cannot_access_other_call_and_origin" time="0.205" /><testcase classname="tests.test_dashboard_api" name="test_callback_online_deadlines_new_room_and_admission_failure" time="0.311" /><testcase classname="tests.test_dashboard_api" name="test_invite_decline_expiration_and_restart" time="0.190" /><testcase classname="tests.test_dashboard_api" name="test_manual_booking_transaction_and_idempotency" time="0.424" /><testcase classname="tests.test_dashboard_api" name="test_booking_rollback_retains_retry" time="0.289" /><testcase classname="tests.test_dashboard_api" name="test_real_address_validation_rejects_client_coordinates" time="0.152" /><testcase classname="tests.test_dashboard_api" name="test_csv_filter_and_no_transcript" time="0.257" /><testcase classname="tests.test_dashboard_api" name="test_tokens_restricted_and_device_fenced" time="1.103" /><testcase classname="tests.test_dashboard_api" name="test_oauth_state_cookie_and_nonce_verified" time="0.199" /><testcase classname="tests.test_dashboard_api" name="test_sse_replay_filters_customer" time="0.097"><failure message="TypeError: object supporting the buffer API required">dashboard = (&lt;starlette.testclient.TestClient object at 0x000001BF7401FBD0&gt;, &lt;src.db.dashboard_store.DashboardStore object at 0x00...igin': 'http://testserver', 'X-CSRF-Token': 'TXlU2Te5qi11mK6AjqQEeeh3ML3bxbuUaCdEJKkmi1A', 'Idempotency-Key': 'first'})
+
+    def test_sse_replay_filters_customer(dashboard):
+        from src.web.routes.dashboard import event_stream
+        _,store,_,created,runtime,_=dashboard
+        other=store.create_call(None,'other')
+        async def run():
+            request=Mock(headers={'last-event-id':'0'})
+            request.is_disconnected=AsyncMock(return_value=False)
+            stream=event_stream(request,runtime,created['call_id'])
+            first=await anext(stream)
+            assert created['call_id'] in first and other['call_id'] not in first
+            assert 'access_token' not in first and 'claim_token' not in first
+            await stream.aclose()
+&gt;       asyncio.run(run())
+
+tests\test_dashboard_api.py:217: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\asyncio\runners.py:205: in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\asyncio\runners.py:128: in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\asyncio\base_events.py:720: in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+tests\test_dashboard_api.py:213: in run
+    first=await anext(stream)
+          ^^^^^^^^^^^^^^^^^^^
+src\web\routes\dashboard.py:307: in event_stream
+    if runtime.dashboard_auth.customer(request) != customer:
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+src\services\dashboard_auth.py:56: in customer
+    call_id = self.store.restore_call(request.cookies.get(CUSTOMER_COOKIE, ''))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = &lt;src.db.dashboard_store.DashboardStore object at 0x000001BF744CFA50&gt;
+access_token = &lt;Mock name='mock.cookies.get()' id='1921801320976'&gt;
+
+    def restore_call(self, access_token):
+&gt;       digest = hashlib.sha256(access_token.encode()).hexdigest()
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       TypeError: object supporting the buffer API required
+
+src\db\dashboard_store.py:90: TypeError</failure></testcase><testcase classname="tests.test_dashboard_api" name="test_transport_failure_retains_outbox" time="0.251" /><testcase classname="tests.test_dashboard_api" name="test_voice_detach_orders_fence_and_interrupt_before_ack" time="0.107" /><testcase classname="tests.test_dashboard_api" name="test_schema_v1_upgrade_preserves_rows" time="0.066" /><testcase classname="tests.test_dashboard_api" name="test_real_manual_validation_uses_shared_address_and_capacity_rules" time="0.136" /><testcase classname="tests.test_dashboard_api" name="test_worker_claim_replay_ack_and_audio_fence" time="0.386" /><testcase classname="tests.test_dashboard_api" name="test_reconnect_token_grace_and_stale_device" time="0.389" /><testcase classname="tests.test_dashboard_api" name="test_invalid_json_and_revision_are_rejected" time="0.219" /><testcase classname="tests.test_dashboard_api" name="test_demo_production_and_nonisolated_db_rejected" time="0.032" /><testcase classname="tests.test_dashboard_api" name="test_abandoned_reservation_and_worker_crash_keep_history" time="0.152" /><testcase classname="tests.test_dashboard_api" name="test_idempotency_rollback_preserves_command_retry" time="0.266" /><testcase classname="tests.test_dashboard_api" name="test_csv_neutralizes_formula_and_snapshot_search" time="0.239" /><testcase classname="tests.test_dashboard_api" name="test_google_exchange_verifies_nonce_and_consumes_state" time="0.297" /><testcase classname="tests.test_dashboard_api" name="test_stt_tracks_finalize_without_cross_speaker_overwrite" time="5.312" /><testcase classname="tests.test_dashboard_store" name="test_migration_preserves_legacy_rows_and_is_repeatable" time="0.124" /><testcase classname="tests.test_dashboard_store" name="test_migration_rolls_back_all_ddl" time="0.061" /><testcase classname="tests.test_dashboard_store" name="test_missing_db_is_not_silently_created" time="0.004" /><testcase classname="tests.test_dashboard_store" name="test_migration_rejects_newer_database" time="0.085" /><testcase classname="tests.test_dashboard_store" name="test_backup_includes_committed_wal_and_cli_migrates" time="0.184" /><testcase classname="tests.test_dashboard_store" name="test_access_secret_and_history_survive_restart" time="0.126" /><testcase classname="tests.test_dashboard_store" name="test_call_and_outbox_roll_back_together" time="0.111" /><testcase classname="tests.test_dashboard_store" name="test_parallel_claims_have_one_winner" time="0.198" /><testcase classname="tests.test_dashboard_store" name="test_operator_cannot_claim_two_calls_and_queue_is_durable" time="0.207" /><testcase classname="tests.test_dashboard_store" name="test_failed_claim_returns_queue_and_old_ack_is_rejected" time="0.207" /><testcase classname="tests.test_dashboard_store" name="test_claim_timeout_and_queue_deadlines" time="0.218" /><testcase classname="tests.test_dashboard_store" name="test_reconnect_and_grace_expiry_never_restart_bot" time="0.225" /><testcase classname="tests.test_dashboard_store" name="test_draft_revisions_and_commit_retry" time="0.184" /><testcase classname="tests.test_dashboard_store" name="test_transcripts_separate_tracks_finalize_and_deduplicate" time="0.230" /><testcase classname="tests.test_dashboard_store" name="test_transcript_gap_does_not_end_call_or_destroy_draft" time="0.159" /><testcase classname="tests.test_dashboard_store" name="test_outbox_restart_replay_and_acknowledgement" time="0.161" /><testcase classname="tests.test_dashboard_store" name="test_customer_cancel_preserves_booking_state_and_rejects_old_claim" time="0.202" /><testcase classname="tests.test_dashboard_store" name="test_finish_requires_explicit_outcome_and_committed_booking" time="0.185" /><testcase classname="tests.test_dashboard_store" name="test_booked_bot_call_cannot_handoff" time="0.147" /><testcase classname="tests.test_web_contract" name="test_openapi_matches_pre_refactor_contract" time="0.098" /><testcase classname="tests.test_web_contract" name="test_apps_do_not_share_session_or_tts_state" time="0.004" /><testcase classname="tests.test_web_contract" name="test_reaper_keeps_locked_or_active_session_and_removes_expired" time="0.006" /><testcase classname="tests.test_web_contract" name="test_compatibility_facades_use_same_implementations" time="0.245" /></testsuite></testsuites>

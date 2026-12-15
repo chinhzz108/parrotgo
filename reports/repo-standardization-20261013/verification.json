@@ -1,0 +1,57 @@
+{
+  "verified_at_vietnam": "2026-10-13T15:32:35.235499+07:00",
+  "baseline": {
+    "passed": 217,
+    "failed": 1,
+    "failure": "tests/test_booking_suggestions.py::test_place_lookup_then_explicit_replacement_keeps_address_validation"
+  },
+  "after_refactor": {
+    "passed": 217,
+    "failed": 1,
+    "failure": "tests/test_booking_suggestions.py::test_place_lookup_then_explicit_replacement_keeps_address_validation"
+  },
+  "full_suite_with_contract_and_report_tests": {
+    "passed": 236,
+    "failed": 1,
+    "failure": "tests/test_booking_suggestions.py::test_place_lookup_then_explicit_replacement_keeps_address_validation",
+    "command": ".\\.venv\\Scripts\\python.exe -m pytest -q -p no:cacheprovider --basetemp=.tmp/repo-standardization/final-tests"
+  },
+  "additional_tests": {
+    "passed": 2,
+    "names": [
+      "test_same_session_turns_are_serialized",
+      "test_tts_ticket_expires_without_calling_provider"
+    ]
+  },
+  "report_gate_tests": {
+    "passed": 15,
+    "command": "python -m pytest tests/test_change_reports.py -q -p no:cacheprovider"
+  },
+  "openapi": "exactly matches pre-refactor schema; checked by test_web_contract.py",
+  "rag": "RAG tests passed using local embedding cache and isolated Chroma",
+  "dependencies_untracked": 8094,
+  "dependencies_retained_on_disk": true,
+  "remaining_tracked_node_modules": 0,
+  "limits": [
+    "No live providers or deployment acceptance",
+    "GitHub workflow not run remotely; branch protection unchanged",
+    "Existing Ho Guom failure retained; no assertions skipped"
+  ],
+  "documentation": {
+    "local_links_checked": 52,
+    "markdown_files_checked": 18,
+    "broken_links": 0,
+    "stage_reports_validated": 6
+  },
+  "static_checks": {
+    "ruff_F_E9_I": "passed",
+    "git_diff_check": "passed",
+    "workflow_yaml": "valid, read-only permissions and no persisted checkout credentials"
+  },
+  "entrypoint_help_smoke": {
+    "src.cli.runner": 0,
+    "src.testing.cli": 0,
+    "src.cli.data": 0,
+    "src.livekit_agent": 0
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "deploy_dir": "/home/nvuoc/parrotgo",
+  "state_dir": "/var/lib/parrotgo-autodeploy",
+  "release_tag": "ghcr.io/nvuoc/parrotgo:deploy-main",
+  "caddy_container": "parrotgo-caddy-1",
+  "caddyfile": "/opt/parrotgo/Caddyfile",
+  "customer_host": "call.parrotgo.me",
+  "drain_timeout": 900,
+  "health_timeout": 300
+}

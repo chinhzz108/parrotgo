@@ -1,0 +1,167 @@
+{
+  "passed": 21,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "13 slides",
+      "passed": true
+    },
+    {
+      "name": "initial slide",
+      "passed": true
+    },
+    {
+      "name": "keyboard next",
+      "passed": true
+    },
+    {
+      "name": "keyboard end",
+      "passed": true
+    },
+    {
+      "name": "table of contents",
+      "passed": true
+    },
+    {
+      "name": "table of contents jump",
+      "passed": true
+    },
+    {
+      "name": "demo initially readable",
+      "passed": true
+    },
+    {
+      "name": "no early success",
+      "passed": true
+    },
+    {
+      "name": "still no success before save",
+      "passed": true
+    },
+    {
+      "name": "success after simulated save",
+      "passed": true
+    },
+    {
+      "name": "pause simulation",
+      "passed": true
+    },
+    {
+      "name": "automatic simulation completes",
+      "passed": true
+    },
+    {
+      "name": "reading mode",
+      "passed": true
+    },
+    {
+      "name": "print dimensions",
+      "passed": true,
+      "details": [
+        [
+          "slide-1",
+          1440,
+          810
+        ],
+        [
+          "slide-2",
+          1440,
+          810
+        ],
+        [
+          "slide-3",
+          1440,
+          810
+        ],
+        [
+          "slide-4",
+          1440,
+          810
+        ],
+        [
+          "slide-5",
+          1440,
+          810
+        ],
+        [
+          "slide-6",
+          1440,
+          810
+        ],
+        [
+          "slide-7",
+          1440,
+          810
+        ],
+        [
+          "slide-8",
+          1440,
+          810
+        ],
+        [
+          "slide-9",
+          1440,
+          810
+        ],
+        [
+          "slide-10",
+          1440,
+          810
+        ],
+        [
+          "slide-11",
+          1440,
+          810
+        ],
+        [
+          "slide-12",
+          1440,
+          810
+        ],
+        [
+          "slide-13",
+          1440,
+          810
+        ]
+      ]
+    },
+    {
+      "name": "content within slide margins",
+      "passed": true,
+      "details": []
+    },
+    {
+      "name": "PDF exactly 13 pages",
+      "passed": true
+    },
+    {
+      "name": "desktop no horizontal overflow",
+      "passed": true
+    },
+    {
+      "name": "mobile 390px no overflow",
+      "passed": true,
+      "details": {
+        "overflow": false,
+        "slides": []
+      }
+    },
+    {
+      "name": "mobile 320px no overflow",
+      "passed": true,
+      "details": {
+        "overflow": false,
+        "slides": []
+      }
+    },
+    {
+      "name": "no JavaScript fallback",
+      "passed": true
+    },
+    {
+      "name": "no browser errors",
+      "passed": true,
+      "details": []
+    }
+  ]
+}

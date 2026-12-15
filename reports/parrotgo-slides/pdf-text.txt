@@ -1,0 +1,452 @@
+T R Ợ LÝ H Ộ I T H O Ạ I T I Ế N G V I Ệ T
+                                                                                                                      ParrotGo                               Đang lắng nghe
+
+
+
+
+ParrotGo
+                                                                                                                         “Cho tôi một xe 7 chỗ
+AI Agent hỗ trợ tổng đài
+                                                                                                                         ra sân bay sáng mai.”
+đặt xe & tra cứu dịch vụ
+bằng giọng nói.                                                                                                     YÊU CẦU CHUYẾN ĐI
+
+
+
+                                                                                                                    Hà Nội              ········· →          Nội Bài
+Tiếp nhận yêu cầu. Làm rõ chuyến đi.                                                                                7 chỗ · 5 hành khách · 06:30
+Hỗ trợ tổng đài vào giờ cao điểm.
+                                                                                                                     ✓ Thu thập → Xác nhận → Ghi nhận
+
+  Tiếng Việt      Voice AI      Human-in-the-loop · Định hướng
+                                                                                                                             Từ lời nói → thông tin có cấu trúc
+
+
+
+
+     ParrotGo                                                    AI Agent đặt xe & tra cứu dịch vụ bằng giọng nói                                                             01 / 13
+01 / BỐI CẢNH
+
+
+
+Đội ngũ gọn. Nhu cầu vẫn có lúc tăng vọt.
+Hotline phục vụ lượng khách thường xuyên vừa phải, nhưng dễ quá tải cục bộ.
+
+
+
+  Nhu cầu gọi qua tổng đài                                                                              Minh họa định tính
+
+                                                                                                                                    24/7
+                                                     Cao điểm · Mưa · Lễ / Tết                                                      Bài toán vận hành liên tục
+
+                                                                                                                                      Nhân sự mỏng
+                                                                                                                                      Để tối ưu chi phí thường ngày
+
+         Năng lực đội ngũ hiện có                                                                                                     ↓
+                                                                                                                                      Cuộc gọi dồn cục bộ
+                                                                                                                                      Khách chờ lâu · Bỏ lỡ yêu cầu
+
+
+                                                                                                                                    Cần một lớp tiếp nhận linh hoạt
+         Bình thường                                    Nhu cầu đột biến                      Trở lại ổn định                       trước tổng đài viên.
+
+  Đường cong minh họa bài toán; không phải số liệu đo lường.
+
+
+
+
+   ParrotGo                                                                      AI Agent đặt xe & tra cứu dịch vụ bằng giọng nói                                     02 / 13
+02 / GIẢI PHÁP
+
+
+
+ParrotGo tiếp nhận. Con người kiểm soát.
+Tự động hóa bước thu thập thông tin; hướng tới hàng chờ duyệt cho tổng đài viên.
+
+
+
+   01                                          02                                                    03                                   04
+
+
+   Khách nêu yêu cầu                           ParrotGo làm rõ                                       Khách xác nhận                       Ghi nhận booking
+                                       →                                                  →                                        →
+   Hội thoại tiếng Việt                        Ý định · Địa chỉ · Dịch vụ                            Đọc lại toàn bộ chuyến               Sau khi lưu thành công
+
+
+
+
+        Cần hỗ trợ đặc biệt?                                                                QUY TRÌNH HƯỚNG TỚI
+  ↳ Bot không hoàn tất sau nhiều lần thử                                                    Hàng chờ duyệt → Tổng đài viên → Điều xe
+        hoặc khách yêu cầu gặp nhân viên.                                                   Kiểm tra thông tin nhanh trước khi xác nhận điều phối.
+
+
+
+
+MVP hiện tại   Web mô phỏng giọng nói + booking SQLite      Hướng phát triển         Tổng đài thật + dispatch
+
+
+
+   ParrotGo                                                                 AI Agent đặt xe & tra cứu dịch vụ bằng giọng nói                                       03 / 13
+0 3 / D E M O T Ư Ơ N G TÁ C
+
+
+
+Một lượt gọi. Một chuyến đi rõ ràng.
+                                                                                                              THÔNG TIN ĐƯỢC THU THẬP
+      Hội thoại minh họa                                                             Toàn bộ hội thoại
+
+                                                                                                                        ĐIỂM ĐÓN
+             KHÁCH HÀNG                                                                                         A
+             Tôi muốn đặt xe 7 chỗ, 5 người. Đón ở số 12 phố Tràng Thi, Hà Nội, đến sân bay
+                                                                                                                        12 phố Tràng Thi, Hà Nội
+             Nội Bài lúc 6 giờ 30 sáng mai.                                                                             ĐIỂM ĐẾN
+                                                                                                                B
+                                                                                                                        Sân bay Nội Bài
+     PA R R OTG O
+
+     Anh/chị xác nhận điểm đón là số 12 phố Tràng Thi, quận Hoàn Kiếm, Hà Nội phải
+                                                                                                              LOẠI XE                                              HÀNH KHÁCH
+     không ạ?
+                                                                                                              7 chỗ                                                5 người
+                                                                                     KHÁCH HÀNG               GIỜ ĐÓN                                              NGÀY ĐÓN
+                                                                                     Đúng rồi.
+                                                                                                              06:30                                                Sáng mai
+     PA R R OTG O
+                                                                                                                1. Xác nhận điểm đón    2. Xác nhận toàn chuyến      3. Mô phỏng lưu thành công
+     Điểm đến sân bay Nội Bài, xe 7 chỗ cho 5 người, đón 6 giờ 30 sáng mai. Anh/chị
+     xác nhận đặt chuyến này nhé?
+                                                                                                                 ✓ Đã ghi nhận · PG-DEMO
+                                                                                  KHÁCH HÀNG
+
+                                                                                  Tôi xác nhận.               Mô phỏng trên trình duyệt, không gọi điện hoặc tạo booking thật. Kết quả chỉ hiện sau bước xác nhận và
+                                                                                                              mô phỏng lưu thành công.
+
+     PA R R OTG O
+
+     Yêu cầu đã được ghi nhận. Mã minh họa: PG-DEMO.
+
+
+
+
+    ParrotGo                                                                AI Agent đặt xe & tra cứu dịch vụ bằng giọng nói                                                                                   04 / 13
+04 / TÍNH NĂNG
+
+
+
+Bạn nói tự nhiên. ParrotGo sắp xếp thông tin.
+Thu thập đủ chi tiết chuyến đi qua cuộc trò chuyện, không cần điền từng ô.
+
+
+
+
+   “
+                                                                                           ĐIỂM ĐÓN               ĐIỂM ĐẾN
+
+
+                                                                                           Tràng Thi              Nội Bài
+
+
+   Mai 6 giờ 30 , cho tôi xe 7 chỗ , 5
+                                                                      →
+                                                                                           THỜI GIAN              LOẠI XE / SỐ NGƯỜI
+
+
+   người , từ Tràng Thi ra Nội Bài .                                                       06:30 · Sáng mai       7 chỗ / 5 người
+                                                                  Hiểu & hỏi thêm
+
+   Ghé thêm một điểm, tôi có hành lý.
+                                                                                           ĐIỂM DỪNG              GHI CHÚ
+
+   LỜI KHÁCH HÀNG · MINH HỌA                                                               Cần hỏi thêm địa chỉ   Có hành lý
+
+
+
+
+↳ Thông tin chưa rõ → hỏi thêm. Đủ thông tin → đọc lại để khách xác nhận.
+
+
+   ParrotGo                                             AI Agent đặt xe & tra cứu dịch vụ bằng giọng nói                               05 / 13
+05 / HỘI THOẠI LINH HOẠT
+
+
+
+Đổi ý? Cứ nói ngay.
+Có thể ngắt lời khi ParrotGo đang nói để sửa thông tin và tiếp tục theo ngữ cảnh.
+
+
+
+
+              T R Ợ LÝ Đ A N G Đ Ọ C L Ạ I
+                                             PA R R OTG O
+                                                                                                                       ▂ ▅ ▃ ▇ ▅ ▂ ▆ ▃ ▅
+                                             Em ghi nhận xe 4 chỗ, đón tại Tràng Thi…                                             Đang nói
+
+
+
+
+                                                                                   Ngắt lời ↓
+
+
+
+                                                             “À, đổi sang xe 7 chỗ giúp tôi.”
+
+               4 chỗ                     →        7 chỗ                                                                  Thông tin còn lại được giữ
+                                                                                                                         Điểm đón · Điểm đến · Giờ đón
+                                                      ✓ Cập nhật
+
+
+
+
+              PARROTGO        “Em đã đổi sang xe 7 chỗ. Mình tiếp tục xác nhận chuyến nhé.”
+
+
+
+
+   ParrotGo                                                         AI Agent đặt xe & tra cứu dịch vụ bằng giọng nói                                     06 / 13
+06 / LÀM RÕ ĐỊA ĐIỂM
+
+
+
+Tên khó đọc, vẫn có cách tìm.
+Đối chiếu cách đọc và biến thể nhận dạng với tên trong danh mục, rồi hỏi lại khách.
+
+
+
+                                                                      01
+
+
+                                                                Đối chiếu
+
+
+
+
+                                                                                                                                                 ●
+ LỜI NÓI NHẬN ĐƯỢC                                              cách đọc
+
+                                                                      ↓
+ “lốt te mon
+                                                                                                    SƠ ĐỒ MINH HỌA
+
+                                                                      02
+
+                                                                                                  Lotte Mall West Lake Hanoi
+ ở Tây Hồ”
+                                                             Tra danh mục
+                                                               địa điểm                           272 Võ Chí Công, Hà Nội
+
+                                                                      ↓
+  lốt te mon   lô te mon   lốt te mall
+                                                                      03                              “Bạn muốn đến địa điểm này,
+                                                                 Đề xuất                              đúng không ạ?”
+                                                                 ứng viên
+                                                                                                  Ứng viên cần xác nhận, chưa phải điểm đến đã chốt.
+
+
+
+
+   ParrotGo                                              AI Agent đặt xe & tra cứu dịch vụ bằng giọng nói                                              07 / 13
+07 / ĐỊA CHỈ CŨ & MỚI
+
+
+
+Quen địa chỉ cũ? Cùng đối chiếu.
+Hỗ trợ đối chiếu tên xã, phường Hà Nội trước và sau sắp xếp hành chính.
+
+
+
+                           CÁCH GỌI QUEN THUỘC                                                                               ỨNG VIÊN TƯƠNG ỨNG
+
+
+                                                                           Đối chiếu danh mục
+                                   A                                                                                                 B
+
+                        Tên xã / phường cũ
+                                                                                 ⇄
+                                                                        Kết hợp đường / địa danh
+                                                                                                                     Tên xã / phường mới
+                                                                       và thông tin khách cung cấp
+                         Khách nói theo địa chỉ                                                                         Gợi ý cách gọi hiện tại
+                         đã sử dụng trước đây.                                                                               để làm rõ địa chỉ.
+
+
+
+                                                 Hỏi lại khách để xác nhận điểm đón / điểm đến
+                                        ?        Không tự chốt vị trí chỉ từ một tên hành chính.
+
+                                                 Sơ đồ mô tả cơ chế; không đại diện cho một cặp địa chỉ hành chính cụ thể.
+
+
+
+
+   ParrotGo                                                       AI Agent đặt xe & tra cứu dịch vụ bằng giọng nói                                08 / 13
+08 / HỎI ĐÁP THEO NGỮ CẢNH
+
+
+
+Hỏi thêm giữa chừng. Chuyến đi vẫn tiếp tục.
+Tra cứu thông tin chuyến, tư vấn loại xe và chính sách ngay trong cuộc hội thoại.
+
+
+
+ Điểm đón ✓      Điểm đến ✓       Chờ xác nhận
+                                                                                                    NGỮ CẢNH VẪN ĐƯỢC GIỮ
+
+
+
+                                                                                                    Chuyến đi đang đặt
+                                   KHÁCH HÀNG
+
+
+                                   Mình đang đặt xe mấy chỗ nhỉ?                                    Tràng Thi → Nội Bài
+                                                                                                      7 chỗ   5 người      06:30
+  PARROTGO
+
+
+  Mình đang đặt xe 7 chỗ cho 5 người ạ. Anh/chị xác                                                 Thông tin chuyến → State
+  nhận chuyến ra Nội Bài lúc 6 giờ 30 sáng mai nhé?                                                 Tư vấn xe → Ngữ cảnh
+                                                                                                    Chính sách → FAQ / RAG
+
+
+
+
+↳ Trả lời câu hỏi, rồi quay lại bước đặt xe còn chờ.
+
+   ParrotGo                                               AI Agent đặt xe & tra cứu dịch vụ bằng giọng nói                         09 / 13
+09 / CÔNG NGHỆ
+
+
+
+Năm lớp công nghệ. Một cuộc hội thoại.
+
+ 01       Lõi hội thoại            LangGraph                                                                      Điều phối luồng xử lý và quản lý trạng thái chuyến đi.
+                                   Python
+
+
+
+
+ 02       Hiểu ngôn ngữ            Gemini / Groq / Cerebras                                                       Nhận diện ý định, trích xuất thông tin chuyến đi.
+                                   Tùy cấu hình
+
+
+
+
+ 03       Giọng nói thời gian thực LiveKit Agents                                                                 Kết nối âm thanh, STT / TTS và phát hiện tiếng nói.
+                                   Azure Speech · Silero VAD
+
+
+
+
+ 04       Bản đồ & địa chỉ         Vietmap API                                                                    Chuẩn hóa và hỗ trợ xác minh địa chỉ.
+                                   Tra cứu địa điểm
+
+
+
+
+ 05       Lưu trữ & hỏi đáp
+                                   SQLite · ChromaDB                                                              Lưu booking, hội thoại; truy xuất FAQ bằng vector
+                                   Booking · FAQ / RAG                                                            embedding.
+
+
+
+
+   ParrotGo                                                    AI Agent đặt xe & tra cứu dịch vụ bằng giọng nói                                                            10 / 13
+10 / KIẾN TRÚC
+
+
+
+Nhiều kênh vào. Chung một lõi hội thoại.
+Dịch vụ cung cấp dữ liệu đề xuất; reducer quyết định trạng thái chuyến đi.
+
+
+                                                                 Web                    CLI                     Voice
+                                                                                          ↓
+                                                             SessionRunner                   Điều phối phiên & lượt thoại
+
+
+                                                                                          ↓
+                 CORE HỘI THOẠI · LANGGRAPH                                                                                                       Luồng xử lý rút gọn
+
+
+
+
+                                    NLU                                               Maps                                      QA / RAG
+                              Ý định & thông tin                                Tra cứu & xác minh                          Trạng thái · Tư vấn · FAQ
+
+
+                                                                          ↓      Kết quả đề xuất về lõi   ↓
+
+                    State reducer Slots · Revision · Readiness   →     Persistence Lưu giao dịch
+
+
+                                                                                          ↓
+                                                                  SQLite           Chỉ trả thành công sau commit
+
+
+
+   ParrotGo                                                            AI Agent đặt xe & tra cứu dịch vụ bằng giọng nói                                                 11 / 13
+11 / GIÁ TRỊ ỨNG DỤNG
+
+
+
+Giảm việc lặp lại. Tăng tập trung cho con người.
+Giá trị hướng tới: hỗ trợ tiếp nhận vào cao điểm và giảm thời gian chờ của khách.
+
+
+
+01     Tiếp nhận & làm rõ yêu cầu                                                                   PHẠM VI MVP HIỆN TẠI
+
+
+
+       Tự động thu thập thông tin ban đầu.                                                          Rõ phạm vi.
+                                                                                                    Rõ bước xác nhận.
+02     Hỗ trợ tổng đài viên
+                                                                                                    Tiếng Việt                          4 / 7 chỗ
+       Hướng tới kiểm tra nhanh thay vì hỏi lại từ đầu.
+                                                                                                    Hội thoại                           Ô tô
+
+
+                                                                                                    Web demo                            SQLite
+03     Vận hành linh hoạt hơn
+                                                                                                    Giao diện chính                     Lưu booking
+       Kỳ vọng giảm áp lực duy trì nhân sự theo mức đỉnh.
+
+                                                                                                    ✓ Thông tin chuyến cần được khách xác nhận.
+Chưa có số liệu định lượng về chi phí hay hiệu suất.
+
+
+
+
+     ParrotGo                                               AI Agent đặt xe & tra cứu dịch vụ bằng giọng nói                                          12 / 13
+12 / GIỚI HẠN & HƯỚNG ĐI
+
+
+
+Từ web demo đến tổng đài thực tế.
+PoC / MVP cần tiếp tục kiểm chứng trong môi trường vận hành thật.
+
+  HIỆN TẠI · POC / MVP                                                                     HƯỚNG PHÁT TRIỂN
+
+
+
+  Thử nghiệm trên web                                                                       Tích hợp SIP / VoIP & Dispatch
+  Chưa nối trực tiếp viễn thông / SIP Trunk                                   →             Kết nối Cloud PBX, đưa yêu cầu vào hàng chờ
+  hoặc dispatch production.                                                                 của hãng theo thời gian thực.
+
+
+  Âm thanh thực tế còn thách thức                                                           Nâng khả năng hiểu đa vùng miền
+  Giọng địa phương, từ vùng miền và tạp âm                                    →             Dữ liệu ngành vận tải; fine-tune ASR / LLM
+  có thể ảnh hưởng nhận dạng.                                                               và cải thiện lọc ồn.
+
+
+  Điểm đón cần làm rõ                                                                       Kiểm chứng trong vận hành
+  Chưa bảo đảm định vị chính xác số nhà,                                      →             Đánh giá địa chỉ, chất lượng thoại
+  ngách / hẻm; khách và tài xế cần khớp điểm.                                               và quy trình chuyển tiếp con người.
+
+
+
+
+   ParrotGo          Để mỗi yêu cầu đặt xe được lắng nghe.
+
+
+   ParrotGo                                                  AI Agent đặt xe & tra cứu dịch vụ bằng giọng nói                             13 / 13
+

@@ -1,0 +1,44 @@
+# Merge these blocks into the existing Caddyfile. Keep its other domains/volumes.
+c4-app-t016.parrotgo.me {
+    @landing path / /gioi-thieu
+    handle @landing {
+        rewrite * /gioi-thieu
+        reverse_proxy parrotgo-backend:8000
+    }
+    @assets path /static/css/page-transition.css /static/js/page-transition.js /static/js/motion.js /static/css/landing.css /static/images/parrotgo-preview.svg /static/images/parrotgo-logo.svg /static/images/parrotgo-social-v1.png /static/images/favicon.ico /static/images/apple-touch-icon.png
+    handle @assets {
+        reverse_proxy parrotgo-backend:8000
+    }
+    handle {
+        respond 404
+    }
+}
+call.parrotgo.me {
+    @private path /dashboard* /api/dashboard* /api/auth* /testing* /api/testing* /docs* /redoc* /openapi.json /api/latency
+    respond @private 404
+    reverse_proxy parrotgo-backend:8000 {
+        flush_interval -1
+    }
+}
+dashboard.parrotgo.me {
+    @demo path /api/auth/demo* /api/dashboard/demo* /dashboard-demo*
+    respond @demo 404
+    @allowed path /api/dashboard/* /api/auth/* /static/*
+    handle @allowed {
+        reverse_proxy parrotgo-backend:8000 {
+            flush_interval -1
+        }
+    }
+    handle / {
+        rewrite * /dashboard
+        reverse_proxy parrotgo-backend:8000 {
+            flush_interval -1
+        }
+    }
+    handle /dashboard {
+        redir * / 302
+    }
+    handle {
+        respond 404
+    }
+}

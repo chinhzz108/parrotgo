@@ -1,0 +1,21 @@
+{
+  "verified_at": "2026-10-15T15:25:29+07:00",
+  "image": "parrotgo-hotfix:conversation-20261015-63e3accb5bc3",
+  "image_id_short": "f9bbdd753b28",
+  "source_manifest_files": 127,
+  "offline_image_preflight": "passed",
+  "active_leases_before_stop": 0,
+  "backup": "conversation-hotfix-20261015-082343-603834.sqlite3",
+  "backup_integrity_and_foreign_keys": "passed",
+  "database_migration": false,
+  "web_health": "healthy",
+  "rag_health": "healthy",
+  "worker_registered": true,
+  "worker_startup_traceback_count": 0,
+  "call_https_status": 200,
+  "autodeploy_timer": "active",
+  "production_rule_checks": ["greeting_no_slot_update", "outing_event_with_catalog_disabled", "Ho_Tay_destination", "Ocean_Park_address_augmentation"],
+  "live_audio_acceptance": "not_run",
+  "provider_or_model_changed": false,
+  "git_commit_or_push": false
+}

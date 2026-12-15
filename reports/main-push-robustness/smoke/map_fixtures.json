@@ -1,0 +1,29 @@
+{
+  "places": [
+    {
+      "place_id": "robustness_pickup",
+      "canonical_name": "15 Lê Văn Lương",
+      "formatted_address": "15 Lê Văn Lương, Hà Nội",
+      "city": "Hà Nội", "lat": 20.9995, "lng": 105.8082,
+      "poi_type": "synthetic_fixture", "is_mega_poi": false,
+      "components": {"ward": "Phường Thanh Xuân", "province_city": "Hà Nội"},
+      "driver_note": null, "source": "robustness_synthetic_fixture", "verified": true
+    },
+    {
+      "place_id": "robustness_destination",
+      "canonical_name": "12 Cầu Giấy",
+      "formatted_address": "12 Cầu Giấy, Hà Nội",
+      "city": "Hà Nội", "lat": 21.0315, "lng": 105.7985,
+      "poi_type": "synthetic_fixture", "is_mega_poi": false,
+      "components": {"ward": "Quan Hoa", "province_city": "Hà Nội"},
+      "driver_note": null, "source": "robustness_synthetic_fixture", "verified": true
+    }
+  ],
+  "aliases": [
+    {"alias_key": "15 Lê Văn Lương", "place_id": "robustness_pickup"},
+    {"alias_key": "15 Lê Văn Lương, Hà Nội", "place_id": "robustness_pickup"},
+    {"alias_key": "12 Cầu Giấy", "place_id": "robustness_destination"},
+    {"alias_key": "12 Cầu Giấy, Hà Nội", "place_id": "robustness_destination"}
+  ],
+  "gates": [], "streets": []
+}

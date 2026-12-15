@@ -1,0 +1,29 @@
+{
+  "phase": "ready",
+  "image": "parrotgo:garden-ui-20261016-2107",
+  "image_id": "sha256:92f5eff865a2d68208c40c59c4bec4bddf0eea62fa086347a4ee5444dae4fa5f",
+  "base": "sha256:8abb36ced53b92c88febfeb28cfb928e2343b70a4c3ab35a8fb2b9b634ed724e",
+  "backup": "/home/nvuoc/parrotgo-backups/garden-ui-20261016-2107",
+  "public": {
+    "https://c4-app-t016.parrotgo.me/": {
+      "status": 200,
+      "sha256": "967b8ed50b7b29f63cf7486951260ed78c5964804a15da8d5b2b570ee0c1e8e8"
+    },
+    "https://call.parrotgo.me/": {
+      "status": 200,
+      "sha256": "bcc0746d69f2426957ab3ffda2d01274cd46f6b798c3956ff15e7fcd415a0514"
+    },
+    "https://c4-app-t016.parrotgo.me/static/css/landing.css?v=20261016_garden_v1": {
+      "status": 200,
+      "sha256": "f47ddb97186f11175fd91b51220de3253731c8bcbf851ace88958c1e95422b7c"
+    },
+    "https://call.parrotgo.me/static/css/ui-refresh.css?v=20261016_garden_v1": {
+      "status": 200,
+      "sha256": "3efae34d7242c5a6b52787042c36e772a4cbc648fb60f3793367fe7d63f4acef"
+    }
+  },
+  "dashboard_status": 200,
+  "javascript_unchanged": true,
+  "agent_image": "sha256:8abb36ced53b92c88febfeb28cfb928e2343b70a4c3ab35a8fb2b9b634ed724e",
+  "web_health": "healthy"
+}

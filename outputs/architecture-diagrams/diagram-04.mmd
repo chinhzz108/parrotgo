@@ -1,0 +1,18 @@
+flowchart TD
+    START(["user_text + session_id"]) --> N1["1. node_extractor<br/>LLM Extractor + merge slot mới"]
+    N1 --> GUARD{"Extractor lỗi,<br/>booking đã khóa hoặc cancel?"}
+    GUARD -->|"Có"| N3
+    GUARD -->|"Không"| MAPCHECK{"Địa chỉ mới/chưa có tọa độ,<br/>fare dirty hoặc quote hết hạn?"}
+    MAPCHECK -->|"Có"| N2["2. node_tool_validator<br/>BackendToolAdapter.validate<br/>Map + Fare / quote"]
+    MAPCHECK -->|"Không"| N3["3. node_state_manager<br/>Confirmation + readiness policy"]
+    N2 --> N3
+    N3 --> LOCK{"Extractor lỗi<br/>hoặc booking đã khóa?"}
+    LOCK -->|"Có"| N5
+    LOCK -->|"Không"| CANCEL{"intent = cancel?"}
+    CANCEL -->|"Có"| N6["6. node_cancel_handler<br/>Reset flow trước booking + farewell"]
+    CANCEL -->|"Không"| READY{"is_ready_to_book?"}
+    READY -->|"Có"| N4["4. node_book_ride<br/>BackendToolAdapter.book<br/>Confirm quote/draft → BookingTool"]
+    READY -->|"Không"| N5["5. node_response_planner<br/>Core chọn action<br/>Planner template hoặc LLM"]
+    N4 --> N5
+    N5 --> FINISH(["final_response_text + booking_result"])
+    N6 --> FINISH

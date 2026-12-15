@@ -1,0 +1,276 @@
+[
+  {
+    "name": "http_500",
+    "expected": "API_ERROR",
+    "result": {
+      "tool_status": "API_ERROR",
+      "formatted": null,
+      "components": {},
+      "coords": null,
+      "candidates": [],
+      "location_precision": "unknown",
+      "requires_confirmation": false,
+      "service_area_allowed": false
+    },
+    "passed": true
+  },
+  {
+    "name": "http_429",
+    "expected": "API_ERROR",
+    "result": {
+      "tool_status": "API_ERROR",
+      "formatted": null,
+      "components": {},
+      "coords": null,
+      "candidates": [],
+      "location_precision": "unknown",
+      "requires_confirmation": false,
+      "service_area_allowed": false
+    },
+    "passed": true
+  },
+  {
+    "name": "empty",
+    "expected": "NOT_FOUND",
+    "result": {
+      "tool_status": "NOT_FOUND",
+      "formatted": null,
+      "components": {},
+      "coords": null,
+      "candidates": [],
+      "location_precision": "unknown",
+      "requires_confirmation": false,
+      "service_area_allowed": false,
+      "clarification_kind": "not_found"
+    },
+    "passed": true
+  },
+  {
+    "name": "bad_body",
+    "expected": "NOT_FOUND",
+    "result": {
+      "tool_status": "NOT_FOUND",
+      "formatted": null,
+      "components": {},
+      "coords": null,
+      "candidates": [],
+      "location_precision": "unknown",
+      "requires_confirmation": false,
+      "service_area_allowed": false,
+      "clarification_kind": "not_found"
+    },
+    "passed": true
+  },
+  {
+    "name": "missing_ref",
+    "expected": "NOT_FOUND",
+    "result": {
+      "tool_status": "NOT_FOUND",
+      "formatted": null,
+      "components": {},
+      "coords": null,
+      "candidates": [],
+      "location_precision": "unknown",
+      "requires_confirmation": false,
+      "service_area_allowed": false,
+      "clarification_kind": "not_found"
+    },
+    "passed": true
+  },
+  {
+    "name": "place_500",
+    "expected": "API_ERROR",
+    "result": {
+      "tool_status": "API_ERROR",
+      "formatted": null,
+      "components": {},
+      "coords": null,
+      "candidates": [],
+      "location_precision": "unknown",
+      "requires_confirmation": false,
+      "service_area_allowed": false
+    },
+    "passed": true
+  },
+  {
+    "name": "missing_coords",
+    "expected": "AMBIGUOUS",
+    "result": {
+      "tool_status": "AMBIGUOUS",
+      "formatted": null,
+      "components": {
+        "detail": null,
+        "street": null,
+        "ward": "Phường Văn Miếu",
+        "province_city": "Hà Nội",
+        "district": null
+      },
+      "coords": null,
+      "candidates": [],
+      "location_precision": "unknown",
+      "requires_confirmation": false,
+      "service_area_allowed": false,
+      "clarification_kind": "missing_reference"
+    },
+    "passed": true
+  },
+  {
+    "name": "invalid_coords",
+    "expected": "AMBIGUOUS",
+    "result": {
+      "tool_status": "AMBIGUOUS",
+      "formatted": null,
+      "components": {
+        "detail": null,
+        "street": null,
+        "ward": "Phường Văn Miếu",
+        "province_city": "Hà Nội",
+        "district": null
+      },
+      "coords": null,
+      "candidates": [],
+      "location_precision": "unknown",
+      "requires_confirmation": false,
+      "service_area_allowed": false,
+      "clarification_kind": "missing_reference"
+    },
+    "passed": true
+  },
+  {
+    "name": "outside",
+    "expected": "NOT_FOUND",
+    "result": {
+      "tool_status": "NOT_FOUND",
+      "formatted": null,
+      "components": {
+        "detail": null,
+        "street": null,
+        "ward": "Phường Văn Miếu",
+        "province_city": "Hà Nội",
+        "district": null
+      },
+      "coords": null,
+      "candidates": [],
+      "location_precision": "unknown",
+      "requires_confirmation": false,
+      "service_area_allowed": false,
+      "clarification_kind": "out_of_area"
+    },
+    "passed": true
+  },
+  {
+    "name": "valid",
+    "expected": "SUCCESS",
+    "result": {
+      "tool_status": "SUCCESS",
+      "formatted": "Ga Hà Nội, Phường Văn Miếu, Hà Nội",
+      "components": {
+        "detail": null,
+        "street": null,
+        "ward": "Phường Văn Miếu",
+        "province_city": "Hà Nội",
+        "district": null
+      },
+      "coords": {
+        "lat": 21.025,
+        "lng": 105.841
+      },
+      "candidates": [],
+      "location_precision": "anchor",
+      "requires_confirmation": false,
+      "service_area_allowed": true,
+      "name": "Ga Hà Nội",
+      "place_id": "synthetic",
+      "is_mega_poi": false,
+      "coords_purpose": "service_area_reference",
+      "source": "vietmap_v4"
+    },
+    "passed": true
+  },
+  {
+    "name": "duplicate",
+    "expected": "SUCCESS",
+    "result": {
+      "tool_status": "SUCCESS",
+      "formatted": "Ga Hà Nội, Phường Văn Miếu, Hà Nội",
+      "components": {
+        "detail": null,
+        "street": null,
+        "ward": "Phường Văn Miếu",
+        "province_city": "Hà Nội",
+        "district": null
+      },
+      "coords": {
+        "lat": 21.025,
+        "lng": 105.841
+      },
+      "candidates": [],
+      "location_precision": "anchor",
+      "requires_confirmation": false,
+      "service_area_allowed": true,
+      "name": "Ga Hà Nội",
+      "place_id": "synthetic",
+      "is_mega_poi": false,
+      "coords_purpose": "service_area_reference",
+      "source": "vietmap_v4"
+    },
+    "passed": true
+  },
+  {
+    "name": "place_array",
+    "expected": "API_ERROR",
+    "result": {
+      "tool_status": "API_ERROR",
+      "formatted": null,
+      "components": {},
+      "coords": null,
+      "candidates": [],
+      "location_precision": "unknown",
+      "requires_confirmation": false,
+      "service_area_allowed": false
+    },
+    "passed": true
+  },
+  {
+    "name": "timeout",
+    "result": {
+      "tool_status": "API_ERROR",
+      "formatted": null,
+      "components": {},
+      "coords": null,
+      "candidates": [],
+      "location_precision": "unknown",
+      "requires_confirmation": false,
+      "service_area_allowed": false
+    },
+    "passed": true
+  },
+  {
+    "name": "connect_error",
+    "result": {
+      "tool_status": "API_ERROR",
+      "formatted": null,
+      "components": {},
+      "coords": null,
+      "candidates": [],
+      "location_precision": "unknown",
+      "requires_confirmation": false,
+      "service_area_allowed": false
+    },
+    "passed": true
+  },
+  {
+    "name": "invalid_json",
+    "result": {
+      "tool_status": "API_ERROR",
+      "formatted": null,
+      "components": {},
+      "coords": null,
+      "candidates": [],
+      "location_precision": "unknown",
+      "requires_confirmation": false,
+      "service_area_allowed": false
+    },
+    "passed": true
+  }
+]

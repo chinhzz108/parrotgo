@@ -1,0 +1,33 @@
+{
+  "phase": "ready",
+  "image": "parrotgo:transition-mobile-20261016-v3",
+  "image_id": "sha256:37d843100641158179acb0dfa3022d8bc1d360ee8e97b18d8babd854e85a7e1d",
+  "base": "sha256:d1b2efa7297f89e1fd58f4f7f4ffa6b620288b3928bc57bfe259de3ccaa00ee4",
+  "backup": "/home/nvuoc/parrotgo-backups/transition-mobile-20261016-v3",
+  "public": {
+    "https://c4-app-t016.parrotgo.me/": {
+      "status": 200,
+      "sha256": "6ee5fc667737db217e09b809cdb0713cd299290146217c773804400722f2bf84"
+    },
+    "https://call.parrotgo.me/": {
+      "status": 200,
+      "sha256": "d9fc9db523b1832b4ee60d8f1cacb9ee382e8c2334bd30279e064dc89c3ab863"
+    },
+    "https://c4-app-t016.parrotgo.me/static/css/page-transition.css?v=20261016_transition_v3": {
+      "status": 200,
+      "sha256": "2311bd0876d361cac404c4a99939f9b7852941623a1ccdb6c286477e7e549f45"
+    },
+    "https://c4-app-t016.parrotgo.me/static/js/page-transition.js?v=20261016_transition_v3": {
+      "status": 200,
+      "sha256": "ee9c049fba30df5851008d00bd428b03c9e984662fb638be0c3473bec6f7537c"
+    },
+    "https://c4-app-t016.parrotgo.me/static/css/landing.css?v=20261016_single_divider_v1": {
+      "status": 200,
+      "sha256": "ed395a361e48f0d7cb548aa8cfdecff8a6c088747f254b19b82d8b101009fab3"
+    }
+  },
+  "dashboard_status": 200,
+  "javascript_unchanged": true,
+  "agent_image": "sha256:c73189b415feccb841812e1c96c571506bae4b3e6501415c91bee92f12778e5d",
+  "web_health": "healthy"
+}

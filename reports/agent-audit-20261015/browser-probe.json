@@ -1,0 +1,6 @@
+{
+  "browser_handler_from_actual_source": true,
+  "local_audio_muted": true,
+  "mute_messages_to_worker": 0,
+  "local_webspeech_stop_called": true
+}

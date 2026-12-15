@@ -1,0 +1,11 @@
+{
+  "dashboard_http": true,
+  "offline_login": true,
+  "customer_restore": true,
+  "wait_timeout": true,
+  "callback_new_room": true,
+  "offline_no_audio": true,
+  "finish_history_csv": true,
+  "audio_live_verified": false,
+  "browser_verified": false
+}

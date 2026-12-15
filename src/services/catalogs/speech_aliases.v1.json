@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-10-15",
+  "review_basis": "User-specified Vietnamese STT confusions; proposals only, customer confirmation required",
+  "aliases": [
+    {"spoken": "vinh quang", "canonical": "Vincom", "provinces": ["Hà Nội", "Bắc Ninh", "Phú Thọ", "Ninh Bình", "Hưng Yên", "Hải Phòng", "Quảng Ninh"]},
+    {"spoken": "e ông mo", "canonical": "AEON Mall", "provinces": ["Hà Nội", "Hải Phòng"]},
+    {"spoken": "cang nam", "canonical": "Keangnam", "provinces": ["Hà Nội"]}
+  ]
+}

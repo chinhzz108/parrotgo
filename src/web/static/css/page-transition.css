@@ -1,0 +1,31 @@
+﻿/* Shared brand geometry on both public surfaces. */
+.site-header, .call-app .app-topbar {
+  min-height:81px; padding-top:18px; padding-bottom:18px;
+}
+.site-header {padding-left:max(24px,calc((100% - 1168px)/2));padding-right:max(24px,calc((100% - 1168px)/2))}
+body.call-app {padding-left:max(24px,calc((100% - 1168px)/2));padding-right:max(24px,calc((100% - 1168px)/2))}
+.call-app .call-container {max-width:none}
+.site-header .brand, .call-app .app-brand {
+  display:inline-flex;align-items:center;gap:10px;font:650 23px/32px "Segoe UI",system-ui,sans-serif;
+  letter-spacing:-.6px;color:#17362b;white-space:nowrap;
+}
+.site-header .brand img, .call-app .app-brand img {width:32px;height:32px;flex:none;animation:none;transform:none}
+.pg-transition {position:fixed;inset:0;margin:0;padding:0;border:0;z-index:2147483647;background:#fff;opacity:0;transition:opacity 480ms ease;pointer-events:all;overflow:hidden;isolation:isolate}
+.pg-transition.is-visible {opacity:1}
+.pg-transition-car {position:absolute;left:0;top:0;width:112px;height:112px;margin:0;transform-origin:0 0;will-change:transform}
+.pg-transition-car img {width:100%;height:100%;display:block}
+.pg-transition.is-running .pg-transition-car img {animation:pg-drive 480ms ease-in-out infinite}
+.pg-transition-road {position:absolute;left:calc(50% - 56px);top:calc(50% + 48px);width:112px;height:2px;background:repeating-linear-gradient(90deg,#b7d9c4 0 14px,transparent 14px 26px);opacity:0}
+.pg-transition.is-running .pg-transition-road {opacity:1;animation:pg-road 600ms linear infinite}
+.pg-transition-label {position:absolute;top:calc(50% + 72px);color:#50645b;font:14px/1.5 "Segoe UI",sans-serif}
+.pg-transition-enter body {visibility:hidden}
+.pg-transition-enter .pg-transition {visibility:visible;opacity:1}
+.pg-transition-active .site-header .brand img,.pg-transition-active .app-topbar .app-brand img {visibility:hidden}
+@keyframes pg-drive {0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-4px) rotate(2deg)}}
+@keyframes pg-road {to{background-position:-26px 0}}
+@media(max-width:700px) {
+ .site-header .brand,.call-app .app-brand {font-size:21px}
+}
+@media(prefers-reduced-motion:reduce) {
+ .pg-transition,.pg-transition * {animation:none!important;transition:none!important}
+}

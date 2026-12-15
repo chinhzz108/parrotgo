@@ -1,0 +1,360 @@
+[
+  {
+    "input": "Có những loại xe nào?",
+    "seconds": 3.0928157000016654,
+    "result": {
+      "category": "static_faq",
+      "success": true,
+      "answer_text": "Dạ khi đặt qua tổng đài, bên em hỗ trợ hai loại xe là ô tô bốn chỗ và ô tô bảy chỗ ạ. Hiện tổng đài chưa hỗ trợ xe máy, nếu mình cần đặt xe máy em mời mình đặt qua ứng dụng Xanh SM ạ.",
+      "source": "rag.md#CAR-01..03",
+      "metadata": {
+        "chunk_id": "faq_supported_vehicles",
+        "score": 1.0,
+        "version": "v2"
+      }
+    }
+  },
+  {
+    "input": "Có thể hẹn giờ đón không?",
+    "seconds": 0.05690090000280179,
+    "result": {
+      "category": "static_faq",
+      "success": true,
+      "answer_text": "Dạ mình có thể yêu cầu đón theo giờ hẹn. Mình cho em ngày và giờ cụ thể trong tương lai để em ghi nhận chính xác ạ.",
+      "source": "architecture.md#2; src/core/time_utils.py",
+      "metadata": {
+        "chunk_id": "faq_scheduled_pickup",
+        "score": 1.0,
+        "version": "mvp-v1"
+      }
+    }
+  },
+  {
+    "input": "Tôi có thể thêm điểm dừng không?",
+    "seconds": 0.050969300005817786,
+    "result": {
+      "category": "static_faq",
+      "success": true,
+      "answer_text": "Dạ mình có thể thêm hoặc bỏ điểm dừng trước khi xác nhận yêu cầu. Mình nói rõ địa chỉ và thứ tự các điểm muốn ghé, em sẽ đọc lại trong tóm tắt ạ.",
+      "source": "architecture.md#2; planner.md#5",
+      "metadata": {
+        "chunk_id": "faq_stopovers",
+        "score": 1.0,
+        "version": "mvp-v1"
+      }
+    }
+  },
+  {
+    "input": "Có được mang chó lên xe không?",
+    "seconds": 0.05239689999871189,
+    "result": {
+      "category": "static_faq",
+      "success": true,
+      "answer_text": "Dạ mình có thể mang theo thú cưng nhưng cần thông báo trước cho tổng đài hoặc tài xế, và thú cưng cần được giữ an toàn trong lồng hoặc túi vận chuyển phù hợp ạ.",
+      "source": "rag.md#RULE-01..02",
+      "metadata": {
+        "chunk_id": "faq_pet_policy",
+        "score": 0.9848,
+        "version": "v2"
+      }
+    }
+  },
+  {
+    "input": "Mang mèo trong lồng được không?",
+    "seconds": 0.05053079999925103,
+    "result": {
+      "category": "static_faq",
+      "success": false,
+      "answer_text": "Dạ em chưa có đủ thông tin đã xác nhận để trả lời quy định này ạ.",
+      "source": "faq_needs_clarification",
+      "metadata": {
+        "chunk_id": "faq_pet_policy",
+        "score": 0.8041,
+        "version": "v2",
+        "reason": "moderate_confidence"
+      }
+    }
+  },
+  {
+    "input": "Trẻ em tính là một người không?",
+    "seconds": 0.04782139999588253,
+    "result": {
+      "category": "static_faq",
+      "success": false,
+      "answer_text": "Dạ em chưa có đủ thông tin đã xác nhận để trả lời quy định này ạ.",
+      "source": "faq_needs_clarification",
+      "metadata": {
+        "chunk_id": "faq_child_and_elderly_support",
+        "score": 0.7588,
+        "version": "v2",
+        "reason": "moderate_confidence"
+      }
+    }
+  },
+  {
+    "input": "Có ghế trẻ em không?",
+    "seconds": 0.04773839999688789,
+    "result": {
+      "category": "static_faq",
+      "success": true,
+      "answer_text": "Dạ trẻ em cần có người lớn đi cùng giám sát và tổng đài không cam kết xe có sẵn ghế trẻ em chuyên dụng ạ. Với xe lăn gấp gọn cho người cao tuổi, tài xế sẽ hỗ trợ cất gọn vào cốp xe ạ.",
+      "source": "rag.md#SUP-01..07",
+      "metadata": {
+        "chunk_id": "faq_child_and_elderly_support",
+        "score": 0.8978,
+        "version": "v2"
+      }
+    }
+  },
+  {
+    "input": "Thanh toán bằng thẻ được không?",
+    "seconds": 0.04920770000171615,
+    "result": {
+      "category": "static_faq",
+      "success": false,
+      "answer_text": "Dạ em chưa có đủ thông tin đã xác nhận để trả lời quy định này ạ.",
+      "source": "faq_needs_clarification",
+      "metadata": {
+        "chunk_id": "faq_payment",
+        "score": 0.7965,
+        "version": "v2",
+        "reason": "moderate_confidence"
+      }
+    }
+  },
+  {
+    "input": "Trả tiền mặt được không?",
+    "seconds": 0.048990600000252016,
+    "result": {
+      "category": "static_faq",
+      "success": true,
+      "answer_text": "Dạ mình có thể thanh toán bằng tiền mặt trực tiếp cho tài xế hoặc quét mã QR chuyển khoản sau khi kết thúc chuyến đi ạ. Mình không cần phải đặt cọc hay thanh toán trước ạ.",
+      "source": "rag.md#PAY-01..04",
+      "metadata": {
+        "chunk_id": "faq_payment_methods",
+        "score": 0.9382,
+        "version": "v2"
+      }
+    }
+  },
+  {
+    "input": "Có xuất hóa đơn VAT không?",
+    "seconds": 0.04792109999834793,
+    "result": {
+      "category": "static_faq",
+      "success": true,
+      "answer_text": "Dạ mình có thể yêu cầu xuất hóa đơn điện tử trong vòng 7 ngày kể từ khi kết thúc chuyến đi ạ. Mình vui lòng cung cấp tên công ty, mã số thuế, địa chỉ và email nhận hóa đơn cho bộ phận hỗ trợ ạ.",
+      "source": "rag.md#BILL-01..06",
+      "metadata": {
+        "chunk_id": "faq_invoice_and_receipt",
+        "score": 0.8913,
+        "version": "v2"
+      }
+    }
+  },
+  {
+    "input": "Đi sân bay có phụ phí không?",
+    "seconds": 0.06130750000011176,
+    "result": {
+      "category": "static_faq",
+      "success": true,
+      "answer_text": "Dạ cước chuyến đi chưa bao gồm phí cầu đường, cao tốc hoặc vé vào cổng sân bay ạ. Nếu hành trình phát sinh các chi phí này, khách hàng vui lòng thanh toán theo hóa đơn thực tế ạ.",
+      "source": "rag.md#FEE-01..03",
+      "metadata": {
+        "chunk_id": "faq_additional_fees",
+        "score": 0.8617,
+        "version": "v2"
+      }
+    }
+  },
+  {
+    "input": "Hủy chuyến mất tiền không?",
+    "seconds": 0.04768540000077337,
+    "result": {
+      "category": "static_faq",
+      "success": true,
+      "answer_text": "Dạ việc hủy chuyến trước khi khách lên xe được miễn phí hoàn toàn theo chính sách ạ. Mình có thể hủy chuyến ngay cả khi hệ thống đã phân công tài xế ạ.",
+      "source": "rag.md#CANCEL-01..08",
+      "metadata": {
+        "chunk_id": "faq_cancel_trip_policy",
+        "score": 0.8546,
+        "version": "v2"
+      }
+    }
+  },
+  {
+    "input": "Đi xe máy tối đa bao nhiêu người?",
+    "seconds": 0.04965780000202358,
+    "result": {
+      "category": "static_faq",
+      "success": false,
+      "answer_text": "Dạ em chưa có đủ thông tin đã xác nhận để trả lời quy định này ạ.",
+      "source": "faq_needs_clarification",
+      "metadata": {
+        "chunk_id": "faq_supported_vehicles",
+        "score": 0.7682,
+        "version": "v2",
+        "reason": "moderate_confidence"
+      }
+    }
+  },
+  {
+    "input": "Có xe 16 chỗ không?",
+    "seconds": 0.04916200000297977,
+    "result": {
+      "category": "static_faq",
+      "success": true,
+      "answer_text": "Dạ mình có thể mang theo thú cưng nhưng cần thông báo trước cho tổng đài hoặc tài xế, và thú cưng cần được giữ an toàn trong lồng hoặc túi vận chuyển phù hợp ạ.",
+      "source": "rag.md#RULE-01..02",
+      "metadata": {
+        "chunk_id": "faq_pet_policy",
+        "score": 0.8324,
+        "version": "v2"
+      }
+    }
+  },
+  {
+    "input": "Có xe lăn lên xe được không?",
+    "seconds": 0.06404929999553133,
+    "result": {
+      "category": "static_faq",
+      "success": false,
+      "answer_text": "Dạ em chưa có đủ thông tin đã xác nhận để trả lời quy định này ạ.",
+      "source": "faq_needs_clarification",
+      "metadata": {
+        "chunk_id": "faq_child_and_elderly_support",
+        "score": 0.7619,
+        "version": "v2",
+        "reason": "moderate_confidence"
+      }
+    }
+  },
+  {
+    "input": "Xe có chở đồ dễ cháy không?",
+    "seconds": 0.06349190000037197,
+    "result": {
+      "category": "static_faq",
+      "success": true,
+      "answer_text": "Dạ mình có thể mang theo thú cưng nhưng cần thông báo trước cho tổng đài hoặc tài xế, và thú cưng cần được giữ an toàn trong lồng hoặc túi vận chuyển phù hợp ạ.",
+      "source": "rag.md#RULE-01..02",
+      "metadata": {
+        "chunk_id": "faq_pet_policy",
+        "score": 0.8492,
+        "version": "v2"
+      }
+    }
+  },
+  {
+    "input": "Có chở hàng đông lạnh không?",
+    "seconds": 0.06650929999887012,
+    "result": {
+      "category": "static_faq",
+      "success": false,
+      "answer_text": "Dạ em chưa có đủ thông tin đã xác nhận để trả lời quy định này ạ.",
+      "source": "faq_needs_clarification",
+      "metadata": {
+        "chunk_id": "faq_pet_policy",
+        "score": 0.793,
+        "version": "v2",
+        "reason": "moderate_confidence"
+      }
+    }
+  },
+  {
+    "input": "Giá cước bao nhiêu mỗi km?",
+    "seconds": 0.05646610000258079,
+    "result": {
+      "category": "static_faq",
+      "success": false,
+      "answer_text": "Dạ em chưa có đủ thông tin đã xác nhận để trả lời quy định này ạ.",
+      "source": "faq_needs_clarification",
+      "metadata": {
+        "chunk_id": "faq_fares_and_pricing",
+        "score": 0.8187,
+        "version": "v2",
+        "reason": "moderate_confidence"
+      }
+    }
+  },
+  {
+    "input": "Tài xế bao lâu đến?",
+    "seconds": 0.05649029999767663,
+    "result": {
+      "category": "static_faq",
+      "success": false,
+      "answer_text": "Dạ em chưa có đủ thông tin đã xác nhận để trả lời quy định này ạ.",
+      "source": "faq_needs_clarification",
+      "metadata": {
+        "chunk_id": "faq_booking_saved_only",
+        "score": 0.7817,
+        "version": "mvp-v1",
+        "reason": "moderate_confidence"
+      }
+    }
+  },
+  {
+    "input": "Mất đồ trên xe thì làm sao?",
+    "seconds": 0.04875579999497859,
+    "result": {
+      "category": "static_faq",
+      "success": false,
+      "answer_text": "Dạ hiện tại em chưa có thông tin đã xác nhận về quy định này ạ.",
+      "source": "faq_not_found",
+      "metadata": {
+        "reason": "low_confidence"
+      }
+    }
+  },
+  {
+    "input": "Tôi đi Sa Pa được không?",
+    "seconds": 0.04758939999737777,
+    "result": {
+      "category": "static_faq",
+      "success": false,
+      "answer_text": "Dạ hiện tại em chưa có thông tin đã xác nhận về quy định này ạ.",
+      "source": "faq_not_found",
+      "metadata": {
+        "reason": "low_confidence"
+      }
+    }
+  },
+  {
+    "input": "Đi lúc 3 giờ sáng được không?",
+    "seconds": 0.055346300003293436,
+    "result": {
+      "category": "static_faq",
+      "success": false,
+      "answer_text": "Dạ hiện tại em chưa có thông tin đã xác nhận về quy định này ạ.",
+      "source": "faq_not_found",
+      "metadata": {
+        "reason": "low_confidence"
+      }
+    }
+  },
+  {
+    "input": "Can I bring a pet?",
+    "seconds": 0.06260240000119666,
+    "result": {
+      "category": "static_faq",
+      "success": false,
+      "answer_text": "Dạ hiện tại em chưa có thông tin đã xác nhận về quy định này ạ.",
+      "source": "faq_not_found",
+      "metadata": {
+        "reason": "low_confidence"
+      }
+    }
+  },
+  {
+    "input": "asdfghjkl xyz 123",
+    "seconds": 0.08004670000082115,
+    "result": {
+      "category": "static_faq",
+      "success": false,
+      "answer_text": "Dạ hiện tại em chưa có thông tin đã xác nhận về quy định này ạ.",
+      "source": "faq_not_found",
+      "metadata": {
+        "reason": "low_confidence"
+      }
+    }
+  }
+]

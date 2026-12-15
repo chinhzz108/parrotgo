@@ -1,0 +1,29 @@
+{
+  "startup_seconds": 30.029152899995097,
+  "stages": {
+    "open_seconds": 0.2778472999998485,
+    "model_seconds": 0.526678100002755,
+    "embedding_seconds": 0.04416489999857731,
+    "query_seconds": 0.001476199999160599,
+    "build_seconds": 29.172095900001295,
+    "warm_query_seconds": 0.002728600004047621
+  },
+  "queries": [
+    {
+      "seconds": 0.09388330000365386,
+      "success": true,
+      "chunk_id": "faq_fares_and_pricing"
+    },
+    {
+      "seconds": 0.07462289999966742,
+      "success": true,
+      "chunk_id": "faq_fares_and_pricing"
+    },
+    {
+      "seconds": 0.1330621999950381,
+      "success": true,
+      "chunk_id": "faq_fares_and_pricing"
+    }
+  ],
+  "first_query_within_one_second": true
+}

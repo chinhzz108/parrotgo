@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ParrotGo • Nghiệm thu</title>
+  <link rel="stylesheet" href="/static/css/testing.css">
+</head>
+<body>
+  <header><div><a href="/">ParrotGo</a><h1>Công cụ nghiệm thu</h1></div><span id="runtime">Đang đọc cấu hình…</span></header>
+  <section class="toolbar">
+    <label>Người kiểm thử <input id="tester" placeholder="Họ tên" maxlength="200"></label>
+    <button id="new-run">Tạo đợt test web</button>
+    <label>Đợt đã lưu <select id="runs"><option value="">Chọn đợt test</option></select></label>
+    <a id="export" class="button" hidden>Tải gói bàn giao ZIP</a>
+  </section>
+  <p class="notice">5 ca manual + 16 kịch bản thoại. Kết luận do người test đánh giá từ bằng chứng. CLI/văn bản không chứng minh STT/TTS. Mỗi ca dùng dữ liệu đặt xe thử riêng.</p>
+  <div id="message" role="status" aria-live="polite">Chọn người kiểm thử và tạo đợt mới, hoặc mở đợt đã lưu.</div>
+  <main>
+    <aside><h2>Danh sách ca</h2><p id="summary">Chưa có đợt test</p><div id="cases"></div></aside>
+    <section class="workspace">
+      <div class="section-top"><h2 id="case-title">Chọn một ca test</h2><button id="begin" disabled>Bắt đầu / tiếp tục ca</button></div>
+      <div class="capture-bar">
+        <button id="share">Cho phép chụp màn hình</button>
+        <button id="capture" disabled>Chụp ngay</button>
+        <button id="stop-share" disabled>Dừng chia sẻ</button>
+        <label class="upload">Hoặc tải ảnh PNG <input type="file" id="upload" accept="image/png"></label>
+      </div>
+      <p id="capture-status" role="status">Chưa chia sẻ màn hình — ảnh chưa được chụp tự động.</p>
+      <p class="hint">Chọn tab này trong hộp chia sẻ của trình duyệt. Khi có lượt thoại, công cụ tự chụp ảnh từ màn hình đang chia sẻ. Ảnh có thể chứa nội dung của tab/màn hình bạn chọn.</p>
+      <div id="screen-placeholder">Bắt đầu ca để mở giao diện cuộc gọi.</div>
+      <iframe id="call-frame" title="Giao diện gọi ParrotGo đang kiểm thử" allow="microphone; autoplay" hidden></iframe>
+      <details id="text-mode"><summary>Test manual bằng văn bản HTTP</summary>
+        <p>Chạy lõi hội thoại thật qua API. Kết quả này không phải cuộc gọi âm thanh.</p>
+        <button id="text-session">Tạo phiên văn bản riêng</button>
+        <form id="text-form"><input id="utterance" placeholder="Nhập lời khách…" maxlength="5000"><button id="send-text">Gửi</button></form>
+      </details>
+      <h3>Bằng chứng trực tiếp <span id="counts"></span></h3>
+      <pre id="evidence">Chưa có sự kiện.</pre>
+      <details><summary>Trạng thái đặt xe cuối</summary><pre id="booking-state">{}</pre></details>
+      <details><summary>Đơn thực lưu trong database test</summary><button id="read-database">Đối chiếu database</button><pre id="database">Chưa đối chiếu.</pre></details>
+      <div id="screenshots"></div>
+    </section>
+    <section class="assessment">
+      <h2>Kịch bản & đánh giá</h2>
+      <p id="setup"></p><ol id="turns"></ol>
+      <h3>Kết quả mong đợi</h3><p id="expected"></p>
+      <p class="hint">Câu mẫu là gợi ý; trả lời câu hỏi làm rõ của bot trước khi sang bước tiếp. Chỉ dẫn trong […] là thao tác, không đọc thành lời.</p>
+      <div id="checks"></div>
+      <label>Kết quả thực tế / lỗi / lý do bị chặn<textarea id="actual" rows="6" placeholder="Ghi điều đã quan sát; có thể kèm mã lỗi, lượt nói và thời gian." maxlength="10000"></textarea></label>
+      <label>Kết luận <select id="verdict"><option value="PASS">PASS</option><option value="FAIL">FAIL</option><option value="BLOCKED">BLOCKED — chưa thể kiểm chứng</option></select></label>
+      <button id="finish" disabled>Lưu kết luận</button>
+      <p class="hint">PASS cần đủ checklist; PASS/FAIL trên web cần sự kiện thực hiện và ít nhất một ảnh. Ca đã kết luận được giữ nguyên; tạo đợt mới để test lại.</p>
+    </section>
+  </main>
+  <video id="capture-video" autoplay muted playsinline hidden></video>
+  <script src="/static/js/testing.js"></script>
+</body>
+</html>

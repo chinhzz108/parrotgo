@@ -1,0 +1,23 @@
+﻿<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ParrotGo · Khách demo</title>
+    <link rel="stylesheet" href="/static/css/dashboard.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Trang khách · Demo offline</h1>
+      <p>
+        Không có âm thanh thật. Dán mã truy cập từ dashboard để thử khôi phục và
+        gọi lại.
+      </p>
+      <label>Mã truy cập <input id="restore-token" type="password" /></label
+      ><button id="restore-button">Khôi phục yêu cầu</button>
+      <p id="restore-error" role="status"></p>
+      <section id="dashboard-customer" aria-live="polite" hidden></section>
+    </main>
+    <script src="/static/js/dashboard_customer.js?v=20261014_realtime_v4"></script>
+  </body>
+</html>

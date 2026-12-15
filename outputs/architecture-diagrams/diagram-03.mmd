@@ -1,0 +1,18 @@
+flowchart LR
+    MIC["Microphone<br/>audio track"] --> LKIN["LiveKit WebRTC"]
+    LKIN --> ROOM["Worker RoomIO"]
+    ROOM --> VAD["Silero VAD<br/>speech / end-of-turn"]
+    VAD --> STT["Azure STT"]
+    STT --> FINAL["Transcript cuối<br/>user_text + session_id"]
+    FINAL --> ADAPTER["Speech Core adapter<br/>bind runtime theo turn"]
+    ADAPTER --> CORE["Core LangGraph<br/>state + LLM + Tool"]
+    CORE --> REPLY["final_response_text<br/>booking_result hoặc null"]
+    REPLY --> TTS["Azure TTS<br/>session.say"]
+    TTS --> LKOUT["LiveKit audio output"]
+    LKOUT --> SPEAKER["Loa khách"]
+    FINAL --> DATA["DataChannel JSON<br/>transcript_user / transcript_bot"]
+    REPLY --> DATA
+    REPLY --> VALID{"SUCCESS + booking_id?"}
+    VALID -->|"Có"| EVENT["booking_success"]
+    DATA --> UI["Client UI"]
+    EVENT --> UI

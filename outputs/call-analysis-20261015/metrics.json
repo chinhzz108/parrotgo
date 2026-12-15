@@ -1,0 +1,53 @@
+{
+  "source_files": {
+    "audit.csv": {
+      "rows": 260,
+      "sha256": "ffe87afaa8d4c33fd51e440fad10822566139f844e2f147454d54005a453f3a6"
+    },
+    "bookings.csv": {
+      "rows": 7,
+      "sha256": "659100293a8d4db8082e356894d7ce6502f456c2ef0fc22ea09a0d316b4099bb"
+    },
+    "booking_audit.csv": {
+      "rows": 0,
+      "sha256": "cc3b7faae81d4fd83f1f530b610ee08aef79f3d8e7bc49dc0b2ca95c8ae06293"
+    },
+    "calls.csv": {
+      "rows": 90,
+      "sha256": "4decf6800b5bbb15b246fce37271980139d8b4d204ccc19aa6640e1619bfd7c6"
+    },
+    "text_messages.csv": {
+      "rows": 33,
+      "sha256": "8cf90b4c729d5018a111efb65378521a9f8b72700728b3a0aafe5d899ae9db56"
+    },
+    "transcripts.csv": {
+      "rows": 1127,
+      "sha256": "9989a59b8be55ee35a9016e3fcf1336f2b995917d2fe19a37d2c8dac5f96f125"
+    },
+    "transcript_gaps.csv": {
+      "rows": 23,
+      "sha256": "6f053f7acacc9adf23f0a87fcf379be7627388b4ae54916cd608fa989b9819b6"
+    }
+  },
+  "calls": 90,
+  "calls_with_final_customer": 66,
+  "later_cohort_calls": 67,
+  "later_cohort_with_final_customer": 43,
+  "bookings": 7,
+  "audit_with_latency": 0,
+  "nlu_rate_limit_audit_ids": [
+    254,
+    255
+  ],
+  "booking_status": {
+    "collecting": 74,
+    "confirming": 2,
+    "cancel_pending": 1,
+    "booked": 7,
+    "operator_required": 5,
+    "canceled": 1
+  },
+  "dispatch_status": {
+    "not_integrated": 7
+  }
+}

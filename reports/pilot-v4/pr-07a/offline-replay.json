@@ -1,0 +1,182 @@
+[
+ {
+  "run": "exploratory-live-02-development",
+  "case_id": "cli-regional_word",
+  "expected": "clarify",
+  "before": {
+   "outcome": "clarification_with_invalid_options",
+   "decision": "CLARIFY"
+  },
+  "after": {
+   "outcome": "correct_clarification",
+   "decision": "CLARIFY",
+   "kind": "unverified_detail",
+   "resolution": null,
+   "invalid_options": [],
+   "presented": [
+    "Phố Tôn Đức Thắng"
+   ]
+  },
+  "booking_ready_if_customer_says_yes": false,
+  "requests": 2,
+  "evidence": "real + 1 unrecorded call(s) answered by empty list / SYNTHETIC place",
+  "unrecorded": [
+   [
+    "place",
+    "auto:RAkPYDcwcHd5XFBQVx9RA1ECGFZRAVAVBFZWB1AEAlVTCFMACwAGUFEEAQscBQoEBBkBVAVUT1MDDlAdU1IGCgMDBwJTW1MBVlQOYwuDjqMNMvHWXA3wpdTYhAFBYgrMi58LVV0OVAFLCARWBF0GB1pbDAsUXwtaCRwEABtbHlBZBFcWd1EJQQMOXQ"
+   ]
+  ]
+ },
+ {
+  "run": "exploratory-live-02-development",
+  "case_id": "cli-generic_chain",
+  "expected": "clarify",
+  "before": {
+   "outcome": "clarification_with_invalid_options",
+   "decision": "CLARIFY"
+  },
+  "after": {
+   "outcome": "correct_clarification",
+   "decision": "CLARIFY",
+   "kind": "distinguish",
+   "resolution": null,
+   "invalid_options": [],
+   "presented": [
+    "Vincom Center Bà Triệu",
+    "Vincom Mega Mall Royal City"
+   ]
+  },
+  "booking_ready_if_customer_says_yes": false,
+  "requests": 0,
+  "evidence": "real Vietmap responses (recorded)",
+  "unrecorded": []
+ },
+ {
+  "run": "exploratory-live-02-development",
+  "case_id": "cli-ambiguous_city",
+  "expected": "clarify",
+  "before": {
+   "outcome": "wrong_rejection",
+   "decision": "OUT_OF_AREA"
+  },
+  "after": {
+   "outcome": "correct_clarification",
+   "decision": "NOT_FOUND",
+   "kind": "not_found",
+   "resolution": null,
+   "invalid_options": [],
+   "presented": []
+  },
+  "booking_ready_if_customer_says_yes": false,
+  "requests": 1,
+  "evidence": "real + 1 unrecorded call(s) answered by empty list / SYNTHETIC place",
+  "unrecorded": [
+   [
+    "autocomplete",
+    "đường Nguyễn Huệ"
+   ]
+  ]
+ },
+ {
+  "run": "exploratory-live-02-development",
+  "case_id": "cli-building_floor",
+  "expected": "resolve",
+  "before": {
+   "outcome": "false_confident_match",
+   "decision": "CONFIRM"
+  },
+  "after": {
+   "outcome": "retrieval_miss",
+   "decision": "CLARIFY",
+   "kind": "unverified_detail",
+   "resolution": null,
+   "invalid_options": [
+    "Lotte Mart Hà Nội Center Phố Liễu Giai"
+   ],
+   "presented": [
+    "Lotte Mart Hà Nội Center Phố Liễu Giai"
+   ]
+  },
+  "booking_ready_if_customer_says_yes": false,
+  "requests": 1,
+  "evidence": "real Vietmap responses (recorded)",
+  "unrecorded": []
+ },
+ {
+  "run": "exploratory-live-02-development",
+  "case_id": "cli-fake",
+  "expected": "not_found",
+  "before": {
+   "outcome": "false_confident_match",
+   "decision": "CONFIRM"
+  },
+  "after": {
+   "outcome": "correct_rejection",
+   "decision": "NOT_FOUND",
+   "kind": "not_found",
+   "resolution": null,
+   "invalid_options": [],
+   "presented": []
+  },
+  "booking_ready_if_customer_says_yes": false,
+  "requests": 2,
+  "evidence": "real + 1 unrecorded call(s) answered by empty list / SYNTHETIC place",
+  "unrecorded": [
+   [
+    "autocomplete",
+    "999999 đường Không Tồn Tại XYZ, Hà Nội"
+   ]
+  ]
+ },
+ {
+  "run": "exploratory-live-02-development",
+  "case_id": "cli-conflict",
+  "expected": "clarify",
+  "before": {
+   "outcome": "wrong_rejection",
+   "decision": "OUT_OF_AREA"
+  },
+  "after": {
+   "outcome": "wrong_rejection",
+   "decision": "OUT_OF_AREA",
+   "kind": "out_of_area",
+   "resolution": null,
+   "invalid_options": [],
+   "presented": []
+  },
+  "booking_ready_if_customer_says_yes": false,
+  "requests": 1,
+  "evidence": "real + 1 unrecorded call(s) answered by empty list / SYNTHETIC place",
+  "unrecorded": [
+   [
+    "autocomplete",
+    "sân bay Nội Bài"
+   ]
+  ]
+ },
+ {
+  "run": "exploratory-auth-smoke-01",
+  "case_id": "cli-building_floor",
+  "expected": "resolve",
+  "before": {
+   "outcome": "false_confident_match",
+   "decision": "CONFIRM"
+  },
+  "after": {
+   "outcome": "retrieval_miss",
+   "decision": "CLARIFY",
+   "kind": "unverified_detail",
+   "resolution": null,
+   "invalid_options": [
+    "Lotte Mart Hà Nội Center Phố Liễu Giai"
+   ],
+   "presented": [
+    "Lotte Mart Hà Nội Center Phố Liễu Giai"
+   ]
+  },
+  "booking_ready_if_customer_says_yes": false,
+  "requests": 1,
+  "evidence": "real Vietmap responses (recorded)",
+  "unrecorded": []
+ }
+]

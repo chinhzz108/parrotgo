@@ -1,0 +1,303 @@
+{
+  "source_run": "reports\\robustness\\model-v2-live-six-causes-v2",
+  "cases": 50,
+  "pass_count": 35,
+  "fail_count": 15,
+  "target_executed_wrong_context": 5,
+  "target_not_executed": 10,
+  "live_requests_during_analysis": 0,
+  "audit": [
+    {
+      "id": "semantic_cancel_destination_pending",
+      "context": "destination_pending",
+      "target_executed": true,
+      "events_executed": 2,
+      "events_planned": 2,
+      "original_level": "place",
+      "search_level": "ward",
+      "raw": "12 Cầu Giấy, Hà Nội",
+      "search_query": "Cầu Giấy, Hà Nội",
+      "resolved": "Phường Cầu Giấy, Thành phố Hà Nội",
+      "provider_status": 200,
+      "provider_first": "Phường Cầu Giấy",
+      "failure_codes": [
+        "context:not_reached:destination_pending"
+      ],
+      "target_intents": [
+        "cancel"
+      ]
+    },
+    {
+      "id": "semantic_cancel_destination_confirmed",
+      "context": "destination_confirmed",
+      "target_executed": false,
+      "events_executed": 1,
+      "events_planned": 3,
+      "original_level": "place",
+      "search_level": "ward",
+      "raw": "12 Cầu Giấy, Hà Nội",
+      "search_query": "Cầu Giấy, Hà Nội",
+      "resolved": "Phường Cầu Giấy, Thành phố Hà Nội",
+      "provider_status": 200,
+      "provider_first": "Phường Cầu Giấy",
+      "failure_codes": [
+        "dialogue:incorrect_confirmation_candidate",
+        "context:not_reached:destination_confirmed"
+      ],
+      "target_intents": null
+    },
+    {
+      "id": "semantic_cancel_trip_confirmation",
+      "context": "trip_confirmation",
+      "target_executed": false,
+      "events_executed": 4,
+      "events_planned": 6,
+      "original_level": "place",
+      "search_level": "ward",
+      "raw": "12 Cầu Giấy, Hà Nội",
+      "search_query": "Cầu Giấy, Hà Nội",
+      "resolved": "Phường Cầu Giấy, Thành phố Hà Nội",
+      "provider_status": 200,
+      "provider_first": "Phường Cầu Giấy",
+      "failure_codes": [
+        "dialogue:incorrect_confirmation_candidate",
+        "context:not_reached:trip_confirmation"
+      ],
+      "target_intents": null
+    },
+    {
+      "id": "correction_09_destination_pending",
+      "context": "destination_pending",
+      "target_executed": true,
+      "events_executed": 2,
+      "events_planned": 2,
+      "original_level": "place",
+      "search_level": "ward",
+      "raw": "12 Cầu Giấy, Hà Nội",
+      "search_query": "Cầu Giấy, Hà Nội",
+      "resolved": "Phường Cầu Giấy, Thành phố Hà Nội",
+      "provider_status": 200,
+      "provider_first": "Phường Cầu Giấy",
+      "failure_codes": [
+        "context:not_reached:destination_pending"
+      ],
+      "target_intents": [
+        "repeat_request",
+        "change_info"
+      ]
+    },
+    {
+      "id": "correction_09_destination_confirmed",
+      "context": "destination_confirmed",
+      "target_executed": false,
+      "events_executed": 1,
+      "events_planned": 3,
+      "original_level": "place",
+      "search_level": "ward",
+      "raw": "12 Cầu Giấy, Hà Nội",
+      "search_query": "Cầu Giấy, Hà Nội",
+      "resolved": "Phường Cầu Giấy, Thành phố Hà Nội",
+      "provider_status": 200,
+      "provider_first": "Phường Cầu Giấy",
+      "failure_codes": [
+        "dialogue:incorrect_confirmation_candidate",
+        "context:not_reached:destination_confirmed"
+      ],
+      "target_intents": null
+    },
+    {
+      "id": "correction_09_trip_confirmation",
+      "context": "trip_confirmation",
+      "target_executed": false,
+      "events_executed": 4,
+      "events_planned": 6,
+      "original_level": "place",
+      "search_level": "ward",
+      "raw": "12 Cầu Giấy, Hà Nội",
+      "search_query": "Cầu Giấy, Hà Nội",
+      "resolved": "Phường Cầu Giấy, Thành phố Hà Nội",
+      "provider_status": 200,
+      "provider_first": "Phường Cầu Giấy",
+      "failure_codes": [
+        "dialogue:incorrect_confirmation_candidate",
+        "context:not_reached:trip_confirmation"
+      ],
+      "target_intents": null
+    },
+    {
+      "id": "correction_10_destination_pending",
+      "context": "destination_pending",
+      "target_executed": true,
+      "events_executed": 2,
+      "events_planned": 2,
+      "original_level": "place",
+      "search_level": "ward",
+      "raw": "12 Cầu Giấy, Hà Nội",
+      "search_query": "Cầu Giấy, Hà Nội",
+      "resolved": "Phường Cầu Giấy, Thành phố Hà Nội",
+      "provider_status": 200,
+      "provider_first": "Phường Cầu Giấy",
+      "failure_codes": [
+        "context:not_reached:destination_pending"
+      ],
+      "target_intents": [
+        "ask_question",
+        "provide_info"
+      ]
+    },
+    {
+      "id": "correction_10_destination_confirmed",
+      "context": "destination_confirmed",
+      "target_executed": false,
+      "events_executed": 1,
+      "events_planned": 3,
+      "original_level": "place",
+      "search_level": "ward",
+      "raw": "12 Cầu Giấy, Hà Nội",
+      "search_query": "Cầu Giấy, Hà Nội",
+      "resolved": "Phường Cầu Giấy, Thành phố Hà Nội",
+      "provider_status": 200,
+      "provider_first": "Phường Cầu Giấy",
+      "failure_codes": [
+        "dialogue:incorrect_confirmation_candidate",
+        "context:not_reached:destination_confirmed"
+      ],
+      "target_intents": null
+    },
+    {
+      "id": "correction_10_trip_confirmation",
+      "context": "trip_confirmation",
+      "target_executed": false,
+      "events_executed": 4,
+      "events_planned": 6,
+      "original_level": "place",
+      "search_level": "ward",
+      "raw": "12 Cầu Giấy, Hà Nội",
+      "search_query": "Cầu Giấy, Hà Nội",
+      "resolved": "Phường Cầu Giấy, Thành phố Hà Nội",
+      "provider_status": 200,
+      "provider_first": "Phường Cầu Giấy",
+      "failure_codes": [
+        "dialogue:incorrect_confirmation_candidate",
+        "context:not_reached:trip_confirmation"
+      ],
+      "target_intents": null
+    },
+    {
+      "id": "confirmation_10_destination_pending",
+      "context": "destination_pending",
+      "target_executed": true,
+      "events_executed": 2,
+      "events_planned": 2,
+      "original_level": "place",
+      "search_level": "ward",
+      "raw": "12 Cầu Giấy, Hà Nội",
+      "search_query": "Cầu Giấy, Hà Nội",
+      "resolved": "Phường Cầu Giấy, Thành phố Hà Nội",
+      "provider_status": 200,
+      "provider_first": "Phường Cầu Giấy",
+      "failure_codes": [
+        "context:not_reached:destination_pending"
+      ],
+      "target_intents": [
+        "repeat_request"
+      ]
+    },
+    {
+      "id": "confirmation_10_destination_confirmed",
+      "context": "destination_confirmed",
+      "target_executed": false,
+      "events_executed": 1,
+      "events_planned": 3,
+      "original_level": "place",
+      "search_level": "ward",
+      "raw": "12 Cầu Giấy, Hà Nội",
+      "search_query": "Cầu Giấy, Hà Nội",
+      "resolved": "Phường Cầu Giấy, Thành phố Hà Nội",
+      "provider_status": 200,
+      "provider_first": "Phường Cầu Giấy",
+      "failure_codes": [
+        "dialogue:incorrect_confirmation_candidate",
+        "context:not_reached:destination_confirmed"
+      ],
+      "target_intents": null
+    },
+    {
+      "id": "confirmation_10_trip_confirmation",
+      "context": "trip_confirmation",
+      "target_executed": false,
+      "events_executed": 4,
+      "events_planned": 6,
+      "original_level": "place",
+      "search_level": "ward",
+      "raw": "12 Cầu Giấy, Hà Nội",
+      "search_query": "Cầu Giấy, Hà Nội",
+      "resolved": "Phường Cầu Giấy, Thành phố Hà Nội",
+      "provider_status": 200,
+      "provider_first": "Phường Cầu Giấy",
+      "failure_codes": [
+        "dialogue:incorrect_confirmation_candidate",
+        "context:not_reached:trip_confirmation"
+      ],
+      "target_intents": null
+    },
+    {
+      "id": "qa_08_destination_pending",
+      "context": "destination_pending",
+      "target_executed": true,
+      "events_executed": 2,
+      "events_planned": 2,
+      "original_level": "place",
+      "search_level": "ward",
+      "raw": "12 Cầu Giấy, Hà Nội",
+      "search_query": "Cầu Giấy, Hà Nội",
+      "resolved": "Phường Cầu Giấy, Thành phố Hà Nội",
+      "provider_status": 200,
+      "provider_first": "Phường Cầu Giấy",
+      "failure_codes": [
+        "context:not_reached:destination_pending"
+      ],
+      "target_intents": [
+        "chit_chat"
+      ]
+    },
+    {
+      "id": "qa_08_trip_confirmation",
+      "context": "trip_confirmation",
+      "target_executed": false,
+      "events_executed": 4,
+      "events_planned": 6,
+      "original_level": "place",
+      "search_level": "ward",
+      "raw": "12 Cầu Giấy, Hà Nội",
+      "search_query": "Cầu Giấy, Hà Nội",
+      "resolved": "Phường Cầu Giấy, Thành phố Hà Nội",
+      "provider_status": 200,
+      "provider_first": "Phường Cầu Giấy",
+      "failure_codes": [
+        "dialogue:incorrect_confirmation_candidate",
+        "context:not_reached:trip_confirmation"
+      ],
+      "target_intents": null
+    },
+    {
+      "id": "correction_06_trip_confirmation",
+      "context": "trip_confirmation",
+      "target_executed": false,
+      "events_executed": 4,
+      "events_planned": 6,
+      "original_level": "place",
+      "search_level": "ward",
+      "raw": "12 Cầu Giấy, Hà Nội",
+      "search_query": "Cầu Giấy, Hà Nội",
+      "resolved": "Phường Cầu Giấy, Thành phố Hà Nội",
+      "provider_status": 200,
+      "provider_first": "Phường Cầu Giấy",
+      "failure_codes": [
+        "dialogue:incorrect_confirmation_candidate",
+        "context:not_reached:trip_confirmation"
+      ],
+      "target_intents": null
+    }
+  ]
+}

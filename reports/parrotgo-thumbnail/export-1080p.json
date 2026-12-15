@@ -1,0 +1,8 @@
+{
+  "source": "outputs/parrotgo-thumbnail/index.html",
+  "output": "outputs/parrotgo-thumbnail/parrotgo-thumbnail-1920x1080.png",
+  "width": 1920,
+  "height": 1080,
+  "browserErrors": [],
+  "method": "HTML rendered at deviceScaleFactor 1.2"
+}

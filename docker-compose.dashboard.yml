@@ -1,0 +1,54 @@
+﻿services:
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: [redis-server, --appendonly, 'yes']
+    volumes:
+      - dashboard-redis:/data
+    healthcheck:
+      test: [CMD, redis-cli, ping]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+  parrotgo-web:
+    environment:
+      DASHBOARD_ENABLED: 'true'
+      DASHBOARD_MODE: live
+      APP_ENV: production
+      CUSTOMER_AUTH_ENABLED: 'true'
+      REDIS_URL: redis://redis:6379/0
+    depends_on:
+      redis:
+        condition: service_healthy
+    ports: !override
+      - '127.0.0.1:8000:8000'
+  parrotgo-agent:
+    environment:
+      DASHBOARD_ENABLED: 'true'
+      DASHBOARD_MODE: live
+      APP_ENV: production
+      CUSTOMER_AUTH_ENABLED: 'true'
+      REDIS_URL: redis://redis:6379/0
+    depends_on:
+      redis:
+        condition: service_healthy
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    environment:
+      CUSTOMER_DOMAIN: ${CUSTOMER_DOMAIN:?Set CUSTOMER_DOMAIN}
+      LANDING_DOMAIN: ${LANDING_DOMAIN:-c4-app-t016.parrotgo.me}
+      DASHBOARD_DOMAIN: ${DASHBOARD_DOMAIN:?Set DASHBOARD_DOMAIN}
+    ports:
+      - '80:80'
+      - '443:443'
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - dashboard-caddy-data:/data
+      - dashboard-caddy-config:/config
+    depends_on:
+      - parrotgo-web
+volumes:
+  dashboard-redis:
+  dashboard-caddy-data:
+  dashboard-caddy-config:

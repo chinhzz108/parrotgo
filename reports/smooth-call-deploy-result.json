@@ -1,0 +1,21 @@
+{
+  "phase": "ready",
+  "image": "parrotgo:smooth-call-20261017-0355",
+  "image_id": "sha256:f55b634f8a4a8632c2e10248ebe75d7da8f5fc9b5f95e48fba23e65edba453bb",
+  "base": "sha256:a06cf020b3757d7ed0576c4213615e0eea692d944f65e2c1b5c640a80d02f948",
+  "backup": "/home/nvuoc/parrotgo-backups/smooth-call-20261017-0355",
+  "public": {
+    "https://call.parrotgo.me/": {
+      "status": 200,
+      "sha256": "14e26a4fd90ccd3ffa5780eb8e0643c23aff57c9d2e665c70537199d29057962"
+    },
+    "https://call.parrotgo.me/static/js/app.js?v=20261017_smooth_call": {
+      "status": 200,
+      "sha256": "f10b76a6f348ff7bdb70925d5abf0f22e92239fe82dc0ce8ac5c46302bb0183c"
+    }
+  },
+  "dashboard_status": 200,
+  "account_dashboard_javascript_unchanged": true,
+  "agent_image": "sha256:c73189b415feccb841812e1c96c571506bae4b3e6501415c91bee92f12778e5d",
+  "web_health": "healthy"
+}

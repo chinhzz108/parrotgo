@@ -1,0 +1,20 @@
+{
+  "checked_at": "2026-10-15T20:55:20+07:00",
+  "commit": "663038f245586bea86799cb12447dfa872f853ff",
+  "branch": "main",
+  "workflow_url": "https://github.com/nvuoc/parrotgo/actions/runs/38745910462",
+  "workflow_result": "success",
+  "change_reports_result": "success",
+  "vps_phase": "ready",
+  "vps_ready_at": "2026-10-15T20:55:03+07:00",
+  "image": "ghcr.io/nvuoc/parrotgo@sha256:1482d84b36f8d392843375ab12ce7d87c63b00c216643f77dfba6a44b00c367a",
+  "web_image_revision_verified": true,
+  "backup": "autodeploy-20261015-135314-560672.sqlite3",
+  "public_url": "https://call.parrotgo.me/",
+  "public_http_status": 200,
+  "contact_login_html_present": true,
+  "contact_javascript_version_present": true,
+  "public_health": "online",
+  "services": {"web": "healthy", "rag": "healthy", "redis": "healthy", "agent": "running"},
+  "limits": "No real customer login, Google OAuth or two-way audio test performed."
+}

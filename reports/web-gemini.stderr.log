@@ -1,0 +1,259 @@
+INFO:     Will watch for changes in these directories: ['E:\\ParrotGo']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [24928] using WatchFiles
+INFO:     Started server process [10232]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'src\config.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [10232]
+WARNING:  WatchFiles detected changes in 'src\services\llm_extractor.py'. Reloading...
+INFO:     Started server process [21972]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'scripts\check_nlu_provider.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [21972]
+WARNING:  WatchFiles detected changes in 'scripts\check_provider_models.py', 'tests\test_cerebras_nlu.py', 'src\services\llm_extractor.py'. Reloading...
+INFO:     Started server process [7340]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [7340]
+INFO:     Started server process [18700]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'src\testing\__init__.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [18700]
+WARNING:  WatchFiles detected changes in 'src\testing\store.py', 'src\testing\catalog.py', 'src\web\server.py', 'src\testing\cli.py', 'src\livekit_agent.py', 'src\testing\api.py'. Reloading...
+INFO:     Started server process [7988]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [7988]
+INFO:     Started server process [18608]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'src\testing\api.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [18608]
+WARNING:  WatchFiles detected changes in 'src\testing\store.py', 'tests\test_acceptance_tool.py', 'src\testing\cli.py'. Reloading...
+INFO:     Started server process [2640]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [2640]
+INFO:     Started server process [17004]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'src\testing\store.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [17004]
+WARNING:  WatchFiles detected changes in 'src\testing\api.py', 'src\livekit_agent.py', 'src\testing\store.py', 'tests\test_acceptance_tool.py', 'src\web\server.py', 'src\testing\cli.py'. Reloading...
+INFO:     Started server process [24400]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [24400]
+INFO:     Started server process [24136]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'src\testing\store.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [24136]
+WARNING:  WatchFiles detected changes in 'src\testing\api.py', 'src\testing\store.py', 'tests\test_acceptance_tool.py'. Reloading...
+INFO:     Started server process [13068]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [13068]
+INFO:     Started server process [23976]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'src\testing\offline.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [23976]
+WARNING:  WatchFiles detected changes in 'tests\test_offline_replay.py', 'src\testing\store.py', 'src\testing\offline.py'. Reloading...
+INFO:     Started server process [1992]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1992]
+INFO:     Started server process [23424]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'src\testing\offline.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [23424]
+INFO:     Started server process [2492]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'src\testing\offline.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [2492]
+INFO:     Started server process [18792]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'src\testing\catalog.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [18792]
+INFO:     Started server process [21704]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'src\testing\catalog.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [21704]
+WARNING:  WatchFiles detected changes in 'tests\test_offline_replay.py', 'tests\test_acceptance_tool.py', 'src\testing\offline.py'. Reloading...
+INFO:     Started server process [11180]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [11180]
+WARNING:  WatchFiles detected changes in 'src\testing\offline.py'. Reloading...
+INFO:     Started server process [18696]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [18696]
+INFO:     Started server process [24924]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'src\testing\catalog.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [24924]
+WARNING:  WatchFiles detected changes in 'tests\test_acceptance_tool.py', 'src\testing\offline.py', 'src\testing\store.py', 'src\testing\catalog.py'. Reloading...
+INFO:     Started server process [20420]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [20420]
+INFO:     Started server process [22200]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'src\testing\offline.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [22200]
+WARNING:  WatchFiles detected changes in 'src\testing\catalog.py', 'tests\test_offline_replay.py', 'src\testing\offline.py'. Reloading...
+INFO:     Started server process [11236]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [11236]
+INFO:     Started server process [11632]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'update_faqs.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [11632]
+WARNING:  WatchFiles detected changes in 'update_faqs.py', 'tests\test_frontend_integration.py', 'tests\test_voice_streaming.py', 'src\livekit_agent.py', 'src\testing\offline.py', 'src\web\server.py', '.tmp\integrate_frontend.py'. Reloading...
+INFO:     Started server process [16184]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [16184]
+INFO:     Started server process [11808]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+E:\ParrotGo\.venv\Lib\site-packages\jwt\api_jwt.py:149: InsecureKeyLengthWarning: The HMAC key is 6 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+WARNING:  WatchFiles detected changes in 'src\livekit_agent.py', 'tests\test_voice_streaming.py', 'src\testing\offline.py', 'src\web\server.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [11808]
+WARNING:  WatchFiles detected changes in 'tests\test_frontend_integration.py'. Reloading...
+INFO:     Started server process [18096]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [18096]
+INFO:     Started server process [5692]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+E:\ParrotGo\.venv\Lib\site-packages\jwt\api_jwt.py:149: InsecureKeyLengthWarning: The HMAC key is 6 bytes long, which is below the minimum recommended length of 32 bytes for SHA256. See RFC 7518 Section 3.2.
+  return self._jws.encode(
+WARNING:  WatchFiles detected changes in 'src\services\admission.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [5692]
+WARNING:  WatchFiles detected changes in 'src\config.py', 'tests\test_acceptance_tool.py', 'src\services\admission.py', 'tests\test_voice_streaming.py', 'src\livekit_agent.py', 'tests\test_admission.py', 'test_vietmap.py', 'src\web\server.py'. Reloading...
+INFO:     Started server process [7772]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [7772]
+INFO:     Started server process [10692]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in '.tmp\diagram-tools\node_modules\katex\src\fonts\generate_fonts.py', '.tmp\diagram-tools\node_modules\katex\src\metrics\format_json.py', '.tmp\diagram-tools\node_modules\katex\src\metrics\extract_ttfs.py', '.tmp\diagram-tools\node_modules\katex\src\metrics\parse_tfm.py', '.tmp\diagram-tools\node_modules\katex\src\metrics\extract_tfms.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [10692]
+WARNING:  WatchFiles detected changes in '.tmp\diagram-python\pypdf\_reader.py', '.tmp\diagram-python\pypdf\_protocols.py', '.tmp\diagram-python\fitz\table.py', '.tmp\diagram-python\pypdf\_codecs\zapfding.py', '.tmp\diagram-python\pypdf\_crypt_providers\_pycryptodome.py', '.tmp\diagram-python\pypdf\__init__.py', 'scripts\merge-architecture-pdf.py', '.tmp\diagram-python\pymupdf\utils.py', '.tmp\diagram-python\pypdf\_text_extraction\_layout_mode\_text_state_manager.py', '.tmp\diagram-python\pypdf\_doc_common.py', '.tmp\diagram-python\pymupdf\table.py', '.tmp\diagram-python\pypdf\_codecs\std.py', '.tmp\diagram-python\pymupdf\_apply_pages.py', '.tmp\diagram-python\pypdf\_crypt_providers\__init__.py', '.tmp\diagram-python\pymupdf\_table_spans.py', '.tmp\diagram-python\pypdf\_text_extraction\__init__.py', '.tmp\diagram-python\pypdf\generic\_fit.py', '.tmp\diagram-python\pypdf\generic\_viewerpref.py', '.tmp\diagram-python\pymupdf\_build.py', '.tmp\diagram-python\pypdf\_codecs\_codecs.py', '.tmp\diagram-python\pypdf\_configuration.py', '.tmp\diagram-python\pymupdf\_table_refine.py', '.tmp\diagram-python\pypdf\pagerange.py', '.tmp\diagram-python\pymupdf\_wxcolors.py', '.tmp\diagram-python\pypdf\_text_extraction\_layout_mode\_text_state_params.py', '.tmp\diagram-python\pypdf\xmp.py', '.tmp\diagram-python\pypdf\_codecs\__init__.py', '.tmp\diagram-python\pypdf\_page.py', '.tmp\diagram-python\pypdf\_encryption.py', '.tmp\diagram-python\pypdf\annotations\_base.py', '.tmp\diagram-python\pypdf\generic\_image_inline.py', '.tmp\diagram-python\pypdf\generic\_link.py', '.tmp\diagram-python\pypdf\generic\_appearance_stream.py', '.tmp\diagram-python\pymupdf\__main__.py', '.tmp\diagram-python\pypdf\_text_extraction\_layout_mode\__init__.py', '.tmp\diagram-python\pymupdf\extra.py', '.tmp\diagram-python\pypdf\_codecs\pdfdoc.py', '.tmp\diagram-python\pypdf\actions\__init__.py', '.tmp\diagram-python\pypdf\_codecs\symbol.py', '.tmp\diagram-python\pymupdf\_table_headers.py', '.tmp\diagram-python\pypdf\_version.py', '.tmp\diagram-python\pypdf\_cmap.py', '.tmp\diagram-python\pypdf\annotations\__init__.py', '.tmp\diagram-python\pypdf\constants.py', '.tmp\diagram-python\fitz\utils.py', '.tmp\diagram-python\pypdf\errors.py', '.tmp\diagram-python\pymupdf\mupdf.py', '.tmp\diagram-python\fitz\__init__.py', '.tmp\diagram-python\pypdf\generic\_color.py', '.tmp\diagram-python\pypdf\_codecs\adobe_glyphs.py', '.tmp\diagram-python\pypdf\generic\__init__.py', '.tmp\diagram-python\pypdf\generic\_data_structures.py', '.tmp\diagram-python\pypdf\_crypt_providers\_fallback.py', '.tmp\diagram-python\pypdf\generic\_files.py', '.tmp\diagram-python\pypdf\generic\_rectangle.py', '.tmp\diagram-python\pypdf\_writer.py', '.tmp\diagram-python\pypdf\_utils.py', '.tmp\diagram-python\pypdf\types.py', '.tmp\diagram-python\pymupdf\__init__.py', '.tmp\diagram-python\pypdf\_page_labels.py', '.tmp\diagram-python\pypdf\generic\_outline.py', '.tmp\diagram-python\pypdf\generic\_font.py', '.tmp\diagram-python\pypdf\annotations\_markup_annotations.py', '.tmp\diagram-python\pypdf\actions\_actions.py', '.tmp\diagram-python\pypdf\generic\_image_xobject.py', '.tmp\diagram-python\pypdf\papersizes.py', '.tmp\diagram-python\pypdf\_text_extraction\_layout_mode\_fixed_width_page.py', '.tmp\diagram-python\pypdf\generic\_base.py', '.tmp\diagram-python\pypdf\_crypt_providers\_base.py', '.tmp\diagram-python\pymupdf\_table_union.py', '.tmp\diagram-python\pypdf\_text_extraction\_text_extractor.py', '.tmp\diagram-python\pypdf\_codecs\core_font_metrics.py', '.tmp\diagram-python\pymupdf\pymupdf.py', '.tmp\diagram-python\pypdf\annotations\_non_markup_annotations.py', '.tmp\diagram-python\pypdf\filters.py', '.tmp\diagram-python\pypdf\generic\_utils.py', '.tmp\diagram-python\pypdf\_crypt_providers\_cryptography.py'. Reloading...
+INFO:     Started server process [10116]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [10116]
+INFO:     Started server process [12660]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.

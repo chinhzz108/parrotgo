@@ -1,0 +1,115 @@
+{
+  "scope": "Synthetic offline checks; no historical transcript replay or live/audio evaluation",
+  "source_files": {
+    "audit.csv": {
+      "rows": 260,
+      "sha256": "ffe87afaa8d4c33fd51e440fad10822566139f844e2f147454d54005a453f3a6",
+      "matches_previous": true
+    },
+    "bookings.csv": {
+      "rows": 7,
+      "sha256": "659100293a8d4db8082e356894d7ce6502f456c2ef0fc22ea09a0d316b4099bb",
+      "matches_previous": true
+    },
+    "booking_audit.csv": {
+      "rows": 0,
+      "sha256": "cc3b7faae81d4fd83f1f530b610ee08aef79f3d8e7bc49dc0b2ca95c8ae06293",
+      "matches_previous": true
+    },
+    "calls.csv": {
+      "rows": 90,
+      "sha256": "4decf6800b5bbb15b246fce37271980139d8b4d204ccc19aa6640e1619bfd7c6",
+      "matches_previous": true
+    },
+    "text_messages.csv": {
+      "rows": 33,
+      "sha256": "8cf90b4c729d5018a111efb65378521a9f8b72700728b3a0aafe5d899ae9db56",
+      "matches_previous": true
+    },
+    "transcripts.csv": {
+      "rows": 1127,
+      "sha256": "9989a59b8be55ee35a9016e3fcf1336f2b995917d2fe19a37d2c8dac5f96f125",
+      "matches_previous": true
+    },
+    "transcript_gaps.csv": {
+      "rows": 23,
+      "sha256": "6f053f7acacc9adf23f0a87fcf379be7627388b4ae54916cd608fa989b9819b6",
+      "matches_previous": true
+    }
+  },
+  "checks": [
+    {
+      "name": "hesitant_approval",
+      "passed": true,
+      "observed": {
+        "intents": [
+          "confirm"
+        ],
+        "slot_count": 0,
+        "model_calls": 0
+      },
+      "scope": "historical_defect_mechanism"
+    },
+    {
+      "name": "bare_vehicle_digit",
+      "passed": true,
+      "observed": {
+        "vehicle": "oto_7_cho"
+      },
+      "scope": "historical_defect_mechanism"
+    },
+    {
+      "name": "resume_with_business_tail",
+      "passed": true,
+      "observed": {
+        "choice": "new",
+        "tail_preserved": true
+      },
+      "scope": "historical_defect_mechanism"
+    },
+    {
+      "name": "outside_area_replacement_reaches_map",
+      "passed": true,
+      "observed": {
+        "map_calls": 1,
+        "retained_rejected_province": false
+      },
+      "scope": "historical_defect_mechanism"
+    },
+    {
+      "name": "natural_distance_routing",
+      "passed": true,
+      "observed": {
+        "matched": true,
+        "source": "route_tool"
+      },
+      "scope": "historical_defect_mechanism"
+    },
+    {
+      "name": "session_city_soft_hint",
+      "passed": false,
+      "observed": {
+        "session_city_forwarded_as_query_or_keyword": false
+      },
+      "scope": "historical_defect_mechanism"
+    },
+    {
+      "name": "digit_does_not_select_vehicle_outside_focus",
+      "passed": true,
+      "observed": {},
+      "scope": "control"
+    },
+    {
+      "name": "delivery_guard_preserved",
+      "passed": true,
+      "observed": {
+        "before_delivery": "backchannel",
+        "after_delivery": "content"
+      },
+      "scope": "control"
+    }
+  ],
+  "mechanisms_pass": 5,
+  "mechanisms_total": 6,
+  "controls_pass": 2
+}

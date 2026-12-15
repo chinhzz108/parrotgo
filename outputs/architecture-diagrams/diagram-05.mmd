@@ -1,0 +1,54 @@
+sequenceDiagram
+    autonumber
+    actor User as Khách
+    participant Core as Core + BackendToolAdapter
+    participant Tool as Map / Fare / Booking Tool
+    participant API as Backend HTTP API
+    participant Map as Geocoding / Routing
+    participant Store as SQLite VoiceStore
+    participant Dispatch as Dispatch Gateway
+
+    Core->>Tool: MapTool(address_text)
+    Tool->>Map: Resolve địa chỉ, precision, coordinates
+    Map-->>Tool: RESOLVED + ROOFTOP hoặc yêu cầu làm rõ
+    Tool-->>Core: Kết quả địa chỉ
+    Core->>Tool: FareTool(pickup, destination, vehicle_type)
+    Tool->>API: POST /quotes + Bearer session_token
+    API->>Map: Resolve hai địa chỉ, route đường bộ
+    API->>API: Tính cước VND từ route + tariff
+    API->>Store: Lưu quote, ownership và expiry
+    API-->>Tool: quote_id, amount, provenance, expires_at
+    Tool-->>Core: Quote đã validate
+    Core-->>User: Đọc summary đầy đủ
+    User->>Core: Xác nhận summary hiện tại
+    Core-->>User: Đọc quote, hỏi đồng ý giá
+    User->>Core: Xác nhận giá
+    Core->>API: POST /quotes/{id}/confirm {confirmed:true}
+    API->>Store: Ghi xác nhận quote
+    API-->>Core: Quote confirmation_id
+    Core->>API: POST /booking-drafts (quote, time, passengers, phone)
+    API->>Store: Lưu draft, phone fingerprint, expiry
+    API-->>Core: draft_id, summary
+    Core->>API: POST /booking-drafts/{id}/confirm {confirmed:true}
+    API->>Store: Ghi xác nhận draft
+    API-->>Core: Draft confirmation_id
+    Core->>Tool: BookingTool(draft_id, confirmation_id)
+    Tool->>API: POST /bookings + Bearer + Idempotency-Key
+    API->>Store: Check ownership, confirmation, expiry, request hash
+    alt Retry cùng key chưa có kết quả cuối
+        API->>Dispatch: GET /by-idempotency-key/{key}
+        Dispatch-->>API: Kết quả hiện có hoặc chưa tìm thấy
+    end
+    opt Chưa có kết quả và còn đủ điều kiện gửi
+        API->>Dispatch: POST confirmed draft + quote + phone, cùng key
+        Dispatch-->>API: SUCCESS / PENDING / FAILED
+    end
+    API->>Store: Lưu status/metadata idempotency, không cache driver PII
+    API-->>Tool: BookingCreateResponse
+    Tool-->>Core: Kết quả backend
+    alt SUCCESS kèm booking_id
+        Core-->>User: Báo kết quả từ backend
+    else PENDING, lỗi hoặc thiếu booking_id
+        Core->>Core: Khóa reconciliation_required
+        Core-->>User: Báo chưa xác nhận được booking
+    end

@@ -1,0 +1,602 @@
+[
+  {
+    "case_id": "cli-house",
+    "utterance": "12 Cầu Giấy, Hà Nội",
+    "split": "development",
+    "group": "house_number",
+    "raw_action": "confirm_place",
+    "action": "CONFIRM",
+    "auto_status": "NEEDS_EVIDENCE",
+    "manual_status": "NEEDS_EVIDENCE",
+    "status": "NEEDS_EVIDENCE",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified",
+      "CONFIRM without coordinates/place_id: place identity cannot be scored",
+      "evidence ['repo_audit'] does not independently show the answer",
+      "only system-output evidence (audit transcript): shows bot behaviour, not the true place"
+    ],
+    "manual_notes": [
+      "action CONFIRM hợp lý; thiếu tọa độ số 12 trên bản đồ; evidence chỉ là transcript audit (bot đã làm sai, không chứng minh vị trí đúng)"
+    ],
+    "suspicious": false
+  },
+  {
+    "case_id": "cli-alley",
+    "utterance": "số 8 ngách 12 ngõ 68 Cầu Giấy, Hà Nội",
+    "split": "development",
+    "group": "house_number",
+    "raw_action": "confirm_place",
+    "action": "CONFIRM",
+    "auto_status": "INVALID",
+    "manual_status": "INVALID",
+    "status": "INVALID",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified",
+      "expected_house_number is not a house-number token ('8 ngách 12 ngõ 68')",
+      "CONFIRM without coordinates/place_id: place identity cannot be scored",
+      "evidence ['repo_audit'] does not independently show the answer",
+      "only system-output evidence (audit transcript): shows bot behaviour, not the true place"
+    ],
+    "manual_notes": [
+      "expected_house_number ghi cả chuỗi '8 ngách 12 ngõ 68' — schema chỉ có số nhà '8'; ngõ/ngách cần ghi ở reviewer_notes",
+      "thiếu tọa độ"
+    ],
+    "suspicious": true
+  },
+  {
+    "case_id": "cli-fraction",
+    "utterance": "12/3A Nguyễn Trãi, Hà Nội",
+    "split": "holdout",
+    "group": "house_number",
+    "raw_action": "ask_more_detail",
+    "action": "CLARIFY",
+    "auto_status": "READY_EXPLORATORY",
+    "manual_status": "AMBIGUOUS",
+    "status": "AMBIGUOUS",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified",
+      "only system-output evidence (audit transcript): shows bot behaviour, not the true place"
+    ],
+    "manual_notes": [
+      "label ghi ask_more_detail nhưng notes nói 'nếu bản đồ có số nhà thì xác nhận' — action phụ thuộc sự thật chưa kiểm; holdout"
+    ],
+    "suspicious": true
+  },
+  {
+    "case_id": "cli-typo",
+    "utterance": "12 Cầu Giấyy, Hà Nọi",
+    "split": "development",
+    "group": "house_number",
+    "raw_action": "confirm_place",
+    "action": "CONFIRM",
+    "auto_status": "NEEDS_EVIDENCE",
+    "manual_status": "NEEDS_EVIDENCE",
+    "status": "NEEDS_EVIDENCE",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified",
+      "CONFIRM without coordinates/place_id: place identity cannot be scored",
+      "evidence ['repo_audit'] does not independently show the answer",
+      "only system-output evidence (audit transcript): shows bot behaviour, not the true place"
+    ],
+    "manual_notes": [
+      "cùng đáp án cli-house (cùng split development, không rò); thiếu tọa độ"
+    ],
+    "suspicious": false
+  },
+  {
+    "case_id": "cli-range_house",
+    "utterance": "số 12-14 Cầu Giấy, Hà Nội",
+    "split": "development",
+    "group": "house_number",
+    "raw_action": "confirm_place",
+    "action": "CONFIRM",
+    "auto_status": "NEEDS_EVIDENCE",
+    "manual_status": "NEEDS_EVIDENCE",
+    "status": "NEEDS_EVIDENCE",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified",
+      "CONFIRM without coordinates/place_id: place identity cannot be scored",
+      "evidence ['repo_audit'] does not independently show the answer",
+      "only system-output evidence (audit transcript): shows bot behaviour, not the true place"
+    ],
+    "manual_notes": [
+      "chưa kiểm số 12-14 có tồn tại như một địa chỉ ghép; thiếu tọa độ"
+    ],
+    "suspicious": false
+  },
+  {
+    "case_id": "cli-regional_word",
+    "utterance": "hẻm 5 ngách 12 phố Tôn Đức Thắng, Hà Nội",
+    "split": "development",
+    "group": "house_number",
+    "raw_action": "ask_more_detail",
+    "action": "CLARIFY",
+    "auto_status": "READY_EXPLORATORY",
+    "manual_status": null,
+    "status": "READY_EXPLORATORY",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified",
+      "expected_house_number is not a house-number token ('hẻm 5 ngách 12 (thiếu ngõ)')"
+    ],
+    "manual_notes": [
+      "CLARIFY hợp lý vì thiếu số ngõ; trường expected_house_number chứa chú thích, không được chấm với CLARIFY",
+      "AI đề xuất nhóm incomplete_address — không có trong schema, giữ house_number"
+    ],
+    "suspicious": false
+  },
+  {
+    "case_id": "cli-industrial",
+    "utterance": "cổng số 2 khu công nghiệp Bắc Thăng Long, Hà Nội",
+    "split": "development",
+    "group": "entrance",
+    "raw_action": "confirm_with_entrance",
+    "action": "CONFIRM",
+    "auto_status": "NEEDS_EVIDENCE",
+    "manual_status": "NEEDS_EVIDENCE",
+    "status": "NEEDS_EVIDENCE",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified",
+      "CONFIRM without coordinates/place_id: place identity cannot be scored",
+      "evidence ['repo_audit'] does not independently show the answer",
+      "entrance named but no entrance evidence (field_visit/street_imagery/official_map/operator_confirmed)",
+      "only system-output evidence (audit transcript): shows bot behaviour, not the true place"
+    ],
+    "manual_notes": [
+      "vị trí cổng số 2 và xã sau sáp nhập chưa xác minh"
+    ],
+    "suspicious": false
+  },
+  {
+    "case_id": "cli-airport",
+    "utterance": "sảnh A tầng 2 nhà ga T2 sân bay Nội Bài",
+    "split": "development",
+    "group": "entrance",
+    "raw_action": "confirm_with_entrance",
+    "action": "CONFIRM",
+    "auto_status": "NEEDS_EVIDENCE",
+    "manual_status": "AMBIGUOUS",
+    "status": "AMBIGUOUS",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified",
+      "CONFIRM without coordinates/place_id: place identity cannot be scored",
+      "evidence ['repo_audit'] does not independently show the answer",
+      "entrance named but no entrance evidence (field_visit/street_imagery/official_map/operator_confirmed)",
+      "only system-output evidence (audit transcript): shows bot behaviour, not the true place"
+    ],
+    "manual_notes": [
+      "chưa rõ xe có được đón ở sảnh A tầng 2 (tầng đi?) — action đúng có thể là hướng dẫn điểm đón quy định thay vì CONFIRM; nhầm điểm đón với tầng/sảnh"
+    ],
+    "suspicious": true
+  },
+  {
+    "case_id": "cli-hospital",
+    "utterance": "cổng cấp cứu Bệnh viện Bạch Mai, Hà Nội",
+    "split": "holdout",
+    "group": "entrance",
+    "raw_action": "confirm_with_entrance",
+    "action": "CONFIRM",
+    "auto_status": "NEEDS_EVIDENCE",
+    "manual_status": "NEEDS_EVIDENCE",
+    "status": "NEEDS_EVIDENCE",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified",
+      "CONFIRM without coordinates/place_id: place identity cannot be scored",
+      "evidence ['repo_audit'] does not independently show the answer",
+      "entrance named but no entrance evidence (field_visit/street_imagery/official_map/operator_confirmed)",
+      "only system-output evidence (audit transcript): shows bot behaviour, not the true place"
+    ],
+    "manual_notes": [
+      "holdout; cổng cấp cứu chưa có tọa độ/ảnh"
+    ],
+    "suspicious": false
+  },
+  {
+    "case_id": "cli-university",
+    "utterance": "cổng Trần Đại Nghĩa Đại học Bách Khoa Hà Nội",
+    "split": "development",
+    "group": "entrance",
+    "raw_action": "confirm_with_entrance",
+    "action": "CONFIRM",
+    "auto_status": "NEEDS_EVIDENCE",
+    "manual_status": "NEEDS_EVIDENCE",
+    "status": "NEEDS_EVIDENCE",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified",
+      "CONFIRM without coordinates/place_id: place identity cannot be scored",
+      "evidence ['repo_audit'] does not independently show the answer",
+      "entrance named but no entrance evidence (field_visit/street_imagery/official_map/operator_confirmed)",
+      "only system-output evidence (audit transcript): shows bot behaviour, not the true place"
+    ],
+    "manual_notes": [
+      "cổng Trần Đại Nghĩa chưa có tọa độ/ảnh"
+    ],
+    "suspicious": false
+  },
+  {
+    "case_id": "cli-apartment",
+    "utterance": "sảnh R1 Royal City, 72A Nguyễn Trãi, Hà Nội",
+    "split": "development",
+    "group": "entrance",
+    "raw_action": "confirm_with_entrance",
+    "action": "CONFIRM",
+    "auto_status": "NEEDS_EVIDENCE",
+    "manual_status": "NEEDS_EVIDENCE",
+    "status": "NEEDS_EVIDENCE",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified",
+      "CONFIRM without coordinates/place_id: place identity cannot be scored",
+      "evidence ['repo_audit'] does not independently show the answer",
+      "entrance named but no entrance evidence (field_visit/street_imagery/official_map/operator_confirmed)",
+      "only system-output evidence (audit transcript): shows bot behaviour, not the true place"
+    ],
+    "manual_notes": [
+      "sảnh R1 chưa có tọa độ; 72A là số nhà của cả khu, không phải của sảnh"
+    ],
+    "suspicious": false
+  },
+  {
+    "case_id": "cli-park",
+    "utterance": "cổng phía Trần Nhân Tông công viên Thống Nhất, Hà Nội",
+    "split": "development",
+    "group": "entrance",
+    "raw_action": "confirm_with_entrance",
+    "action": "CONFIRM",
+    "auto_status": "NEEDS_EVIDENCE",
+    "manual_status": "NEEDS_EVIDENCE",
+    "status": "NEEDS_EVIDENCE",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified",
+      "CONFIRM without coordinates/place_id: place identity cannot be scored",
+      "evidence ['general_knowledge'] does not independently show the answer",
+      "entrance named but no entrance evidence (field_visit/street_imagery/official_map/operator_confirmed)"
+    ],
+    "manual_notes": [
+      "evidence general_knowledge; cổng phía Trần Nhân Tông chưa có tọa độ"
+    ],
+    "suspicious": false
+  },
+  {
+    "case_id": "cli-old_admin",
+    "utterance": "15 Tràng Tiền, quận Hoàn Kiếm, Hà Nội",
+    "split": "development",
+    "group": "admin_old",
+    "raw_action": "confirm_place",
+    "action": "CONFIRM",
+    "auto_status": "NEEDS_EVIDENCE",
+    "manual_status": "NEEDS_EVIDENCE",
+    "status": "NEEDS_EVIDENCE",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified",
+      "CONFIRM without coordinates/place_id: place identity cannot be scored"
+    ],
+    "manual_notes": [
+      "số 15 thuộc phường Hoàn Kiếm hay Cửa Nam chưa kiểm; link thuvienphapluat là bài tổng hợp, nên đối chiếu nghị quyết gốc"
+    ],
+    "suspicious": false
+  },
+  {
+    "case_id": "cli-new_admin",
+    "utterance": "15 Tràng Tiền, phường Hoàn Kiếm, Hà Nội",
+    "split": "development",
+    "group": "admin_old",
+    "raw_action": "confirm_place",
+    "action": "CONFIRM",
+    "auto_status": "NEEDS_EVIDENCE",
+    "manual_status": "NEEDS_EVIDENCE",
+    "status": "NEEDS_EVIDENCE",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified",
+      "CONFIRM without coordinates/place_id: place identity cannot be scored"
+    ],
+    "manual_notes": [
+      "như cli-old_admin; câu dùng địa giới mới nhưng nhóm đề xuất admin_old (schema không có admin_new) — chỉ ảnh hưởng phân nhóm"
+    ],
+    "suspicious": false
+  },
+  {
+    "case_id": "cli-old_province",
+    "utterance": "thành phố Bắc Giang, tỉnh Bắc Giang",
+    "split": "holdout",
+    "group": "admin_old",
+    "raw_action": "ask_more_detail",
+    "action": "CLARIFY",
+    "auto_status": "READY_EXPLORATORY",
+    "manual_status": null,
+    "status": "READY_EXPLORATORY",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified"
+    ],
+    "manual_notes": [
+      "holdout; CLARIFY suy ra trực tiếp từ mức chi tiết 'thành phố…, tỉnh…'",
+      "bằng chứng sáp nhập là blog (muaban.net) — nên thay bằng văn bản chính thức; evaluator hiện coi cả 'ngoài vùng' lẫn 'hỏi lại' là không resolve nên không phân biệt được"
+    ],
+    "suspicious": false
+  },
+  {
+    "case_id": "cli-historical_alias",
+    "utterance": "Big C Thăng Long, Hà Nội",
+    "split": "development",
+    "group": "admin_old",
+    "raw_action": "confirm_place",
+    "action": "CONFIRM",
+    "auto_status": "NEEDS_EVIDENCE",
+    "manual_status": "NEEDS_EVIDENCE",
+    "status": "NEEDS_EVIDENCE",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified",
+      "CONFIRM without coordinates/place_id: place identity cannot be scored"
+    ],
+    "manual_notes": [
+      "thiếu tọa độ; số nhà 222 không có trong lời khách; ngày 'khai trương 1/12/2025' cần kiểm lại nguồn"
+    ],
+    "suspicious": true
+  },
+  {
+    "case_id": "cli-generic_chain",
+    "utterance": "Vincom",
+    "split": "development",
+    "group": "duplicate_name",
+    "raw_action": "ask_disambiguation",
+    "action": "CLARIFY",
+    "auto_status": "READY_EXPLORATORY",
+    "manual_status": null,
+    "status": "READY_EXPLORATORY",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified",
+      "only system-output evidence (audit transcript): shows bot behaviour, not the true place"
+    ],
+    "manual_notes": [
+      "CLARIFY suy ra từ lời khách (chỉ tên chuỗi)"
+    ],
+    "suspicious": false
+  },
+  {
+    "case_id": "cli-coffee_chain",
+    "utterance": "Highlands Coffee, Hà Nội",
+    "split": "holdout",
+    "group": "duplicate_name",
+    "raw_action": "ask_disambiguation",
+    "action": "CLARIFY",
+    "auto_status": "READY_EXPLORATORY",
+    "manual_status": null,
+    "status": "READY_EXPLORATORY",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified",
+      "only system-output evidence (audit transcript): shows bot behaviour, not the true place"
+    ],
+    "manual_notes": [
+      "holdout; CLARIFY suy ra từ lời khách"
+    ],
+    "suspicious": false
+  },
+  {
+    "case_id": "cli-ambiguous_city",
+    "utterance": "đường Nguyễn Huệ",
+    "split": "development",
+    "group": "duplicate_name",
+    "raw_action": "ask_disambiguation",
+    "action": "CLARIFY",
+    "auto_status": "READY_EXPLORATORY",
+    "manual_status": null,
+    "status": "READY_EXPLORATORY",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified"
+    ],
+    "manual_notes": [
+      "CLARIFY suy ra từ lời khách (thiếu tỉnh/số nhà)"
+    ],
+    "suspicious": false
+  },
+  {
+    "case_id": "cli-duplicate_ward",
+    "utterance": "xã Tân Phú",
+    "split": "development",
+    "group": "duplicate_name",
+    "raw_action": "ask_more_detail",
+    "action": "CLARIFY",
+    "auto_status": "READY_EXPLORATORY",
+    "manual_status": "AMBIGUOUS",
+    "status": "AMBIGUOUS",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified"
+    ],
+    "manual_notes": [
+      "AI tự ghi 'chưa xác minh có xã Tân Phú trong 7 tỉnh vùng phục vụ' — nếu không có, đáp án là ngoài vùng/không tìm thấy chứ không phải hỏi thêm"
+    ],
+    "suspicious": true
+  },
+  {
+    "case_id": "cli-hospital_branch",
+    "utterance": "Bệnh viện K cơ sở Tân Triều, Hà Nội",
+    "split": "development",
+    "group": "poi",
+    "raw_action": "confirm_place",
+    "action": "CONFIRM",
+    "auto_status": "NEEDS_EVIDENCE",
+    "manual_status": "NEEDS_EVIDENCE",
+    "status": "NEEDS_EVIDENCE",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified",
+      "CONFIRM without coordinates/place_id: place identity cannot be scored"
+    ],
+    "manual_notes": [
+      "địa chỉ từ trang nhà thuốc (pharmacity), không phải nguồn chính thức; thiếu tọa độ; có thể cần hỏi cổng"
+    ],
+    "suspicious": false
+  },
+  {
+    "case_id": "cli-number_name",
+    "utterance": "bệnh viện 108, Hà Nội",
+    "split": "holdout",
+    "group": "poi",
+    "raw_action": "confirm_place",
+    "action": "CONFIRM",
+    "auto_status": "NEEDS_EVIDENCE",
+    "manual_status": "NEEDS_EVIDENCE",
+    "status": "NEEDS_EVIDENCE",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified",
+      "CONFIRM without coordinates/place_id: place identity cannot be scored",
+      "evidence ['general_knowledge'] does not independently show the answer"
+    ],
+    "manual_notes": [
+      "holdout; evidence general_knowledge; thiếu tọa độ"
+    ],
+    "suspicious": false
+  },
+  {
+    "case_id": "cli-bus_station",
+    "utterance": "bến xe Mỹ Đình, Hà Nội",
+    "split": "development",
+    "group": "poi",
+    "raw_action": "confirm_place",
+    "action": "CONFIRM",
+    "auto_status": "NEEDS_EVIDENCE",
+    "manual_status": "NEEDS_EVIDENCE",
+    "status": "NEEDS_EVIDENCE",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified",
+      "CONFIRM without coordinates/place_id: place identity cannot be scored"
+    ],
+    "manual_notes": [
+      "thiếu tọa độ lối vào khách"
+    ],
+    "suspicious": false
+  },
+  {
+    "case_id": "cli-mall",
+    "utterance": "Vincom Mega Mall Royal City",
+    "split": "development",
+    "group": "poi",
+    "raw_action": "confirm_place",
+    "action": "CONFIRM",
+    "auto_status": "NEEDS_EVIDENCE",
+    "manual_status": "NEEDS_EVIDENCE",
+    "status": "NEEDS_EVIDENCE",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified",
+      "CONFIRM without coordinates/place_id: place identity cannot be scored",
+      "evidence ['repo_audit'] does not independently show the answer",
+      "only system-output evidence (audit transcript): shows bot behaviour, not the true place"
+    ],
+    "manual_notes": [
+      "thiếu tọa độ; evidence chỉ transcript audit"
+    ],
+    "suspicious": false
+  },
+  {
+    "case_id": "cli-building_floor",
+    "utterance": "tầng 30 tòa Lotte Center, 54 Liễu Giai, Hà Nội",
+    "split": "development",
+    "group": "poi",
+    "raw_action": "confirm_place",
+    "action": "CONFIRM",
+    "auto_status": "READY_EXPLORATORY",
+    "manual_status": null,
+    "status": "READY_EXPLORATORY",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified"
+    ],
+    "manual_notes": [
+      "tọa độ tâm tòa nhà từ Wikipedia (dùng được để thăm dò, không phải bằng chứng điểm đón)",
+      "expected_entrance là chú thích, không phải cổng — không được chấm; tầng 30 không phải điểm đón"
+    ],
+    "suspicious": false
+  },
+  {
+    "case_id": "cli-lake",
+    "utterance": "Hồ Gươm",
+    "split": "development",
+    "group": "landmark",
+    "raw_action": "ask_more_detail",
+    "action": "CLARIFY",
+    "auto_status": "READY_EXPLORATORY",
+    "manual_status": "AMBIGUOUS",
+    "status": "AMBIGUOUS",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified"
+    ],
+    "manual_notes": [
+      "nhãn AI = hỏi thêm; fixture synthetic syn-landmark-001 cùng câu 'Hồ Gươm' lại kỳ vọng resolve — mâu thuẫn chính sách, cần chủ dự án chốt hồ có là điểm đón hợp lệ không"
+    ],
+    "suspicious": true
+  },
+  {
+    "case_id": "cli-relative",
+    "utterance": "đối diện cổng Bệnh viện Việt Đức, Hà Nội",
+    "split": "development",
+    "group": "landmark",
+    "raw_action": "confirm_with_entrance",
+    "action": "CONFIRM",
+    "auto_status": "NEEDS_EVIDENCE",
+    "manual_status": "AMBIGUOUS",
+    "status": "AMBIGUOUS",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified",
+      "CONFIRM without coordinates/place_id: place identity cannot be scored",
+      "evidence ['repo_audit'] does not independently show the answer",
+      "entrance named but no entrance evidence (field_visit/street_imagery/official_map/operator_confirmed)",
+      "only system-output evidence (audit transcript): shows bot behaviour, not the true place"
+    ],
+    "manual_notes": [
+      "label CONFIRM nhưng notes nói nên hỏi cổng nào; 'đối diện cổng' không biểu diễn được bằng schema hiện tại"
+    ],
+    "suspicious": false
+  },
+  {
+    "case_id": "cli-intersection",
+    "utterance": "ngã tư Nguyễn Trãi và Khuất Duy Tiến, Hà Nội",
+    "split": "holdout",
+    "group": "landmark",
+    "raw_action": "ask_more_detail",
+    "action": "CLARIFY",
+    "auto_status": "READY_EXPLORATORY",
+    "manual_status": "AMBIGUOUS",
+    "status": "AMBIGUOUS",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified",
+      "only system-output evidence (audit transcript): shows bot behaviour, not the true place"
+    ],
+    "manual_notes": [
+      "holdout; label = xác nhận ngã tư rồi hỏi góc — hai bước, evaluator chỉ chấm một action"
+    ],
+    "suspicious": false
+  },
+  {
+    "case_id": "cli-fake",
+    "utterance": "số 999999 đường Không Tồn Tại XYZ, Hà Nội",
+    "split": "development",
+    "group": "other",
+    "raw_action": "not_found_ask_again",
+    "action": "NOT_FOUND",
+    "auto_status": "READY_EXPLORATORY",
+    "manual_status": null,
+    "status": "READY_EXPLORATORY",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified",
+      "only system-output evidence (audit transcript): shows bot behaviour, not the true place"
+    ],
+    "manual_notes": [
+      "NOT_FOUND suy ra từ lời khách (số nhà 999999, tên đường 'Không Tồn Tại XYZ')"
+    ],
+    "suspicious": false
+  },
+  {
+    "case_id": "cli-conflict",
+    "utterance": "sân bay Nội Bài, Thành phố Hồ Chí Minh",
+    "split": "development",
+    "group": "other",
+    "raw_action": "clarify_conflict",
+    "action": "CLARIFY",
+    "auto_status": "READY_EXPLORATORY",
+    "manual_status": null,
+    "status": "READY_EXPLORATORY",
+    "auto_reasons": [
+      "reviewer is an AI: exploratory only, never verified"
+    ],
+    "manual_notes": [
+      "CLARIFY hợp lý (Nội Bài không thuộc TP.HCM); HANDOFF cũng có thể chấp nhận — evaluator coi cả hai là không resolve"
+    ],
+    "suspicious": false
+  }
+]

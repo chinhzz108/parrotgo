@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "checked_at": "2026-10-15",
+  "verification": "Official operator/tourism sources checked for name, activity and address anchor. Province names normalized after merger; omitted ward/coordinates must be resolved by maps, not invented. No opening-hours or pricing claims.",
+  "places": [
+    {"id":"hn-shop","name":"AEON MALL Long Biên","province":"Hà Nội","activity":"shopping","address":"27 Cổ Linh, Hà Nội","sources":["https://shop.aeonmall-vietnam.com/pages/vi/thong-tin-lien-he-cua-cac-tttm-aeon-mall.html?top_logo=true"]},
+    {"id":"hn-food","name":"Haidilao Vincom Mega Mall Ocean Park","province":"Hà Nội","activity":"dining","address":"Vincom Mega Mall Ocean Park, Hà Nội","sources":["https://vincom.com.vn/store/haidilao-vincom-mega-mall-ocean-park?center=vincom-mega-mall-ocean-park"]},
+    {"id":"hn-walk","name":"Hồ Hoàn Kiếm","province":"Hà Nội","activity":"sightseeing","address":"khu vực Hoàn Kiếm, Hà Nội","sources":["https://vietnam.travel/places-to-go/northern-vietnam/ha-noi"]},
+    {"id":"bn-shop","name":"Vincom Plaza Lý Thái Tổ","province":"Bắc Ninh","activity":"shopping","address":"ngã sáu Lý Thái Tổ - Trần Hưng Đạo, phường Kinh Bắc, Bắc Ninh","sources":["https://vincom.com.vn/vincom-plaza-ly-thai-to/gioi-thieu"]},
+    {"id":"bn-food","name":"Haidilao Vincom Plaza Lý Thái Tổ","province":"Bắc Ninh","activity":"dining","address":"tầng 3 Vincom Plaza Lý Thái Tổ, Bắc Ninh","sources":["https://vincom.com.vn/vincom-plaza-ly-thai-to/gioi-thieu"]},
+    {"id":"bn-walk","name":"Đền Đô","province":"Bắc Ninh","activity":"sightseeing","address":"phường Từ Sơn, Bắc Ninh","sources":["https://bacninh.gov.vn/en/news/-/details/37632/nhieu-hoat-ong-phong-phu-am-a-ban-sac-tai-le-hoi-en-o-nam-2026-109014757"]},
+    {"id":"pt-shop","name":"Vincom Plaza Việt Trì","province":"Phú Thọ","activity":"shopping","address":"đại lộ Hùng Vương, khu vực Việt Trì, Phú Thọ","sources":["https://csdl.vietnamtourism.gov.vn/shop/?item=255"]},
+    {"id":"pt-food","name":"Seoul Bulgogi Vincom Plaza Việt Trì","province":"Phú Thọ","activity":"dining","address":"Vincom Plaza Việt Trì, Phú Thọ","sources":["https://vincom.com.vn/store/seoul-bulgogi-vincom-plaza-viet-tri"]},
+    {"id":"pt-walk","name":"Khu di tích Đền Hùng","province":"Phú Thọ","activity":"sightseeing","address":"núi Nghĩa Lĩnh, khu vực Việt Trì, Phú Thọ","sources":["https://dulichphutho.gov.vn/diemden/den-hung"]},
+    {"id":"nb-shop","name":"Vincom Plaza Phủ Lý","province":"Ninh Bình","activity":"shopping","address":"phố Biên Hòa, khu vực Phủ Lý, Ninh Bình","sources":["https://vincom.com.vn/vincom-plaza-phu-ly/gioi-thieu"]},
+    {"id":"nb-food","name":"Highlands Coffee Vincom Plaza Phủ Lý","province":"Ninh Bình","activity":"dining","address":"Vincom Plaza Phủ Lý, Ninh Bình","sources":["https://vincom.com.vn/vincom-plaza-phu-ly/gioi-thieu"]},
+    {"id":"nb-walk","name":"Khu du lịch Tràng An","province":"Ninh Bình","activity":"sightseeing","address":"Ninh Bình","sources":["https://www.vietnam.travel/vi/things-to-do/ninh-binh-an-oasis-nature-lovers"]},
+    {"id":"hy-shop","name":"Vincom Plaza Lý Bôn","province":"Hưng Yên","activity":"shopping","address":"460 Lý Bôn, khu vực Thái Bình, Hưng Yên","sources":["https://vincom.com.vn/news/vui-tet-thieu-nhi-kham-pha-chuyen-tau-sang-tao-tai-vincom-plaza-ly-bon"]},
+    {"id":"hy-food","name":"YoTea Vincom Plaza Lý Bôn","province":"Hưng Yên","activity":"dining","address":"Vincom Plaza Lý Bôn, Hưng Yên","sources":["https://vincom.com.vn/store/yotea-vincom-plaza-ly-bon"]},
+    {"id":"hy-walk","name":"Chùa Chuông","province":"Hưng Yên","activity":"sightseeing","address":"phường Phố Hiến, Hưng Yên","sources":["https://hungyentourism.com.vn/chua-chuong-dau-an-co-kinh-giua-long-pho-hien-c22238.html"]},
+    {"id":"hp-shop","name":"AEON MALL Hải Phòng Lê Chân","province":"Hải Phòng","activity":"shopping","address":"10 Võ Nguyên Giáp, phường An Biên, Hải Phòng","sources":["https://aeonmall-vietnam.com/vi/aeon-mall-hai-phong-le/"]},
+    {"id":"hp-food","name":"Kichi-Kichi AEON MALL Hải Phòng Lê Chân","province":"Hải Phòng","activity":"dining","address":"AEON MALL Hải Phòng Lê Chân, 10 Võ Nguyên Giáp, Hải Phòng","sources":["https://aeonmall-haiphong-lechan.com.vn/en/shop/kichi-kichi/"]},
+    {"id":"hp-walk","name":"Bảo tàng Hải Phòng cơ sở Điện Biên Phủ","province":"Hải Phòng","activity":"sightseeing","address":"66 Điện Biên Phủ, phường Hồng Bàng, Hải Phòng","sources":["https://haiphong.gov.vn/le-hoi-hoa-phuong-do-hai-phong-2026/bao-tang-hai-phong-trung-bay-chuyen-de-hai-phong-dau-an-lich-su-hoi-tu-va-toa-sang-897301"]},
+    {"id":"qn-shop","name":"Vincom Plaza Hạ Long","province":"Quảng Ninh","activity":"shopping","address":"khu vực Hạ Long, Quảng Ninh","sources":["https://vincom.com.vn/vincom-plaza-ha-long/gioi-thieu"]},
+    {"id":"qn-food","name":"GoGi House Vincom Plaza Hạ Long","province":"Quảng Ninh","activity":"dining","address":"Vincom Plaza Hạ Long, Quảng Ninh","sources":["https://vincom.com.vn/store/gogi-house-vincom-mega-mall-ocean"]},
+    {"id":"qn-walk","name":"Bảo tàng Quảng Ninh","province":"Quảng Ninh","activity":"sightseeing","address":"đường Trần Quốc Nghiễn, khu vực Hạ Long, Quảng Ninh","sources":["https://media.baoquangninh.vn/upload/epaper/pages/34988/file/book.pdf"]}
+  ]
+}

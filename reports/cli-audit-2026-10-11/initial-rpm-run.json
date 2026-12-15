@@ -1,0 +1,3094 @@
+{
+  "configuration": {
+    "LLM_MODE": "groq",
+    "GROQ_MODEL": "qwen/qwen3.8-27b",
+    "MAP_MODE": "live",
+    "RAG_ENABLED": true,
+    "LLM_MAX_RETRIES": 0,
+    "LLM_TIMEOUT_SECONDS": 20.0,
+    "MAP_TIMEOUT_SECONDS": 5.0
+  },
+  "turns": [
+    {
+      "case": "address_house",
+      "turn": 1,
+      "input": "Đón tôi tại 12 Cầu Giấy, Hà Nội",
+      "init_seconds": 0.009669300001405645,
+      "reply": "Dạ một là Phường Nghĩa Đô; hai là Phường Yên Hòa. Cả hai đều ở Thành phố Hà Nội. Mình chọn địa điểm một hay hai ạ?",
+      "booking_slots": {
+        "pickup": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": "12 Cầu Giấy, Hà Nội",
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": "ab",
+          "candidates": [
+            {
+              "ref_id": "auto:RAkPZCIwcQgcUwNTBxZkXfPTzNn8WAUNf1cN9s9URvT1-4JZCVYEHVNRAQcZXgBbAB0EBQVVFVlQBlcDBglcBFMAXwRXCAZSAlMOdQIORlcWXQ",
+              "name": "Phường Nghĩa Đô",
+              "formatted": "Phường Nghĩa Đô, Thành phố Hà Nội",
+              "components": {
+                "detail": null,
+                "street": null,
+                "ward": "Phường Nghĩa Đô",
+                "province_city": "Thành phố Hà Nội",
+                "district": null
+              },
+              "city": "Thành phố Hà Nội",
+              "entry_points": [],
+              "distance": 4.224499920776907,
+              "source": "vietmap_v4"
+            },
+            {
+              "ref_id": "auto:RAkPZCIwcQgfUgJVBxZkXfPTzNn8WAUNaPPPXEZ9pYIEAw1QA0oFAVFbBgUVUwRSAh0EAABYHFJUGFUUCQBSB1UBUgBVCAZWCSJUXxAHDgk",
+              "name": "Phường Yên Hòa",
+              "formatted": "Phường Yên Hòa, Thành phố Hà Nội",
+              "components": {
+                "detail": null,
+                "street": null,
+                "ward": "Phường Yên Hòa",
+                "province_city": "Thành phố Hà Nội",
+                "district": null
+              },
+              "city": "Thành phố Hà Nội",
+              "entry_points": [],
+              "distance": 4.669199468703187,
+              "source": "vietmap_v4"
+            }
+          ],
+          "status": "needs_clarification"
+        },
+        "destination": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "pickup_time": {
+          "value": "now",
+          "raw": null,
+          "anchored_at": null,
+          "status": "extracted"
+        },
+        "vehicle_type": {
+          "value": null,
+          "status": "empty"
+        },
+        "stopovers": [],
+        "passengers": {
+          "value": null,
+          "status": "empty"
+        },
+        "general_note": null,
+        "distance_km": null,
+        "duration_minutes": null
+      },
+      "nlu_error": null,
+      "tool_status": "AMBIGUOUS",
+      "map_service_result": {
+        "addresses": {
+          "pickup": {
+            "address_name": null,
+            "requested_name": null,
+            "input_level": "place",
+            "coords_purpose": "service_area_reference",
+            "service_area_allowed": false,
+            "needs_pickup_detail": false,
+            "customer_composed": false,
+            "raw": "12 Cầu Giấy, Hà Nội",
+            "formatted": null,
+            "coords": null,
+            "components": {},
+            "note": null,
+            "place_id": null,
+            "gate_id": null,
+            "location_precision": "unknown",
+            "is_mega_poi": false,
+            "default_point_used": false,
+            "gate_resolved": false,
+            "requires_confirmation": false,
+            "clarification_kind": "ab",
+            "candidates": [
+              {
+                "ref_id": "auto:RAkPZCIwcQgcUwNTBxZkXfPTzNn8WAUNf1cN9s9URvT1-4JZCVYEHVNRAQcZXgBbAB0EBQVVFVlQBlcDBglcBFMAXwRXCAZSAlMOdQIORlcWXQ",
+                "name": "Phường Nghĩa Đô",
+                "formatted": "Phường Nghĩa Đô, Thành phố Hà Nội",
+                "components": {
+                  "detail": null,
+                  "street": null,
+                  "ward": "Phường Nghĩa Đô",
+                  "province_city": "Thành phố Hà Nội",
+                  "district": null
+                },
+                "city": "Thành phố Hà Nội",
+                "entry_points": [],
+                "distance": 4.224499920776907,
+                "source": "vietmap_v4"
+              },
+              {
+                "ref_id": "auto:RAkPZCIwcQgfUgJVBxZkXfPTzNn8WAUNaPPPXEZ9pYIEAw1QA0oFAVFbBgUVUwRSAh0EAABYHFJUGFUUCQBSB1UBUgBVCAZWCSJUXxAHDgk",
+                "name": "Phường Yên Hòa",
+                "formatted": "Phường Yên Hòa, Thành phố Hà Nội",
+                "components": {
+                  "detail": null,
+                  "street": null,
+                  "ward": "Phường Yên Hòa",
+                  "province_city": "Thành phố Hà Nội",
+                  "district": null
+                },
+                "city": "Thành phố Hà Nội",
+                "entry_points": [],
+                "distance": 4.669199468703187,
+                "source": "vietmap_v4"
+              }
+            ],
+            "status": "needs_clarification"
+          }
+        },
+        "stopover_operation": null
+      },
+      "qa_response": null,
+      "last_bot_action": {
+        "action_type": "clarify_address",
+        "target_slots": [
+          "pickup"
+        ],
+        "metadata": {
+          "type": "ab"
+        }
+      },
+      "turn_extracted_slots": [
+        {
+          "slot_name": "pickup",
+          "value": "12 Cầu Giấy, Hà Nội",
+          "source_text": "12 Cầu Giấy, Hà Nội",
+          "metadata": {
+            "operation": "replace",
+            "raw_full": "12 Cầu Giấy, Hà Nội"
+          }
+        }
+      ],
+      "booking_status": "collecting",
+      "ready_to_book": false,
+      "is_terminal": false,
+      "persistence_error": null,
+      "booking_count": 0,
+      "seconds": 3.4215964000031818,
+      "nodes": {
+        "session_init_node": 0.0007803999978932552,
+        "extractor_node": 3.188361700005771,
+        "map_service_node": 0.19057079999765847,
+        "state_reducer_node": 0.00016759999562054873,
+        "action_policy_node": 2.920000406447798e-05,
+        "response_synthesizer_node": 0.0004302000015741214,
+        "persistence_node": 0.008516100002452731
+      }
+    },
+    {
+      "case": "address_alley",
+      "turn": 1,
+      "input": "Đón tôi tại số 8 ngách 12 ngõ 68 Cầu Giấy, Hà Nội",
+      "init_seconds": 0.009207700000843033,
+      "reply": "Dạ một là 68 Cầu Giấy; hai là Công Ty Diệt Mối Khử Trùng Xuyên Việt 68 Cầu Giấy. Cả hai đều ở Phường Nghĩa Đô, Thành phố Hà Nội. Mình chọn địa điểm một hay hai ạ?",
+      "booking_slots": {
+        "pickup": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": "số 8 ngách 12 ngõ 68 Cầu Giấy, Hà Nội",
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": "ab",
+          "candidates": [
+            {
+              "ref_id": "auto:RAkPcicmZ3d-NQghdh5xAwQiHFsnBlcfAHJRCVANRnOEgpEXEiNc0tnHTAkWVANMAh4FBAVUHFFWBlIdAQVeA1YASAhVCANWBFIDA1NSBQIaXXQDXl5RDgNbFiGAjMVYEXcM09yQHw",
+              "name": "68 Cầu Giấy",
+              "formatted": "68 Cầu Giấy, Phường Nghĩa Đô, Thành phố Hà Nội",
+              "components": {
+                "detail": null,
+                "street": null,
+                "ward": "Phường Nghĩa Đô",
+                "province_city": "Thành phố Hà Nội",
+                "district": null
+              },
+              "city": "Thành phố Hà Nội",
+              "entry_points": [],
+              "distance": 4.1707477360136895,
+              "source": "vietmap_v4"
+            },
+            {
+              "ref_id": "auto:RAkPYywrDwtpXgVadml1dwxaGSEgdycWcvPRXAEVMklFfF-DieNBEy6DjqNERnkK05aZFWER7tsPUUJ1REmmmAgVMFmEg7EWCVINEyCDj5VYRnUL05eRTA5RHExRBVMcAQdUAVEFVgBVDQ1TAlEbC1NSAAYbUAdbAh0EBQ1YawMNRQcWBwhecYePwUVFf1-DiMFM",
+              "name": "Công Ty Diệt Mối Khử Trùng Xuyên Việt",
+              "formatted": "Công Ty Diệt Mối Khử Trùng Xuyên Việt 68 Cầu Giấy, Phường Nghĩa Đô, Thành phố Hà Nội",
+              "components": {
+                "detail": null,
+                "street": null,
+                "ward": "Phường Nghĩa Đô",
+                "province_city": "Thành phố Hà Nội",
+                "district": null
+              },
+              "city": "Thành phố Hà Nội",
+              "entry_points": [],
+              "distance": 4.170747845871573,
+              "source": "vietmap_v4"
+            }
+          ],
+          "status": "needs_clarification"
+        },
+        "destination": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "pickup_time": {
+          "value": "now",
+          "raw": null,
+          "anchored_at": null,
+          "status": "extracted"
+        },
+        "vehicle_type": {
+          "value": null,
+          "status": "empty"
+        },
+        "stopovers": [],
+        "passengers": {
+          "value": null,
+          "status": "empty"
+        },
+        "general_note": null,
+        "distance_km": null,
+        "duration_minutes": null
+      },
+      "nlu_error": null,
+      "tool_status": "AMBIGUOUS",
+      "map_service_result": {
+        "addresses": {
+          "pickup": {
+            "address_name": null,
+            "requested_name": null,
+            "input_level": "place",
+            "coords_purpose": "service_area_reference",
+            "service_area_allowed": false,
+            "needs_pickup_detail": false,
+            "customer_composed": false,
+            "raw": "số 8 ngách 12 ngõ 68 Cầu Giấy, Hà Nội",
+            "formatted": null,
+            "coords": null,
+            "components": {},
+            "note": null,
+            "place_id": null,
+            "gate_id": null,
+            "location_precision": "unknown",
+            "is_mega_poi": false,
+            "default_point_used": false,
+            "gate_resolved": false,
+            "requires_confirmation": false,
+            "clarification_kind": "ab",
+            "candidates": [
+              {
+                "ref_id": "auto:RAkPcicmZ3d-NQghdh5xAwQiHFsnBlcfAHJRCVANRnOEgpEXEiNc0tnHTAkWVANMAh4FBAVUHFFWBlIdAQVeA1YASAhVCANWBFIDA1NSBQIaXXQDXl5RDgNbFiGAjMVYEXcM09yQHw",
+                "name": "68 Cầu Giấy",
+                "formatted": "68 Cầu Giấy, Phường Nghĩa Đô, Thành phố Hà Nội",
+                "components": {
+                  "detail": null,
+                  "street": null,
+                  "ward": "Phường Nghĩa Đô",
+                  "province_city": "Thành phố Hà Nội",
+                  "district": null
+                },
+                "city": "Thành phố Hà Nội",
+                "entry_points": [],
+                "distance": 4.1707477360136895,
+                "source": "vietmap_v4"
+              },
+              {
+                "ref_id": "auto:RAkPYywrDwtpXgVadml1dwxaGSEgdycWcvPRXAEVMklFfF-DieNBEy6DjqNERnkK05aZFWER7tsPUUJ1REmmmAgVMFmEg7EWCVINEyCDj5VYRnUL05eRTA5RHExRBVMcAQdUAVEFVgBVDQ1TAlEbC1NSAAYbUAdbAh0EBQ1YawMNRQcWBwhecYePwUVFf1-DiMFM",
+                "name": "Công Ty Diệt Mối Khử Trùng Xuyên Việt",
+                "formatted": "Công Ty Diệt Mối Khử Trùng Xuyên Việt 68 Cầu Giấy, Phường Nghĩa Đô, Thành phố Hà Nội",
+                "components": {
+                  "detail": null,
+                  "street": null,
+                  "ward": "Phường Nghĩa Đô",
+                  "province_city": "Thành phố Hà Nội",
+                  "district": null
+                },
+                "city": "Thành phố Hà Nội",
+                "entry_points": [],
+                "distance": 4.170747845871573,
+                "source": "vietmap_v4"
+              }
+            ],
+            "status": "needs_clarification"
+          }
+        },
+        "stopover_operation": null
+      },
+      "qa_response": null,
+      "last_bot_action": {
+        "action_type": "clarify_address",
+        "target_slots": [
+          "pickup"
+        ],
+        "metadata": {
+          "type": "ab"
+        }
+      },
+      "turn_extracted_slots": [
+        {
+          "slot_name": "pickup",
+          "value": "số 8 ngách 12 ngõ 68 Cầu Giấy, Hà Nội",
+          "source_text": "số 8 ngách 12 ngõ 68 Cầu Giấy, Hà Nội",
+          "metadata": {
+            "operation": "replace",
+            "raw_full": "số 8 ngách 12 ngõ 68 Cầu Giấy, Hà Nội"
+          }
+        }
+      ],
+      "booking_status": "collecting",
+      "ready_to_book": false,
+      "is_terminal": false,
+      "persistence_error": null,
+      "booking_count": 0,
+      "seconds": 3.2714179000031436,
+      "nodes": {
+        "session_init_node": 0.0008476000002701767,
+        "extractor_node": 3.090652200000477,
+        "map_service_node": 0.1481647000036901,
+        "state_reducer_node": 0.0001661000060266815,
+        "action_policy_node": 3.460000152699649e-05,
+        "response_synthesizer_node": 0.00018670000281417742,
+        "persistence_node": 0.00884809999843128
+      }
+    },
+    {
+      "case": "address_fraction",
+      "turn": 1,
+      "input": "Đón tôi tại 12/3A Nguyễn Trãi, Hà Nội",
+      "init_seconds": 0.009050400003616232,
+      "reply": "Dạ một là Xã Thượng Phúc; hai là Phường Hà Đông. Cả hai đều ở Thành phố Hà Nội. Mình chọn địa điểm một hay hai ạ?",
+      "booking_slots": {
+        "pickup": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": "12/3A Nguyễn Trãi, Hà Nội",
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": "ab",
+          "candidates": [
+            {
+              "ref_id": "auto:RAkPZCIwcQgfVABaARZs9pZDeQqnhoOWkl4CEjZdpYoGAw1QAkoNB1FbBgQcXgNSAh0EBwJYHFJUGFoYAgRRAVYAVwBVCAZUCSJUXxAHDgk",
+              "name": "Xã Thượng Phúc",
+              "formatted": "Xã Thượng Phúc, Thành phố Hà Nội",
+              "components": {
+                "detail": null,
+                "street": null,
+                "ward": "Xã Thượng Phúc",
+                "province_city": "Thành phố Hà Nội",
+                "district": null
+              },
+              "city": "Thành phố Hà Nội",
+              "entry_points": [],
+              "distance": 21.706610323965393,
+              "source": "vietmap_v4"
+            },
+            {
+              "ref_id": "auto:RAkPZCIwcQgfVwVVAxZkXfPTzNn8WAUNefPFEqKlpYQLXw1ZAFQbClVaAAsZXgFQAh0EBQNWFlNRA0waBgJSBlQFXgFVCAZSB19zUg8RUAkW",
+              "name": "Phường Hà Đông",
+              "formatted": "Phường Hà Đông, Thành phố Hà Nội",
+              "components": {
+                "detail": null,
+                "street": null,
+                "ward": "Phường Hà Đông",
+                "province_city": "Thành phố Hà Nội",
+                "district": null
+              },
+              "city": "Thành phố Hà Nội",
+              "entry_points": [],
+              "distance": 10.506698050539633,
+              "source": "vietmap_v4"
+            }
+          ],
+          "status": "needs_clarification"
+        },
+        "destination": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "pickup_time": {
+          "value": "now",
+          "raw": null,
+          "anchored_at": null,
+          "status": "extracted"
+        },
+        "vehicle_type": {
+          "value": null,
+          "status": "empty"
+        },
+        "stopovers": [],
+        "passengers": {
+          "value": null,
+          "status": "empty"
+        },
+        "general_note": null,
+        "distance_km": null,
+        "duration_minutes": null
+      },
+      "nlu_error": null,
+      "tool_status": "AMBIGUOUS",
+      "map_service_result": {
+        "addresses": {
+          "pickup": {
+            "address_name": null,
+            "requested_name": null,
+            "input_level": "place",
+            "coords_purpose": "service_area_reference",
+            "service_area_allowed": false,
+            "needs_pickup_detail": false,
+            "customer_composed": false,
+            "raw": "12/3A Nguyễn Trãi, Hà Nội",
+            "formatted": null,
+            "coords": null,
+            "components": {},
+            "note": null,
+            "place_id": null,
+            "gate_id": null,
+            "location_precision": "unknown",
+            "is_mega_poi": false,
+            "default_point_used": false,
+            "gate_resolved": false,
+            "requires_confirmation": false,
+            "clarification_kind": "ab",
+            "candidates": [
+              {
+                "ref_id": "auto:RAkPZCIwcQgfVABaARZs9pZDeQqnhoOWkl4CEjZdpYoGAw1QAkoNB1FbBgQcXgNSAh0EBwJYHFJUGFoYAgRRAVYAVwBVCAZUCSJUXxAHDgk",
+                "name": "Xã Thượng Phúc",
+                "formatted": "Xã Thượng Phúc, Thành phố Hà Nội",
+                "components": {
+                  "detail": null,
+                  "street": null,
+                  "ward": "Xã Thượng Phúc",
+                  "province_city": "Thành phố Hà Nội",
+                  "district": null
+                },
+                "city": "Thành phố Hà Nội",
+                "entry_points": [],
+                "distance": 21.706610323965393,
+                "source": "vietmap_v4"
+              },
+              {
+                "ref_id": "auto:RAkPZCIwcQgfVwVVAxZkXfPTzNn8WAUNefPFEqKlpYQLXw1ZAFQbClVaAAsZXgFQAh0EBQNWFlNRA0waBgJSBlQFXgFVCAZSB19zUg8RUAkW",
+                "name": "Phường Hà Đông",
+                "formatted": "Phường Hà Đông, Thành phố Hà Nội",
+                "components": {
+                  "detail": null,
+                  "street": null,
+                  "ward": "Phường Hà Đông",
+                  "province_city": "Thành phố Hà Nội",
+                  "district": null
+                },
+                "city": "Thành phố Hà Nội",
+                "entry_points": [],
+                "distance": 10.506698050539633,
+                "source": "vietmap_v4"
+              }
+            ],
+            "status": "needs_clarification"
+          }
+        },
+        "stopover_operation": null
+      },
+      "qa_response": null,
+      "last_bot_action": {
+        "action_type": "clarify_address",
+        "target_slots": [
+          "pickup"
+        ],
+        "metadata": {
+          "type": "ab"
+        }
+      },
+      "turn_extracted_slots": [
+        {
+          "slot_name": "pickup",
+          "value": "12/3A Nguyễn Trãi, Hà Nội",
+          "source_text": "12/3A Nguyễn Trãi, Hà Nội",
+          "metadata": {
+            "operation": "replace",
+            "raw_full": "12/3A Nguyễn Trãi, Hà Nội"
+          }
+        }
+      ],
+      "booking_status": "collecting",
+      "ready_to_book": false,
+      "is_terminal": false,
+      "persistence_error": null,
+      "booking_count": 0,
+      "seconds": 2.2259422999995877,
+      "nodes": {
+        "session_init_node": 0.0010087999980896711,
+        "extractor_node": 2.080497800001467,
+        "map_service_node": 0.10683590000553522,
+        "state_reducer_node": 0.00015310000162571669,
+        "action_policy_node": 2.2300002456177026e-05,
+        "response_synthesizer_node": 0.000243800001044292,
+        "persistence_node": 0.01472190000640694
+      }
+    },
+    {
+      "case": "address_old_admin",
+      "turn": 1,
+      "input": "Đón tôi tại 15 Tràng Tiền, quận Hoàn Kiếm, Hà Nội",
+      "init_seconds": 0.011132800005725585,
+      "reply": "Dạ một là Phường Hoàn Kiếm; hai là Phường Cửa Nam. Cả hai đều ở Thành phố Hà Nội. Mình chọn địa điểm một hay hai ạ?",
+      "booking_slots": {
+        "pickup": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": "15 Tràng Tiền, quận Hoàn Kiếm, Hà Nội",
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": "ab",
+          "candidates": [
+            {
+              "ref_id": "auto:RAkPZCIwcQgeVwVXBxZkXfPTzNn8WAUNeV-mkggVLVmEgokPCV8HAk1SBwcfUQpRCxUEBQVTGllQBlcDCQVSBVQGXwNWCAZSAlEOdQIORlcWXQ",
+              "name": "Phường Hoàn Kiếm",
+              "formatted": "Phường Hoàn Kiếm, Thành phố Hà Nội",
+              "components": {
+                "detail": null,
+                "street": null,
+                "ward": "Phường Hoàn Kiếm",
+                "province_city": "Thành phố Hà Nội",
+                "district": null
+              },
+              "city": "Thành phố Hà Nội",
+              "entry_points": [],
+              "distance": 2.6152536761325287,
+              "source": "vietmap_v4"
+            },
+            {
+              "ref_id": "auto:RAkPZCIwcQgcUQZTCxZkXfPTzNn8WAUNctHenwcVKFEIAw1QA0oFAVVQAQofUgZSAh0EAQFYHFJUGFoZAgVdBV8NXwBVCAZVCSJUXxAHDgk",
+              "name": "Phường Cửa Nam",
+              "formatted": "Phường Cửa Nam, Thành phố Hà Nội",
+              "components": {
+                "detail": null,
+                "street": null,
+                "ward": "Phường Cửa Nam",
+                "province_city": "Thành phố Hà Nội",
+                "district": null
+              },
+              "city": "Thành phố Hà Nội",
+              "entry_points": [],
+              "distance": 1.3972037896976552,
+              "source": "vietmap_v4"
+            }
+          ],
+          "status": "needs_clarification"
+        },
+        "destination": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "pickup_time": {
+          "value": "now",
+          "raw": null,
+          "anchored_at": null,
+          "status": "extracted"
+        },
+        "vehicle_type": {
+          "value": null,
+          "status": "empty"
+        },
+        "stopovers": [],
+        "passengers": {
+          "value": null,
+          "status": "empty"
+        },
+        "general_note": null,
+        "distance_km": null,
+        "duration_minutes": null
+      },
+      "nlu_error": null,
+      "tool_status": "AMBIGUOUS",
+      "map_service_result": {
+        "addresses": {
+          "pickup": {
+            "address_name": null,
+            "requested_name": null,
+            "input_level": "place",
+            "coords_purpose": "service_area_reference",
+            "service_area_allowed": false,
+            "needs_pickup_detail": false,
+            "customer_composed": false,
+            "raw": "15 Tràng Tiền, quận Hoàn Kiếm, Hà Nội",
+            "formatted": null,
+            "coords": null,
+            "components": {},
+            "note": null,
+            "place_id": null,
+            "gate_id": null,
+            "location_precision": "unknown",
+            "is_mega_poi": false,
+            "default_point_used": false,
+            "gate_resolved": false,
+            "requires_confirmation": false,
+            "clarification_kind": "ab",
+            "candidates": [
+              {
+                "ref_id": "auto:RAkPZCIwcQgeVwVXBxZkXfPTzNn8WAUNeV-mkggVLVmEgokPCV8HAk1SBwcfUQpRCxUEBQVTGllQBlcDCQVSBVQGXwNWCAZSAlEOdQIORlcWXQ",
+                "name": "Phường Hoàn Kiếm",
+                "formatted": "Phường Hoàn Kiếm, Thành phố Hà Nội",
+                "components": {
+                  "detail": null,
+                  "street": null,
+                  "ward": "Phường Hoàn Kiếm",
+                  "province_city": "Thành phố Hà Nội",
+                  "district": null
+                },
+                "city": "Thành phố Hà Nội",
+                "entry_points": [],
+                "distance": 2.6152536761325287,
+                "source": "vietmap_v4"
+              },
+              {
+                "ref_id": "auto:RAkPZCIwcQgcUQZTCxZkXfPTzNn8WAUNctHenwcVKFEIAw1QA0oFAVVQAQofUgZSAh0EAQFYHFJUGFoZAgVdBV8NXwBVCAZVCSJUXxAHDgk",
+                "name": "Phường Cửa Nam",
+                "formatted": "Phường Cửa Nam, Thành phố Hà Nội",
+                "components": {
+                  "detail": null,
+                  "street": null,
+                  "ward": "Phường Cửa Nam",
+                  "province_city": "Thành phố Hà Nội",
+                  "district": null
+                },
+                "city": "Thành phố Hà Nội",
+                "entry_points": [],
+                "distance": 1.3972037896976552,
+                "source": "vietmap_v4"
+              }
+            ],
+            "status": "needs_clarification"
+          }
+        },
+        "stopover_operation": null
+      },
+      "qa_response": null,
+      "last_bot_action": {
+        "action_type": "clarify_address",
+        "target_slots": [
+          "pickup"
+        ],
+        "metadata": {
+          "type": "ab"
+        }
+      },
+      "turn_extracted_slots": [
+        {
+          "slot_name": "pickup",
+          "value": "15 Tràng Tiền, quận Hoàn Kiếm, Hà Nội",
+          "source_text": "15 Tràng Tiền, quận Hoàn Kiếm, Hà Nội",
+          "metadata": {
+            "operation": "replace",
+            "raw_full": "15 Tràng Tiền, quận Hoàn Kiếm, Hà Nội"
+          }
+        }
+      ],
+      "booking_status": "collecting",
+      "ready_to_book": false,
+      "is_terminal": false,
+      "persistence_error": null,
+      "booking_count": 0,
+      "seconds": 3.0561869999946794,
+      "nodes": {
+        "session_init_node": 0.0008130999995046295,
+        "extractor_node": 2.9013406000012765,
+        "map_service_node": 0.11543779999919934,
+        "state_reducer_node": 0.00015840000560274348,
+        "action_policy_node": 2.6899993827100843e-05,
+        "response_synthesizer_node": 0.0001233000002685003,
+        "persistence_node": 0.016108099996927194
+      }
+    },
+    {
+      "case": "address_new_admin",
+      "turn": 1,
+      "input": "Đón tôi tại 15 Tràng Tiền, phường Hoàn Kiếm, Hà Nội",
+      "init_seconds": 0.009648599996580742,
+      "reply": "Dạ một là Phố Tràng Tiền; hai là Sảnh Chính Tòa Nhà International Center Phố Tràng Tiền. Cả hai đều ở Phường Hoàn Kiếm, Thành phố Hà Nội. Mình chọn địa điểm một hay hai ạ?",
+      "booking_slots": {
+        "pickup": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": "15 Tràng Tiền, phường Hoàn Kiếm, Hà Nội",
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": "ab",
+          "candidates": [
+            {
+              "ref_id": "auto:RAkPYDcwcHd5XFdQAUsCUA1STABTB1EdVFZVC1cEVVJdClcDVFZTAlpSBwIfAAEBABUHDVEFGQFYV1cfBgkHUF8EBAQHWVJWV1wOYwuDjqMNMkChkkNTFWEKzNngWFkWAwFLAlQBUQVXDA9bC1YCC1RZBAIYSApXCh4BBwBTHVpWBVcbCnYEXhVQXQs",
+              "name": "Phố Tràng Tiền",
+              "formatted": "Phố Tràng Tiền, Phường Hoàn Kiếm, Thành phố Hà Nội",
+              "components": {
+                "detail": null,
+                "street": null,
+                "ward": "Phường Hoàn Kiếm",
+                "province_city": "Thành phố Hà Nội",
+                "district": null
+              },
+              "city": "Thành phố Hà Nội",
+              "entry_points": [],
+              "distance": 2.7053388361080053,
+              "source": "vietmap_v4"
+            },
+            {
+              "ref_id": "auto:RAkPdi02Z2tyNn0rfHkOAgJUHCdWdVQVAglUC1IFUAs22YzBXAwVcAuhmFxFRmahgEwUe12gjUIoWBZIQ14ERg9aCFEJGHUHXBBQQUMyXdOW9xI2QO6UW1JDeQuAjeNDCgtXA0gFVARdAQ5RB1AFA1NSAgAWVwJXHBUBAAFSHldSDlIdAQBQCSBUCkMAAw0yWoWOokM2R_GNCFVCZkTVjrQN",
+              "name": "Sảnh Chính Tòa Nhà International Center Phố Tràng Tiền",
+              "formatted": "Sảnh Chính Tòa Nhà International Center Phố Tràng Tiền, Phường Hoàn Kiếm, Thành phố Hà Nội",
+              "components": {
+                "detail": null,
+                "street": null,
+                "ward": "Phường Hoàn Kiếm",
+                "province_city": "Thành phố Hà Nội",
+                "district": null
+              },
+              "city": "Thành phố Hà Nội",
+              "entry_points": [],
+              "distance": 2.4210234803976323,
+              "source": "vietmap_v4"
+            }
+          ],
+          "status": "needs_clarification"
+        },
+        "destination": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "pickup_time": {
+          "value": "now",
+          "raw": null,
+          "anchored_at": null,
+          "status": "extracted"
+        },
+        "vehicle_type": {
+          "value": null,
+          "status": "empty"
+        },
+        "stopovers": [],
+        "passengers": {
+          "value": null,
+          "status": "empty"
+        },
+        "general_note": null,
+        "distance_km": null,
+        "duration_minutes": null
+      },
+      "nlu_error": null,
+      "tool_status": "AMBIGUOUS",
+      "map_service_result": {
+        "addresses": {
+          "pickup": {
+            "address_name": null,
+            "requested_name": null,
+            "input_level": "place",
+            "coords_purpose": "service_area_reference",
+            "service_area_allowed": false,
+            "needs_pickup_detail": false,
+            "customer_composed": false,
+            "raw": "15 Tràng Tiền, phường Hoàn Kiếm, Hà Nội",
+            "formatted": null,
+            "coords": null,
+            "components": {},
+            "note": null,
+            "place_id": null,
+            "gate_id": null,
+            "location_precision": "unknown",
+            "is_mega_poi": false,
+            "default_point_used": false,
+            "gate_resolved": false,
+            "requires_confirmation": false,
+            "clarification_kind": "ab",
+            "candidates": [
+              {
+                "ref_id": "auto:RAkPYDcwcHd5XFdQAUsCUA1STABTB1EdVFZVC1cEVVJdClcDVFZTAlpSBwIfAAEBABUHDVEFGQFYV1cfBgkHUF8EBAQHWVJWV1wOYwuDjqMNMkChkkNTFWEKzNngWFkWAwFLAlQBUQVXDA9bC1YCC1RZBAIYSApXCh4BBwBTHVpWBVcbCnYEXhVQXQs",
+                "name": "Phố Tràng Tiền",
+                "formatted": "Phố Tràng Tiền, Phường Hoàn Kiếm, Thành phố Hà Nội",
+                "components": {
+                  "detail": null,
+                  "street": null,
+                  "ward": "Phường Hoàn Kiếm",
+                  "province_city": "Thành phố Hà Nội",
+                  "district": null
+                },
+                "city": "Thành phố Hà Nội",
+                "entry_points": [],
+                "distance": 2.7053388361080053,
+                "source": "vietmap_v4"
+              },
+              {
+                "ref_id": "auto:RAkPdi02Z2tyNn0rfHkOAgJUHCdWdVQVAglUC1IFUAs22YzBXAwVcAuhmFxFRmahgEwUe12gjUIoWBZIQ14ERg9aCFEJGHUHXBBQQUMyXdOW9xI2QO6UW1JDeQuAjeNDCgtXA0gFVARdAQ5RB1AFA1NSAgAWVwJXHBUBAAFSHldSDlIdAQBQCSBUCkMAAw0yWoWOokM2R_GNCFVCZkTVjrQN",
+                "name": "Sảnh Chính Tòa Nhà International Center Phố Tràng Tiền",
+                "formatted": "Sảnh Chính Tòa Nhà International Center Phố Tràng Tiền, Phường Hoàn Kiếm, Thành phố Hà Nội",
+                "components": {
+                  "detail": null,
+                  "street": null,
+                  "ward": "Phường Hoàn Kiếm",
+                  "province_city": "Thành phố Hà Nội",
+                  "district": null
+                },
+                "city": "Thành phố Hà Nội",
+                "entry_points": [],
+                "distance": 2.4210234803976323,
+                "source": "vietmap_v4"
+              }
+            ],
+            "status": "needs_clarification"
+          }
+        },
+        "stopover_operation": null
+      },
+      "qa_response": null,
+      "last_bot_action": {
+        "action_type": "clarify_address",
+        "target_slots": [
+          "pickup"
+        ],
+        "metadata": {
+          "type": "ab"
+        }
+      },
+      "turn_extracted_slots": [
+        {
+          "slot_name": "pickup",
+          "value": "15 Tràng Tiền, phường Hoàn Kiếm, Hà Nội",
+          "source_text": "15 Tràng Tiền, phường Hoàn Kiếm, Hà Nội",
+          "metadata": {
+            "operation": "replace",
+            "raw_full": "15 Tràng Tiền, phường Hoàn Kiếm, Hà Nội"
+          }
+        }
+      ],
+      "booking_status": "collecting",
+      "ready_to_book": false,
+      "is_terminal": false,
+      "persistence_error": null,
+      "booking_count": 0,
+      "seconds": 2.281371200006106,
+      "nodes": {
+        "session_init_node": 0.0007757999992463738,
+        "extractor_node": 2.168580399993516,
+        "map_service_node": 0.07439850000082515,
+        "state_reducer_node": 0.00015509999502683058,
+        "action_policy_node": 2.9800001357216388e-05,
+        "response_synthesizer_node": 0.0001782000035746023,
+        "persistence_node": 0.015307899993786123
+      }
+    },
+    {
+      "case": "address_no_accents",
+      "turn": 1,
+      "input": "Đón tôi tại 12 Cau Giay Ha Noi",
+      "init_seconds": 0.008615699996880721,
+      "reply": "Dạ một là Phường Nghĩa Đô; hai là Phường Yên Hòa. Cả hai đều ở Thành phố Hà Nội. Mình chọn địa điểm một hay hai ạ?",
+      "booking_slots": {
+        "pickup": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": "12 Cau Giay Ha Noi",
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": "ab",
+          "candidates": [
+            {
+              "ref_id": "auto:RAkPZCIwcQgcUwNTBxZkXfPTzNn8WAUNf1cN9s9URvT1-4JZCVYEHVNRAQcZXgBbAB0EBQVVFVlQBlcDBglcBFMAXwRXCAZSAlMOdQIORlcWXQ",
+              "name": "Phường Nghĩa Đô",
+              "formatted": "Phường Nghĩa Đô, Thành phố Hà Nội",
+              "components": {
+                "detail": null,
+                "street": null,
+                "ward": "Phường Nghĩa Đô",
+                "province_city": "Thành phố Hà Nội",
+                "district": null
+              },
+              "city": "Thành phố Hà Nội",
+              "entry_points": [],
+              "distance": 4.224499920776907,
+              "source": "vietmap_v4"
+            },
+            {
+              "ref_id": "auto:RAkPZCIwcQgfUgJVBxZkXfPTzNn8WAUNaPPPXEZ9pYIEAw1QA0oFAVFbBgUVUwRSAh0EAABYHFJUGFUUCQBSB1UBUgBVCAZWCSJUXxAHDgk",
+              "name": "Phường Yên Hòa",
+              "formatted": "Phường Yên Hòa, Thành phố Hà Nội",
+              "components": {
+                "detail": null,
+                "street": null,
+                "ward": "Phường Yên Hòa",
+                "province_city": "Thành phố Hà Nội",
+                "district": null
+              },
+              "city": "Thành phố Hà Nội",
+              "entry_points": [],
+              "distance": 4.669199468703187,
+              "source": "vietmap_v4"
+            }
+          ],
+          "status": "needs_clarification"
+        },
+        "destination": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "pickup_time": {
+          "value": "now",
+          "raw": null,
+          "anchored_at": null,
+          "status": "extracted"
+        },
+        "vehicle_type": {
+          "value": null,
+          "status": "empty"
+        },
+        "stopovers": [],
+        "passengers": {
+          "value": null,
+          "status": "empty"
+        },
+        "general_note": null,
+        "distance_km": null,
+        "duration_minutes": null
+      },
+      "nlu_error": null,
+      "tool_status": "AMBIGUOUS",
+      "map_service_result": {
+        "addresses": {
+          "pickup": {
+            "address_name": null,
+            "requested_name": null,
+            "input_level": "place",
+            "coords_purpose": "service_area_reference",
+            "service_area_allowed": false,
+            "needs_pickup_detail": false,
+            "customer_composed": false,
+            "raw": "12 Cau Giay Ha Noi",
+            "formatted": null,
+            "coords": null,
+            "components": {},
+            "note": null,
+            "place_id": null,
+            "gate_id": null,
+            "location_precision": "unknown",
+            "is_mega_poi": false,
+            "default_point_used": false,
+            "gate_resolved": false,
+            "requires_confirmation": false,
+            "clarification_kind": "ab",
+            "candidates": [
+              {
+                "ref_id": "auto:RAkPZCIwcQgcUwNTBxZkXfPTzNn8WAUNf1cN9s9URvT1-4JZCVYEHVNRAQcZXgBbAB0EBQVVFVlQBlcDBglcBFMAXwRXCAZSAlMOdQIORlcWXQ",
+                "name": "Phường Nghĩa Đô",
+                "formatted": "Phường Nghĩa Đô, Thành phố Hà Nội",
+                "components": {
+                  "detail": null,
+                  "street": null,
+                  "ward": "Phường Nghĩa Đô",
+                  "province_city": "Thành phố Hà Nội",
+                  "district": null
+                },
+                "city": "Thành phố Hà Nội",
+                "entry_points": [],
+                "distance": 4.224499920776907,
+                "source": "vietmap_v4"
+              },
+              {
+                "ref_id": "auto:RAkPZCIwcQgfUgJVBxZkXfPTzNn8WAUNaPPPXEZ9pYIEAw1QA0oFAVFbBgUVUwRSAh0EAABYHFJUGFUUCQBSB1UBUgBVCAZWCSJUXxAHDgk",
+                "name": "Phường Yên Hòa",
+                "formatted": "Phường Yên Hòa, Thành phố Hà Nội",
+                "components": {
+                  "detail": null,
+                  "street": null,
+                  "ward": "Phường Yên Hòa",
+                  "province_city": "Thành phố Hà Nội",
+                  "district": null
+                },
+                "city": "Thành phố Hà Nội",
+                "entry_points": [],
+                "distance": 4.669199468703187,
+                "source": "vietmap_v4"
+              }
+            ],
+            "status": "needs_clarification"
+          }
+        },
+        "stopover_operation": null
+      },
+      "qa_response": null,
+      "last_bot_action": {
+        "action_type": "clarify_address",
+        "target_slots": [
+          "pickup"
+        ],
+        "metadata": {
+          "type": "ab"
+        }
+      },
+      "turn_extracted_slots": [
+        {
+          "slot_name": "pickup",
+          "value": "12 Cau Giay Ha Noi",
+          "source_text": "12 Cau Giay Ha Noi",
+          "metadata": {
+            "operation": "replace",
+            "raw_full": "12 Cau Giay Ha Noi"
+          }
+        }
+      ],
+      "booking_status": "collecting",
+      "ready_to_book": false,
+      "is_terminal": false,
+      "persistence_error": null,
+      "booking_count": 0,
+      "seconds": 2.5279363000008743,
+      "nodes": {
+        "session_init_node": 0.0007574999981443398,
+        "extractor_node": 2.4459521000026143,
+        "map_service_node": 0.04900659999839263,
+        "state_reducer_node": 0.00016509999841218814,
+        "action_policy_node": 2.559999848017469e-05,
+        "response_synthesizer_node": 0.00010969999857479706,
+        "persistence_node": 0.008900900000298861
+      }
+    },
+    {
+      "case": "address_typo",
+      "turn": 1,
+      "input": "Đón tôi tại 12 Cầu Giấyy, Hà Nọi",
+      "init_seconds": 0.008454499999061227,
+      "reply": "Dạ em chưa xử lý được câu vừa rồi. Mình thử nói lại giúp em ạ?",
+      "booking_slots": {
+        "pickup": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "destination": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "pickup_time": {
+          "value": null,
+          "raw": null,
+          "anchored_at": null,
+          "status": "empty"
+        },
+        "vehicle_type": {
+          "value": null,
+          "status": "empty"
+        },
+        "stopovers": [],
+        "passengers": {
+          "value": null,
+          "status": "empty"
+        },
+        "general_note": null,
+        "distance_km": null,
+        "duration_minutes": null
+      },
+      "nlu_error": {
+        "provider": "groq",
+        "code": "provider_error"
+      },
+      "tool_status": null,
+      "map_service_result": null,
+      "qa_response": null,
+      "last_bot_action": {
+        "action_type": "general_reply",
+        "target_slots": [],
+        "metadata": {
+          "type": "nlu_retry"
+        }
+      },
+      "turn_extracted_slots": [],
+      "booking_status": "collecting",
+      "ready_to_book": false,
+      "is_terminal": false,
+      "persistence_error": null,
+      "booking_count": 0,
+      "seconds": 2.170232500000566,
+      "nodes": {
+        "session_init_node": 0.0007420999972964637,
+        "extractor_node": 2.127967800006445,
+        "state_reducer_node": 0.00014199999714037403,
+        "action_policy_node": 8.199996955227107e-06,
+        "response_synthesizer_node": 5.1099996198900044e-05,
+        "persistence_node": 0.016845500002091285
+      }
+    },
+    {
+      "case": "address_street_only",
+      "turn": 1,
+      "input": "Đón tôi tại Nguyễn Trãi, Hà Nội",
+      "init_seconds": 0.01371619999554241,
+      "reply": "Dạ em chưa xử lý được câu vừa rồi. Mình thử nói lại giúp em ạ?",
+      "booking_slots": {
+        "pickup": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "destination": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "pickup_time": {
+          "value": null,
+          "raw": null,
+          "anchored_at": null,
+          "status": "empty"
+        },
+        "vehicle_type": {
+          "value": null,
+          "status": "empty"
+        },
+        "stopovers": [],
+        "passengers": {
+          "value": null,
+          "status": "empty"
+        },
+        "general_note": null,
+        "distance_km": null,
+        "duration_minutes": null
+      },
+      "nlu_error": {
+        "provider": "groq",
+        "code": "provider_error"
+      },
+      "tool_status": null,
+      "map_service_result": null,
+      "qa_response": null,
+      "last_bot_action": {
+        "action_type": "general_reply",
+        "target_slots": [],
+        "metadata": {
+          "type": "nlu_retry"
+        }
+      },
+      "turn_extracted_slots": [],
+      "booking_status": "collecting",
+      "ready_to_book": false,
+      "is_terminal": false,
+      "persistence_error": null,
+      "booking_count": 0,
+      "seconds": 1.8640038000012282,
+      "nodes": {
+        "session_init_node": 0.0009501000022282824,
+        "extractor_node": 1.8176773999948637,
+        "state_reducer_node": 0.00016689999756636098,
+        "action_policy_node": 1.030000566970557e-05,
+        "response_synthesizer_node": 3.479999577393755e-05,
+        "persistence_node": 0.01508540000213543
+      }
+    },
+    {
+      "case": "address_ward_only",
+      "turn": 1,
+      "input": "Đón tôi tại phường Cầu Giấy, Hà Nội",
+      "init_seconds": 0.008512200001860037,
+      "reply": "Dạ em chưa xử lý được câu vừa rồi. Mình thử nói lại giúp em ạ?",
+      "booking_slots": {
+        "pickup": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "destination": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "pickup_time": {
+          "value": null,
+          "raw": null,
+          "anchored_at": null,
+          "status": "empty"
+        },
+        "vehicle_type": {
+          "value": null,
+          "status": "empty"
+        },
+        "stopovers": [],
+        "passengers": {
+          "value": null,
+          "status": "empty"
+        },
+        "general_note": null,
+        "distance_km": null,
+        "duration_minutes": null
+      },
+      "nlu_error": {
+        "provider": "groq",
+        "code": "provider_error"
+      },
+      "tool_status": null,
+      "map_service_result": null,
+      "qa_response": null,
+      "last_bot_action": {
+        "action_type": "general_reply",
+        "target_slots": [],
+        "metadata": {
+          "type": "nlu_retry"
+        }
+      },
+      "turn_extracted_slots": [],
+      "booking_status": "collecting",
+      "ready_to_book": false,
+      "is_terminal": false,
+      "persistence_error": null,
+      "booking_count": 0,
+      "seconds": 1.9436418999976013,
+      "nodes": {
+        "session_init_node": 0.0007484000016120262,
+        "extractor_node": 1.907563000000664,
+        "state_reducer_node": 0.00012319999950705096,
+        "action_policy_node": 6.70000008540228e-06,
+        "response_synthesizer_node": 3.409999771974981e-05,
+        "persistence_node": 0.015035399999760557
+      }
+    },
+    {
+      "case": "address_province_only",
+      "turn": 1,
+      "input": "Đón tôi tại Hà Nội",
+      "init_seconds": 0.009542799998598639,
+      "reply": "Dạ ở Thành phố Hà Nội, mình muốn đón tại xã hoặc phường nào ạ?",
+      "booking_slots": {
+        "pickup": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "province",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": "Hà Nội",
+          "formatted": "Thành phố Hà Nội",
+          "coords": null,
+          "components": {
+            "detail": null,
+            "street": null,
+            "ward": null,
+            "province_city": "Thành phố Hà Nội",
+            "district": null
+          },
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": "need_ward",
+          "candidates": [],
+          "status": "needs_clarification"
+        },
+        "destination": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "pickup_time": {
+          "value": "now",
+          "raw": null,
+          "anchored_at": null,
+          "status": "extracted"
+        },
+        "vehicle_type": {
+          "value": null,
+          "status": "empty"
+        },
+        "stopovers": [],
+        "passengers": {
+          "value": null,
+          "status": "empty"
+        },
+        "general_note": null,
+        "distance_km": null,
+        "duration_minutes": null
+      },
+      "nlu_error": null,
+      "tool_status": "AMBIGUOUS",
+      "map_service_result": {
+        "addresses": {
+          "pickup": {
+            "address_name": null,
+            "requested_name": null,
+            "input_level": "province",
+            "coords_purpose": "service_area_reference",
+            "service_area_allowed": false,
+            "needs_pickup_detail": false,
+            "customer_composed": false,
+            "raw": "Hà Nội",
+            "formatted": "Thành phố Hà Nội",
+            "coords": null,
+            "components": {
+              "detail": null,
+              "street": null,
+              "ward": null,
+              "province_city": "Thành phố Hà Nội",
+              "district": null
+            },
+            "note": null,
+            "place_id": null,
+            "gate_id": null,
+            "location_precision": "unknown",
+            "is_mega_poi": false,
+            "default_point_used": false,
+            "gate_resolved": false,
+            "requires_confirmation": false,
+            "clarification_kind": "need_ward",
+            "candidates": [],
+            "status": "needs_clarification"
+          }
+        },
+        "stopover_operation": null
+      },
+      "qa_response": null,
+      "last_bot_action": {
+        "action_type": "clarify_address",
+        "target_slots": [
+          "pickup"
+        ],
+        "metadata": {
+          "type": "need_ward"
+        }
+      },
+      "turn_extracted_slots": [
+        {
+          "slot_name": "pickup",
+          "value": "Hà Nội",
+          "source_text": "Hà Nội",
+          "metadata": {
+            "operation": "replace",
+            "raw_full": "Hà Nội"
+          }
+        }
+      ],
+      "booking_status": "collecting",
+      "ready_to_book": false,
+      "is_terminal": false,
+      "persistence_error": null,
+      "booking_count": 0,
+      "seconds": 4.386217500003113,
+      "nodes": {
+        "session_init_node": 0.0011077000017394312,
+        "extractor_node": 4.17297459999827,
+        "map_service_node": 0.17753780000202823,
+        "state_reducer_node": 0.00016109999705804512,
+        "action_policy_node": 2.2100000933278352e-05,
+        "response_synthesizer_node": 4.0099999750964344e-05,
+        "persistence_node": 0.014456999997491948
+      }
+    },
+    {
+      "case": "address_rural",
+      "turn": 1,
+      "input": "Đón tôi tại thôn Đoài, xã Đông Anh, Hà Nội",
+      "init_seconds": 0.05362240000249585,
+      "reply": "Dạ em chưa xử lý được câu vừa rồi. Mình thử nói lại giúp em ạ?",
+      "booking_slots": {
+        "pickup": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "destination": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "pickup_time": {
+          "value": null,
+          "raw": null,
+          "anchored_at": null,
+          "status": "empty"
+        },
+        "vehicle_type": {
+          "value": null,
+          "status": "empty"
+        },
+        "stopovers": [],
+        "passengers": {
+          "value": null,
+          "status": "empty"
+        },
+        "general_note": null,
+        "distance_km": null,
+        "duration_minutes": null
+      },
+      "nlu_error": {
+        "provider": "groq",
+        "code": "provider_error"
+      },
+      "tool_status": null,
+      "map_service_result": null,
+      "qa_response": null,
+      "last_bot_action": {
+        "action_type": "general_reply",
+        "target_slots": [],
+        "metadata": {
+          "type": "nlu_retry"
+        }
+      },
+      "turn_extracted_slots": [],
+      "booking_status": "collecting",
+      "ready_to_book": false,
+      "is_terminal": false,
+      "persistence_error": null,
+      "booking_count": 0,
+      "seconds": 0.46177800000441493,
+      "nodes": {
+        "session_init_node": 0.0007734999962849542,
+        "extractor_node": 0.4270955000029062,
+        "state_reducer_node": 0.00012339999375399202,
+        "action_policy_node": 6.299997039604932e-06,
+        "response_synthesizer_node": 4.999999509891495e-05,
+        "persistence_node": 0.014948700001696125
+      }
+    },
+    {
+      "case": "address_industrial",
+      "turn": 1,
+      "input": "Đón tôi tại cổng số 2 khu công nghiệp Bắc Thăng Long, Hà Nội",
+      "init_seconds": 0.04431739999563433,
+      "reply": "Dạ em chưa xử lý được câu vừa rồi. Mình thử nói lại giúp em ạ?",
+      "booking_slots": {
+        "pickup": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "destination": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "pickup_time": {
+          "value": null,
+          "raw": null,
+          "anchored_at": null,
+          "status": "empty"
+        },
+        "vehicle_type": {
+          "value": null,
+          "status": "empty"
+        },
+        "stopovers": [],
+        "passengers": {
+          "value": null,
+          "status": "empty"
+        },
+        "general_note": null,
+        "distance_km": null,
+        "duration_minutes": null
+      },
+      "nlu_error": {
+        "provider": "groq",
+        "code": "provider_error"
+      },
+      "tool_status": null,
+      "map_service_result": null,
+      "qa_response": null,
+      "last_bot_action": {
+        "action_type": "general_reply",
+        "target_slots": [],
+        "metadata": {
+          "type": "nlu_retry"
+        }
+      },
+      "turn_extracted_slots": [],
+      "booking_status": "collecting",
+      "ready_to_book": false,
+      "is_terminal": false,
+      "persistence_error": null,
+      "booking_count": 0,
+      "seconds": 6.009191299999657,
+      "nodes": {
+        "session_init_node": 0.0007477000035578385,
+        "extractor_node": 5.973557600002096,
+        "state_reducer_node": 0.0001325999983237125,
+        "action_policy_node": 7.100003131199628e-06,
+        "response_synthesizer_node": 3.6499994166661054e-05,
+        "persistence_node": 0.015456900000572205
+      }
+    },
+    {
+      "case": "address_airport",
+      "turn": 1,
+      "input": "Đón tôi tại sảnh A tầng 2 nhà ga T2 sân bay Nội Bài",
+      "init_seconds": 0.0472552999999607,
+      "reply": "Dạ em chưa xử lý được câu vừa rồi. Mình thử nói lại giúp em ạ?",
+      "booking_slots": {
+        "pickup": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "destination": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "pickup_time": {
+          "value": null,
+          "raw": null,
+          "anchored_at": null,
+          "status": "empty"
+        },
+        "vehicle_type": {
+          "value": null,
+          "status": "empty"
+        },
+        "stopovers": [],
+        "passengers": {
+          "value": null,
+          "status": "empty"
+        },
+        "general_note": null,
+        "distance_km": null,
+        "duration_minutes": null
+      },
+      "nlu_error": {
+        "provider": "groq",
+        "code": "provider_error"
+      },
+      "tool_status": null,
+      "map_service_result": null,
+      "qa_response": null,
+      "last_bot_action": {
+        "action_type": "general_reply",
+        "target_slots": [],
+        "metadata": {
+          "type": "nlu_retry"
+        }
+      },
+      "turn_extracted_slots": [],
+      "booking_status": "collecting",
+      "ready_to_book": false,
+      "is_terminal": false,
+      "persistence_error": null,
+      "booking_count": 0,
+      "seconds": 0.4891628999976092,
+      "nodes": {
+        "session_init_node": 0.000796300002548378,
+        "extractor_node": 0.452087700003176,
+        "state_reducer_node": 0.00012570000399136916,
+        "action_policy_node": 6.499998562503606e-06,
+        "response_synthesizer_node": 3.260000084992498e-05,
+        "persistence_node": 0.01653259999875445
+      }
+    },
+    {
+      "case": "address_hospital",
+      "turn": 1,
+      "input": "Đón tôi tại cổng cấp cứu Bệnh viện Bạch Mai, Hà Nội",
+      "init_seconds": 0.046554200001992285,
+      "reply": "Dạ một là Cổng Cấp Cứu Bệnh Viện Bạch Mai Đường Giải Phóng; hai là Cổng Cấp Cứu Bệnh Viện Thanh Nhàn Phố Thanh Nhàn. Cả hai đều ở Phường Bạch Mai, Thành phố Hà Nội. Mình chọn địa điểm một hay hai ạ?",
+      "booking_slots": {
+        "pickup": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": "cổng cấp cứu Bệnh viện Bạch Mai, Hà Nội",
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": "ab",
+          "candidates": [
+            {
+              "ref_id": "auto:RAkPdi02Z2tyNn0rfHkOdgxbaSBWc1RoCXZXAFcMVgsm2Y33XAMVcILYkEINJdPZm1gUd9TYqgwJFjRE0IviXEZ3h4rEW15CfwVcE6fy84LM3a8MVQ1zXNTZjgtBZgrugl4CCV0HVx5VCARSAVYBAlVSBQIdUQVZAx0BGw1XHFNRBFIeAgBVAlYNXXYEVEUHCV_xo6XS1ImwCFVCdUTVj5YKDTIJ9dFDVg",
+              "name": "Cổng Cấp Cứu Bệnh Viện Bạch Mai Đường Giải Phóng",
+              "formatted": "Cổng Cấp Cứu Bệnh Viện Bạch Mai Đường Giải Phóng, Phường Bạch Mai, Thành phố Hà Nội",
+              "components": {
+                "detail": null,
+                "street": null,
+                "ward": "Phường Bạch Mai",
+                "province_city": "Thành phố Hà Nội",
+                "district": null
+              },
+              "city": "Thành phố Hà Nội",
+              "entry_points": [],
+              "distance": 3.938683643364879,
+              "source": "vietmap_v4"
+            },
+            {
+              "ref_id": "auto:RAkPdi02Z2tyNn0rfHkODAIiGFtSA1sVAHQjcV8AVQsm2Y33XAMVcILYkEINJdPZm1gUd9TYqgwJFjRE0IviXEZhDlELUBYsWqeVXUMyXdOW9xI2WkxaXRUtRaHBWFkWAwFLAlYHXgNTAQVVAlQFA1dZBAIYSApXChUABQVTGVJRBlIbCnYEXhVQXQs1UNfZo0RhWwIMXRJjDvHCXA",
+              "name": "Cổng Cấp Cứu Bệnh Viện Thanh Nhàn Phố Thanh Nhàn",
+              "formatted": "Cổng Cấp Cứu Bệnh Viện Thanh Nhàn Phố Thanh Nhàn, Phường Bạch Mai, Thành phố Hà Nội",
+              "components": {
+                "detail": null,
+                "street": null,
+                "ward": "Phường Bạch Mai",
+                "province_city": "Thành phố Hà Nội",
+                "district": null
+              },
+              "city": "Thành phố Hà Nội",
+              "entry_points": [],
+              "distance": 4.506098861199387,
+              "source": "vietmap_v4"
+            }
+          ],
+          "status": "needs_clarification"
+        },
+        "destination": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "pickup_time": {
+          "value": "now",
+          "raw": null,
+          "anchored_at": null,
+          "status": "extracted"
+        },
+        "vehicle_type": {
+          "value": null,
+          "status": "empty"
+        },
+        "stopovers": [],
+        "passengers": {
+          "value": null,
+          "status": "empty"
+        },
+        "general_note": null,
+        "distance_km": null,
+        "duration_minutes": null
+      },
+      "nlu_error": null,
+      "tool_status": "AMBIGUOUS",
+      "map_service_result": {
+        "addresses": {
+          "pickup": {
+            "address_name": null,
+            "requested_name": null,
+            "input_level": "place",
+            "coords_purpose": "service_area_reference",
+            "service_area_allowed": false,
+            "needs_pickup_detail": false,
+            "customer_composed": false,
+            "raw": "cổng cấp cứu Bệnh viện Bạch Mai, Hà Nội",
+            "formatted": null,
+            "coords": null,
+            "components": {},
+            "note": null,
+            "place_id": null,
+            "gate_id": null,
+            "location_precision": "unknown",
+            "is_mega_poi": false,
+            "default_point_used": false,
+            "gate_resolved": false,
+            "requires_confirmation": false,
+            "clarification_kind": "ab",
+            "candidates": [
+              {
+                "ref_id": "auto:RAkPdi02Z2tyNn0rfHkOdgxbaSBWc1RoCXZXAFcMVgsm2Y33XAMVcILYkEINJdPZm1gUd9TYqgwJFjRE0IviXEZ3h4rEW15CfwVcE6fy84LM3a8MVQ1zXNTZjgtBZgrugl4CCV0HVx5VCARSAVYBAlVSBQIdUQVZAx0BGw1XHFNRBFIeAgBVAlYNXXYEVEUHCV_xo6XS1ImwCFVCdUTVj5YKDTIJ9dFDVg",
+                "name": "Cổng Cấp Cứu Bệnh Viện Bạch Mai Đường Giải Phóng",
+                "formatted": "Cổng Cấp Cứu Bệnh Viện Bạch Mai Đường Giải Phóng, Phường Bạch Mai, Thành phố Hà Nội",
+                "components": {
+                  "detail": null,
+                  "street": null,
+                  "ward": "Phường Bạch Mai",
+                  "province_city": "Thành phố Hà Nội",
+                  "district": null
+                },
+                "city": "Thành phố Hà Nội",
+                "entry_points": [],
+                "distance": 3.938683643364879,
+                "source": "vietmap_v4"
+              },
+              {
+                "ref_id": "auto:RAkPdi02Z2tyNn0rfHkODAIiGFtSA1sVAHQjcV8AVQsm2Y33XAMVcILYkEINJdPZm1gUd9TYqgwJFjRE0IviXEZhDlELUBYsWqeVXUMyXdOW9xI2WkxaXRUtRaHBWFkWAwFLAlYHXgNTAQVVAlQFA1dZBAIYSApXChUABQVTGVJRBlIbCnYEXhVQXQs1UNfZo0RhWwIMXRJjDvHCXA",
+                "name": "Cổng Cấp Cứu Bệnh Viện Thanh Nhàn Phố Thanh Nhàn",
+                "formatted": "Cổng Cấp Cứu Bệnh Viện Thanh Nhàn Phố Thanh Nhàn, Phường Bạch Mai, Thành phố Hà Nội",
+                "components": {
+                  "detail": null,
+                  "street": null,
+                  "ward": "Phường Bạch Mai",
+                  "province_city": "Thành phố Hà Nội",
+                  "district": null
+                },
+                "city": "Thành phố Hà Nội",
+                "entry_points": [],
+                "distance": 4.506098861199387,
+                "source": "vietmap_v4"
+              }
+            ],
+            "status": "needs_clarification"
+          }
+        },
+        "stopover_operation": null
+      },
+      "qa_response": null,
+      "last_bot_action": {
+        "action_type": "clarify_address",
+        "target_slots": [
+          "pickup"
+        ],
+        "metadata": {
+          "type": "ab"
+        }
+      },
+      "turn_extracted_slots": [
+        {
+          "slot_name": "pickup",
+          "value": "cổng cấp cứu Bệnh viện Bạch Mai, Hà Nội",
+          "source_text": "cổng cấp cứu Bệnh viện Bạch Mai, Hà Nội",
+          "metadata": {
+            "operation": "replace",
+            "raw_full": "cổng cấp cứu Bệnh viện Bạch Mai, Hà Nội"
+          }
+        }
+      ],
+      "booking_status": "collecting",
+      "ready_to_book": false,
+      "is_terminal": false,
+      "persistence_error": null,
+      "booking_count": 0,
+      "seconds": 5.73429010000109,
+      "nodes": {
+        "session_init_node": 0.0007422999988193624,
+        "extractor_node": 5.413423699996201,
+        "map_service_node": 0.28519000000233063,
+        "state_reducer_node": 0.00015970000094966963,
+        "action_policy_node": 2.4499997380189598e-05,
+        "response_synthesizer_node": 0.00015700000221841037,
+        "persistence_node": 0.015102999997907318
+      }
+    },
+    {
+      "case": "address_hospital_branch",
+      "turn": 1,
+      "input": "Đón tôi tại Bệnh viện K cơ sở Tân Triều, Hà Nội",
+      "init_seconds": 0.04636410000239266,
+      "reply": "Dạ em chưa xử lý được câu vừa rồi. Mình thử nói lại giúp em ạ?",
+      "booking_slots": {
+        "pickup": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "destination": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "pickup_time": {
+          "value": null,
+          "raw": null,
+          "anchored_at": null,
+          "status": "empty"
+        },
+        "vehicle_type": {
+          "value": null,
+          "status": "empty"
+        },
+        "stopovers": [],
+        "passengers": {
+          "value": null,
+          "status": "empty"
+        },
+        "general_note": null,
+        "distance_km": null,
+        "duration_minutes": null
+      },
+      "nlu_error": {
+        "provider": "groq",
+        "code": "provider_error"
+      },
+      "tool_status": null,
+      "map_service_result": null,
+      "qa_response": null,
+      "last_bot_action": {
+        "action_type": "general_reply",
+        "target_slots": [],
+        "metadata": {
+          "type": "nlu_retry"
+        }
+      },
+      "turn_extracted_slots": [],
+      "booking_status": "collecting",
+      "ready_to_book": false,
+      "is_terminal": false,
+      "persistence_error": null,
+      "booking_count": 0,
+      "seconds": 0.5980129999952624,
+      "nodes": {
+        "session_init_node": 0.0007551999951829202,
+        "extractor_node": 0.5597087999994983,
+        "state_reducer_node": 0.0001728000061120838,
+        "action_policy_node": 9.400006092619151e-06,
+        "response_synthesizer_node": 4.5900000259280205e-05,
+        "persistence_node": 0.016036799999710638
+      }
+    },
+    {
+      "case": "address_station",
+      "turn": 1,
+      "input": "Đón tôi tại cửa chính Ga Hà Nội",
+      "init_seconds": 0.05736500000057276,
+      "reply": "Dạ em chưa xử lý được câu vừa rồi. Mình thử nói lại giúp em ạ?",
+      "booking_slots": {
+        "pickup": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "destination": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "pickup_time": {
+          "value": null,
+          "raw": null,
+          "anchored_at": null,
+          "status": "empty"
+        },
+        "vehicle_type": {
+          "value": null,
+          "status": "empty"
+        },
+        "stopovers": [],
+        "passengers": {
+          "value": null,
+          "status": "empty"
+        },
+        "general_note": null,
+        "distance_km": null,
+        "duration_minutes": null
+      },
+      "nlu_error": {
+        "provider": "groq",
+        "code": "provider_error"
+      },
+      "tool_status": null,
+      "map_service_result": null,
+      "qa_response": null,
+      "last_bot_action": {
+        "action_type": "general_reply",
+        "target_slots": [],
+        "metadata": {
+          "type": "nlu_retry"
+        }
+      },
+      "turn_extracted_slots": [],
+      "booking_status": "collecting",
+      "ready_to_book": false,
+      "is_terminal": false,
+      "persistence_error": null,
+      "booking_count": 0,
+      "seconds": 3.277542899995751,
+      "nodes": {
+        "session_init_node": 0.0007948000056785531,
+        "extractor_node": 3.2398679999969318,
+        "state_reducer_node": 0.0001548999935039319,
+        "action_policy_node": 9.700001101009548e-06,
+        "response_synthesizer_node": 3.460000152699649e-05,
+        "persistence_node": 0.015538599996943958
+      }
+    },
+    {
+      "case": "address_bus_station",
+      "turn": 1,
+      "input": "Đón tôi tại bến xe Mỹ Đình, Hà Nội",
+      "init_seconds": 0.0435113999992609,
+      "reply": "Dạ em chưa xử lý được câu vừa rồi. Mình thử nói lại giúp em ạ?",
+      "booking_slots": {
+        "pickup": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "destination": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "pickup_time": {
+          "value": null,
+          "raw": null,
+          "anchored_at": null,
+          "status": "empty"
+        },
+        "vehicle_type": {
+          "value": null,
+          "status": "empty"
+        },
+        "stopovers": [],
+        "passengers": {
+          "value": null,
+          "status": "empty"
+        },
+        "general_note": null,
+        "distance_km": null,
+        "duration_minutes": null
+      },
+      "nlu_error": {
+        "provider": "groq",
+        "code": "timeout"
+      },
+      "tool_status": null,
+      "map_service_result": null,
+      "qa_response": null,
+      "last_bot_action": {
+        "action_type": "general_reply",
+        "target_slots": [],
+        "metadata": {
+          "type": "nlu_retry"
+        }
+      },
+      "turn_extracted_slots": [],
+      "booking_status": "collecting",
+      "ready_to_book": false,
+      "is_terminal": false,
+      "persistence_error": null,
+      "booking_count": 0,
+      "seconds": 24.27358870000171,
+      "nodes": {
+        "session_init_node": 0.0007526999979745597,
+        "extractor_node": 24.237406500004,
+        "state_reducer_node": 0.00012489999789977446,
+        "action_policy_node": 6.499998562503606e-06,
+        "response_synthesizer_node": 3.3200005418621004e-05,
+        "persistence_node": 0.016538700001547113
+      }
+    },
+    {
+      "case": "address_mall",
+      "turn": 1,
+      "input": "Đón tôi tại Vincom Mega Mall Royal City",
+      "init_seconds": 0.0472453000038513,
+      "reply": "Dạ một là Vincom Mega Mall Royal City; hai là Vinpearlland Bowling Vincom Mega Mall Royal City. Cả hai đều ở Phường Thanh Xuân, Thành phố Hà Nội. Mình chọn địa điểm một hay hai ạ?",
+      "booking_slots": {
+        "pickup": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": "Vincom Mega Mall Royal City",
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": "ab",
+          "candidates": [
+            {
+              "ref_id": "auto:RAkPYywrDwIbVgVVAxRycAZVGlAiBlsWZ1kLUQlYRn0AX1dCfwVZX0MwWktMChIhW1lNDg5RHExRBlMUCANRA14FVgBVDA1TAlEbC1JXBAMeVwVSAh0EBQJYawMNRQcWCg",
+              "name": "Vincom Mega Mall Royal City",
+              "formatted": "Vincom Mega Mall Royal City, Phường Thanh Xuân, Thành phố Hà Nội",
+              "components": {
+                "detail": null,
+                "street": null,
+                "ward": "Phường Thanh Xuân",
+                "province_city": "Thành phố Hà Nội",
+                "district": null
+              },
+              "city": "Thành phố Hà Nội",
+              "entry_points": [],
+              "distance": 4.647638579477797,
+              "source": "vietmap_v4"
+            },
+            {
+              "ref_id": "auto:RAkPYywrDwEZIAZVcGgAcAxaG1FWAScWZ1kLQgNUFFwJWVgGEiZaRA8LW1UNMFsMUUJZFXgGSgNBewNBXRA3XR9UChAmUUIbCV8HAk1SBQAUUgZaBR8EBQVTGFVaB1IYHwhUB1cCXwBcAAZSAlQBCCUDWUFIXQk",
+              "name": "Vinpearlland Bowling Vincom Mega Mall Royal City",
+              "formatted": "Vinpearlland Bowling Vincom Mega Mall Royal City, Phường Thanh Xuân, Thành phố Hà Nội",
+              "components": {
+                "detail": null,
+                "street": null,
+                "ward": "Phường Thanh Xuân",
+                "province_city": "Thành phố Hà Nội",
+                "district": null
+              },
+              "city": "Thành phố Hà Nội",
+              "entry_points": [],
+              "distance": 4.5545650517337375,
+              "source": "vietmap_v4"
+            }
+          ],
+          "status": "needs_clarification"
+        },
+        "destination": {
+          "address_name": null,
+          "requested_name": null,
+          "input_level": "place",
+          "coords_purpose": "service_area_reference",
+          "service_area_allowed": false,
+          "needs_pickup_detail": false,
+          "customer_composed": false,
+          "raw": null,
+          "formatted": null,
+          "coords": null,
+          "components": {},
+          "note": null,
+          "place_id": null,
+          "gate_id": null,
+          "location_precision": "unknown",
+          "is_mega_poi": false,
+          "default_point_used": false,
+          "gate_resolved": false,
+          "requires_confirmation": false,
+          "clarification_kind": null,
+          "candidates": [],
+          "status": "empty"
+        },
+        "pickup_time": {
+          "value": "now",
+          "raw": null,
+          "anchored_at": null,
+          "status": "extracted"
+        },
+        "vehicle_type": {
+          "value": null,
+          "status": "empty"
+        },
+        "stopovers": [],
+        "passengers": {
+          "value": null,
+          "status": "empty"
+        },
+        "general_note": null,
+        "distance_km": null,
+        "duration_minutes": null
+      },
+      "nlu_error": null,
+      "tool_status": "AMBIGUOUS",
+      "map_service_result": {
+        "addresses": {
+          "pickup": {
+            "address_name": null,
+            "requested_name": null,
+            "input_level": "place",
+            "coords_purpose": "service_area_reference",
+            "service_area_allowed": false,
+            "needs_pickup_detail": false,
+            "customer_composed": false,
+            "raw": "Vincom Mega Mall Royal City",
+            "formatted": null,
+            "coords": null,
+            "components": {},
+            "note": null,
+            "place_id": null,
+            "gate_id": null,
+            "location_precision": "unknown",
+            "is_mega_poi": false,
+            "default_point_used": false,
+            "gate_resolved": false,
+            "requires_confirmation": false,
+            "clarification_kind": "ab",
+            "candidates": [
+              {
+                "ref_id": "auto:RAkPYywrDwIbVgVVAxRycAZVGlAiBlsWZ1kLUQlYRn0AX1dCfwVZX0MwWktMChIhW1lNDg5RHExRBlMUCANRA14FVgBVDA1TAlEbC1JXBAMeVwVSAh0EBQJYawMNRQcWCg",
+                "name": "Vincom Mega Mall Royal City",
+                "formatted": "Vincom Mega Mall Royal City, Phường Thanh Xuân, Thành phố Hà Nội",
+                "components": {
+                  "detail": null,
+                  "street": null,
+                  "ward": "Phường Thanh Xuân",
+                  "province_city": "Thành phố Hà Nội",
+                  "district": null
+                },
+                "city": "Thành phố Hà Nội",
+                "entry_points": [],
+                "distance": 4.647638579477797,
+                "source": "vietmap_v4"
+              },
+              {
+                "ref_id": "auto:RAkPYywrDwEZIAZVcGgAcAxaG1FWAScWZ1kLQgNUFFwJWVgGEiZaRA8LW1UNMFsMUUJZFXgGSgNBewNBXRA3XR9UChAmUUIbCV8HAk1SBQAUUgZaBR8EBQVTGFVaB1IYHwhUB1cCXwBcAAZSAlQBCCUDWUFIXQk",
+                "name": "Vinpearlland Bowling Vincom Mega Mall Royal City",
+                "formatted": "Vinpearlland Bowling Vincom Mega Mall Royal City, Phường Thanh Xuân, Thành phố Hà Nội",
+                "components": {
+                  "detail": null,
+                  "street": null,
+                  "ward": "Phường Thanh Xuân",
+                  "province_city": "Thành phố Hà Nội",
+                  "district": null
+                },
+                "city": "Thành phố Hà Nội",
+                "entry_points": [],
+                "distance": 4.5545650517337375,
+                "source": "vietmap_v4"
+              }
+            ],
+            "status": "needs_clarification"
+          }
+        },
+        "stopover_operation": null
+      },
+      "qa_response": null,
+      "last_bot_action": {
+        "action_type": "clarify_address",
+        "target_slots": [
+          "pickup"
+        ],
+        "metadata": {
+          "type": "ab"
+        }
+      },
+      "turn_extracted_slots": [
+        {
+          "slot_name": "pickup",
+          "value": "Vincom Mega Mall Royal City",
+          "source_text": "Vincom Mega Mall Royal City",
+          "metadata": {
+            "operation": "replace",
+            "raw_full": "Vincom Mega Mall Royal City"
+          }
+        }
+      ],
+      "booking_status": "collecting",
+      "ready_to_book": false,
+      "is_terminal": false,
+      "persistence_error": null,
+      "booking_count": 0,
+      "seconds": 1.5122258999981568,
+      "nodes": {
+        "session_init_node": 0.0007456000021193177,
+        "extractor_node": 1.243402200001583,
+        "map_service_node": 0.23381250000238651,
+        "state_reducer_node": 0.00029910000012023374,
+        "action_policy_node": 2.7199996111448854e-05,
+        "response_synthesizer_node": 0.00013649999891640618,
+        "persistence_node": 0.013257500002509914
+      }
+    }
+  ],
+  "requests": [
+    {
+      "case": "address_house",
+      "turn": 1,
+      "host": "api.groq.com",
+      "path": "/openai/v1/chat/completions",
+      "start_monotonic": 41250.1902631,
+      "status": 200,
+      "usage": {
+        "queue_time": 0.044279904,
+        "prompt_tokens": 1343,
+        "prompt_time": 0.093452544,
+        "completion_tokens": 152,
+        "completion_time": 0.314893981,
+        "total_tokens": 1495,
+        "total_time": 0.408346525
+      },
+      "seconds": 0.7415380000020377
+    },
+    {
+      "case": "address_house",
+      "turn": 1,
+      "host": "maps.vietmap.vn",
+      "path": "/api/autocomplete/v4",
+      "start_monotonic": 41250.9655626,
+      "status": 200,
+      "seconds": 0.16891970000142464
+    },
+    {
+      "case": "address_alley",
+      "turn": 1,
+      "host": "api.groq.com",
+      "path": "/openai/v1/chat/completions",
+      "start_monotonic": 41252.6906414,
+      "status": 200,
+      "usage": {
+        "queue_time": 0.273926482,
+        "prompt_tokens": 1352,
+        "prompt_time": 0.096483641,
+        "completion_tokens": 185,
+        "completion_time": 0.350190599,
+        "total_tokens": 1537,
+        "total_time": 0.44667424
+      },
+      "seconds": 1.577313599998888
+    },
+    {
+      "case": "address_alley",
+      "turn": 1,
+      "host": "maps.vietmap.vn",
+      "path": "/api/autocomplete/v4",
+      "start_monotonic": 41254.271319,
+      "status": 200,
+      "seconds": 0.14463019999675453
+    },
+    {
+      "case": "address_fraction",
+      "turn": 1,
+      "host": "api.groq.com",
+      "path": "/openai/v1/chat/completions",
+      "start_monotonic": 41255.1912101,
+      "status": 200,
+      "usage": {
+        "queue_time": 0.108579999,
+        "prompt_tokens": 1347,
+        "prompt_time": 0.1025981,
+        "completion_tokens": 164,
+        "completion_time": 0.329691871,
+        "total_tokens": 1511,
+        "total_time": 0.432289971
+      },
+      "seconds": 1.3489247999968939
+    },
+    {
+      "case": "address_fraction",
+      "turn": 1,
+      "host": "maps.vietmap.vn",
+      "path": "/api/autocomplete/v4",
+      "start_monotonic": 41256.5438012,
+      "status": 200,
+      "seconds": 0.10420080000039889
+    },
+    {
+      "case": "address_old_admin",
+      "turn": 1,
+      "host": "api.groq.com",
+      "path": "/openai/v1/chat/completions",
+      "start_monotonic": 41257.6915333,
+      "status": 200,
+      "usage": {
+        "queue_time": 0.045865396,
+        "prompt_tokens": 1347,
+        "prompt_time": 0.101961246,
+        "completion_tokens": 164,
+        "completion_time": 0.335204792,
+        "total_tokens": 1511,
+        "total_time": 0.437166038
+      },
+      "seconds": 1.9066549999988638
+    },
+    {
+      "case": "address_old_admin",
+      "turn": 1,
+      "host": "maps.vietmap.vn",
+      "path": "/api/autocomplete/v4",
+      "start_monotonic": 41259.6022343,
+      "status": 200,
+      "seconds": 0.11259000000427477
+    },
+    {
+      "case": "address_new_admin",
+      "turn": 1,
+      "host": "api.groq.com",
+      "path": "/openai/v1/chat/completions",
+      "start_monotonic": 41260.1920546,
+      "status": 200,
+      "usage": {
+        "queue_time": 0.044824839,
+        "prompt_tokens": 1347,
+        "prompt_time": 0.095862263,
+        "completion_tokens": 164,
+        "completion_time": 0.310444791,
+        "total_tokens": 1511,
+        "total_time": 0.406307054
+      },
+      "seconds": 1.7398765999969328
+    },
+    {
+      "case": "address_new_admin",
+      "turn": 1,
+      "host": "maps.vietmap.vn",
+      "path": "/api/autocomplete/v4",
+      "start_monotonic": 41261.9352185,
+      "status": 200,
+      "seconds": 0.07223879999946803
+    },
+    {
+      "case": "address_no_accents",
+      "turn": 1,
+      "host": "api.groq.com",
+      "path": "/openai/v1/chat/completions",
+      "start_monotonic": 41262.6925113,
+      "status": 200,
+      "usage": {
+        "queue_time": 0.045852667,
+        "prompt_tokens": 1343,
+        "prompt_time": 0.092726472,
+        "completion_tokens": 152,
+        "completion_time": 0.293991292,
+        "total_tokens": 1495,
+        "total_time": 0.386717764
+      },
+      "seconds": 1.8080321000015829
+    },
+    {
+      "case": "address_no_accents",
+      "turn": 1,
+      "host": "maps.vietmap.vn",
+      "path": "/api/autocomplete/v4",
+      "start_monotonic": 41264.5039689,
+      "status": 200,
+      "seconds": 0.04665039999963483
+    },
+    {
+      "case": "address_typo",
+      "turn": 1,
+      "host": "api.groq.com",
+      "path": "/openai/v1/chat/completions",
+      "start_monotonic": 41265.1928671,
+      "status": 429,
+      "seconds": 1.526592399997753
+    },
+    {
+      "case": "address_street_only",
+      "turn": 1,
+      "host": "api.groq.com",
+      "path": "/openai/v1/chat/completions",
+      "start_monotonic": 41267.6934892,
+      "status": 429,
+      "seconds": 0.9071754000033252
+    },
+    {
+      "case": "address_ward_only",
+      "turn": 1,
+      "host": "api.groq.com",
+      "path": "/openai/v1/chat/completions",
+      "start_monotonic": 41270.1936707,
+      "status": 429,
+      "seconds": 0.36876249999477295
+    },
+    {
+      "case": "address_province_only",
+      "turn": 1,
+      "host": "api.groq.com",
+      "path": "/openai/v1/chat/completions",
+      "start_monotonic": 41272.6942524,
+      "status": 200,
+      "usage": {
+        "queue_time": 0.04584464,
+        "prompt_tokens": 1337,
+        "prompt_time": 0.094843118,
+        "completion_tokens": 137,
+        "completion_time": 0.260318908,
+        "total_tokens": 1474,
+        "total_time": 0.355162026
+      },
+      "seconds": 2.0892554000020027
+    },
+    {
+      "case": "address_province_only",
+      "turn": 1,
+      "host": "maps.vietmap.vn",
+      "path": "/api/autocomplete/v4",
+      "start_monotonic": 41274.7867133,
+      "status": 200,
+      "seconds": 0.17522099999769125
+    },
+    {
+      "case": "address_rural",
+      "turn": 1,
+      "host": "api.groq.com",
+      "path": "/openai/v1/chat/completions",
+      "start_monotonic": 41275.1947225,
+      "status": 429,
+      "seconds": 0.28470040000684094
+    },
+    {
+      "case": "address_industrial",
+      "turn": 1,
+      "host": "api.groq.com",
+      "path": "/openai/v1/chat/completions",
+      "start_monotonic": 41277.6951843,
+      "status": 429,
+      "seconds": 3.8385731000016676
+    },
+    {
+      "case": "address_airport",
+      "turn": 1,
+      "host": "api.groq.com",
+      "path": "/openai/v1/chat/completions",
+      "start_monotonic": 41281.637201,
+      "status": 429,
+      "seconds": 0.43458109999482986
+    },
+    {
+      "case": "address_hospital",
+      "turn": 1,
+      "host": "api.groq.com",
+      "path": "/openai/v1/chat/completions",
+      "start_monotonic": 41284.1377396,
+      "status": 200,
+      "usage": {
+        "queue_time": 0.043688494,
+        "prompt_tokens": 1345,
+        "prompt_time": 0.094670614,
+        "completion_tokens": 164,
+        "completion_time": 0.35425108,
+        "total_tokens": 1509,
+        "total_time": 0.448921694
+      },
+      "seconds": 3.4312238999991678
+    },
+    {
+      "case": "address_hospital",
+      "turn": 1,
+      "host": "maps.vietmap.vn",
+      "path": "/api/autocomplete/v4",
+      "start_monotonic": 41287.5739071,
+      "status": 200,
+      "seconds": 0.28137640000204556
+    },
+    {
+      "case": "address_hospital_branch",
+      "turn": 1,
+      "host": "api.groq.com",
+      "path": "/openai/v1/chat/completions",
+      "start_monotonic": 41287.9571714,
+      "status": 429,
+      "seconds": 0.5414749999981723
+    },
+    {
+      "case": "address_station",
+      "turn": 1,
+      "host": "api.groq.com",
+      "path": "/openai/v1/chat/completions",
+      "start_monotonic": 41290.4578154,
+      "status": 429,
+      "seconds": 1.3812430999969365
+    },
+    {
+      "case": "address_bus_station",
+      "turn": 1,
+      "host": "api.groq.com",
+      "path": "/openai/v1/chat/completions",
+      "start_monotonic": 41292.9580392,
+      "exception": "ReadTimeout",
+      "seconds": 23.200778899998113
+    },
+    {
+      "case": "address_mall",
+      "turn": 1,
+      "host": "api.groq.com",
+      "path": "/openai/v1/chat/completions",
+      "start_monotonic": 41316.2656813,
+      "status": 200,
+      "usage": {
+        "queue_time": 0.064466594,
+        "prompt_tokens": 1341,
+        "prompt_time": 0.102323773,
+        "completion_tokens": 149,
+        "completion_time": 0.281707057,
+        "total_tokens": 1490,
+        "total_time": 0.38403083
+      },
+      "seconds": 1.2230927999989945
+    },
+    {
+      "case": "address_mall",
+      "turn": 1,
+      "host": "maps.vietmap.vn",
+      "path": "/api/autocomplete/v4",
+      "start_monotonic": 41317.4932827,
+      "status": 200,
+      "seconds": 0.2311545999982627
+    }
+  ],
+  "checks": []
+}

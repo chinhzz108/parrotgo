@@ -1,0 +1,1837 @@
+{
+  "python_files": 106,
+  "lines": 14924,
+  "inventory": [
+    {
+      "path": "src/__init__.py",
+      "lines": 1,
+      "functions": 0
+    },
+    {
+      "path": "src/cli/__init__.py",
+      "lines": 1,
+      "functions": 0
+    },
+    {
+      "path": "src/cli/bootstrap_faq.py",
+      "lines": 40,
+      "functions": 1
+    },
+    {
+      "path": "src/cli/dashboard.py",
+      "lines": 24,
+      "functions": 1
+    },
+    {
+      "path": "src/cli/dashboard_demo.py",
+      "lines": 52,
+      "functions": 1
+    },
+    {
+      "path": "src/cli/dashboard_live.py",
+      "lines": 21,
+      "functions": 1
+    },
+    {
+      "path": "src/cli/data.py",
+      "lines": 144,
+      "functions": 7
+    },
+    {
+      "path": "src/cli/production.py",
+      "lines": 63,
+      "functions": 4
+    },
+    {
+      "path": "src/cli/rag_source.py",
+      "lines": 137,
+      "functions": 5
+    },
+    {
+      "path": "src/cli/runner.py",
+      "lines": 330,
+      "functions": 11
+    },
+    {
+      "path": "src/config.py",
+      "lines": 168,
+      "functions": 4
+    },
+    {
+      "path": "src/core/__init__.py",
+      "lines": 1,
+      "functions": 0
+    },
+    {
+      "path": "src/core/edges.py",
+      "lines": 30,
+      "functions": 3
+    },
+    {
+      "path": "src/core/graph.py",
+      "lines": 82,
+      "functions": 1
+    },
+    {
+      "path": "src/core/nodes/__init__.py",
+      "lines": 1,
+      "functions": 0
+    },
+    {
+      "path": "src/core/nodes/action_policy.py",
+      "lines": 183,
+      "functions": 2
+    },
+    {
+      "path": "src/core/nodes/extractor.py",
+      "lines": 77,
+      "functions": 2
+    },
+    {
+      "path": "src/core/nodes/map_service.py",
+      "lines": 74,
+      "functions": 2
+    },
+    {
+      "path": "src/core/nodes/persistence.py",
+      "lines": 55,
+      "functions": 1
+    },
+    {
+      "path": "src/core/nodes/qa_dispatcher.py",
+      "lines": 17,
+      "functions": 1
+    },
+    {
+      "path": "src/core/nodes/response_synthesizer.py",
+      "lines": 98,
+      "functions": 2
+    },
+    {
+      "path": "src/core/nodes/session_init.py",
+      "lines": 62,
+      "functions": 1
+    },
+    {
+      "path": "src/core/nodes/state_reducer.py",
+      "lines": 283,
+      "functions": 3
+    },
+    {
+      "path": "src/core/state.py",
+      "lines": 335,
+      "functions": 5
+    },
+    {
+      "path": "src/core/time_utils.py",
+      "lines": 159,
+      "functions": 8
+    },
+    {
+      "path": "src/core/validators.py",
+      "lines": 402,
+      "functions": 15
+    },
+    {
+      "path": "src/db/__init__.py",
+      "lines": 1,
+      "functions": 0
+    },
+    {
+      "path": "src/db/chroma_client.py",
+      "lines": 323,
+      "functions": 11
+    },
+    {
+      "path": "src/db/dashboard_migrations.py",
+      "lines": 134,
+      "functions": 2
+    },
+    {
+      "path": "src/db/dashboard_store.py",
+      "lines": 535,
+      "functions": 47
+    },
+    {
+      "path": "src/db/in_memory_cache.py",
+      "lines": 768,
+      "functions": 23
+    },
+    {
+      "path": "src/db/sqlite_manager.py",
+      "lines": 486,
+      "functions": 10
+    },
+    {
+      "path": "src/livekit_agent.py",
+      "lines": 379,
+      "functions": 17
+    },
+    {
+      "path": "src/rag_server.py",
+      "lines": 61,
+      "functions": 5
+    },
+    {
+      "path": "src/services/__init__.py",
+      "lines": 1,
+      "functions": 0
+    },
+    {
+      "path": "src/services/address_dialogue.py",
+      "lines": 118,
+      "functions": 3
+    },
+    {
+      "path": "src/services/address_inputs.py",
+      "lines": 56,
+      "functions": 1
+    },
+    {
+      "path": "src/services/address_refinement.py",
+      "lines": 114,
+      "functions": 3
+    },
+    {
+      "path": "src/services/admin_normalizer.py",
+      "lines": 204,
+      "functions": 4
+    },
+    {
+      "path": "src/services/admission.py",
+      "lines": 67,
+      "functions": 7
+    },
+    {
+      "path": "src/services/booking_suggestions.py",
+      "lines": 209,
+      "functions": 9
+    },
+    {
+      "path": "src/services/customer_auth.py",
+      "lines": 82,
+      "functions": 7
+    },
+    {
+      "path": "src/services/dashboard_auth.py",
+      "lines": 103,
+      "functions": 11
+    },
+    {
+      "path": "src/services/dashboard_booking.py",
+      "lines": 120,
+      "functions": 4
+    },
+    {
+      "path": "src/services/dashboard_export.py",
+      "lines": 73,
+      "functions": 3
+    },
+    {
+      "path": "src/services/dashboard_history.py",
+      "lines": 40,
+      "functions": 2
+    },
+    {
+      "path": "src/services/dashboard_text.py",
+      "lines": 61,
+      "functions": 3
+    },
+    {
+      "path": "src/services/dashboard_transport.py",
+      "lines": 62,
+      "functions": 6
+    },
+    {
+      "path": "src/services/dashboard_voice.py",
+      "lines": 335,
+      "functions": 19
+    },
+    {
+      "path": "src/services/driver_address.py",
+      "lines": 113,
+      "functions": 7
+    },
+    {
+      "path": "src/services/embedding_adapter.py",
+      "lines": 94,
+      "functions": 6
+    },
+    {
+      "path": "src/services/fast_extract.py",
+      "lines": 50,
+      "functions": 1
+    },
+    {
+      "path": "src/services/latency.py",
+      "lines": 60,
+      "functions": 6
+    },
+    {
+      "path": "src/services/llm_extractor.py",
+      "lines": 59,
+      "functions": 0
+    },
+    {
+      "path": "src/services/map_execution.py",
+      "lines": 14,
+      "functions": 1
+    },
+    {
+      "path": "src/services/map_resolver.py",
+      "lines": 189,
+      "functions": 5
+    },
+    {
+      "path": "src/services/maps/__init__.py",
+      "lines": 1,
+      "functions": 0
+    },
+    {
+      "path": "src/services/maps/candidates.py",
+      "lines": 218,
+      "functions": 6
+    },
+    {
+      "path": "src/services/maps/client.py",
+      "lines": 250,
+      "functions": 4
+    },
+    {
+      "path": "src/services/maps/fixtures.py",
+      "lines": 273,
+      "functions": 0
+    },
+    {
+      "path": "src/services/maps/normalization.py",
+      "lines": 186,
+      "functions": 10
+    },
+    {
+      "path": "src/services/nlu/__init__.py",
+      "lines": 1,
+      "functions": 0
+    },
+    {
+      "path": "src/services/nlu/errors.py",
+      "lines": 23,
+      "functions": 2
+    },
+    {
+      "path": "src/services/nlu/extractor.py",
+      "lines": 107,
+      "functions": 3
+    },
+    {
+      "path": "src/services/nlu/mock.py",
+      "lines": 363,
+      "functions": 3
+    },
+    {
+      "path": "src/services/nlu/prompt.py",
+      "lines": 115,
+      "functions": 3
+    },
+    {
+      "path": "src/services/nlu/providers.py",
+      "lines": 258,
+      "functions": 2
+    },
+    {
+      "path": "src/services/nlu/rules.py",
+      "lines": 297,
+      "functions": 8
+    },
+    {
+      "path": "src/services/outing.py",
+      "lines": 104,
+      "functions": 4
+    },
+    {
+      "path": "src/services/provider_clients.py",
+      "lines": 45,
+      "functions": 2
+    },
+    {
+      "path": "src/services/qa_dispatcher.py",
+      "lines": 408,
+      "functions": 8
+    },
+    {
+      "path": "src/services/rag_client.py",
+      "lines": 32,
+      "functions": 2
+    },
+    {
+      "path": "src/services/rag_runtime.py",
+      "lines": 201,
+      "functions": 11
+    },
+    {
+      "path": "src/services/response_planner.py",
+      "lines": 148,
+      "functions": 5
+    },
+    {
+      "path": "src/services/service_area.py",
+      "lines": 76,
+      "functions": 7
+    },
+    {
+      "path": "src/services/stt_aliases.py",
+      "lines": 101,
+      "functions": 5
+    },
+    {
+      "path": "src/services/templates.py",
+      "lines": 407,
+      "functions": 15
+    },
+    {
+      "path": "src/services/ttl_cache.py",
+      "lines": 60,
+      "functions": 5
+    },
+    {
+      "path": "src/services/utterance.py",
+      "lines": 104,
+      "functions": 7
+    },
+    {
+      "path": "src/services/vehicle_advice.py",
+      "lines": 118,
+      "functions": 7
+    },
+    {
+      "path": "src/services/vehicle_policy.py",
+      "lines": 51,
+      "functions": 2
+    },
+    {
+      "path": "src/services/vietmap_client.py",
+      "lines": 63,
+      "functions": 0
+    },
+    {
+      "path": "src/services/vietmap_v4.py",
+      "lines": 170,
+      "functions": 7
+    },
+    {
+      "path": "src/services/voice_controller.py",
+      "lines": 582,
+      "functions": 40
+    },
+    {
+      "path": "src/services/voice_tuning.py",
+      "lines": 18,
+      "functions": 1
+    },
+    {
+      "path": "src/testing/__init__.py",
+      "lines": 1,
+      "functions": 0
+    },
+    {
+      "path": "src/testing/api.py",
+      "lines": 101,
+      "functions": 12
+    },
+    {
+      "path": "src/testing/catalog.py",
+      "lines": 90,
+      "functions": 4
+    },
+    {
+      "path": "src/testing/cli.py",
+      "lines": 115,
+      "functions": 1
+    },
+    {
+      "path": "src/testing/offline.py",
+      "lines": 336,
+      "functions": 10
+    },
+    {
+      "path": "src/testing/store.py",
+      "lines": 294,
+      "functions": 19
+    },
+    {
+      "path": "src/web/__init__.py",
+      "lines": 1,
+      "functions": 0
+    },
+    {
+      "path": "src/web/application.py",
+      "lines": 60,
+      "functions": 2
+    },
+    {
+      "path": "src/web/presentation.py",
+      "lines": 71,
+      "functions": 1
+    },
+    {
+      "path": "src/web/routes/__init__.py",
+      "lines": 1,
+      "functions": 0
+    },
+    {
+      "path": "src/web/routes/customer_auth.py",
+      "lines": 71,
+      "functions": 7
+    },
+    {
+      "path": "src/web/routes/dashboard.py",
+      "lines": 495,
+      "functions": 34
+    },
+    {
+      "path": "src/web/routes/health.py",
+      "lines": 55,
+      "functions": 2
+    },
+    {
+      "path": "src/web/routes/livekit.py",
+      "lines": 128,
+      "functions": 2
+    },
+    {
+      "path": "src/web/routes/pages.py",
+      "lines": 37,
+      "functions": 3
+    },
+    {
+      "path": "src/web/routes/sessions.py",
+      "lines": 214,
+      "functions": 6
+    },
+    {
+      "path": "src/web/routes/tts.py",
+      "lines": 129,
+      "functions": 4
+    },
+    {
+      "path": "src/web/run.py",
+      "lines": 27,
+      "functions": 0
+    },
+    {
+      "path": "src/web/runtime.py",
+      "lines": 110,
+      "functions": 7
+    },
+    {
+      "path": "src/web/schemas.py",
+      "lines": 29,
+      "functions": 0
+    },
+    {
+      "path": "src/web/server.py",
+      "lines": 28,
+      "functions": 0
+    }
+  ],
+  "unused_top_level_candidates": [
+    {
+      "path": "src/db/sqlite_manager.py",
+      "line": 482,
+      "name": "set_default_db_manager",
+      "decorated": false
+    },
+    {
+      "path": "src/services/service_area.py",
+      "line": 43,
+      "name": "service_center",
+      "decorated": false
+    },
+    {
+      "path": "src/services/service_area.py",
+      "line": 62,
+      "name": "distance_from_center_meters",
+      "decorated": false
+    },
+    {
+      "path": "src/services/service_area.py",
+      "line": 75,
+      "name": "search_area_params",
+      "decorated": false
+    },
+    {
+      "path": "src/services/templates.py",
+      "line": 56,
+      "name": "join_speech",
+      "decorated": false
+    },
+    {
+      "path": "src/services/templates.py",
+      "line": 100,
+      "name": "_render_candidate_choices",
+      "decorated": false
+    },
+    {
+      "path": "src/services/vehicle_advice.py",
+      "line": 19,
+      "name": "mixed_request_part",
+      "decorated": false
+    },
+    {
+      "path": "src/testing/api.py",
+      "line": 50,
+      "name": "runs",
+      "decorated": true
+    },
+    {
+      "path": "src/testing/api.py",
+      "line": 96,
+      "name": "saved_screenshot",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/customer_auth.py",
+      "line": 25,
+      "name": "login",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/customer_auth.py",
+      "line": 63,
+      "name": "logout",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/dashboard.py",
+      "line": 70,
+      "name": "login",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/dashboard.py",
+      "line": 79,
+      "name": "auth_config",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/dashboard.py",
+      "line": 84,
+      "name": "oauth_callback",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/dashboard.py",
+      "line": 101,
+      "name": "demo_login",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/dashboard.py",
+      "line": 113,
+      "name": "auth_session",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/dashboard.py",
+      "line": 121,
+      "name": "logout",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/dashboard.py",
+      "line": 132,
+      "name": "calls",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/dashboard.py",
+      "line": 164,
+      "name": "presence",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/dashboard.py",
+      "line": 345,
+      "name": "export_archive",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/dashboard.py",
+      "line": 354,
+      "name": "customer_status",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/dashboard.py",
+      "line": 364,
+      "name": "customer_messages",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/dashboard.py",
+      "line": 372,
+      "name": "customer_events",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/dashboard.py",
+      "line": 379,
+      "name": "customer_action",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/dashboard.py",
+      "line": 440,
+      "name": "demo_call",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/dashboard.py",
+      "line": 456,
+      "name": "demo_customer_page",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/dashboard.py",
+      "line": 464,
+      "name": "readiness",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/dashboard.py",
+      "line": 486,
+      "name": "demo_music",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/health.py",
+      "line": 16,
+      "name": "health_check",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/health.py",
+      "line": 54,
+      "name": "latency_summary",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/livekit.py",
+      "line": 18,
+      "name": "generate_livekit_token",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/livekit.py",
+      "line": 111,
+      "name": "cancel_voice_reservation",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/pages.py",
+      "line": 14,
+      "name": "serve_landing",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/pages.py",
+      "line": 22,
+      "name": "serve_testing",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/pages.py",
+      "line": 29,
+      "name": "serve_index",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/sessions.py",
+      "line": 87,
+      "name": "process_turn",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/sessions.py",
+      "line": 173,
+      "name": "get_session",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/sessions.py",
+      "line": 194,
+      "name": "end_session",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/sessions.py",
+      "line": 209,
+      "name": "session_heartbeat",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/tts.py",
+      "line": 114,
+      "name": "create_tts_ticket",
+      "decorated": true
+    },
+    {
+      "path": "src/web/routes/tts.py",
+      "line": 124,
+      "name": "stream_tts_ticket",
+      "decorated": true
+    }
+  ],
+  "settings_without_literal_reference_outside_config": [
+    {
+      "name": "SERVICE_RADIUS_METERS",
+      "line": 22
+    },
+    {
+      "name": "LLM_MODEL",
+      "line": 43
+    },
+    {
+      "name": "GROQ_API_KEY",
+      "line": 46
+    },
+    {
+      "name": "GROQ_MODEL",
+      "line": 47
+    },
+    {
+      "name": "CEREBRAS_API_KEY",
+      "line": 48
+    },
+    {
+      "name": "CEREBRAS_MODEL",
+      "line": 49
+    },
+    {
+      "name": "MAX_PASSENGERS_XE_MAY",
+      "line": 67
+    }
+  ],
+  "imports": {
+    "src/__init__.py": [],
+    "src/cli/__init__.py": [],
+    "src/cli/bootstrap_faq.py": [
+      "src.config",
+      "src.config.settings",
+      "src.db.chroma_client",
+      "src.db.chroma_client.chroma_faq_client"
+    ],
+    "src/cli/dashboard.py": [
+      "src.db.dashboard_migrations",
+      "src.db.dashboard_migrations.backup_database",
+      "src.db.dashboard_migrations.migrate_dashboard",
+      "src.db.dashboard_store",
+      "src.db.dashboard_store.DashboardStore",
+      "src.services.dashboard_history",
+      "src.services.dashboard_history.import_history"
+    ],
+    "src/cli/dashboard_demo.py": [
+      "src.config",
+      "src.config.settings",
+      "src.db.dashboard_migrations",
+      "src.db.dashboard_migrations.backup_database",
+      "src.db.dashboard_migrations.migrate_dashboard",
+      "src.db.in_memory_cache",
+      "src.db.in_memory_cache.geo_cache",
+      "src.db.sqlite_manager",
+      "src.db.sqlite_manager.SQLiteManager"
+    ],
+    "src/cli/dashboard_live.py": [
+      "src.config",
+      "src.config.settings",
+      "src.db.dashboard_store",
+      "src.db.dashboard_store.DashboardStore"
+    ],
+    "src/cli/data.py": [
+      "src.cli.rag_source",
+      "src.cli.rag_source.upsert_source",
+      "src.config",
+      "src.config.settings",
+      "src.db.chroma_client",
+      "src.db.chroma_client.chroma_faq_client",
+      "src.db.in_memory_cache",
+      "src.db.in_memory_cache.geo_cache"
+    ],
+    "src/cli/production.py": [
+      "src.db.dashboard_migrations",
+      "src.db.dashboard_migrations.backup_database"
+    ],
+    "src/cli/rag_source.py": [
+      "src.config",
+      "src.config.settings",
+      "src.db.chroma_client",
+      "src.db.chroma_client.ChromaFAQClient",
+      "src.services.rag_runtime",
+      "src.services.rag_runtime.atomic_json",
+      "src.services.rag_runtime.revision_of"
+    ],
+    "src/cli/runner.py": [
+      "src.config",
+      "src.config.settings",
+      "src.core.graph",
+      "src.core.graph.build_parrotgo_graph",
+      "src.core.nodes.persistence",
+      "src.core.nodes.persistence.persistence_node",
+      "src.core.state",
+      "src.core.state.create_initial_state",
+      "src.core.time_utils",
+      "src.core.time_utils.now_iso",
+      "src.db.in_memory_cache",
+      "src.db.in_memory_cache.geo_cache",
+      "src.db.sqlite_manager",
+      "src.db.sqlite_manager.PersistenceError",
+      "src.db.sqlite_manager.SQLiteManager",
+      "src.services.latency",
+      "src.services.latency.measure",
+      "src.services.latency.track_turn"
+    ],
+    "src/config.py": [],
+    "src/core/__init__.py": [],
+    "src/core/edges.py": [
+      "src.core.state",
+      "src.core.state.ParrotGoGraphState"
+    ],
+    "src/core/graph.py": [
+      "src.core.edges",
+      "src.core.edges.route_after_extractor",
+      "src.core.edges.route_after_reducer",
+      "src.core.edges.route_turn_outcome",
+      "src.core.nodes.action_policy",
+      "src.core.nodes.action_policy.action_policy_node",
+      "src.core.nodes.extractor",
+      "src.core.nodes.extractor.extractor_node",
+      "src.core.nodes.map_service",
+      "src.core.nodes.map_service.map_service_node",
+      "src.core.nodes.persistence",
+      "src.core.nodes.persistence.persistence_node",
+      "src.core.nodes.qa_dispatcher",
+      "src.core.nodes.qa_dispatcher.qa_dispatcher_node",
+      "src.core.nodes.response_synthesizer",
+      "src.core.nodes.response_synthesizer.response_synthesizer_node",
+      "src.core.nodes.session_init",
+      "src.core.nodes.session_init.session_init_node",
+      "src.core.nodes.state_reducer",
+      "src.core.nodes.state_reducer.state_reducer_node",
+      "src.core.state",
+      "src.core.state.ParrotGoGraphState",
+      "src.db.sqlite_manager",
+      "src.db.sqlite_manager.get_default_db_manager",
+      "src.services.latency",
+      "src.services.latency.timed_node"
+    ],
+    "src/core/nodes/__init__.py": [],
+    "src/core/nodes/action_policy.py": [
+      "src.core.state",
+      "src.core.state.BotAction",
+      "src.core.state.ParrotGoGraphState",
+      "src.core.validators",
+      "src.core.validators.CORE_SLOTS",
+      "src.core.validators.address_ready",
+      "src.core.validators.address_targets",
+      "src.core.validators.capacity_conflict",
+      "src.core.validators.get_target",
+      "src.core.validators.next_missing_requested_slot",
+      "src.services.outing",
+      "src.services.outing.render_outing"
+    ],
+    "src/core/nodes/extractor.py": [
+      "src.core.state",
+      "src.core.state.ParrotGoGraphState",
+      "src.services.nlu.errors",
+      "src.services.nlu.errors.ExtractorServiceError",
+      "src.services.nlu.extractor",
+      "src.services.nlu.extractor.run_llm_extractor"
+    ],
+    "src/core/nodes/map_service.py": [
+      "src.config",
+      "src.config.settings",
+      "src.core.state",
+      "src.core.state.ParrotGoGraphState",
+      "src.core.state.empty_address_slot",
+      "src.core.validators",
+      "src.core.validators.STATUS_SEVERITY",
+      "src.core.validators.get_target",
+      "src.services.address_refinement",
+      "src.services.address_refinement.merge_address_detail",
+      "src.services.map_execution",
+      "src.services.map_execution.ordered_map",
+      "src.services.map_resolver",
+      "src.services.map_resolver.prepare_address_updates",
+      "src.services.map_resolver.resolve_address_update",
+      "src.services.stt_aliases",
+      "src.services.stt_aliases.combine",
+      "src.services.stt_aliases.variants"
+    ],
+    "src/core/nodes/persistence.py": [
+      "src.core.state",
+      "src.core.state.ParrotGoGraphState",
+      "src.core.validators",
+      "src.core.validators.CORE_SLOTS",
+      "src.db.sqlite_manager",
+      "src.db.sqlite_manager.PersistenceError",
+      "src.db.sqlite_manager.get_default_db_manager"
+    ],
+    "src/core/nodes/qa_dispatcher.py": [
+      "src.core.state",
+      "src.core.state.ParrotGoGraphState",
+      "src.services.qa_dispatcher",
+      "src.services.qa_dispatcher.dispatch_questions"
+    ],
+    "src/core/nodes/response_synthesizer.py": [
+      "src.config",
+      "src.config.settings",
+      "src.core.state",
+      "src.core.state.BotAction",
+      "src.core.state.ParrotGoGraphState",
+      "src.core.time_utils",
+      "src.core.time_utils.format_pickup_time_display",
+      "src.core.validators",
+      "src.core.validators.validate_spoken_text",
+      "src.services.booking_suggestions",
+      "src.services.booking_suggestions.make_suggestion",
+      "src.services.booking_suggestions.render_suggestion_choice",
+      "src.services.booking_suggestions.suggestion_valid",
+      "src.services.response_planner",
+      "src.services.response_planner.make_response_plan",
+      "src.services.templates",
+      "src.services.templates.render_template_by_action"
+    ],
+    "src/core/nodes/session_init.py": [
+      "src.core.state",
+      "src.core.state.ParrotGoGraphState",
+      "src.core.state.get_initial_booking_slots",
+      "src.core.time_utils",
+      "src.core.time_utils.parse_aware",
+      "src.db.sqlite_manager",
+      "src.db.sqlite_manager.get_default_db_manager"
+    ],
+    "src/core/nodes/state_reducer.py": [
+      "src.core.state",
+      "src.core.state.BookingSlots",
+      "src.core.state.ParrotGoGraphState",
+      "src.core.state.empty_address_slot",
+      "src.core.state.empty_value_slot",
+      "src.core.time_utils",
+      "src.core.time_utils.normalize_pickup_time",
+      "src.core.time_utils.valid_time",
+      "src.core.validators",
+      "src.core.validators.CORE_SLOTS",
+      "src.core.validators.VEHICLES",
+      "src.core.validators.address_ready",
+      "src.core.validators.address_targets",
+      "src.core.validators.check_is_ready_to_book",
+      "src.core.validators.get_target",
+      "src.core.validators.target_role",
+      "src.services.address_dialogue",
+      "src.services.address_dialogue.reduce_confirmation",
+      "src.services.booking_suggestions",
+      "src.services.booking_suggestions.suggestion_valid",
+      "src.services.outing",
+      "src.services.outing.reduce_outing"
+    ],
+    "src/core/state.py": [],
+    "src/core/time_utils.py": [
+      "src.core.state",
+      "src.core.state.PickupTimeSlot"
+    ],
+    "src/core/validators.py": [
+      "src.config",
+      "src.config.settings",
+      "src.core.state",
+      "src.core.state.BookingSlots",
+      "src.core.state.ExtractedSlotUpdate",
+      "src.core.time_utils",
+      "src.core.time_utils.valid_coords",
+      "src.core.time_utils.valid_time",
+      "src.services.driver_address",
+      "src.services.driver_address.has_full_address",
+      "src.services.service_area",
+      "src.services.service_area.in_service_area"
+    ],
+    "src/db/__init__.py": [],
+    "src/db/chroma_client.py": [
+      "src.config",
+      "src.config.settings",
+      "src.core.state",
+      "src.core.state.QAResponse",
+      "src.services.embedding_adapter",
+      "src.services.embedding_adapter.EmbeddingAdapter",
+      "src.services.rag_client",
+      "src.services.rag_client.search_remote",
+      "src.services.vehicle_advice",
+      "src.services.vehicle_advice.asked_vehicles"
+    ],
+    "src/db/dashboard_migrations.py": [],
+    "src/db/dashboard_store.py": [],
+    "src/db/in_memory_cache.py": [],
+    "src/db/sqlite_manager.py": [
+      "src.core.state",
+      "src.core.state.ParrotGoGraphState",
+      "src.core.time_utils",
+      "src.core.time_utils.now_iso"
+    ],
+    "src/livekit_agent.py": [
+      "src.cli.runner",
+      "src.cli.runner.SessionRunner",
+      "src.config",
+      "src.config.settings",
+      "src.db.dashboard_store",
+      "src.db.dashboard_store.DashboardStore",
+      "src.services.admission",
+      "src.services.admission.VOICE_TTL",
+      "src.services.admission.admission",
+      "src.services.dashboard_voice",
+      "src.services.dashboard_voice.DashboardVoice",
+      "src.services.latency",
+      "src.services.latency.observe",
+      "src.services.rag_client",
+      "src.services.rag_client.require_ready",
+      "src.services.templates",
+      "src.services.templates.RESPONSE_TEMPLATES",
+      "src.services.voice_controller",
+      "src.services.voice_controller.FILLERS",
+      "src.services.voice_controller.StaticVoiceAudio",
+      "src.services.voice_controller.VoiceController",
+      "src.testing",
+      "src.testing.store"
+    ],
+    "src/rag_server.py": [
+      "src.config",
+      "src.config.settings",
+      "src.db.chroma_client",
+      "src.db.chroma_client.FALLBACK_EMPTY_KB",
+      "src.services.rag_runtime",
+      "src.services.rag_runtime.RagRuntime"
+    ],
+    "src/services/__init__.py": [],
+    "src/services/address_dialogue.py": [
+      "src.core.state",
+      "src.core.state.empty_address_slot",
+      "src.core.validators",
+      "src.core.validators.get_target",
+      "src.core.validators.set_target",
+      "src.services.address_refinement",
+      "src.services.address_refinement.clean_address_detail",
+      "src.services.driver_address",
+      "src.services.driver_address.compose_driver_address",
+      "src.services.driver_address.has_full_address",
+      "src.services.driver_address.input_level",
+      "src.services.nlu.rules",
+      "src.services.nlu.rules._address_metadata",
+      "src.services.nlu.rules._focused_address_reply",
+      "src.services.nlu.rules._result"
+    ],
+    "src/services/address_inputs.py": [
+      "src.db.in_memory_cache",
+      "src.db.in_memory_cache.normalize_geo_key",
+      "src.services.nlu.rules",
+      "src.services.nlu.rules.TIME_PATTERN",
+      "src.services.nlu.rules.VEHICLE_PATTERN",
+      "src.services.nlu.rules._address_metadata",
+      "src.services.nlu.rules._has_question",
+      "src.services.nlu.rules._result",
+      "src.services.utterance",
+      "src.services.utterance.clauses"
+    ],
+    "src/services/address_refinement.py": [
+      "src.db.in_memory_cache",
+      "src.db.in_memory_cache.normalize_geo_key",
+      "src.services.service_area",
+      "src.services.service_area.explicit_province",
+      "src.services.service_area.province_key"
+    ],
+    "src/services/admin_normalizer.py": [],
+    "src/services/admission.py": [
+      "src.config",
+      "src.config.settings"
+    ],
+    "src/services/booking_suggestions.py": [
+      "src.core.validators",
+      "src.core.validators.address_ready",
+      "src.core.validators.vehicle_capacities",
+      "src.db.in_memory_cache",
+      "src.db.in_memory_cache.normalize_geo_key",
+      "src.services.templates",
+      "src.services.templates.VEHICLE_DISPLAY",
+      "src.services.vehicle_advice",
+      "src.services.vehicle_advice.CAR_PATTERN",
+      "src.services.vehicle_advice.QUESTION",
+      "src.services.vehicle_advice.asked_vehicles"
+    ],
+    "src/services/customer_auth.py": [
+      "src.config",
+      "src.config.settings",
+      "src.services.dashboard_auth",
+      "src.services.dashboard_auth.DashboardAuth",
+      "src.services.dashboard_auth.digest",
+      "src.web.runtime",
+      "src.web.runtime.get_runtime"
+    ],
+    "src/services/dashboard_auth.py": [
+      "src.config",
+      "src.config.settings",
+      "src.services.customer_auth",
+      "src.services.customer_auth.CustomerAuth",
+      "src.services.customer_auth.customer_required"
+    ],
+    "src/services/dashboard_booking.py": [
+      "src.core.state",
+      "src.core.state.empty_address_slot",
+      "src.core.time_utils",
+      "src.core.time_utils.normalize_pickup_time",
+      "src.core.time_utils.now_iso",
+      "src.core.validators",
+      "src.core.validators.check_is_ready_to_book",
+      "src.db.dashboard_store",
+      "src.db.dashboard_store.DashboardConflict",
+      "src.db.dashboard_store._json",
+      "src.db.in_memory_cache",
+      "src.db.in_memory_cache.geo_cache",
+      "src.services.driver_address",
+      "src.services.driver_address.result_to_driver_address",
+      "src.services.map_resolver",
+      "src.services.map_resolver._local_candidate",
+      "src.services.maps.client",
+      "src.services.maps.client.vietmap_client",
+      "src.services.service_area",
+      "src.services.service_area.in_service_area"
+    ],
+    "src/services/dashboard_export.py": [],
+    "src/services/dashboard_history.py": [
+      "src.db.dashboard_store",
+      "src.db.dashboard_store._json"
+    ],
+    "src/services/dashboard_text.py": [
+      "src.db.dashboard_store",
+      "src.db.dashboard_store.DashboardConflict"
+    ],
+    "src/services/dashboard_transport.py": [
+      "src.db.dashboard_store",
+      "src.db.dashboard_store.DashboardConflict"
+    ],
+    "src/services/dashboard_voice.py": [
+      "src.config",
+      "src.config.settings",
+      "src.db.dashboard_store",
+      "src.db.dashboard_store.DashboardConflict",
+      "src.db.dashboard_store.DashboardStore",
+      "src.services.dashboard_text",
+      "src.services.dashboard_text.dispatch_one"
+    ],
+    "src/services/driver_address.py": [
+      "src.db.in_memory_cache",
+      "src.db.in_memory_cache.normalize_geo_key",
+      "src.services.admin_normalizer",
+      "src.services.admin_normalizer.POST_MERGER_PROVINCES",
+      "src.services.admin_normalizer.PROVINCE_MERGER_MAP",
+      "src.services.admin_normalizer.normalize_province_name",
+      "src.services.service_area",
+      "src.services.service_area.province_key"
+    ],
+    "src/services/embedding_adapter.py": [
+      "src.config",
+      "src.config.settings"
+    ],
+    "src/services/fast_extract.py": [
+      "src.services.booking_suggestions",
+      "src.services.booking_suggestions.interpret_suggestion_reply",
+      "src.services.nlu.rules",
+      "src.services.nlu.rules._result"
+    ],
+    "src/services/latency.py": [],
+    "src/services/llm_extractor.py": [
+      "src.services.nlu.errors",
+      "src.services.nlu.errors.ExtractorServiceError",
+      "src.services.nlu.errors._retry_after_seconds",
+      "src.services.nlu.extractor",
+      "src.services.nlu.extractor.run_llm_extractor",
+      "src.services.nlu.mock",
+      "src.services.nlu.mock.mock_extract",
+      "src.services.nlu.prompt",
+      "src.services.nlu.prompt._build_live_prompt",
+      "src.services.nlu.prompt._compact_slots",
+      "src.services.nlu.providers",
+      "src.services.nlu.providers._cooldown_lock",
+      "src.services.nlu.providers._provider_cooldowns",
+      "src.services.nlu.rules",
+      "src.services.nlu.rules.DESTINATION_PATTERN",
+      "src.services.nlu.rules.PICKUP_PATTERN",
+      "src.services.nlu.rules.QUESTION_PHRASES",
+      "src.services.nlu.rules.TIME_PATTERN",
+      "src.services.nlu.rules.VEHICLE_PATTERN",
+      "src.services.nlu.rules._address_metadata",
+      "src.services.nlu.rules._address_value",
+      "src.services.nlu.rules._candidate_order_is_spoken",
+      "src.services.nlu.rules._explicit_address_request",
+      "src.services.nlu.rules._focused_address_reply",
+      "src.services.nlu.rules._has_question",
+      "src.services.nlu.rules._result",
+      "src.services.nlu.rules.is_booking_guidance_question"
+    ],
+    "src/services/map_execution.py": [
+      "src.config",
+      "src.config.settings"
+    ],
+    "src/services/map_resolver.py": [
+      "src.core.state",
+      "src.core.state.AddressSlot",
+      "src.core.state.BookingSlots",
+      "src.core.state.empty_address_slot",
+      "src.db.in_memory_cache",
+      "src.db.in_memory_cache.geo_cache",
+      "src.db.in_memory_cache.strip_city_suffix",
+      "src.services.address_refinement",
+      "src.services.address_refinement.clean_address_detail",
+      "src.services.address_refinement.merge_address_detail",
+      "src.services.driver_address",
+      "src.services.driver_address.compose_driver_address",
+      "src.services.driver_address.result_to_driver_address",
+      "src.services.driver_address.simplify_search_address",
+      "src.services.maps.client",
+      "src.services.maps.client.vietmap_client",
+      "src.services.maps.normalization",
+      "src.services.maps.normalization._explicit_city",
+      "src.services.service_area",
+      "src.services.service_area.NORTHERN_PROVINCES",
+      "src.services.service_area.explicit_province",
+      "src.services.service_area.in_service_area",
+      "src.services.service_area.province_key",
+      "src.services.vietmap_v4",
+      "src.services.vietmap_v4.result"
+    ],
+    "src/services/maps/__init__.py": [],
+    "src/services/maps/candidates.py": [
+      "src.db.in_memory_cache",
+      "src.db.in_memory_cache.normalize_city_key",
+      "src.services.admin_normalizer",
+      "src.services.admin_normalizer.normalize_to_post_merger",
+      "src.services.maps.normalization",
+      "src.services.maps.normalization.GENERIC_BRANDS",
+      "src.services.maps.normalization._is_multi_branch_entity",
+      "src.services.maps.normalization._normalize_alley_notation",
+      "src.services.maps.normalization._poi_core",
+      "src.services.maps.normalization._strip_admin_prefix",
+      "src.services.maps.normalization._strip_house_prefix",
+      "src.services.maps.normalization._text_key"
+    ],
+    "src/services/maps/client.py": [
+      "src.config",
+      "src.config.settings",
+      "src.db.in_memory_cache",
+      "src.db.in_memory_cache.normalize_city_key",
+      "src.db.in_memory_cache.strip_city_suffix",
+      "src.services.admin_normalizer",
+      "src.services.admin_normalizer.normalize_to_post_merger",
+      "src.services.maps.candidates",
+      "src.services.maps.candidates._result",
+      "src.services.maps.candidates.ambiguous_result",
+      "src.services.maps.fixtures",
+      "src.services.maps.fixtures.MOCK_VIETMAP_FIXTURES",
+      "src.services.maps.normalization",
+      "src.services.maps.normalization.UNIQUE_NATIONAL_POIS",
+      "src.services.maps.normalization._explicit_city",
+      "src.services.maps.normalization._text_key",
+      "src.services.maps.normalization.normalize_lookup_key",
+      "src.services.maps.normalization.preprocess_spoken_address",
+      "src.services.ttl_cache",
+      "src.services.ttl_cache.TTLCache",
+      "src.services.vietmap_v4",
+      "src.services.vietmap_v4.resolve"
+    ],
+    "src/services/maps/fixtures.py": [],
+    "src/services/maps/normalization.py": [
+      "src.db.in_memory_cache",
+      "src.db.in_memory_cache.normalize_geo_key",
+      "src.services.admin_normalizer",
+      "src.services.admin_normalizer.normalize_province_name"
+    ],
+    "src/services/nlu/__init__.py": [],
+    "src/services/nlu/errors.py": [],
+    "src/services/nlu/extractor.py": [
+      "src.config",
+      "src.config.settings",
+      "src.core.validators",
+      "src.core.validators.validate_extractor_output",
+      "src.services.address_dialogue",
+      "src.services.address_dialogue.focused_reply",
+      "src.services.address_inputs",
+      "src.services.address_inputs.short_address",
+      "src.services.booking_suggestions",
+      "src.services.booking_suggestions.interpret_suggestion_reply",
+      "src.services.fast_extract",
+      "src.services.fast_extract.simple_reply",
+      "src.services.nlu.mock",
+      "src.services.nlu.mock.mock_extract",
+      "src.services.nlu.providers",
+      "src.services.nlu.providers.extract_live",
+      "src.services.nlu.providers.validate_provider_configuration",
+      "src.services.nlu.rules",
+      "src.services.nlu.rules._focused_address_reply",
+      "src.services.nlu.rules._result",
+      "src.services.outing",
+      "src.services.outing.interpret_outing",
+      "src.services.service_area",
+      "src.services.service_area.coverage_answer",
+      "src.services.utterance",
+      "src.services.utterance.APPROVAL",
+      "src.services.utterance.NEGATIVE_VEHICLE",
+      "src.services.utterance.RESUME_MESSAGE",
+      "src.services.utterance.booking_request",
+      "src.services.utterance.clauses",
+      "src.services.utterance.conversation_control",
+      "src.services.utterance.is_greeting",
+      "src.services.utterance.question_clauses",
+      "src.services.vehicle_policy",
+      "src.services.vehicle_policy.enforce_result",
+      "src.services.vehicle_policy.unsupported_request"
+    ],
+    "src/services/nlu/mock.py": [
+      "src.core.state",
+      "src.core.state.ExtractedSlotUpdate",
+      "src.core.state.Intent",
+      "src.services.booking_suggestions",
+      "src.services.booking_suggestions.interpret_suggestion_reply",
+      "src.services.nlu.rules",
+      "src.services.nlu.rules.DESTINATION_PATTERN",
+      "src.services.nlu.rules.PICKUP_PATTERN",
+      "src.services.nlu.rules.TIME_PATTERN",
+      "src.services.nlu.rules.VEHICLE_PATTERN",
+      "src.services.nlu.rules._address_metadata",
+      "src.services.nlu.rules._address_value",
+      "src.services.nlu.rules._explicit_address_request",
+      "src.services.nlu.rules._focused_address_reply",
+      "src.services.nlu.rules._has_question",
+      "src.services.nlu.rules._result",
+      "src.services.nlu.rules.is_booking_guidance_question",
+      "src.services.utterance",
+      "src.services.utterance.NEGATIVE_VEHICLE",
+      "src.services.utterance.clauses",
+      "src.services.utterance.conversation_control",
+      "src.services.utterance.polite_request",
+      "src.services.utterance.question_clauses",
+      "src.services.utterance.request_text",
+      "src.services.vehicle_advice",
+      "src.services.vehicle_advice.pure_information_question"
+    ],
+    "src/services/nlu/prompt.py": [],
+    "src/services/nlu/providers.py": [
+      "src.config",
+      "src.config.settings",
+      "src.core.validators",
+      "src.core.validators.validate_extractor_output",
+      "src.services.nlu.errors",
+      "src.services.nlu.errors.ExtractorServiceError",
+      "src.services.nlu.errors._retry_after_seconds",
+      "src.services.nlu.prompt",
+      "src.services.nlu.prompt._build_live_prompt",
+      "src.services.nlu.rules",
+      "src.services.nlu.rules._candidate_order_is_spoken",
+      "src.services.nlu.rules._explicit_address_request",
+      "src.services.nlu.rules._has_question",
+      "src.services.nlu.rules._result",
+      "src.services.nlu.rules.is_booking_guidance_question",
+      "src.services.provider_clients",
+      "src.services.provider_clients.provider_client"
+    ],
+    "src/services/nlu/rules.py": [
+      "src.core.state",
+      "src.core.state.ExtractedSlotUpdate",
+      "src.core.state.Intent",
+      "src.core.time_utils",
+      "src.core.time_utils.NUMBER_TOKEN"
+    ],
+    "src/services/outing.py": [
+      "src.config",
+      "src.config.settings",
+      "src.db.in_memory_cache",
+      "src.db.in_memory_cache.normalize_geo_key",
+      "src.services.admin_normalizer",
+      "src.services.admin_normalizer.POST_MERGER_PROVINCES",
+      "src.services.admin_normalizer.PROVINCE_MERGER_MAP",
+      "src.services.nlu.rules",
+      "src.services.nlu.rules._has_question",
+      "src.services.nlu.rules._result",
+      "src.services.service_area",
+      "src.services.service_area.explicit_province",
+      "src.services.service_area.province_key"
+    ],
+    "src/services/provider_clients.py": [],
+    "src/services/qa_dispatcher.py": [
+      "src.core.state",
+      "src.core.state.BookingSlots",
+      "src.core.state.QAResponse",
+      "src.core.time_utils",
+      "src.core.time_utils.format_pickup_time_display",
+      "src.core.time_utils.valid_coords",
+      "src.db.chroma_client",
+      "src.db.chroma_client.chroma_faq_client",
+      "src.db.in_memory_cache",
+      "src.db.in_memory_cache.geo_cache",
+      "src.services.admin_normalizer",
+      "src.services.admin_normalizer.normalize_to_post_merger",
+      "src.services.maps.candidates",
+      "src.services.maps.candidates._match_score",
+      "src.services.maps.client",
+      "src.services.maps.client.vietmap_client",
+      "src.services.nlu.rules",
+      "src.services.nlu.rules.is_booking_guidance_question",
+      "src.services.service_area",
+      "src.services.service_area.SERVICE_PROVINCES",
+      "src.services.service_area.coverage_answer",
+      "src.services.service_area.in_service_area",
+      "src.services.templates",
+      "src.services.templates.VEHICLE_DISPLAY",
+      "src.services.templates.render_address_speech",
+      "src.services.templates.render_optional_summary",
+      "src.services.utterance",
+      "src.services.utterance.is_greeting",
+      "src.services.utterance.question_clauses",
+      "src.services.vehicle_advice",
+      "src.services.vehicle_advice.answer_vehicle_question",
+      "src.services.vehicle_advice.asked_vehicles",
+      "src.services.vehicle_advice.question_text",
+      "src.services.vehicle_advice.vehicle_question"
+    ],
+    "src/services/rag_client.py": [
+      "src.config",
+      "src.config.settings",
+      "src.db.chroma_client",
+      "src.db.chroma_client.FALLBACK_NO_MATCH"
+    ],
+    "src/services/rag_runtime.py": [
+      "src.config",
+      "src.config.settings",
+      "src.db.chroma_client",
+      "src.db.chroma_client.ChromaFAQClient",
+      "src.services.embedding_adapter",
+      "src.services.embedding_adapter.EmbeddingAdapter"
+    ],
+    "src/services/response_planner.py": [
+      "src.core.time_utils",
+      "src.core.time_utils.format_pickup_time_display",
+      "src.services.booking_suggestions",
+      "src.services.booking_suggestions.render_suggestion",
+      "src.services.booking_suggestions.suggestion_valid",
+      "src.services.templates",
+      "src.services.templates.VEHICLE_DISPLAY",
+      "src.services.templates.render_address_speech"
+    ],
+    "src/services/service_area.py": [
+      "src.config",
+      "src.config.settings",
+      "src.core.time_utils",
+      "src.core.time_utils.valid_coords",
+      "src.db.in_memory_cache",
+      "src.db.in_memory_cache.normalize_geo_key",
+      "src.services.admin_normalizer",
+      "src.services.admin_normalizer.POST_MERGER_PROVINCES",
+      "src.services.admin_normalizer.PROVINCE_MERGER_MAP",
+      "src.services.admin_normalizer.normalize_province_name"
+    ],
+    "src/services/stt_aliases.py": [
+      "src.core.state",
+      "src.core.state.empty_address_slot",
+      "src.db.in_memory_cache",
+      "src.db.in_memory_cache.normalize_geo_key",
+      "src.services.driver_address",
+      "src.services.driver_address.requested_place_name",
+      "src.services.map_resolver",
+      "src.services.map_resolver.geo_cache",
+      "src.services.service_area",
+      "src.services.service_area.explicit_province",
+      "src.services.service_area.province_key"
+    ],
+    "src/services/templates.py": [
+      "src.core.state",
+      "src.core.state.BookingSlots",
+      "src.core.state.BotAction",
+      "src.db.in_memory_cache",
+      "src.db.in_memory_cache.normalize_city_key",
+      "src.db.in_memory_cache.normalize_geo_key",
+      "src.db.in_memory_cache.strip_city_suffix",
+      "src.services.maps.normalization",
+      "src.services.maps.normalization.GENERIC_BRANDS"
+    ],
+    "src/services/ttl_cache.py": [],
+    "src/services/utterance.py": [],
+    "src/services/vehicle_advice.py": [
+      "src.core.validators",
+      "src.core.validators.vehicle_capacities",
+      "src.services.templates",
+      "src.services.templates.VEHICLE_DISPLAY",
+      "src.services.utterance",
+      "src.services.utterance.booking_request",
+      "src.services.utterance.question_clauses",
+      "src.services.vehicle_policy",
+      "src.services.vehicle_policy.PATTERN"
+    ],
+    "src/services/vehicle_policy.py": [
+      "src.services.vehicle_advice",
+      "src.services.vehicle_advice.asked_vehicles"
+    ],
+    "src/services/vietmap_client.py": [
+      "src.services.maps.candidates",
+      "src.services.maps.candidates._candidate",
+      "src.services.maps.candidates._components",
+      "src.services.maps.candidates._deduplicate_destination_branches",
+      "src.services.maps.candidates._match_score",
+      "src.services.maps.candidates._result",
+      "src.services.maps.candidates.ambiguous_result",
+      "src.services.maps.client",
+      "src.services.maps.client.VietmapClient",
+      "src.services.maps.client.vietmap_client",
+      "src.services.maps.fixtures",
+      "src.services.maps.fixtures.MOCK_VIETMAP_FIXTURES",
+      "src.services.maps.normalization",
+      "src.services.maps.normalization.ADMIN_PREFIX",
+      "src.services.maps.normalization.CAMPUS_POI_KEYWORDS",
+      "src.services.maps.normalization.GENERIC_BRANDS",
+      "src.services.maps.normalization.POI_PREFIX",
+      "src.services.maps.normalization.STREET_SUFFIX",
+      "src.services.maps.normalization.UNIQUE_NATIONAL_POIS",
+      "src.services.maps.normalization._explicit_city",
+      "src.services.maps.normalization._is_multi_branch_entity",
+      "src.services.maps.normalization._normalize_alley_notation",
+      "src.services.maps.normalization._poi_core",
+      "src.services.maps.normalization._strip_admin_prefix",
+      "src.services.maps.normalization._strip_house_prefix",
+      "src.services.maps.normalization._strip_poi_prefix",
+      "src.services.maps.normalization._text_key",
+      "src.services.maps.normalization.normalize_lookup_key",
+      "src.services.maps.normalization.preprocess_spoken_address"
+    ],
+    "src/services/vietmap_v4.py": [
+      "src.config",
+      "src.config.settings",
+      "src.core.time_utils",
+      "src.core.time_utils.valid_coords",
+      "src.db.in_memory_cache",
+      "src.db.in_memory_cache.normalize_geo_key",
+      "src.services.driver_address",
+      "src.services.driver_address.input_level",
+      "src.services.latency",
+      "src.services.latency.measure",
+      "src.services.latency.observe",
+      "src.services.service_area",
+      "src.services.service_area.NORTHERN_PROVINCES",
+      "src.services.service_area.in_service_area",
+      "src.services.service_area.province_key",
+      "src.services.ttl_cache",
+      "src.services.ttl_cache.TTLCache"
+    ],
+    "src/services/voice_controller.py": [
+      "src.config",
+      "src.config.settings",
+      "src.services.address_dialogue",
+      "src.services.address_dialogue.TIMEOUT_MESSAGE",
+      "src.services.latency",
+      "src.services.latency.observe",
+      "src.services.utterance",
+      "src.services.utterance.RESUME_MESSAGE",
+      "src.services.utterance.conversation_control",
+      "src.services.voice_tuning",
+      "src.services.voice_tuning.endpoint_delay"
+    ],
+    "src/services/voice_tuning.py": [
+      "src.config",
+      "src.config.settings"
+    ],
+    "src/testing/__init__.py": [],
+    "src/testing/api.py": [
+      "src.testing",
+      "src.testing.catalog",
+      "src.testing.catalog.CASES",
+      "src.testing.catalog.VERSION",
+      "src.testing.store"
+    ],
+    "src/testing/catalog.py": [],
+    "src/testing/cli.py": [
+      "src.cli.runner",
+      "src.cli.runner.SessionRunner",
+      "src.testing",
+      "src.testing.catalog",
+      "src.testing.catalog.CASES",
+      "src.testing.catalog.get_case",
+      "src.testing.store"
+    ],
+    "src/testing/offline.py": [
+      "src.cli.runner",
+      "src.cli.runner.SessionRunner",
+      "src.testing",
+      "src.testing.catalog",
+      "src.testing.catalog.CASES",
+      "src.testing.store"
+    ],
+    "src/testing/store.py": [
+      "src.config",
+      "src.config.settings",
+      "src.testing.catalog",
+      "src.testing.catalog.CASES",
+      "src.testing.catalog.VERSION",
+      "src.testing.catalog.get_case"
+    ],
+    "src/web/__init__.py": [],
+    "src/web/application.py": [
+      "src.config",
+      "src.config.settings",
+      "src.testing.api",
+      "src.testing.api.router",
+      "src.web.routes",
+      "src.web.routes.customer_auth",
+      "src.web.routes.dashboard",
+      "src.web.routes.health",
+      "src.web.routes.livekit",
+      "src.web.routes.pages",
+      "src.web.routes.sessions",
+      "src.web.routes.tts",
+      "src.web.runtime",
+      "src.web.runtime.WebRuntime",
+      "src.web.runtime.lifespan"
+    ],
+    "src/web/presentation.py": [
+      "src.cli.runner",
+      "src.cli.runner.SessionRunner"
+    ],
+    "src/web/routes/__init__.py": [],
+    "src/web/routes/customer_auth.py": [
+      "src.config",
+      "src.config.settings",
+      "src.services.customer_auth",
+      "src.services.customer_auth.ACCOUNT_COOKIE",
+      "src.web.routes.dashboard",
+      "src.web.routes.dashboard.read_body",
+      "src.web.runtime",
+      "src.web.runtime.get_runtime"
+    ],
+    "src/web/routes/dashboard.py": [
+      "src.cli.production",
+      "src.cli.production.check_audio",
+      "src.config",
+      "src.config.settings",
+      "src.db.dashboard_store",
+      "src.db.dashboard_store.DashboardConflict",
+      "src.db.dashboard_store.DashboardNotFound",
+      "src.services.customer_auth",
+      "src.services.customer_auth.customer_required",
+      "src.services.dashboard_auth",
+      "src.services.dashboard_auth.COOKIE",
+      "src.services.dashboard_auth.CUSTOMER_COOKIE",
+      "src.services.dashboard_auth.digest",
+      "src.services.dashboard_export",
+      "src.services.dashboard_export.chunks",
+      "src.services.dashboard_export.export_zip",
+      "src.services.dashboard_text",
+      "src.services.dashboard_text.enqueue",
+      "src.services.dashboard_text.view",
+      "src.web.runtime",
+      "src.web.runtime.get_runtime"
+    ],
+    "src/web/routes/health.py": [
+      "src.config",
+      "src.config.settings",
+      "src.core.time_utils",
+      "src.core.time_utils.now_iso",
+      "src.services.latency",
+      "src.services.latency.summaries",
+      "src.testing",
+      "src.testing.store"
+    ],
+    "src/web/routes/livekit.py": [
+      "src.config",
+      "src.config.settings",
+      "src.services.admission",
+      "src.services.admission.TOKEN_TTL",
+      "src.services.customer_auth",
+      "src.services.customer_auth.customer_required",
+      "src.services.dashboard_auth",
+      "src.services.dashboard_auth.CUSTOMER_COOKIE",
+      "src.testing",
+      "src.testing.store",
+      "src.web.runtime",
+      "src.web.runtime.get_runtime",
+      "src.web.schemas",
+      "src.web.schemas.CreateSessionRequest"
+    ],
+    "src/web/routes/pages.py": [],
+    "src/web/routes/sessions.py": [
+      "src.cli.runner",
+      "src.cli.runner.SessionRunner",
+      "src.config",
+      "src.config.settings",
+      "src.core.time_utils",
+      "src.core.time_utils.now_iso",
+      "src.services.admission",
+      "src.services.admission.WEB_TTL",
+      "src.services.customer_auth",
+      "src.services.customer_auth.customer_required",
+      "src.services.customer_auth.own_web_session",
+      "src.services.voice_tuning",
+      "src.services.voice_tuning.endpoint_delay",
+      "src.testing",
+      "src.testing.store",
+      "src.web.presentation",
+      "src.web.presentation.extract_booking_state",
+      "src.web.runtime",
+      "src.web.runtime.get_runtime",
+      "src.web.schemas",
+      "src.web.schemas.CreateSessionRequest",
+      "src.web.schemas.TurnRequest"
+    ],
+    "src/web/routes/tts.py": [
+      "src.config",
+      "src.config.settings",
+      "src.services.customer_auth",
+      "src.services.customer_auth.customer_required",
+      "src.services.latency",
+      "src.services.latency.observe",
+      "src.web.runtime",
+      "src.web.runtime.get_runtime",
+      "src.web.schemas",
+      "src.web.schemas.TTSRequest"
+    ],
+    "src/web/run.py": [],
+    "src/web/runtime.py": [
+      "src.cli.runner",
+      "src.cli.runner.SessionRunner",
+      "src.config",
+      "src.config.settings",
+      "src.db.dashboard_store",
+      "src.db.dashboard_store.DashboardStore",
+      "src.services.admission",
+      "src.services.admission.CapacityFull",
+      "src.services.admission.WEB_TTL",
+      "src.services.admission.admission",
+      "src.services.customer_auth",
+      "src.services.customer_auth.CustomerAuth",
+      "src.services.dashboard_auth",
+      "src.services.dashboard_auth.DashboardAuth",
+      "src.services.dashboard_booking",
+      "src.services.dashboard_booking.DashboardBooking",
+      "src.services.dashboard_transport",
+      "src.services.dashboard_transport.DemoTransport",
+      "src.services.dashboard_transport.RedisTransport",
+      "src.services.dashboard_transport.lifecycle",
+      "src.services.rag_client",
+      "src.services.rag_client.require_ready",
+      "src.services.templates",
+      "src.services.templates.RESPONSE_TEMPLATES",
+      "src.services.ttl_cache",
+      "src.services.ttl_cache.TTLCache"
+    ],
+    "src/web/schemas.py": [],
+    "src/web/server.py": [
+      "src.web.application",
+      "src.web.application.create_app",
+      "src.web.presentation",
+      "src.web.presentation.extract_booking_state",
+      "src.web.schemas",
+      "src.web.schemas.CreateSessionRequest",
+      "src.web.schemas.TTSRequest",
+      "src.web.schemas.TurnRequest"
+    ]
+  }
+}

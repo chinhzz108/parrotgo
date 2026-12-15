@@ -1,0 +1,98 @@
+# Standalone application stack. Attach the EXISTING Caddy to CADDY_NETWORK.
+services:
+  parrotgo-rag:
+    image: ${PARROTGO_IMAGE:?Set immutable GHCR tag or digest}
+    restart: unless-stopped
+    command: [uvicorn, src.rag_server:app, --host, 0.0.0.0, --port, '8002', --workers, '1', --no-access-log]
+    env_file: [.env]
+    environment:
+      RAG_SERVICE_URL: ''
+      RAG_SOURCE_PATH: /app/data/rag/policy_faqs.json
+      CHROMA_DATA_DIR: /app/data/chroma_data
+    volumes: ['${PARROTGO_DATA_DIR:?Set existing data directory}:/app/data']
+    networks: [backend]
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8002/ready', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 120s
+  parrotgo-web:
+    image: ${PARROTGO_IMAGE:?Set immutable GHCR tag or digest}
+    restart: unless-stopped
+    command: [uvicorn, src.web.server:app, --host, 0.0.0.0, --port, '8000', --workers, '1', --no-access-log, --no-proxy-headers]
+    env_file: [.env]
+    environment: &production
+      APP_ENV: production
+      DASHBOARD_ENABLED: 'true'
+      DASHBOARD_MODE: live
+      CUSTOMER_AUTH_ENABLED: 'true'
+      CUSTOMER_ORIGIN: https://call.parrotgo.me
+      RAG_SERVICE_URL: http://parrotgo-rag:8002
+      RAG_SOURCE_PATH: /app/data/rag/policy_faqs.json
+      REDIS_URL: redis://redis:6379/0
+      PERSISTENT_DB_PATH: /app/data/parrotgo.db
+      ADMISSION_DB_PATH: /app/data/admission.sqlite3
+      CHROMA_DATA_DIR: /app/data/chroma_data
+      HOLD_MUSIC_PATH: /app/assets/audio/hold.wav
+      MAX_CONCURRENT_USERS: '4'
+    volumes: ['${PARROTGO_DATA_DIR:?Set existing data directory}:/app/data']
+    networks:
+      backend:
+      proxy:
+        aliases: [parrotgo-backend]
+    depends_on:
+      redis: {condition: service_healthy}
+      parrotgo-rag: {condition: service_healthy}
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health', timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    logging: &logging
+      driver: json-file
+      options: {max-size: 10m, max-file: '3'}
+  parrotgo-agent:
+    image: ${PARROTGO_IMAGE:?Set immutable GHCR tag or digest}
+    restart: unless-stopped
+    command: [python, -m, src.livekit_agent, start]
+    env_file: [.env]
+    environment: *production
+    volumes: ['${PARROTGO_DATA_DIR:?Set existing data directory}:/app/data']
+    networks: [backend]
+    depends_on:
+      redis: {condition: service_healthy}
+      parrotgo-rag: {condition: service_healthy}
+    logging: *logging
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: [redis-server, --appendonly, 'yes']
+    volumes: [redis-data:/data]
+    networks: [backend]
+    healthcheck:
+      test: [CMD, redis-cli, ping]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    logging: *logging
+  maintenance:
+    image: ${PARROTGO_IMAGE:?Set immutable GHCR tag or digest}
+    profiles: [maintenance]
+    env_file: [.env]
+    environment:
+      RAG_SERVICE_URL: http://parrotgo-rag:8002
+      RAG_SOURCE_PATH: /app/data/rag/policy_faqs.json
+      CHROMA_DATA_DIR: /app/data/chroma_data
+    entrypoint: [python]
+    volumes:
+      - '${PARROTGO_DATA_DIR:?Set existing data directory}:/app/data'
+      - '${PARROTGO_BACKUP_DIR:?Set separate backup directory}:/backups'
+    network_mode: none
+networks:
+  backend:
+  proxy:
+    external: true
+    name: ${CADDY_NETWORK:?Set existing Caddy network}
+volumes:
+  redis-data:

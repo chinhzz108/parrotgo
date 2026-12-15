@@ -1,0 +1,28 @@
+{
+  "config": {
+    "nlu_engine": "legacy",
+    "model_fixtures": false,
+    "profile": "smoke",
+    "mode": "offline",
+    "addressbridge": "on",
+    "output": "reports\\main-push-robustness",
+    "scratch": ".tmp\\robustness",
+    "run_id": "smoke",
+    "max_cases": null,
+    "max_turns": 15,
+    "max_requests": 1000,
+    "max_seconds": 86400.0,
+    "start_time": "2026-10-16T10:00:00+07:00",
+    "shard": 0,
+    "shards": 1,
+    "resume": false,
+    "cassette": null,
+    "judge": false,
+    "storage": "disk",
+    "corpus_fingerprint": "roots-v1:smoke"
+  },
+  "revision": "ec8dbd5923dc34f4caa2b68632ac9a8caa898473",
+  "dirty": true,
+  "source_hash": "40b775a40994c85e3dc26eedf6c4515ac79b52438be49a6e57a7f7e427ed77e1",
+  "started_at": "2026-10-16T23:47:32.439232+07:00"
+}

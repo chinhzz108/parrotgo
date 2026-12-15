@@ -1,0 +1,17 @@
+{
+  "exact_original_scenarios": 15,
+  "context_and_targets_passed": 15,
+  "live_http_attempts": {
+    "booking-nationwide-live15-v1": 80,
+    "booking-nationwide-live15-v2": 100,
+    "booking-nationwide-live15-final": 100
+  },
+  "total_live_http_attempts": 280,
+  "offline_fixture_passed": 15,
+  "exact_replay_passed": 15,
+  "full_suite_passed": 718,
+  "public_ui_passed": 4,
+  "legacy_tests_forced_bridge_on_failed": 2,
+  "audio_at_physical_speaker_tested": false,
+  "deployed": false
+}

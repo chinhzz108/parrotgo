@@ -1,0 +1,16 @@
+{
+  "report_validation_errors": [],
+  "broken_relative_links": [],
+  "new_source_whitespace_errors": [],
+  "git_diff_check_exit": 0,
+  "python_probe_count": 13,
+  "javascript_probe_count": 1,
+  "pytest_final": "464 passed, 2 warnings in 119.91s",
+  "sdk_versions": {
+    "livekit-agents": "1.8.6",
+    "livekit-plugins-azure": "1.8.6",
+    "livekit-plugins-silero": "1.8.6"
+  },
+  "source_changes": false,
+  "live_audio_acceptance": false
+}

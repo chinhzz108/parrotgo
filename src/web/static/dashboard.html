@@ -1,0 +1,198 @@
+﻿<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ParrotGo · Tổng đài viên</title>
+    <link rel="stylesheet" href="/static/css/dashboard.css?v=20261016_accounts_v2" />
+    <link rel="stylesheet" href="/static/css/dashboard-refresh.css?v=20261017_operator_overview" />
+    <link rel="icon" href="/static/images/favicon.ico?v=20261016_transparent" sizes="any">
+    <link rel="icon" type="image/svg+xml" href="/static/images/parrotgo-logo.svg?v=20261016_transparent">
+    <link rel="apple-touch-icon" href="/static/images/apple-touch-icon.png">
+  </head>
+  <body>
+    <header>
+      <strong><span class="brand-mark" aria-hidden="true"><img src="/static/images/parrotgo-logo.svg" alt="" /></span> ParrotGo <small>Tổng đài viên</small></strong><span id="identity"></span
+      ><span id="availability"></span
+      ><span id="mode"></span><button id="pause" class="icon-button" aria-label="Tạm nghỉ" title="Tạm nghỉ" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path class="pause-symbol" d="M9 5v14M15 5v14"/><path class="resume-symbol" d="m9 5 10 7-10 7Z"/></svg></button><button id="ring" class="icon-button" aria-label="Tắt chuông" title="Tắt chuông" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/><path class="ring-off-symbol" d="m3 3 18 18"/></svg></button><button id="logout" class="icon-button" aria-label="Đăng xuất" title="Đăng xuất"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H4v16h5M10 12h11m-4-4 4 4-4 4"/></svg></button>
+    </header>
+    <main>
+      <section id="login">
+        <h1>Dashboard tổng đài viên</h1>
+        <p>Đăng nhập để theo dõi và nhận cuộc gọi.</p>
+        <a class="button" href="/api/auth/login"><img src="/static/images/google-logo.svg" alt="" width="20" height="20"> Đăng nhập Google</a
+        ><button id="demo-login" hidden>Đăng nhập demo offline</button>
+      </section>
+      <section id="workspace" hidden>
+        <div class="workspace-heading">
+          <div><p class="eyebrow">KHÔNG GIAN LÀM VIỆC</p><h1>Quản lý cuộc gọi</h1><p>Theo dõi hàng đợi, hỗ trợ khách hàng và quản lý booking.</p></div>
+          <span class="workspace-note">Dữ liệu cập nhật theo thời gian thực</span>
+        </div>
+        <div id="message" role="status" aria-live="polite"></div>
+        <details class="admin-section metrics-overview" open>
+          <summary>Tổng quan cuộc gọi</summary>
+          <div id="metrics-grid" class="metrics-grid metrics-priority" aria-label="Chỉ số cần theo dõi"></div>
+          <div class="metrics-footer"><p id="metrics-status" role="status">Đang tải chỉ số…</p><button id="metrics-refresh" type="button">Làm mới</button></div>
+          <details class="metrics-details"><summary>Thống kê và bộ lọc</summary>
+            <p id="metrics-period" class="metrics-period"></p>
+            <div class="filters"><label>Từ <input id="metrics-since" type="date"></label><label>Đến <input id="metrics-until" type="date"></label></div>
+            <p class="metrics-filter-hint">Chọn khoảng ngày rồi bấm Làm mới. Hàng đợi và hỗ trợ trực tiếp luôn là trạng thái hiện tại.</p>
+            <div id="metrics-extra-grid" class="metrics-grid metrics-secondary"></div>
+            <details class="metrics-technical"><summary>Chẩn đoán kỹ thuật</summary><pre id="metrics-diagnostics"></pre></details>
+          </details>
+        </details>
+        <details class="admin-section" id="tasks-section" open>
+          <summary>Công việc cần xử lý <span id="tasks-count"></span></summary>
+          <div class="filters"><button data-task-view="open" aria-pressed="true" type="button">Đang mở</button><button data-task-view="mine" aria-pressed="false" type="button">Của tôi</button><button data-task-view="resolved" aria-pressed="false" type="button">Đã xong</button><button id="tasks-refresh" type="button">Làm mới</button></div>
+          <p id="tasks-status" role="status"></p><div id="tasks-list"></div>
+          <section id="task-detail" hidden></section>
+        </details>
+        <details class="admin-section" id="accounts-section">
+          <summary>Tài khoản khách hàng</summary>
+          <div class="filters"><label>Tên / số điện thoại / mã tài khoản<input id="accounts-query" maxlength="200" type="search"></label><button id="accounts-search" type="button">Tìm tài khoản</button></div>
+          <p id="accounts-status" role="status"></p><div id="accounts-list"></div>
+          <div class="pager"><button id="accounts-prev" type="button">Trang trước</button><span id="accounts-page"></span><button id="accounts-next" type="button">Trang sau</button></div>
+          <section id="account-detail" hidden><h2 id="account-detail-title"></h2><p id="account-detail-status"></p><button id="account-block" type="button">Khóa tài khoản</button><p>Khóa ngăn đăng nhập và cuộc gọi mới; cuộc gọi đang diễn ra được kết thúc bình thường.</p><div id="account-detail-content"></div><div class="pager"><button id="account-history-prev" type="button">Lịch sử trước</button><span id="account-history-page"></span><button id="account-history-next" type="button">Lịch sử sau</button></div></section>
+        </details>
+        <div class="workspace-grid"><section class="queue-panel" aria-label="Danh sách cuộc gọi">
+        <nav aria-label="Hàng đợi">
+          <button data-tab="waiting" class="selected" aria-pressed="true">Chờ</button
+          ><button data-tab="active">Đang diễn ra</button
+          ><button data-tab="callback">Gọi lại</button
+          ><button data-tab="history">Lịch sử</button>
+        </nav>
+        <div class="filters">
+          <label class="search-field">Tìm cuộc gọi<input
+            id="query"
+            placeholder="Điện thoại / mã cuộc gọi / mã booking"
+            aria-label="Tìm kiếm"
+          /></label><details class="filter-menu"><summary>Bộ lọc</summary><div><label>Từ ngày <input id="since" type="date" /></label
+          ><label>Đến ngày <input id="until" type="date" /></label
+          ></div></details><button id="search">Tìm</button><details class="export-menu"><summary>Xuất dữ liệu</summary><div><button id="export">Tab hiện tại · ZIP CSV</button><button id="export-all">Tất cả các tab · ZIP CSV</button></div></details
+          ><button id="demo-call" hidden>Tạo cuộc gọi demo</button>
+        </div>
+        <div class="list-heading" aria-hidden="true"><span>Khách hàng / Mã cuộc gọi</span><span>Trạng thái</span><span>Thời gian</span><span></span></div>
+        <div id="call-list"></div>
+        <div class="pager">
+          <button id="prev">Trang trước</button><span id="page"></span
+          ><button id="next">Trang sau</button>
+        </div>
+        </section>
+        <article id="detail" hidden>
+          <button id="close-detail" class="close-detail">← Danh sách</button>
+          <h2 id="call-title" tabindex="-1"></h2>
+          <div id="call-status"></div>
+          <p id="call-connection-info"></p>
+          <div class="monitor-controls"><button id="monitor-start" type="button">Nghe trực tiếp</button><button id="monitor-stop" type="button" hidden>Dừng nghe</button><span id="monitor-status" role="status"></span><div id="monitor-audio"></div></div>
+          <div class="controls">
+            <button id="claim">Nhận cuộc gọi</button
+            ><button id="join">Nối âm thanh</button
+            ><button id="transfer">Chuyển sang thiết bị này</button
+            ><button id="invite">Mời gọi lại</button
+            ><button id="close-request">Đóng yêu cầu</button
+            ><button id="mute">Tắt microphone</button
+          ></div><div class="finish-controls"><select id="outcome" aria-label="Kết quả cuộc gọi">
+              <option value="">Chọn kết quả kết thúc</option>
+              <option value="booked">Đã đặt xe</option>
+              <option value="not_booked">Không đặt xe</option>
+              <option value="callback">Cần gọi lại</option></select
+            ><button id="finish">Kết thúc</button>
+          </div>
+          <div id="demo-scenarios" hidden>
+          <label>Nhạc chờ mẫu tự tạo (chỉ xem trước demo)<audio controls preload="none" src="/api/dashboard/demo/music"></audio></label>
+            <select id="scenario" aria-label="Kịch bản demo">
+              <option value="wait_timeout">Hết chờ → gọi lại</option>
+              <option value="disconnect">Mất kết nối tổng đài viên</option>
+              <option value="grace_timeout">Hết hạn nối lại</option>
+              <option value="invite_timeout">Lời mời hết hạn</option>
+              <option value="stt_error">STT lỗi</option></select
+            ><button id="run-scenario">Chạy kịch bản demo</button>
+          </div>
+          <div class="split">
+            <section>
+              <h3>Hội thoại</h3>
+              <p id="gaps"></p>
+              <div id="transcript" aria-live="polite"></div>
+              <form id="operator-text-form"><label>Trả lời bằng chữ<textarea id="operator-text" maxlength="4000" required></textarea></label><button type="submit">Gửi</button></form>
+              <button id="export-call" type="button">Xuất cuộc gọi này</button>
+            </section>
+            <section>
+              <h3>Thông tin đặt xe</h3>
+              <p>
+                Kiểm tra và xác nhận lại thông tin khách. Hội thoại không tự
+                sửa form.
+              </p>
+              <form id="booking-form">
+                <details id="draft-backup" hidden><summary>Nội dung chưa lưu để đối chiếu</summary><pre id="local-copy"></pre></details>
+                <fieldset><legend>Khách hàng</legend><label>Tên <input name="name" required maxlength="200" /></label
+                ><label
+                  >Điện thoại <input name="phone" required type="tel"
+                /></label>
+                </fieldset><fieldset><legend>Hành trình</legend><label>Điểm đón <input name="pickup" required /></label
+                ><button type="button" data-address="pickup">
+                  Tìm / xác minh điểm đón
+                </button>
+                <div id="pickup-result"></div>
+                <label>Chi tiết điểm đón <input name="pickup_note" /></label>
+                <label>Điểm đến <input name="destination" required /></label
+                ><button type="button" data-address="destination">
+                  Tìm / xác minh điểm đến
+                </button>
+                <div id="destination-result"></div>
+                <label
+                  >Chi tiết điểm đến <input name="destination_note"
+                /></label>
+                </fieldset><fieldset><legend>Xe và thời gian đón</legend><label
+                  >Loại xe
+                  <select name="vehicle">
+                    <option value="oto_4_cho">Ô tô 4 chỗ</option>
+                    <option value="oto_7_cho">Ô tô 7 chỗ</option>
+                    <option value="xe_may" disabled>Xe máy (lịch sử)</option>
+                  </select></label
+                ><label
+                  >Đón ngay <input name="pickup_now" type="checkbox" checked /></label
+                ><label
+                  >Giờ đón (giờ Việt Nam)
+                  <input name="pickup_time" type="datetime-local" /></label
+                ><label
+                  >Số khách
+                  <input name="passengers" type="number" min="1" value="1"
+                /></label>
+                </fieldset><details class="booking-extra"><summary>Điểm dừng và ghi chú</summary><label
+                  >Điểm dừng (mỗi dòng một địa chỉ)
+                  <textarea name="stops"></textarea></label
+                ><button type="button" id="verify-stops">
+                  Xác minh và xác nhận điểm dừng
+                </button>
+                <div id="stop-results"></div>
+                <label>Ghi chú <textarea name="note"></textarea></label
+                ><label
+                  >Lý do sửa / hủy <textarea name="reason"></textarea>
+                </label>
+                </details><p id="saved" role="status"></p>
+                <button type="button" id="confirm-booking">
+                  Xác nhận đặt xe</button
+                ><button type="button" id="modify-booking">Sửa đặt xe</button
+                ><button type="button" id="cancel-booking">Hủy đặt xe</button
+                ><button type="button" id="reload-draft">
+                  Tải bản nháp mới
+                </button>
+              </form>
+              <details>
+                <summary>Dữ liệu chi tiết và lịch sử thay đổi</summary>
+                <pre id="snapshot"></pre>
+                <div id="audit"></div>
+              </details>
+            </section>
+          </div>
+        </article><aside class="detail-placeholder"><h2>Chọn một cuộc gọi</h2><p>Thông tin khách hàng và nội dung trao đổi sẽ xuất hiện tại đây.</p></aside></div>
+      </section>
+    </main>
+    <div id="remote-audio"></div>
+    <script src="https://cdn.jsdelivr.net/npm/livekit-client/dist/livekit-client.umd.min.js"></script>
+    <script src="/static/js/dashboard.js?v=20261016_accounts_v2"></script>
+  <script src="/static/js/dashboard_admin.js?v=20261017_operator_overview"></script>
+  <script src="/static/js/dashboard_tasks.js?v=20261018_booking_lifecycle"></script>
+<script src="/static/js/motion.js?v=20261016_accounts_v2" defer></script>
+</body>
+</html>

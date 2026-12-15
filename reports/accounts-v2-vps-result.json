@@ -1,0 +1,32 @@
+﻿{
+  "phase": "ready",
+  "image": "parrotgo:accounts-admin-20261016-2210",
+  "image_id": "sha256:2ea9f70afda3f32921b03707ca805c04d15104b83a71b2a5aa98ea731d61a342",
+  "schema": 5,
+  "backup": "/home/nvuoc/parrotgo-backups/accounts-20261016-2210",
+  "proxy_peer": "172.18.0.3/32",
+  "public_checks": {
+    "https://call.parrotgo.me/": 200,
+    "https://c4-app-t016.parrotgo.me/": 200,
+    "https://c4-app-t016.parrotgo.me/static/js/motion.js": 200,
+    "https://dashboard.parrotgo.me/": 200,
+    "https://call.parrotgo.me/api/customer-auth/login": 410,
+    "https://call.parrotgo.me/api/customer-auth/session": 401,
+    "https://dashboard.parrotgo.me/api/dashboard/metrics": 401,
+    "https://call.parrotgo.me/api/dashboard/accounts": 404
+  },
+  "web_health": "healthy",
+  "agent_running": true,
+  "active_calls": 0,
+  "test_summary": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "117",
+    "time": "42.026",
+    "timestamp": "2026-10-16T15:12:52.939992+00:00",
+    "hostname": "2df757751bba"
+  },
+  "full_source_release": true
+}

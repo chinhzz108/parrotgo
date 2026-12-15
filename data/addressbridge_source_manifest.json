@@ -1,0 +1,11 @@
+{
+  "manifest_version": "0.2.0", "generated_at": "2026-10-15", "sources": [
+    {"source_id":"vn-res-1656-2025-ubtvqh15","title":"Nghị quyết 1656/NQ-UBTVQH15 — Hà Nội","authority":"official","license":"government legal instrument","published_on":"2025-06-16","effective_from":"2025-07-01","retrieved_on":"2026-10-15","url":"https://vanban.chinhphu.vn/?classid=2&docid=214008&pageid=27160","attachment_url":"https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/6/1656-nq.signed.pdf","sha256":"4cca6fde6488c505246df1bcef91fb0d4c2834ffde582102007ef6003a48fade"},
+    {"source_id":"vn-res-202-2025-qh15","title":"Nghị quyết 202/2025/QH15","authority":"official","license":"government legal instrument","effective_from":"2025-06-12","url":"https://quochoi.vn/"},
+    {"source_id":"vn-res-76-2025-ubtvqh15","title":"Nghị quyết 76/2025/UBTVQH15","authority":"official","license":"government legal instrument","effective_from":"2025-04-14","url":"https://quochoi.vn/"},
+    {"source_id":"vn-decision-19-2025-qttg","title":"Quyết định 19/2025/QĐ-TTg","authority":"official","license":"government legal instrument","published_on":"2025-06-30","effective_from":"2025-07-01","retrieved_on":"2026-10-15","url":"https://vanban.chinhphu.vn/?docid=214409&pageid=27160","attachment_url":"https://datafiles.chinhphu.vn/cpp/files/vbpq/2025/7/19ttg.signed.pdf","sha256":"2fd391335947affbfb86fa2b9438f0fdca90694e80887e205266542c3236aea1"},
+    {"source_id":"open-admin-data-vn","title":"Vietnam Administrative Divisions","authority":"third_party","license":"CC-BY-4.0","effective_from":"2025-07-01","url":"https://github.com/open-admin-data/vietnam-administrative-divisions"},
+    {"source_id":"vietmap-address-migration-v3","title":"VietMap Address Migration API v3","authority":"provider","license":"commercial API terms","effective_from":"2025-07-01","url":"https://maps.vietmap.vn/docs/migrate-address/migrate-address/"},
+    {"source_id":"vietmap-address-v4","title":"VietMap Autocomplete, Geocode and Place v4","authority":"provider","license":"commercial API terms","effective_from":"2025-07-01","url":"https://maps.vietmap.vn/docs/map-api/autocomplete-version/autocomplete-v4/"}
+  ]
+}

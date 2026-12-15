@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment files
+.env
+.ai-log/session.jsonl
+.ai-log/archive/
+
+# Database and SQLite files
+*.db
+*.db-journal
+*.sqlite
+# Runtime/test SQLite (PR-07C). Already-tracked acceptance evidence under reports/acceptance stays tracked;
+# new evidence databases need an explicit `git add -f`.
+*.sqlite3
+data/parrotgo.db
+data/admission.sqlite3*
+data/chroma_data/
+data/rag/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.tmp/
+
+# Binary archives and compressed files
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.gz
+*.bz2
+*.7z
+*.rar
+*.exe
+log.txt
+lk_cli/
+lk_server/
+
+# Generated dependencies and tool caches at any depth
+node_modules/
+.ruff_cache/
+.mypy_cache/
+.pyright/
+
+# Test temp directories, test caches and test evidence outputs
+.pytest_cache/
+outputs/pytest-*/
+reports/pytest-*/
+reports/*-pytest.xml
+reports/*-pytest-final.xml
+reports/cli-audit-2026-10-11/pytest-temp/
+reports/acceptance/
+reports/robustness/
+video/

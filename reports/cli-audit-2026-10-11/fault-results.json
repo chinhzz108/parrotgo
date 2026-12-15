@@ -1,0 +1,162 @@
+{
+  "mode": "synthetic fault injection / offline, not live accuracy",
+  "checks": [
+    {
+      "name": "nlu_provider_error",
+      "passed": true,
+      "reply": "Dạ em chưa xử lý được câu vừa rồi. Mình thử nói lại giúp em ạ?"
+    },
+    {
+      "name": "nlu_invalid_json",
+      "passed": true,
+      "reply": "Dạ em chưa xử lý được câu vừa rồi. Mình thử nói lại giúp em ạ?"
+    },
+    {
+      "name": "nlu_invalid_response",
+      "passed": true,
+      "reply": "Dạ em chưa xử lý được câu vừa rồi. Mình thử nói lại giúp em ạ?"
+    },
+    {
+      "name": "nlu_empty_response",
+      "passed": true,
+      "reply": "Dạ em chưa xử lý được câu vừa rồi. Mình thử nói lại giúp em ạ?"
+    },
+    {
+      "name": "map_failure_1",
+      "passed": true,
+      "reply": "Dạ em chưa tra được bản đồ lúc này. Mình thử lại địa chỉ giúp em ạ?",
+      "status": "collecting"
+    },
+    {
+      "name": "map_failure_2",
+      "passed": true,
+      "reply": "Dạ trường hợp này cần nhân viên hỗ trợ để xử lý chính xác ạ.",
+      "status": "operator_required"
+    },
+    {
+      "name": "ordinary_commit_failure",
+      "passed": true,
+      "reply": "Dạ em chưa lưu được thông tin, thông tin vẫn được giữ trong phiên này. Mình thử lại giúp em ạ."
+    },
+    {
+      "name": "commit_failure_booking_pending",
+      "passed": true,
+      "result": {
+        "booking_status": "confirming",
+        "is_terminal": false,
+        "last_bot_action": {
+          "action_type": "confirm_booking",
+          "target_slots": [
+            "pickup",
+            "destination",
+            "vehicle_type",
+            "pickup_time"
+          ],
+          "metadata": {
+            "booking_revision": 0
+          }
+        },
+        "final_response_text": "Dạ hiện tại em chưa lưu được yêu cầu. Mình xác nhận lại để em thử lưu một lần nữa ạ.",
+        "messages": [],
+        "persistence_error": "commit_failed"
+      }
+    },
+    {
+      "name": "commit_failure_canceled",
+      "passed": true,
+      "result": {
+        "booking_status": "cancel_pending",
+        "is_terminal": false,
+        "last_bot_action": {
+          "action_type": "confirm_cancel",
+          "target_slots": [],
+          "metadata": {}
+        },
+        "final_response_text": "Dạ em chưa lưu được việc hủy yêu cầu. Mình xác nhận lại giúp em ạ.",
+        "messages": [],
+        "persistence_error": "commit_failed"
+      }
+    },
+    {
+      "name": "commit_failure_operator_required",
+      "passed": true,
+      "result": {
+        "booking_status": "collecting",
+        "is_terminal": false,
+        "last_bot_action": null,
+        "final_response_text": "Dạ em chưa lưu được thông tin, thông tin vẫn được giữ trong phiên này. Mình thử lại giúp em ạ.",
+        "messages": [],
+        "persistence_error": "commit_failed"
+      }
+    },
+    {
+      "name": "ready_valid",
+      "passed": true
+    },
+    {
+      "name": "ready_reject_coords",
+      "passed": true
+    },
+    {
+      "name": "ready_reject_service_area_allowed",
+      "passed": true
+    },
+    {
+      "name": "ready_reject_requires_confirmation",
+      "passed": true
+    },
+    {
+      "name": "ready_reject_needs_pickup_detail",
+      "passed": true
+    },
+    {
+      "name": "ready_reject_status",
+      "passed": true
+    },
+    {
+      "name": "ready_reject_formatted",
+      "passed": true
+    },
+    {
+      "name": "ready_reject_components",
+      "passed": true
+    },
+    {
+      "name": "service_area_{'lat': 21.03722, 'lng': 105.8375}",
+      "passed": true
+    },
+    {
+      "name": "service_area_{'lat': 10.8, 'lng': 106.7}",
+      "passed": true
+    },
+    {
+      "name": "service_area_{'lat': 22.3, 'lng': 105.8}",
+      "passed": true
+    },
+    {
+      "name": "service_area_{'lat': 91, 'lng': 105}",
+      "passed": true
+    },
+    {
+      "name": "service_area_None",
+      "passed": true
+    },
+    {
+      "name": "booking_failed_commit_no_success",
+      "passed": true,
+      "reply": "Dạ hiện tại em chưa lưu được yêu cầu. Mình xác nhận lại để em thử lưu một lần nữa ạ."
+    },
+    {
+      "name": "booking_commit_retry",
+      "passed": true,
+      "reply": "Dạ em đã lưu yêu cầu đặt xe của mình thành công ạ.",
+      "booking_count": 1
+    },
+    {
+      "name": "duplicate_confirmation_one_booking",
+      "passed": true,
+      "booking_count": 1,
+      "terminal_call_rejected": true
+    }
+  ]
+}

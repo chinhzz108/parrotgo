@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#16834b">
+  <title>ParrotGo — Thumbnail</title>
+  <style>
+    :root { color-scheme: light; --green: #16834b; --ink: #203b30; --mint: #edf6ef; --muted: #56675f; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #e1e8e2; color: var(--ink); font-family: "Segoe UI", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+    .preview { width: min(1600px, 100%); margin: max(0px, calc((100vh - 56.25vw) / 2)) auto 0; aspect-ratio: 16 / 9; position: relative; overflow: hidden; container-type: inline-size; }
+    .thumbnail { width: 1600px; height: 900px; position: absolute; top: 0; left: 0; overflow: hidden; transform: scale(.5); transform-origin: top left; background: #f9fbf7; isolation: isolate; }
+    @supports (width: 1cqw) { .thumbnail { transform: scale(calc(100cqw / 1600px)); } }
+    h1, p { margin: 0; }
+    .right-wash { position: absolute; z-index: -2; inset: 0 0 0 760px; background: linear-gradient(135deg, #f9fbf7 2%, #edf6ef 38%, #dfeddf 100%); border-radius: 48% 0 0 48%; }
+    .halo { position: absolute; z-index: -1; width: 660px; height: 660px; border: 1px solid #16834b17; border-radius: 50%; top: 104px; left: 840px; }
+    .halo::before, .halo::after { content: ""; position: absolute; border: 1px solid #16834b17; border-radius: 50%; }
+    .halo::before { inset: 42px; } .halo::after { inset: -44px; }
+    .route-art { position: absolute; z-index: -1; inset: 0; width: 1600px; height: 900px; }
+    .brand { position: absolute; top: 62px; left: 80px; display: flex; align-items: center; gap: 17px; }
+    .brand-icon { width: 60px; height: 60px; display: grid; place-items: center; border: 1px solid #dce7e0; border-radius: 18px; background: white; }
+    .brand-icon svg { width: 39px; height: 39px; }
+    .brand-name { font-size: 39px; font-weight: 720; letter-spacing: -1.7px; }
+    .edition { position: absolute; right: 80px; top: 74px; display: flex; gap: 11px; align-items: center; font-size: 16px; font-weight: 650; letter-spacing: 2px; }
+    .dot { width: 8px; height: 8px; background: var(--green); border-radius: 50%; display: inline-block; }
+    .copy { position: absolute; left: 80px; top: 228px; width: 760px; }
+    .eyebrow { color: var(--green); font-size: 17px; font-weight: 700; letter-spacing: 2px; display: flex; align-items: center; gap: 12px; }
+    .eyebrow svg { width: 20px; height: 20px; }
+    h1 { margin-top: 25px; font-size: 122px; line-height: 1.09; font-weight: 720; letter-spacing: -7px; }
+    h1 em { color: var(--green); font-family: Georgia, "Times New Roman", serif; font-weight: 500; letter-spacing: -6px; font-size: 140px; }
+    .underline { position: absolute; left: 3px; top: 320px; width: 457px; height: 21px; color: #b6d6a6; }
+    .subtitle { margin-top: 34px; font-size: 30px; line-height: 1.5; letter-spacing: -.6px; color: var(--muted); }
+    .subtitle strong { color: var(--ink); font-weight: 650; }
+    .features { display: flex; align-items: center; gap: 25px; margin-top: 36px; font-size: 17px; font-weight: 600; color: #405d4b; }
+    .features span { display: flex; align-items: center; gap: 8px; }
+    .features svg { width: 20px; height: 20px; stroke: var(--green); stroke-width: 1.8; fill: none; }
+    .features .separator { width: 1px; height: 20px; background: #ceddd1; }
+    .conversation { position: absolute; left: 873px; top: 218px; width: 617px; height: 487px; }
+    .request { position: absolute; z-index: 2; left: 0; top: 0; width: 568px; padding: 24px 31px 29px; color: white; background: var(--green); border: 1px solid #137a44; border-radius: 25px 25px 8px 25px; box-shadow: 0 16px 38px #1d5b3020; }
+    .speaker { display: flex; align-items: center; gap: 9px; font-size: 12px; font-weight: 650; letter-spacing: 1.7px; color: #d1e8d7; margin-bottom: 12px; }
+    .speaker svg { width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.7; }
+    .request p { font-size: 27px; font-weight: 500; line-height: 1.43; letter-spacing: -.35px; }
+    .trip { position: absolute; left: 63px; top: 176px; width: 506px; padding: 26px 30px 26px; background: #ffffff; border-radius: 0 0 26px 26px; border: 1px solid #d6e4d7; box-shadow: 0 24px 48px -22px #345c3333; }
+    .trip-heading { display: flex; align-items: center; justify-content: space-between; font-size: 12px; letter-spacing: 1.7px; font-weight: 700; color: var(--muted); margin-bottom: 24px; }
+    .trip-heading svg { width: 20px; height: 20px; fill: none; stroke: var(--green); stroke-width: 1.8; }
+    .stops { position: relative; display: grid; gap: 25px; padding-left: 28px; }
+    .stops::before { content: ""; position: absolute; top: 17px; bottom: 23px; left: 5px; border-left: 2px dashed #bed5c1; }
+    .stop { position: relative; }
+    .stop::before { content: ""; position: absolute; left: -28px; top: 7px; width: 12px; height: 12px; border: 3px solid var(--green); background: white; border-radius: 50%; }
+    .stop:last-child::before { border-radius: 3px; background: var(--green); }
+    .stop small { display: block; color: var(--muted); font-size: 13px; margin-bottom: 4px; }
+    .stop strong { font-size: 23px; font-weight: 650; letter-spacing: -.5px; }
+    .trip-meta { margin-top: 25px; padding-top: 20px; border-top: 1px solid #e3ebe4; display: flex; align-items: center; gap: 10px; }
+    .trip-meta span { padding: 7px 11px; background: var(--mint); border-radius: 7px; font-size: 13px; font-weight: 600; color: #386047; }
+    .trip-meta .pending { margin-left: auto; padding: 0; background: none; color: var(--muted); font-size: 12px; font-weight: 450; }
+    .voice-orb { position: absolute; z-index: 3; left: -54px; top: 367px; width: 130px; height: 130px; padding: 12px; border: 1px solid #c6dcc9; border-radius: 50%; background: #eef6eb; box-shadow: 0 11px 25px #285b2820; }
+    .voice-orb div { width: 100%; height: 100%; border-radius: 50%; display: grid; place-items: center; color: white; background: linear-gradient(145deg, #2a9b5a, #11703e); box-shadow: inset 0 1px 1px #ffffff44; }
+    .voice-orb svg { width: 43px; height: 43px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .voice-caption { position: absolute; left: 139px; top: 518px; display: flex; gap: 14px; align-items: center; color: #46664e; font-size: 17px; font-weight: 500; }
+    .wave { display: flex; align-items: center; gap: 4px; height: 24px; }
+    .wave i { width: 4px; border-radius: 3px; background: var(--green); height: var(--h); }
+    .sparkle { position: absolute; color: var(--green); width: 34px; height: 34px; right: 69px; top: 159px; }
+    .small-sparkle { position: absolute; width: 20px; height: 20px; left: 800px; top: 580px; color: #7da66a; }
+    .footer { position: absolute; left: 80px; right: 80px; bottom: 46px; display: flex; align-items: center; justify-content: space-between; padding-top: 24px; border-top: 1px solid #d2e0d1; }
+    .footer p { font-size: 13px; letter-spacing: 2px; font-weight: 600; color: #53705c; }
+    .footer small { font-size: 12px; color: #607464; }
+    .capture-note { font-size: 12px; color: #637165; text-align: center; padding: 15px 20px; }
+    .capture-note a { color: inherit; text-underline-offset: 3px; }
+    body.full .preview { width: 1600px; margin: 0; } body.full .thumbnail { transform: none; } body.full .capture-note { display: none; }
+    @page { size: 1600px 900px; margin: 0; }
+    @media print { body { background: white; } .preview { width: 1600px; height: 900px; margin: 0; } .thumbnail { transform: none; print-color-adjust: exact; -webkit-print-color-adjust: exact; } .capture-note { display: none; } }
+  </style>
+</head>
+<body>
+  <main class="preview" aria-label="Thumbnail dự án ParrotGo, tỷ lệ 16:9">
+    <article class="thumbnail" aria-labelledby="headline">
+      <div class="right-wash" aria-hidden="true"></div><div class="halo" aria-hidden="true"></div>
+      <svg class="route-art" viewBox="0 0 1600 900" fill="none" aria-hidden="true">
+        <path d="M1555 206h-52c-24 0-36 15-36 36v328c0 28-16 43-43 43h-43" stroke="#c9dfc7" stroke-width="18"/>
+        <path d="M1555 206h-52c-24 0-36 15-36 36v328c0 28-16 43-43 43h-43" stroke="#f9fbf7" stroke-width="2" stroke-dasharray="7 9"/>
+        <path d="M796 779h115c29 0 39-14 39-38v-15" stroke="#bed6bb" stroke-width="2" stroke-dasharray="5 8"/>
+        <circle cx="796" cy="779" r="6" fill="#8fb38a"/><circle cx="950" cy="726" r="6" fill="#8fb38a"/>
+        <circle cx="1507" cy="697" r="7" fill="#b3ceaa"/><circle cx="818" cy="177" r="5" fill="#b3ceaa"/>
+      </svg>
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.5 3c-.1.2-.1.5-.1.8v5.3c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></span>
+        <span class="brand-name">ParrotGo</span>
+      </div>
+      <div class="edition"><span class="dot"></span> VOICE AI / TIẾNG VIỆT</div>
+      <section class="copy">
+        <p class="eyebrow"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 1 2.8 8.2L23 12l-8.2 2.8L12 23l-2.8-8.2L1 12l8.2-2.8Z"/></svg> MỘT LỜI NÓI. MỘT HÀNH TRÌNH.</p>
+        <h1 id="headline">Đi đâu,<br><em>cứ nói.</em></h1>
+        <svg class="underline" viewBox="0 0 457 21" fill="none" aria-hidden="true"><path d="M4 15C118 2 282 0 451 12" stroke="currentColor" stroke-width="7" stroke-linecap="round"/></svg>
+        <p class="subtitle">Trợ lý đặt xe bằng<br><strong>giọng nói tiếng Việt.</strong></p>
+        <div class="features">
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 4 4L19 6"/></svg>Hiểu tiếng Việt</span>
+          <span class="separator" aria-hidden="true"></span>
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 0 1-8 8H8l-5 3 1-6a8 8 0 1 1 16-5Z"/><path d="M8 9h8M8 13h5"/></svg>Ghi nhớ ngữ cảnh</span>
+        </div>
+      </section>
+      <svg class="sparkle" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="m12 2 2.5 7.5L22 12l-7.5 2.5L12 22l-2.5-7.5L2 12l7.5-2.5Z" stroke="currentColor" stroke-width="1.4"/></svg>
+      <svg class="small-sparkle" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 1 2.8 8.2L23 12l-8.2 2.8L12 23l-2.8-8.2L1 12l8.2-2.8Z"/></svg>
+      <section class="conversation" aria-label="Hội thoại minh họa, không tạo yêu cầu đặt xe">
+        <div class="request">
+          <div class="speaker"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6v9a3 3 0 0 1-6 0ZM5 11v2a7 7 0 0 0 14 0v-2M12 20v3"/></svg> BẠN CHỈ CẦN NÓI</div>
+          <p>“Cho tôi ra sân bay Nội Bài,<br>xe 4 chỗ, 8 giờ sáng mai nhé.”</p>
+        </div>
+        <div class="trip">
+          <div class="trip-heading">PARROTGO HIỂU HÀNH TRÌNH<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 8 3v6c0 5-8 9-8 9s-8-4-8-9V6Z"/><path d="m8 12 3 3 5-6"/></svg></div>
+          <div class="stops">
+            <div class="stop"><small>Điểm đón · Đã trao đổi trước đó</small><strong>Nhà hát Lớn Hà Nội</strong></div>
+            <div class="stop"><small>Điểm đến</small><strong>Sân bay Nội Bài</strong></div>
+          </div>
+          <div class="trip-meta"><span>Ô tô 4 chỗ</span><span>08:00 · Ngày mai</span><span class="pending">Chờ xác nhận</span></div>
+        </div>
+        <div class="voice-orb" aria-hidden="true"><div><svg viewBox="0 0 32 32"><rect x="11" y="3" width="10" height="17" rx="5"/><path d="M6 14v2a10 10 0 0 0 20 0v-2M16 26v4M11 30h10"/></svg></div></div>
+        <div class="voice-caption"><span class="wave" aria-hidden="true"><i style="--h:9px"></i><i style="--h:18px"></i><i style="--h:24px"></i><i style="--h:13px"></i><i style="--h:20px"></i><i style="--h:8px"></i></span>Nghe bạn nói. Hiểu điều bạn cần.</div>
+      </section>
+      <footer class="footer"><p>TRỢ LÝ AI TIẾP NHẬN YÊU CẦU ĐẶT XE</p><small>Minh họa · Bản trải nghiệm</small></footer>
+    </article>
+  </main>
+  <p class="capture-note">1600 × 900 · 16:9 · <a href="?full=1">Xem kích thước gốc</a> · <a href="parrotgo-thumbnail.png" download>Tải ảnh PNG</a></p>
+  <script>
+    if (new URLSearchParams(location.search).get('full') === '1') document.body.classList.add('full');
+    // Fallback for browsers that do not support CSS container query units.
+    if (!CSS.supports('width', '1cqw')) {
+      const preview = document.querySelector('.preview');
+      const thumbnail = document.querySelector('.thumbnail');
+      const fit = () => { thumbnail.style.transform = document.body.classList.contains('full') ? 'none' : `scale(${preview.clientWidth / 1600})`; };
+      addEventListener('resize', fit); fit();
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+{
+  "scope": "Model-v2 implementation evidence; fixture integration is not semantic model quality.",
+  "pytest": {
+    "tests": 691,
+    "failures": 0,
+    "errors": 0
+  },
+  "integration": {
+    "counts": {
+      "PASS": 998,
+      "FAIL": 1,
+      "BLOCKED": 1
+    },
+    "prelude_contexts": {
+      "reached": 1000
+    },
+    "previous_139_statuses_with_structured_fixtures": {
+      "PASS": 137,
+      "FAIL": 1,
+      "BLOCKED": 1
+    }
+  },
+  "live": {
+    "counts": {
+      "PASS": 35,
+      "FAIL": 15
+    },
+    "prelude_contexts": {
+      "reached": 35,
+      "not_reached": 15
+    },
+    "http_domains": {
+      "api.cerebras.ai": 107,
+      "maps.vietmap.vn": 45
+    },
+    "http_attempts": 152,
+    "nlu_errors": {},
+    "safety_failure_count": 0,
+    "max_turns": 4,
+    "backend_core_latency_ms": {
+      "samples": 107,
+      "p50": 557.29,
+      "p95": 1685.91
+    }
+  },
+  "network_setup": {
+    "blocked_cases": 3,
+    "not_run": 47,
+    "connect_error_attempts": 5,
+    "combined_http_attempts": 157,
+    "unique_case_ids": 50
+  },
+  "customer_source_files_unchanged": true,
+  "default_engine": "legacy",
+  "production_enabled_by_task": false,
+  "audio_acceptance": "NOT_RUN - text/SDK simulations do not establish STT/TTS/AEC audio behavior",
+  "release_gate": "NOT_PASSED - live prelude failures and audio acceptance remain",
+  "replays": [
+    {
+      "directory": "reports/robustness/20261016-113800-066e9f14",
+      "counts": {
+        "PASS": 1
+      },
+      "http_requests": 0
+    },
+    {
+      "directory": "reports/robustness/20261016-113800-8c25a9f4",
+      "counts": {
+        "PASS": 1
+      },
+      "http_requests": 0
+    }
+  ]
+}

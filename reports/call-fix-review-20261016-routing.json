@@ -1,0 +1,98 @@
+{
+  "scope": "UTF-8 synthetic inputs; Groq mode only probes routing with extract_live intercepted; no network or SDK calls.",
+  "checks": [
+    {
+      "case": "change_time",
+      "input": "Đổi giờ đón sang ngay bây giờ.",
+      "configured_mode": "mock",
+      "provider_needed": false,
+      "intents": [
+        "ask_question"
+      ],
+      "updates": []
+    },
+    {
+      "case": "repeat_and_change_vehicle",
+      "input": "Nói lại giúp tôi, đổi sang xe 7 chỗ.",
+      "configured_mode": "mock",
+      "provider_needed": false,
+      "intents": [
+        "change_info",
+        "provide_info"
+      ],
+      "updates": [
+        {
+          "slot_name": "pickup",
+          "value": "xe 7 chỗ"
+        }
+      ]
+    },
+    {
+      "case": "repeat_information",
+      "input": "Cho tôi nghe lại thông tin.",
+      "configured_mode": "mock",
+      "provider_needed": false,
+      "intents": [
+        "provide_info"
+      ],
+      "updates": [
+        {
+          "slot_name": "pickup",
+          "value": "Cho tôi nghe lại thông tin."
+        }
+      ]
+    },
+    {
+      "case": "noise",
+      "input": "ờ à xờ rờ",
+      "configured_mode": "mock",
+      "provider_needed": false,
+      "intents": [
+        "provide_info"
+      ],
+      "updates": [
+        {
+          "slot_name": "pickup",
+          "value": "ờ à xờ rờ"
+        }
+      ]
+    },
+    {
+      "case": "change_time",
+      "input": "Đổi giờ đón sang ngay bây giờ.",
+      "configured_mode": "groq",
+      "provider_needed": true,
+      "result": "not_evaluated_without_provider"
+    },
+    {
+      "case": "repeat_and_change_vehicle",
+      "input": "Nói lại giúp tôi, đổi sang xe 7 chỗ.",
+      "configured_mode": "groq",
+      "provider_needed": false,
+      "intents": [
+        "change_info",
+        "provide_info"
+      ],
+      "updates": [
+        {
+          "slot_name": "pickup",
+          "value": "xe 7 chỗ"
+        }
+      ]
+    },
+    {
+      "case": "repeat_information",
+      "input": "Cho tôi nghe lại thông tin.",
+      "configured_mode": "groq",
+      "provider_needed": true,
+      "result": "not_evaluated_without_provider"
+    },
+    {
+      "case": "noise",
+      "input": "ờ à xờ rờ",
+      "configured_mode": "groq",
+      "provider_needed": true,
+      "result": "not_evaluated_without_provider"
+    }
+  ]
+}

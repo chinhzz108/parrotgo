@@ -1,0 +1,14 @@
+FAILED tests/test_rag_retrieval.py::test_explicit_fare_upgrade_restores_scoped_answers_without_overwriting_other_policy
+FAILED tests/test_wrapper_key_sources.py::test_keychain_source_with_stubbed_security
+ERROR tests/test_rag_retrieval.py::test_ingested_questions_retrieve_the_right_policy[Gi\xe1 c\u01b0\u1edbc-faq_fares_and_pricing]
+ERROR tests/test_rag_retrieval.py::test_ingested_questions_retrieve_the_right_policy[Gi\xe1 c\u01b0\u1edbc bao nhi\xeau m\u1ed7i km?-faq_fares_and_pricing]
+ERROR tests/test_rag_retrieval.py::test_ingested_questions_retrieve_the_right_policy[Gi\xe1 c\u01b0\u1edbc lo\u1ea1i xe n\xe0y th\u1ebf n\xe0o?-faq_fares_and_pricing]
+ERROR tests/test_rag_retrieval.py::test_ingested_questions_retrieve_the_right_policy[Xe 7 ch\u1ed7 bao nhi\xeau ti\u1ec1n m\u1ed9t km?-faq_fares_and_pricing]
+ERROR tests/test_rag_retrieval.py::test_ingested_questions_retrieve_the_right_policy[C\xf3 \u0111\u01b0\u1ee3c h\xfat thu\u1ed1c kh\xf4ng?-faq_smoking_policy]
+ERROR tests/test_rag_retrieval.py::test_ingested_questions_retrieve_the_right_policy[H\xfat thu\u1ed1c tr\xean xe \u0111\u01b0\u1ee3c kh\xf4ng?-faq_smoking_policy]
+ERROR tests/test_rag_retrieval.py::test_ingested_questions_retrieve_the_right_policy[C\xf3 nh\u1eefng lo\u1ea1i xe n\xe0o?-faq_supported_vehicles]
+ERROR tests/test_rag_retrieval.py::test_single_vehicle_fares_use_approved_scoped_answers[Xe 4 ch\u1ed7 gi\xe1 bao nhi\xeau m\u1ed7i km?-oto_4_cho-7 ch\u1ed7-18.000]
+ERROR tests/test_rag_retrieval.py::test_single_vehicle_fares_use_approved_scoped_answers[Xe 7 ch\u1ed7 bao nhi\xeau ti\u1ec1n m\u1ed9t km?-oto_7_cho-4 ch\u1ed7-24.000]
+ERROR tests/test_rag_retrieval.py::test_scoped_luggage_answer_does_not_recommend_another_vehicle
+ERROR tests/test_rag_retrieval.py::test_conversation_answers_fares_and_smoking_without_changing_booking
+2 failed, 1551 passed, 11 errors in 75.87s (0:01:15)

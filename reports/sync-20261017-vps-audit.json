@@ -1,0 +1,70 @@
+﻿{
+  "phase": "ready",
+  "image": "ghcr.io/nvuoc/parrotgo@sha256:416c194c900bd5647f357097a1ecd0f15539e43e4590bf9ae48dce364a16e095",
+  "backup": "autodeploy-20261017-075439-713179.sqlite3",
+  "both_backups_verified": true,
+  "worker_registered": true,
+  "public": [
+    {
+      "url": "https://call.parrotgo.me/",
+      "status": 200,
+      "source_matches": true
+    },
+    {
+      "url": "https://c4-app-t016.parrotgo.me/",
+      "status": 200,
+      "source_matches": true
+    },
+    {
+      "url": "https://dashboard.parrotgo.me/",
+      "status": 200,
+      "source_matches": true
+    },
+    {
+      "url": "https://call.parrotgo.me/static/js/app.js",
+      "status": 200,
+      "source_matches": true
+    },
+    {
+      "url": "https://call.parrotgo.me/static/js/customer_account.js",
+      "status": 200,
+      "source_matches": true
+    },
+    {
+      "url": "https://call.parrotgo.me/static/js/dashboard_customer.js",
+      "status": 200,
+      "source_matches": true
+    },
+    {
+      "url": "https://call.parrotgo.me/static/css/ui-refresh.css",
+      "status": 200,
+      "source_matches": true
+    },
+    {
+      "url": "https://dashboard.parrotgo.me/static/js/dashboard_admin.js",
+      "status": 200,
+      "source_matches": true
+    },
+    {
+      "url": "https://dashboard.parrotgo.me/static/css/dashboard-refresh.css",
+      "status": 200,
+      "source_matches": true
+    },
+    {
+      "url": "https://call.parrotgo.me/api/health",
+      "status": 200
+    },
+    {
+      "url": "https://call.parrotgo.me/api/livekit/token",
+      "status": 401
+    },
+    {
+      "url": "https://dashboard.parrotgo.me/api/dashboard/metrics",
+      "status": 401
+    },
+    {
+      "url": "https://call.parrotgo.me/dashboard",
+      "status": 404
+    }
+  ]
+}

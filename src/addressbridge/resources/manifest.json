@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "catalog_version": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c",
+  "files": {
+    "speech_places.v1.json": "28f56fb9ced3d51163adab560cb66e8447396715e87ce2e739ac45d65de429ba",
+    "data/processed/hanoi_old_units.csv": "abb82797c99110b24f0922fe47bfb0ccbfd51500a59d5a55e006441cb702078f",
+    "data/processed/hanoi_new_units.csv": "5e7890e3f24dde8df761eb8760e1797ee6d17cc6e62c5673ada966475879a8de",
+    "data/processed/hanoi_crosswalk.csv": "b24060ca9cf4542f288f5a4e31fe5d35dffe3e082186010217d9d74808e88ce2",
+    "data/processed/hanoi_legal_crosswalk_verified.csv": "824b81652742316156a84bce719f57d3bcb32fcf2ee8aa24f4f3909a42b2f7b3",
+    "data/evaluation/legal_evidence_packets.csv": "e05da342d198d4473bb61932235d55c20f0f6e8caeac0ba5aa0dd66f7f680fb5",
+    "data/raw/official/1656-nq.html.txt": "fc5acf775c62c61b2dedb3fa2fffcb8336f03a1c3a3c86ae2687f65728394a15",
+    "data/addressbridge_source_manifest.json": "843511d5fb65c581fb293713e7881d727372e91272beab144c92f78045cd13b6"
+  }
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "name": "missing_context: Đi bao xa và bao lâu?",
+    "passed": true,
+    "result": {
+      "category": "dynamic_tool",
+      "success": false,
+      "answer_text": "Dạ hiện tại em chưa ước tính được quãng đường và thời gian cho tuyến này ạ.",
+      "source": "route_tool",
+      "metadata": {
+        "reason": "missing_coords"
+      }
+    }
+  },
+  {
+    "name": "missing_context: Tài xế bao lâu đến?",
+    "passed": true,
+    "result": {
+      "category": "dynamic_tool",
+      "success": false,
+      "answer_text": "Dạ em chưa có thông tin tài xế được phân công nên chưa xác định được lúc xe đến đón ạ.",
+      "source": "pickup_eta_unavailable",
+      "metadata": {
+        "reason": "dispatch_not_integrated"
+      }
+    }
+  },
+  {
+    "name": "missing_context: Thời tiết có mưa không?",
+    "passed": true,
+    "result": {
+      "category": "dynamic_tool",
+      "success": false,
+      "answer_text": "Dạ hiện tại em chưa có thông tin thời tiết cho khu vực này ạ.",
+      "source": "weather_tool",
+      "metadata": {
+        "reason": "not_integrated"
+      }
+    }
+  },
+  {
+    "name": "confirmed_route_estimate",
+    "passed": true,
+    "result": {
+      "category": "dynamic_tool",
+      "success": true,
+      "answer_text": "Dạ em ước tính sơ bộ quãng đường khoảng từ 1 đến 2 cây số, thời gian di chuyển dự kiến khoảng 5 đến 7 phút tuỳ thuộc vào tình hình giao thông thực tế ạ.",
+      "source": "route_tool",
+      "metadata": {
+        "distance_km_range": [
+          1,
+          2
+        ],
+        "duration_min_range": [
+          5,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "name": "route_accounts_for_stopovers",
+    "passed": false,
+    "direct": {
+      "category": "dynamic_tool",
+      "success": true,
+      "answer_text": "Dạ em ước tính sơ bộ quãng đường khoảng từ 1 đến 2 cây số, thời gian di chuyển dự kiến khoảng 5 đến 7 phút tuỳ thuộc vào tình hình giao thông thực tế ạ.",
+      "source": "route_tool",
+      "metadata": {
+        "distance_km_range": [
+          1,
+          2
+        ],
+        "duration_min_range": [
+          5,
+          7
+        ]
+      }
+    },
+    "detour": {
+      "category": "dynamic_tool",
+      "success": true,
+      "answer_text": "Dạ em ước tính sơ bộ quãng đường khoảng từ 1 đến 2 cây số, thời gian di chuyển dự kiến khoảng 5 đến 7 phút tuỳ thuộc vào tình hình giao thông thực tế ạ.",
+      "source": "route_tool",
+      "metadata": {
+        "distance_km_range": [
+          1,
+          2
+        ],
+        "duration_min_range": [
+          5,
+          7
+        ]
+      }
+    }
+  },
+  {
+    "name": "state: Nãy tôi đặt đi đâu?",
+    "passed": true,
+    "result": {
+      "category": "session_state",
+      "success": true,
+      "answer_text": "Dạ điểm đến mình đã chọn là Synthetic destination ạ.",
+      "source": "session_state",
+      "metadata": {
+        "slot": "destination"
+      }
+    }
+  },
+  {
+    "name": "state: Điểm đón ở đâu?",
+    "passed": true,
+    "result": {
+      "category": "session_state",
+      "success": true,
+      "answer_text": "Dạ điểm đón mình đã chọn là Synthetic pickup ạ.",
+      "source": "session_state",
+      "metadata": {
+        "slot": "pickup"
+      }
+    }
+  },
+  {
+    "name": "state: Tôi đi xe gì?",
+    "passed": true,
+    "result": {
+      "category": "session_state",
+      "success": true,
+      "answer_text": "Dạ mình chưa chọn loại xe ạ.",
+      "source": "session_state",
+      "metadata": {
+        "slot": "vehicle_type"
+      }
+    }
+  },
+  {
+    "name": "cli_idle_observation",
+    "passed": true,
+    "first_reply": "Dạ em chào anh/chị. Mình muốn xe đón ở đâu ạ?\n",
+    "still_waiting_after_11_seconds": true,
+    "additional_stdout_after_EOF": "",
+    "seconds": 11.659052999995765,
+    "configured_answer_wait": 10.0,
+    "note": "CLI keeps blocking on input; no automatic timeout message observed. Whether a product defect depends on whether timeout is required for text CLI."
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "checks": [
+    {
+      "width": 1366,
+      "height": 768,
+      "overflow": false,
+      "playing": 0,
+      "future": 0,
+      "nodes": 0
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "overflow": false,
+      "playing": 0,
+      "future": 0,
+      "nodes": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "playing": 0,
+      "future": 0,
+      "nodes": 0
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "overflow": false,
+      "playing": 0,
+      "future": 0,
+      "nodes": 0
+    }
+  ],
+  "scenarios": [
+    "transcript completes",
+    "exclusive playback",
+    "manual pause freezes timeline",
+    "replay resets transcript",
+    "full 16-second playback completes and returns reply",
+    "reduced motion",
+    "desktop and mobile overflow",
+    "node text fits",
+    "no JavaScript fallback"
+  ]
+}

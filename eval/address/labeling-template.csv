@@ -1,0 +1,76 @@
+case_id,utterance,role,address_group,dataset_split,expected_action,expected_place_name,expected_place_id,expected_coordinates,tolerance_m,expected_house_number,expected_entrance,expected_category,evidence_source,evidence_ref,reviewer,reviewed_at,label_status,reviewer_notes,source_type,consent_scope
+cli-house,"12 Cầu Giấy, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-alley,"số 8 ngách 12 ngõ 68 Cầu Giấy, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-fraction,"12/3A Nguyễn Trãi, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-old_admin,"15 Tràng Tiền, quận Hoàn Kiếm, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-new_admin,"15 Tràng Tiền, phường Hoàn Kiếm, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-no_accents,12 Cau Giay Ha Noi,pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-typo,"12 Cầu Giấyy, Hà Nọi",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-street_only,"Nguyễn Trãi, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-ward_only,"phường Cầu Giấy, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-province_only,Hà Nội,pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-rural,"thôn Đoài, xã Đông Anh, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-industrial,"cổng số 2 khu công nghiệp Bắc Thăng Long, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-airport,sảnh A tầng 2 nhà ga T2 sân bay Nội Bài,pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-hospital,"cổng cấp cứu Bệnh viện Bạch Mai, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-hospital_branch,"Bệnh viện K cơ sở Tân Triều, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-station,cửa chính Ga Hà Nội,pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-bus_station,"bến xe Mỹ Đình, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-mall,Vincom Mega Mall Royal City,pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-generic_chain,Vincom,pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-coffee_chain,"Highlands Coffee, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-hotel,khách sạn Metropole Hà Nội,pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-university,cổng Trần Đại Nghĩa Đại học Bách Khoa Hà Nội,pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-apartment,"sảnh R1 Royal City, 72A Nguyễn Trãi, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-landmark,Lăng Chủ tịch Hồ Chí Minh,pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-market,"chợ Đồng Xuân, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-lake,Hồ Gươm,pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-relative,"đối diện cổng Bệnh viện Việt Đức, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-bridge,đầu cầu Nhật Tân phía Đông Anh,pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-intersection,"ngã tư Nguyễn Trãi và Khuất Duy Tiến, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-highway,"km 23 quốc lộ 5, Hưng Yên",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-religious,"chùa Trấn Quốc, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-cemetery,"nghĩa trang Mai Dịch, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-tourist,"làng cổ Đường Lâm, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-near_radius,"Tam Đảo, Vĩnh Phúc",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-far_north,"Hạ Long, Quảng Ninh",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-south,"Vincom Thủ Đức, Thành phố Hồ Chí Minh",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-foreign,"sân bay Changi, Singapore",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-fake,"số 999999 đường Không Tồn Tại XYZ, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-coordinates,"21.0285, 105.8542",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-plus_code,2VHR+G9 Hà Nội,pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-crm,nhà tôi,pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-conflict,"sân bay Nội Bài, Thành phố Hồ Chí Minh",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-remote,"bản Cát Cát, Sa Pa, Lào Cai",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-diacritics_variant,"Hồ Hoàn Kiếm, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-number_name,"bệnh viện 108, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-gas_station,"cây xăng số 9 Kim Mã, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-atm,"ATM Vietcombank, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-supermarket,"GO! Thăng Long, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-sport,cổng 1 sân vận động Mỹ Đình,pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-embassy,"Đại sứ quán Nhật Bản, 27 Liễu Giai, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-government,"Nhà Quốc hội, 1 Độc Lập, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-park,"cổng phía Trần Nhân Tông công viên Thống Nhất, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-island,"đảo Cát Bà, Hải Phòng",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-border,"cửa khẩu Hữu Nghị, Lạng Sơn",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-port,"cảng Đình Vũ, Hải Phòng",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-ferry,"bến phà Vạn Phúc, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-village,"làng gốm Bát Tràng, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-new_province,"thành phố Bắc Giang, tỉnh Bắc Ninh",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-old_province,"thành phố Bắc Giang, tỉnh Bắc Giang",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-renamed_province,"thành phố Việt Trì, tỉnh Phú Thọ",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-ambiguous_city,đường Nguyễn Huệ,pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-duplicate_ward,xã Tân Phú,pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-block,"lô A3 khu đô thị Nam Trung Yên, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-building_floor,"tầng 30 tòa Lotte Center, 54 Liễu Giai, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-basement,"hầm B2 tòa Keangnam, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-unofficial,"ngõ ba gác sau chợ Nhà Xanh, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-km_marker,Km 0 cao tốc Hà Nội Hải Phòng,pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-dms,"21°01'42.6""N 105°51'15.1""E",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-gps_link,"https://maps.google.com/?q=21.0285,105.8542",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-negative_house,"số -1 Cầu Giấy, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-range_house,"số 12-14 Cầu Giấy, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-missing_number,"số nhà chưa đánh số, thôn Trung, Đông Anh, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-historical_alias,"Big C Thăng Long, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-regional_word,"hẻm 5 ngách 12 phố Tôn Đức Thắng, Hà Nội",pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-airport_code,HAN Terminal 2,pickup,,,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic

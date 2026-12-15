@@ -1,0 +1,11 @@
+flowchart LR
+    BROWSER["Browser"] --> API["FastAPI process<br/>static UI + HTTP API"]
+    API --> DATA[("data/voice_agent.db")]
+    BROWSER <-->|"WebRTC"| LK["LiveKit Cloud<br/>hoặc self-host SFU"]
+    LK <-->|"Audio / jobs"| W["Worker process<br/>Speech + Core"]
+    W --> AZ["Azure STT/TTS"]
+    API --> LLM["LLM API / compatible gateway"]
+    W --> LLM
+    API --> MAP["Map / Routing provider"]
+    API --> DISPATCH["Dispatch gateway"]
+    W -.->|"HTTP qua ToolRuntime do host truyền"| API

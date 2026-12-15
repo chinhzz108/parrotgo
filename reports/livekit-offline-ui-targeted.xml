@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="16" failures="0" skipped="0" tests="22" time="9.659" timestamp="2026-10-14T16:30:48.844879+07:00" hostname="vanuoc"><testcase classname="tests.test_production_features" name="test_capacity_atomic_restart_old_accounts_and_shared_phone" time="0.004"><error message="failed on setup with &quot;FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'&quot;">self = WindowsPath('E:/ParrotGo/.tmp/livekit-ui/pytest'), mode = 448
+parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+&gt;           os.mkdir(self, mode)
+E           FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py:1011: FileNotFoundError</error></testcase><testcase classname="tests.test_production_features" name="test_auth_profile_csrf_ownership_and_production_no_demo" time="0.003"><error message="failed on setup with &quot;FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'&quot;">self = WindowsPath('E:/ParrotGo/.tmp/livekit-ui/pytest'), mode = 448
+parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+&gt;           os.mkdir(self, mode)
+E           FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py:1011: FileNotFoundError</error></testcase><testcase classname="tests.test_production_features" name="test_customer_oauth_state_and_cookie" time="0.002"><error message="failed on setup with &quot;FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'&quot;">self = WindowsPath('E:/ParrotGo/.tmp/livekit-ui/pytest'), mode = 448
+parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+&gt;           os.mkdir(self, mode)
+E           FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py:1011: FileNotFoundError</error></testcase><testcase classname="tests.test_production_features" name="test_identity_crm_and_booking_contact_snapshot" time="0.005"><error message="failed on setup with &quot;FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'&quot;">self = WindowsPath('E:/ParrotGo/.tmp/livekit-ui/pytest'), mode = 448
+parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+&gt;           os.mkdir(self, mode)
+E           FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py:1011: FileNotFoundError</error></testcase><testcase classname="tests.test_production_features" name="test_text_queue_retry_handoff_and_owner_fencing" time="0.002"><error message="failed on setup with &quot;FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'&quot;">self = WindowsPath('E:/ParrotGo/.tmp/livekit-ui/pytest'), mode = 448
+parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+&gt;           os.mkdir(self, mode)
+E           FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py:1011: FileNotFoundError</error></testcase><testcase classname="tests.test_production_features" name="test_full_export_over_1000_transcripts_and_legacy_repeat" time="0.005"><error message="failed on setup with &quot;FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'&quot;">self = WindowsPath('E:/ParrotGo/.tmp/livekit-ui/pytest'), mode = 448
+parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+&gt;           os.mkdir(self, mode)
+E           FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py:1011: FileNotFoundError</error></testcase><testcase classname="tests.test_production_features" name="test_audio_and_backup_rotation_restore" time="0.002"><error message="failed on setup with &quot;FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'&quot;">self = WindowsPath('E:/ParrotGo/.tmp/livekit-ui/pytest'), mode = 448
+parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+&gt;           os.mkdir(self, mode)
+E           FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py:1011: FileNotFoundError</error></testcase><testcase classname="tests.test_production_features" name="test_production_config_fails_closed_and_requires_four_emails" time="0.026" /><testcase classname="tests.test_production_features" name="test_token_identity_comes_from_google_profile_and_ownership" time="0.003"><error message="failed on setup with &quot;FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'&quot;">self = WindowsPath('E:/ParrotGo/.tmp/livekit-ui/pytest'), mode = 448
+parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+&gt;           os.mkdir(self, mode)
+E           FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py:1011: FileNotFoundError</error></testcase><testcase classname="tests.test_production_features" name="test_customer_google_exchange_verifies_claims_and_nonce" time="0.002"><error message="failed on setup with &quot;FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'&quot;">self = WindowsPath('E:/ParrotGo/.tmp/livekit-ui/pytest'), mode = 448
+parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+&gt;           os.mkdir(self, mode)
+E           FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py:1011: FileNotFoundError</error></testcase><testcase classname="tests.test_production_features" name="test_text_mode_does_not_arm_voice_silence_timeout" time="0.010" /><testcase classname="tests.test_production_features" name="test_queued_text_survives_handoff_and_end_with_visible_gap" time="0.003"><error message="failed on setup with &quot;FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'&quot;">self = WindowsPath('E:/ParrotGo/.tmp/livekit-ui/pytest'), mode = 448
+parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+&gt;           os.mkdir(self, mode)
+E           FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py:1011: FileNotFoundError</error></testcase><testcase classname="tests.test_production_features" name="test_hold_music_preserves_channels_and_frame_duration[1]" time="0.002"><error message="failed on setup with &quot;FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'&quot;">self = WindowsPath('E:/ParrotGo/.tmp/livekit-ui/pytest'), mode = 448
+parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+&gt;           os.mkdir(self, mode)
+E           FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py:1011: FileNotFoundError</error></testcase><testcase classname="tests.test_production_features" name="test_hold_music_preserves_channels_and_frame_duration[2]" time="0.002"><error message="failed on setup with &quot;FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'&quot;">self = WindowsPath('E:/ParrotGo/.tmp/livekit-ui/pytest'), mode = 448
+parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+&gt;           os.mkdir(self, mode)
+E           FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py:1011: FileNotFoundError</error></testcase><testcase classname="tests.test_production_features" name="test_hold_audio_rejects_unsupported_formats[3-2-10]" time="0.002"><error message="failed on setup with &quot;FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'&quot;">self = WindowsPath('E:/ParrotGo/.tmp/livekit-ui/pytest'), mode = 448
+parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+&gt;           os.mkdir(self, mode)
+E           FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py:1011: FileNotFoundError</error></testcase><testcase classname="tests.test_production_features" name="test_hold_audio_rejects_unsupported_formats[2-1-10]" time="0.003"><error message="failed on setup with &quot;FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'&quot;">self = WindowsPath('E:/ParrotGo/.tmp/livekit-ui/pytest'), mode = 448
+parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+&gt;           os.mkdir(self, mode)
+E           FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py:1011: FileNotFoundError</error></testcase><testcase classname="tests.test_production_features" name="test_hold_audio_rejects_unsupported_formats[2-3-10]" time="0.003"><error message="failed on setup with &quot;FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'&quot;">self = WindowsPath('E:/ParrotGo/.tmp/livekit-ui/pytest'), mode = 448
+parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+&gt;           os.mkdir(self, mode)
+E           FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py:1011: FileNotFoundError</error></testcase><testcase classname="tests.test_production_features" name="test_hold_audio_rejects_unsupported_formats[2-2-0]" time="0.002"><error message="failed on setup with &quot;FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'&quot;">self = WindowsPath('E:/ParrotGo/.tmp/livekit-ui/pytest'), mode = 448
+parents = False, exist_ok = False
+
+    def mkdir(self, mode=0o777, parents=False, exist_ok=False):
+        """
+        Create a new directory at this given path.
+        """
+        try:
+&gt;           os.mkdir(self, mode)
+E           FileNotFoundError: [WinError 3] The system cannot find the path specified: 'E:\\ParrotGo\\.tmp\\livekit-ui\\pytest'
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\pathlib\__init__.py:1011: FileNotFoundError</error></testcase><testcase classname="tests.test_web_contract" name="test_openapi_matches_pre_refactor_contract" time="0.081" /><testcase classname="tests.test_web_contract" name="test_apps_do_not_share_session_or_tts_state" time="0.004" /><testcase classname="tests.test_web_contract" name="test_reaper_keeps_locked_or_active_session_and_removes_expired" time="0.012" /><testcase classname="tests.test_web_contract" name="test_compatibility_facades_use_same_implementations" time="6.448" /></testsuite></testsuites>

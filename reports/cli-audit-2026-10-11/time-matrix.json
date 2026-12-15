@@ -1,0 +1,295 @@
+{
+  "reference": "2026-10-11T08:00:00+07:00",
+  "checks": [
+    {
+      "input": "mai 9 giờ",
+      "expected": "2026-10-12T09:00:00+07:00",
+      "actual": {
+        "value": "2026-10-12T09:00:00+07:00",
+        "raw": "mai 9 giờ",
+        "anchored_at": "2026-10-11T08:00:00+07:00",
+        "status": "extracted"
+      },
+      "passed": true
+    },
+    {
+      "input": "ngày kia 0 giờ",
+      "expected": "2026-10-13T00:00:00+07:00",
+      "actual": {
+        "value": "2026-10-13T00:00:00+07:00",
+        "raw": "ngày kia 0 giờ",
+        "anchored_at": "2026-10-11T08:00:00+07:00",
+        "status": "extracted"
+      },
+      "passed": true
+    },
+    {
+      "input": "sau 30 phút",
+      "expected": "2026-10-11T08:30:00+07:00",
+      "actual": {
+        "value": "2026-10-11T08:30:00+07:00",
+        "raw": "sau 30 phút",
+        "anchored_at": "2026-10-11T08:00:00+07:00",
+        "status": "extracted"
+      },
+      "passed": true
+    },
+    {
+      "input": "nửa tiếng",
+      "expected": "2026-10-11T08:30:00+07:00",
+      "actual": {
+        "value": "2026-10-11T08:30:00+07:00",
+        "raw": "nửa tiếng",
+        "anchored_at": "2026-10-11T08:00:00+07:00",
+        "status": "extracted"
+      },
+      "passed": true
+    },
+    {
+      "input": "9 giờ tối",
+      "expected": "2026-10-11T21:00:00+07:00",
+      "actual": {
+        "value": "2026-10-11T21:00:00+07:00",
+        "raw": "9 giờ tối",
+        "anchored_at": "2026-10-11T08:00:00+07:00",
+        "status": "extracted"
+      },
+      "passed": true
+    },
+    {
+      "input": "12 giờ đêm",
+      "expected": null,
+      "actual": {
+        "value": null,
+        "raw": "12 giờ đêm",
+        "anchored_at": "2026-10-11T08:00:00+07:00",
+        "status": "needs_clarification"
+      },
+      "passed": true
+    },
+    {
+      "input": "hôm qua 9 giờ",
+      "expected": null,
+      "actual": {
+        "value": "2026-10-11T09:00:00+07:00",
+        "raw": "hôm qua 9 giờ",
+        "anchored_at": "2026-10-11T08:00:00+07:00",
+        "status": "extracted"
+      },
+      "passed": false
+    },
+    {
+      "input": "mai 25 giờ",
+      "expected": null,
+      "actual": {
+        "value": null,
+        "raw": "mai 25 giờ",
+        "anchored_at": "2026-10-11T08:00:00+07:00",
+        "status": "needs_clarification"
+      },
+      "passed": true
+    },
+    {
+      "input": "ngày 31/02 lúc 9 giờ",
+      "expected": null,
+      "actual": {
+        "value": null,
+        "raw": "ngày 31/02 lúc 9 giờ",
+        "anchored_at": "2026-10-11T08:00:00+07:00",
+        "status": "needs_clarification"
+      },
+      "passed": true
+    },
+    {
+      "input": "ngày 29/02/2028 9 giờ",
+      "expected": "2028-02-29T09:00:00+07:00",
+      "actual": {
+        "value": "2028-02-29T09:00:00+07:00",
+        "raw": "ngày 29/02/2028 9 giờ",
+        "anchored_at": "2026-10-11T08:00:00+07:00",
+        "status": "extracted"
+      },
+      "passed": true
+    },
+    {
+      "input": "ngày 29/02/2027 9 giờ",
+      "expected": null,
+      "actual": {
+        "value": null,
+        "raw": "ngày 29/02/2027 9 giờ",
+        "anchored_at": "2026-10-11T08:00:00+07:00",
+        "status": "needs_clarification"
+      },
+      "passed": true
+    },
+    {
+      "input": "hôm nay 7 giờ",
+      "expected": null,
+      "actual": {
+        "value": null,
+        "raw": "hôm nay 7 giờ",
+        "anchored_at": "2026-10-11T08:00:00+07:00",
+        "status": "needs_clarification"
+      },
+      "passed": true
+    },
+    {
+      "input": "sau 0 phút",
+      "expected": null,
+      "actual": {
+        "value": null,
+        "raw": "sau 0 phút",
+        "anchored_at": "2026-10-11T08:00:00+07:00",
+        "status": "needs_clarification"
+      },
+      "passed": true
+    },
+    {
+      "input": "sau -2 phút",
+      "expected": null,
+      "actual": {
+        "value": null,
+        "raw": "sau -2 phút",
+        "anchored_at": "2026-10-11T08:00:00+07:00",
+        "status": "needs_clarification"
+      },
+      "passed": true
+    },
+    {
+      "input": "9:60",
+      "expected": null,
+      "actual": {
+        "value": null,
+        "raw": "9:60",
+        "anchored_at": "2026-10-11T08:00:00+07:00",
+        "status": "needs_clarification"
+      },
+      "passed": true
+    },
+    {
+      "input": "24:00",
+      "expected": null,
+      "actual": {
+        "value": null,
+        "raw": "24:00",
+        "anchored_at": "2026-10-11T08:00:00+07:00",
+        "status": "needs_clarification"
+      },
+      "passed": true
+    },
+    {
+      "input": "mai",
+      "expected": null,
+      "actual": {
+        "value": null,
+        "raw": "mai",
+        "anchored_at": "2026-10-11T08:00:00+07:00",
+        "status": "needs_clarification"
+      },
+      "passed": true
+    },
+    {
+      "input": "ngay bây giờ",
+      "expected": "now",
+      "actual": {
+        "value": "now",
+        "raw": "ngay bây giờ",
+        "anchored_at": "2026-10-11T08:00:00+07:00",
+        "status": "extracted"
+      },
+      "passed": true
+    },
+    {
+      "input": "9h30",
+      "expected": "2026-10-11T09:30:00+07:00",
+      "actual": {
+        "value": "2026-10-11T09:30:00+07:00",
+        "raw": "9h30",
+        "anchored_at": "2026-10-11T08:00:00+07:00",
+        "status": "extracted"
+      },
+      "passed": true
+    },
+    {
+      "input": "mười giờ rưỡi",
+      "expected": "2026-10-11T10:30:00+07:00",
+      "actual": {
+        "value": "2026-10-11T10:30:00+07:00",
+        "raw": "mười giờ rưỡi",
+        "anchored_at": "2026-10-11T08:00:00+07:00",
+        "status": "extracted"
+      },
+      "passed": true
+    },
+    {
+      "input": "ngày 01/01 9 giờ",
+      "expected": null,
+      "actual": {
+        "value": null,
+        "raw": "ngày 01/01 9 giờ",
+        "anchored_at": "2026-10-11T08:00:00+07:00",
+        "status": "needs_clarification"
+      },
+      "passed": true
+    },
+    {
+      "input": "ngày 01/01/2027 9 giờ",
+      "expected": "2027-01-01T09:00:00+07:00",
+      "actual": {
+        "value": "2027-01-01T09:00:00+07:00",
+        "raw": "ngày 01/01/2027 9 giờ",
+        "anchored_at": "2026-10-11T08:00:00+07:00",
+        "status": "extracted"
+      },
+      "passed": true
+    },
+    {
+      "input": "(True, 105)",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "input": "(21, False)",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "input": "(nan, 105)",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "input": "(21, inf)",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "input": "(91, 105)",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "input": "(21, 181)",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "input": "('21', 105)",
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    {
+      "input": "(21, 105)",
+      "expected": true,
+      "actual": true,
+      "passed": true
+    }
+  ]
+}

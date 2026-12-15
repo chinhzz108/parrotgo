@@ -1,0 +1,34 @@
+{
+  "vietnam_date": "2026-10-16",
+  "access": "read_only_docker_ps_and_python_source_hashes",
+  "image": "parrotgo:addressbridge-20261016-v3",
+  "sdk": "1.8.6",
+  "agent_files": {
+    "src/services/voice_controller.py": "d38d050ebed05f7f646fdc4f369dc47b425d0244340832ed4596d055fc2de9ab",
+    "src/livekit_agent.py": "3b6598771c5585068670eeb358218798d567f4a5fa5d47b8aca7500a2ceae70b",
+    "src/web/static/js/app.js": "9fd4f8692c9cef90cd9e5ef80c2386b0391dfaf60cf1a8e4c2d853c78e7544b4",
+    "src/web/static/index.html": "c2ac2f85568b0275b6a89fddbf095adcee493d5d8bbd0c53e831282f7c449c4b"
+  },
+  "web_files": {
+    "src/services/voice_controller.py": "d38d050ebed05f7f646fdc4f369dc47b425d0244340832ed4596d055fc2de9ab",
+    "src/livekit_agent.py": "3b6598771c5585068670eeb358218798d567f4a5fa5d47b8aca7500a2ceae70b",
+    "src/web/static/js/app.js": "9fd4f8692c9cef90cd9e5ef80c2386b0391dfaf60cf1a8e4c2d853c78e7544b4",
+    "src/web/static/index.html": "c2ac2f85568b0275b6a89fddbf095adcee493d5d8bbd0c53e831282f7c449c4b"
+  },
+  "frontend_asset": "app.js?v=20261015_contact_v1",
+  "deployed_terminal_wait": "busy-based idle timeout; no dedicated committed-result acknowledgment",
+  "local_before": {
+    "src/services/voice_controller.py": "929387d70ba5e3f805d907233e075ad0fc7fdd2671ecd1c2c1b56c9717f99be4",
+    "src/livekit_agent.py": "de01704e7d8ea011d6ee8b8248ce237c89022646684b18689f94c903fa09633c",
+    "src/web/static/js/app.js": "36cb162a7911ca762a3ad198db40b861c6fc223f961e6cbe2df1f70575e4bc35",
+    "src/web/static/index.html": "d89e21da89bab4364aa1b22760933f545b2145b0c43bfd2b63c786da52c7be62"
+  },
+  "local_after": {
+    "src/services/voice_controller.py": "04de3e845f646332659401238b9cbc3230811c979acb3bba875f7ed0b9b1eaad",
+    "src/livekit_agent.py": "5cd844c76efa87438dadff533e36a3ad1c7dabfdff2cc3c6af72c89b4518fdc3",
+    "src/web/static/js/app.js": "dd9fe7eb4a30c9eacd406b78d6d525e6e5df32fdb02a9ce1ca885e2dbe053424",
+    "src/web/static/index.html": "56727d6ea27a6989cc2f885f001a253e32e8ca2b0dc3bafc0915290313e61240"
+  },
+  "deployment_performed": false,
+  "customer_transcripts_read": false
+}

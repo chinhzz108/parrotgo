@@ -1,0 +1,25 @@
+﻿{
+  "https://call.parrotgo.me/": "200, hash matched",
+  "https://c4-app-t016.parrotgo.me/": "200, hash matched",
+  "https://dashboard.parrotgo.me/": "200, hash matched",
+  "https://call.parrotgo.me/static/js/app.js": "200, hash matched",
+  "https://call.parrotgo.me/static/js/customer_account.js": "200, hash matched",
+  "https://dashboard.parrotgo.me/static/js/dashboard_admin.js": "200, hash matched",
+  "https://c4-app-t016.parrotgo.me/static/js/motion.js": "200, hash matched",
+  "https://c4-app-t016.parrotgo.me/static/css/landing.css": "200, hash matched",
+  "https://call.parrotgo.me/static/css/ui-refresh.css": "200, hash matched",
+  "https://dashboard.parrotgo.me/static/css/dashboard-refresh.css": "200, hash matched",
+  "contact_validation": 422,
+  "contact_origin_guard": 403,
+  "runtime": {
+    "schema": 5,
+    "metrics_query_ok": true,
+    "latency_samples": 0,
+    "proxy_verified": true,
+    "nlu_engine": "legacy"
+  },
+  "other_env_preserved": true,
+  "worker_registered": true,
+  "host_poller_updated": true,
+  "autodeploy_active": "inactive"
+}

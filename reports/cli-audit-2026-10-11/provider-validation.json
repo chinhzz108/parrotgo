@@ -1,0 +1,69 @@
+[
+  {
+    "name": "empty",
+    "passed": true,
+    "error_code": "empty_response"
+  },
+  {
+    "name": "malformed",
+    "passed": true,
+    "error_code": "invalid_response"
+  },
+  {
+    "name": "array",
+    "passed": true,
+    "error_code": "invalid_response"
+  },
+  {
+    "name": "missing_fields",
+    "passed": true,
+    "error_code": "invalid_response"
+  },
+  {
+    "name": "wrong_types",
+    "passed": true,
+    "error_code": "invalid_response"
+  },
+  {
+    "name": "unknown_intent",
+    "passed": true,
+    "result": {
+      "intents": [
+        "unclear"
+      ],
+      "primary_intent": "unclear",
+      "extracted_slots": [],
+      "addressed_slots": [],
+      "clarification_response": null,
+      "confidence": 1.0
+    }
+  },
+  {
+    "name": "unknown_slot",
+    "passed": true,
+    "result": {
+      "intents": [
+        "unclear"
+      ],
+      "primary_intent": "unclear",
+      "extracted_slots": [],
+      "addressed_slots": [],
+      "clarification_response": null,
+      "confidence": 1.0
+    }
+  },
+  {
+    "name": "valid",
+    "passed": true,
+    "result": {
+      "intents": [
+        "chit_chat"
+      ],
+      "primary_intent": "chit_chat",
+      "extracted_slots": [],
+      "addressed_slots": [],
+      "clarification_response": null,
+      "confidence": 0.9
+    }
+  }
+]

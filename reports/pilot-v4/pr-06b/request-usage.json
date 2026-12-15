@@ -1,0 +1,26 @@
+{
+  "run_id": "address-live-20261016-final",
+  "environment": "staging-local-evaluation",
+  "dataset": "eval/address/cases.example.jsonl",
+  "split": "development",
+  "synthetic_cases_run": 10,
+  "max_http_requests": 20,
+  "actual_http_requests": 20,
+  "autocomplete_requests": 11,
+  "place_requests": 9,
+  "http_status_counts": {"200": 20},
+  "budget_stop": "stopped before request 21",
+  "retry_count": 0,
+  "fallback_count": 0,
+  "timeouts": 0,
+  "latency_ms": {"p50": 70.50, "p95": 260.82},
+  "provider_endpoints": [
+    "https://maps.vietmap.vn/api/autocomplete/v4",
+    "https://maps.vietmap.vn/api/place/v4"
+  ],
+  "secrets_logged": false,
+  "production_database_touched": false,
+  "other_providers_called": false,
+  "ground_truth_accuracy_claim": false,
+  "note": "All cases were synthetic development fixtures. The run is evaluation evidence, not production accuracy evidence."
+}

@@ -1,0 +1,108 @@
+[
+  {
+    "probe": "live_postfilter_removes_factual_passengers",
+    "provider_calls_stubbed": 1,
+    "provider_passengers": 5,
+    "result_slots": [],
+    "questions": [
+      "xe nào phù hợp?"
+    ]
+  },
+  {
+    "probe": "first_answer_has_no_greeting_focus",
+    "address_role_needed": "Hồ Tây",
+    "pickup_raw": null,
+    "action": {
+      "action_type": "general_reply",
+      "target_slots": [],
+      "metadata": {
+        "type": "address_role",
+        "phrase": "Hồ Tây",
+        "has_pending_suggestion": false
+      }
+    }
+  },
+  {
+    "probe": "redial_same_customer_starts_empty_checkpoint",
+    "new_session_id": true,
+    "resumed_state": false,
+    "old_state_still_exists_in_old_runner": true
+  },
+  {
+    "probe": "repeated_silence_has_no_escalation_budget",
+    "timeouts": 5,
+    "fallback_count": 0,
+    "is_terminal": false,
+    "action": {
+      "action_type": "general_reply",
+      "target_slots": [
+        "pickup"
+      ],
+      "metadata": {
+        "type": "support_choice",
+        "has_pending_suggestion": false
+      }
+    }
+  },
+  {
+    "probe": "unverified_catalog_bypasses_live_map",
+    "catalog_verified": false,
+    "tool_status": "SUCCESS",
+    "provider_calls": 0,
+    "still_requires_confirmation": true
+  },
+  {
+    "probe": "validator_does_not_ground_value_or_gate_confidence",
+    "source": "4 chỗ",
+    "accepted_value": "oto_7_cho",
+    "confidence": 0.0,
+    "note": "Malformed provider output probe, not proof provider emits this on real audio."
+  },
+  {
+    "probe": "useful_audio_counts_segments_not_first_per_turn",
+    "turns": 1,
+    "response_segments": 2,
+    "first_audio_samples": 1,
+    "useful_audio_samples": 2
+  },
+  {
+    "probe": "server_delivery_does_not_know_browser_muted",
+    "client_speaker_muted": true,
+    "server_question_delivered": true,
+    "approval_classification": "content",
+    "note": "Server mock plus separate actual browser-handler probe; physical playback not measured."
+  },
+  {
+    "probe": "partial_without_final_stalls",
+    "partial_retained": true,
+    "answer_timer_armed": false,
+    "recovery_timer_armed": false,
+    "core_calls": 0,
+    "audio_count": 0,
+    "wait_multiple_of_answer_timeout": 3
+  },
+  {
+    "probe": "split_natural_request_drops_preparing_prefix",
+    "continuation_recognized": false,
+    "submitted_text": "đến Lăng Bác",
+    "retained_prefix_submitted": false
+  },
+  {
+    "probe": "synchronous_commit_blocks_audio_loop",
+    "timer_due_ms": 10,
+    "timer_actual_ms": 133.76,
+    "simulated_commit_delay_ms": 120
+  },
+  {
+    "probe": "playback_callback_has_no_response_guard",
+    "current_response_tail": "cần đọc.",
+    "old_event_identity_check": false,
+    "note": "Injected late event; actual network occurrence rate unmeasured."
+  },
+  {
+    "probe": "terminal_controller_does_not_close_session",
+    "controller_closed": false,
+    "answer_timer_armed": false,
+    "room_shutdown_in_controller": false
+  }
+]

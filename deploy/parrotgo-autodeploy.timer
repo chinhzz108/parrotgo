@@ -1,0 +1,10 @@
+[Unit]
+Description=Check GHCR for tested ParrotGo release every minute
+
+[Timer]
+OnBootSec=2min
+OnUnitInactiveSec=60s
+Unit=parrotgo-autodeploy.service
+
+[Install]
+WantedBy=timers.target

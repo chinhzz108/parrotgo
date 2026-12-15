@@ -1,0 +1,32 @@
+{
+  "schema_version": 2,
+  "places": [
+    {
+      "place_id": "vincom_ba_trieu_hn",
+      "name": "Vincom Center Bà Triệu",
+      "ward": "Phường Hai Bà Trưng",
+      "province": "Hà Nội",
+      "aliases": [
+        "vincom",
+        "vincom hà nội",
+        "vincom center",
+        "vincom bà triệu",
+        "vincom center bà triệu"
+      ]
+    },
+    {
+      "place_id": "vincom_royal_city_hn",
+      "name": "Vincom Mega Mall Royal City",
+      "ward": "Phường Thanh Xuân",
+      "province": "Hà Nội",
+      "aliases": [
+        "vincom",
+        "vincom hà nội",
+        "vincom mega mall",
+        "royal city",
+        "vincom royal city",
+        "vincom mega mall royal city"
+      ]
+    }
+  ]
+}

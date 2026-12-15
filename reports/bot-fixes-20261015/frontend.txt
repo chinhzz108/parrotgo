@@ -1,0 +1,40 @@
+TAP version 13
+# 10 groups passed: maintenance errors, CSRF details, safe server errors, guest, offline UI, production guard, missing-config guard, profile save, active-call logout guard, logout
+# Subtest: tests\\test_customer_account.cjs
+ok 1 - tests\\test_customer_account.cjs
+  ---
+  duration_ms: 115.735
+  ...
+# 5 groups passed: waiting, owned operator, booked actions, other device, callback and pause
+# Subtest: tests\\test_dashboard_actions.cjs
+ok 2 - tests\\test_dashboard_actions.cjs
+  ---
+  duration_ms: 97.5118
+  ...
+# 11 passed: setup placement, bottom call placement, callback visibility, invitation actions, stable controls, single notice, closed request, compact handoff
+# Subtest: tests\\test_dashboard_customer.cjs
+ok 3 - tests\\test_dashboard_customer.cjs
+  ---
+  duration_ms: 100.1707
+  ...
+# 7 passed: SSE event forwarding, error handling, no-argument handlers, detail cleanup, hidden detail, manual detail navigation, no scrolling on realtime
+# Subtest: tests\\test_dashboard_events.cjs
+ok 4 - tests\\test_dashboard_events.cjs
+  ---
+  duration_ms: 99.4426
+  ...
+# 8 passed: stable DOM, stable row children, serialized fetch, stale response guard, latest history view, event coalescing, single refresh, stable final view
+# Subtest: tests\\test_dashboard_refresh.cjs
+ok 5 - tests\\test_dashboard_refresh.cjs
+  ---
+  duration_ms: 139.0133
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 206.7801

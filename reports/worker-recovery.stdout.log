@@ -1,0 +1,452 @@
+2026-10-12 06:05:18,094 - [36mDEBUG[0m asyncio - Using proactor: IocpProactor [90m[0m
+2026-10-12 06:05:18,098 - [36mDEBUG[0m livekit.agents - no system trust store found, setting SSL_CERT_FILE to the certifi bundle [90m[0m
+2026-10-12 06:05:18,098 - [32mINFO[0m livekit.agents - starting worker [90m{"version": "1.8.6", "rtc-version": "1.1.20"}[0m
+2026-10-12 06:05:18,099 - [32mINFO[0m livekit.agents - plugin registered [90m{"plugin": "livekit.plugins.openai", "version": "1.8.6"}[0m
+2026-10-12 06:05:18,099 - [32mINFO[0m livekit.agents - plugin registered [90m{"plugin": "livekit.plugins.azure", "version": "1.8.6"}[0m
+2026-10-12 06:05:18,099 - [32mINFO[0m livekit.agents - plugin registered [90m{"plugin": "livekit.plugins.silero", "version": "1.8.6"}[0m
+2026-10-12 06:05:18,101 - [32mINFO[0m livekit.agents - HTTP server listening on :55532 [90m[0m
+2026-10-12 06:05:18,121 - [32mINFO[0m livekit.agents - registered worker [90m{"agent_name": "", "deployment": "", "id": "AW_MGZVv8efAvcD", "url": "ws://127.0.0.1:7880", "region": "", "protocol": 17}[0m
+2026-10-12 06:06:21,145 - [32mINFO[0m livekit.agents - received job request [90m{"job_id": "AJ_aGn7Z5zCMLAd", "dispatch_id": "AD_sK4sPftQfaVV", "room": "parrotgo-call-74b71195", "room_id": "RM_gCXfmGoh2TwE", "agent_name": "", "resuming": false, "enable_recording": false}[0m
+2026-10-12 06:06:21,160 - [36mDEBUG[0m livekit.agents - received assignment [90m{"agent_name": "", "room_id": "RM_gCXfmGoh2TwE", "room": "parrotgo-call-74b71195", "job_id": "AJ_aGn7Z5zCMLAd", "dispatch_id": "AD_sK4sPftQfaVV", "enable_recording": false}[0m
+2026-10-12 06:06:21,161 - [33mWARNING[0m livekit.agents - no warmed process available for job, waiting for one to be created [90m{"job_id": "AJ_aGn7Z5zCMLAd"}[0m
+2026-10-12 06:06:21,186 - [32mINFO[0m livekit.agents - initializing job runner [90m{"tid": 9264}[0m
+2026-10-12 06:06:21,190 - [36mDEBUG[0m livekit.agents - preloaded av [90m{"elapsed": 0.0}[0m
+2026-10-12 06:06:21,547 - [36mDEBUG[0m livekit.agents - preloaded the local inference models [90m{"elapsed": 0.356}[0m
+2026-10-12 06:06:21,559 - [36mDEBUG[0m livekit.agents - preloaded the livekit-rtc native library [90m{"elapsed": 0.004}[0m
+2026-10-12 06:06:22,602 - [33mWARNING[0m livekit.agents - event loop blocked for 221ms; synchronous work on the agent loop delays audio and turn handling, move it to a thread or an async client [90m{"duration": 0.2208, "threshold": 0.1, "gc_time": 0.0, "cpu_time": 0.0, "stack": "# no sample: the block ended before the watchdog looked"}[0m
+2026-10-12 06:06:22,964 - [36mDEBUG[0m livekit.agents - preloaded the openai SDK resources [90m{"elapsed": 1.403}[0m
+2026-10-12 06:06:23,095 - [36mDEBUG[0m livekit.agents - preloaded the httpx client [90m{"elapsed": 0.123}[0m
+2026-10-12 06:06:23,477 - [32mINFO[0m src.services.latency - turn_latency_ms={'session_init': 2.29, 'nlu': 4.55, 'reducer': 0.27, 'policy': 0.06, 'response': 0.62, 'persistence': 19.24, 'turn_total': 88.47} [90m[0m
+2026-10-12 06:06:23,481 - [32mINFO[0m livekit.agents - job runner initialized [90m{"tid": 9264, "elapsed_time": 2.29}[0m
+2026-10-12 06:06:23,482 - [36mDEBUG[0m asyncio - Using proactor: IocpProactor [90m[0m
+2026-10-12 06:06:23,806 - [33mWARNING[0m livekit.agents - metrics_collected is deprecated. Use session_usage_updated for usage tracking and ChatMessage.metrics for per-turn latency. [90m[0m
+2026-10-12 06:06:23,825 - [36mDEBUG[0m livekit.agents - input stream detached [90m{"participant": null, "source": "SOURCE_UNKNOWN", "accepted_sources": ["SOURCE_MICROPHONE"]}[0m
+2026-10-12 06:06:23,830 - [32mINFO[0m livekit.agents - RoomIO linked to participant [90m{"lk.pii.participant_identity": "caller-0912345678", "lk.pii.room_name": "parrotgo-call-74b71195"}[0m
+2026-10-12 06:06:23,856 - [33mWARNING[0m livekit.agents - event loop blocked for 135ms at "C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\logging\__init__.py", line 1137, in flush; synchronous work on the agent loop delays audio and turn handling, move it to a thread or an async client [90m{"duration": 0.1347, "threshold": 0.1, "gc_time": 0.0, "cpu_time": 0.1094, "task": "job_user_entrypoint", "stack": "# loop thread sampled 105ms into the stall\n  File \"E:\\ParrotGo\\src\\livekit_agent.py\", line 375, in entrypoint\n  File \"E:\\ParrotGo\\.venv\\Lib\\site-packages\\livekit\\agents\\voice\\agent_session.py\", line 1072, in start\n  File \"E:\\ParrotGo\\.venv\\Lib\\site-packages\\livekit\\agents\\voice\\room_io\\room_io.py\", line 198, in start\n  File \"E:\\ParrotGo\\.venv\\Lib\\site-packages\\livekit\\agents\\voice\\io.py\", line 665, in audio\n  File \"E:\\ParrotGo\\.venv\\Lib\\site-packages\\livekit\\agents\\voice\\room_io\\_input.py\", line 100, in on_detached\n  File \"C:\\Users\\vanuo\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\logging\\__init__.py\", line 1508, in debug\n  File \"C:\\Users\\vanuo\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\logging\\__init__.py\", line 1665, in _log\n  File \"C:\\Users\\vanuo\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\logging\\__init__.py\", line 1681, in handle\n  File \"C:\\Users\\vanuo\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\logging\\__init__.py\", line 1741, in callHandlers\n  File \"C:\\Users\\vanuo\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\logging\\__init__.py\", line 1027, in handle\n  File \"C:\\Users\\vanuo\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\logging\\__init__.py\", line 1155, in emit\n  File \"C:\\Users\\vanuo\\AppData\\Local\\Programs\\Python\\Python314\\Lib\\logging\\__init__.py\", line 1137, in flush"}[0m
+2026-10-12 06:06:23,872 - [36mDEBUG[0m livekit.agents - using audio io: `RoomIO` -> `AgentSession` -> `TranscriptSynchronizer` -> `AudioSinkProxy` -> `RoomIO` [90m[0m
+2026-10-12 06:06:23,874 - [36mDEBUG[0m livekit.agents - using transcript io: `AgentSession` -> `TranscriptSynchronizer` -> `RoomIO` [90m[0m
+2026-10-12 06:06:24,703 - [36mDEBUG[0m livekit.agents - http_session(): creating a new httpclient ctx [90m[0m
+2026-10-12 06:06:24,804 - [33mWARNING[0m livekit.agents - failed to synthesize speech: Cannot connect to host southeastasia.tts.speech.microsoft.com:443 ssl:default [Access is denied] (caused by PermissionError: [WinError 5] Access is denied), retrying in 0.1s [90m{"tts": "livekit.plugins.azure.tts.TTS", "attempt": 1, "streamed": false}[0m
+2026-10-12 06:06:24,916 - [33mWARNING[0m livekit.agents - failed to synthesize speech: Cannot connect to host southeastasia.tts.speech.microsoft.com:443 ssl:default [Access is denied] (caused by PermissionError: [WinError 5] Access is denied), retrying in 2.0s [90m{"tts": "livekit.plugins.azure.tts.TTS", "attempt": 2, "streamed": false}[0m
+2026-10-12 06:06:25,052 - [33mWARNING[0m livekit.plugins.azure - Speech recognition canceled: CancellationDetails(reason=CancellationReason.Error, error_details="Connection failed (no connection to the remote host). Internal error: 1. Error details: Failed with error: WS_OPEN_ERROR_UNDERLYING_IO_OPEN_FAILED (code=10013: An attempt was made to access a socket in a way forbidden by its access permissions.)
+wss://southeastasia.stt.speech.microsoft.com/stt/speech/universal/v2
+X-ConnectionId: b674835a412247ed9d9b09f61a0525a7 SessionId: b674835a412247ed9d9b09f61a0525a7") [90m{"code": "CancellationErrorCode.ConnectionFailure", "reason": "CancellationReason.Error", "error_details": "Connection failed (no connection to the remote host). Internal error: 1. Error details: Failed with error: WS_OPEN_ERROR_UNDERLYING_IO_OPEN_FAILED (code=10013: An attempt was made to access a socket in a way forbidden by its access permissions.)\nwss://southeastasia.stt.speech.microsoft.com/stt/speech/universal/v2\nX-ConnectionId: b674835a412247ed9d9b09f61a0525a7 SessionId: b674835a412247ed9d9b09f61a0525a7"}[0m
+2026-10-12 06:06:25,062 - [33mWARNING[0m livekit.agents - failed to recognize speech: Azure STT canceled: Connection failed (no connection to the remote host). Internal error: 1. Error details: Failed with error: WS_OPEN_ERROR_UNDERLYING_IO_OPEN_FAILED (code=10013: An attempt was made to access a socket in a way forbidden by its access permissions.)
+wss://southeastasia.stt.speech.microsoft.com/stt/speech/universal/v2
+X-ConnectionId: b674835a412247ed9d9b09f61a0525a7 SessionId: b674835a412247ed9d9b09f61a0525a7 (CancellationErrorCode.ConnectionFailure), retrying in 0.1s [90m{"stt": "livekit.plugins.azure.stt.STT", "attempt": 0, "streamed": true}[0m
+2026-10-12 06:06:26,223 - [33mWARNING[0m livekit.plugins.azure - Speech recognition canceled: CancellationDetails(reason=CancellationReason.Error, error_details="Connection failed (no connection to the remote host). Internal error: 1. Error details: Failed with error: WS_OPEN_ERROR_UNDERLYING_IO_OPEN_FAILED (code=10013: An attempt was made to access a socket in a way forbidden by its access permissions.)
+wss://southeastasia.stt.speech.microsoft.com/stt/speech/universal/v2
+X-ConnectionId: a9e141298a7f40659512cdcec72abd0b SessionId: a9e141298a7f40659512cdcec72abd0b") [90m{"code": "CancellationErrorCode.ConnectionFailure", "reason": "CancellationReason.Error", "error_details": "Connection failed (no connection to the remote host). Internal error: 1. Error details: Failed with error: WS_OPEN_ERROR_UNDERLYING_IO_OPEN_FAILED (code=10013: An attempt was made to access a socket in a way forbidden by its access permissions.)\nwss://southeastasia.stt.speech.microsoft.com/stt/speech/universal/v2\nX-ConnectionId: a9e141298a7f40659512cdcec72abd0b SessionId: a9e141298a7f40659512cdcec72abd0b"}[0m
+2026-10-12 06:06:26,236 - [33mWARNING[0m livekit.agents - failed to recognize speech: Azure STT canceled: Connection failed (no connection to the remote host). Internal error: 1. Error details: Failed with error: WS_OPEN_ERROR_UNDERLYING_IO_OPEN_FAILED (code=10013: An attempt was made to access a socket in a way forbidden by its access permissions.)
+wss://southeastasia.stt.speech.microsoft.com/stt/speech/universal/v2
+X-ConnectionId: a9e141298a7f40659512cdcec72abd0b SessionId: a9e141298a7f40659512cdcec72abd0b (CancellationErrorCode.ConnectionFailure), retrying in 2.0s [90m{"stt": "livekit.plugins.azure.stt.STT", "attempt": 1, "streamed": true}[0m
+2026-10-12 06:06:26,949 - [33mWARNING[0m livekit.agents - failed to synthesize speech: Cannot connect to host southeastasia.tts.speech.microsoft.com:443 ssl:default [Access is denied] (caused by PermissionError: [WinError 5] Access is denied), retrying in 2.0s [90m{"tts": "livekit.plugins.azure.tts.TTS", "attempt": 3, "streamed": false}[0m
+2026-10-12 06:06:28,980 - [31mERROR[0m livekit.agents - Error in _tts_inference_task [90m[0m
+Traceback (most recent call last):
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\connector.py", line 1322, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohappyeyeballs\impl.py", line 124, in start_connection
+    raise first_exception
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohappyeyeballs\impl.py", line 75, in start_connection
+    sock = await _connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohappyeyeballs\impl.py", line 210, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File "C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\asyncio\proactor_events.py", line 724, in sock_connect
+    return await self._proactor.connect(sock, address)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\asyncio\windows_events.py", line 807, in _poll
+    value = callback(transferred, key, ov)
+  File "C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\asyncio\windows_events.py", line 600, in finish_connect
+    ov.getresult()
+    ~~~~~~~~~~~~^^
+PermissionError: [WinError 5] Access is denied
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\plugins\azure\tts.py", line 315, in _run
+    async with self._tts._ensure_session().post(
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        url=self._opts.get_endpoint_url(),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        timeout=aiohttp.ClientTimeout(total=30, sock_connect=self._conn_options.timeout),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as resp:
+    ^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\client.py", line 1756, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\client.py", line 900, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\client.py", line 854, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\connector.py", line 665, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\connector.py", line 1263, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\connector.py", line 1641, in _create_direct_connection
+    raise last_exc
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\connector.py", line 1610, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\connector.py", line 1345, in _wrap_create_connection
+    raise client_error(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host southeastasia.tts.speech.microsoft.com:443 ssl:default [Access is denied]
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\utils\log.py", line 17, in async_fn_logs
+    return await fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\opentelemetry\util\_decorator.py", line 61, in async_wrapper
+    return await func(*args, **kwargs)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\voice\generation.py", line 509, in _tts_inference_task
+    async for audio_frame in tts_node:
+    ...<19 lines>...
+        audio_duration += audio_frame.duration
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\voice\agent.py", line 630, in tts_node
+    async for ev in stream:
+        yield ev.frame
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\tts\tts.py", line 802, in __anext__
+    raise exc  # noqa: B904
+    ^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\tts\tts.py", line 546, in _traceable_main_task
+    await self._main_task()
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\tts\tts.py", line 591, in _main_task
+    await self._run(output_emitter)
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\tts\stream_adapter.py", line 195, in _run
+    await asyncio.gather(*tasks)
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\tts\stream_adapter.py", line 185, in _synthesize
+    async for audio in tts_stream:
+        output_emitter.push_frame(audio.frame)
+        duration += audio.frame.duration
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\tts\tts.py", line 467, in __anext__
+    raise exc  # noqa: B904
+    ^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\tts\tts.py", line 302, in _traceable_main_task
+    await self._main_task()
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\tts\tts.py", line 394, in _main_task
+    await self._run(output_emitter)
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\plugins\azure\tts.py", line 335, in _run
+    raise APIConnectionError(str(e)) from e
+livekit.agents._exceptions.APIConnectionError: Cannot connect to host southeastasia.tts.speech.microsoft.com:443 ssl:default [Access is denied] (caused by PermissionError: [WinError 5] Access is denied)
+2026-10-12 06:06:29,085 - [31mERROR[0m livekit.agents - Error in _tts_task [90m[0m
+Traceback (most recent call last):
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\connector.py", line 1322, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohappyeyeballs\impl.py", line 124, in start_connection
+    raise first_exception
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohappyeyeballs\impl.py", line 75, in start_connection
+    sock = await _connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohappyeyeballs\impl.py", line 210, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File "C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\asyncio\proactor_events.py", line 724, in sock_connect
+    return await self._proactor.connect(sock, address)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\asyncio\windows_events.py", line 807, in _poll
+    value = callback(transferred, key, ov)
+  File "C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\asyncio\windows_events.py", line 600, in finish_connect
+    ov.getresult()
+    ~~~~~~~~~~~~^^
+PermissionError: [WinError 5] Access is denied
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\plugins\azure\tts.py", line 315, in _run
+    async with self._tts._ensure_session().post(
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        url=self._opts.get_endpoint_url(),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        timeout=aiohttp.ClientTimeout(total=30, sock_connect=self._conn_options.timeout),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as resp:
+    ^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\client.py", line 1756, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\client.py", line 900, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\client.py", line 854, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\connector.py", line 665, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\connector.py", line 1263, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\connector.py", line 1641, in _create_direct_connection
+    raise last_exc
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\connector.py", line 1610, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\connector.py", line 1345, in _wrap_create_connection
+    raise client_error(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host southeastasia.tts.speech.microsoft.com:443 ssl:default [Access is denied]
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\utils\log.py", line 17, in async_fn_logs
+    return await fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\voice\agent_activity.py", line 3127, in _tts_task
+    await self._tts_task_impl(
+    ...<6 lines>...
+    )
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\voice\agent_activity.py", line 3280, in _tts_task_impl
+    raise exc
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\utils\log.py", line 17, in async_fn_logs
+    return await fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\opentelemetry\util\_decorator.py", line 61, in async_wrapper
+    return await func(*args, **kwargs)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\voice\generation.py", line 509, in _tts_inference_task
+    async for audio_frame in tts_node:
+    ...<19 lines>...
+        audio_duration += audio_frame.duration
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\voice\agent.py", line 630, in tts_node
+    async for ev in stream:
+        yield ev.frame
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\tts\tts.py", line 802, in __anext__
+    raise exc  # noqa: B904
+    ^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\tts\tts.py", line 546, in _traceable_main_task
+    await self._main_task()
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\tts\tts.py", line 591, in _main_task
+    await self._run(output_emitter)
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\tts\stream_adapter.py", line 195, in _run
+    await asyncio.gather(*tasks)
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\tts\stream_adapter.py", line 185, in _synthesize
+    async for audio in tts_stream:
+        output_emitter.push_frame(audio.frame)
+        duration += audio.frame.duration
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\tts\tts.py", line 467, in __anext__
+    raise exc  # noqa: B904
+    ^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\tts\tts.py", line 302, in _traceable_main_task
+    await self._main_task()
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\tts\tts.py", line 394, in _main_task
+    await self._run(output_emitter)
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\plugins\azure\tts.py", line 335, in _run
+    raise APIConnectionError(str(e)) from e
+livekit.agents._exceptions.APIConnectionError: Cannot connect to host southeastasia.tts.speech.microsoft.com:443 ssl:default [Access is denied] (caused by PermissionError: [WinError 5] Access is denied)
+2026-10-12 06:06:29,294 - [33mWARNING[0m livekit.plugins.azure - Speech recognition canceled: CancellationDetails(reason=CancellationReason.Error, error_details="Connection failed (no connection to the remote host). Internal error: 1. Error details: Failed with error: WS_OPEN_ERROR_UNDERLYING_IO_OPEN_FAILED (code=10013: An attempt was made to access a socket in a way forbidden by its access permissions.)
+wss://southeastasia.stt.speech.microsoft.com/stt/speech/universal/v2
+X-ConnectionId: cbe07352b5334097a1deaea930d770b0 SessionId: cbe07352b5334097a1deaea930d770b0") [90m{"code": "CancellationErrorCode.ConnectionFailure", "reason": "CancellationReason.Error", "error_details": "Connection failed (no connection to the remote host). Internal error: 1. Error details: Failed with error: WS_OPEN_ERROR_UNDERLYING_IO_OPEN_FAILED (code=10013: An attempt was made to access a socket in a way forbidden by its access permissions.)\nwss://southeastasia.stt.speech.microsoft.com/stt/speech/universal/v2\nX-ConnectionId: cbe07352b5334097a1deaea930d770b0 SessionId: cbe07352b5334097a1deaea930d770b0"}[0m
+2026-10-12 06:06:29,301 - [33mWARNING[0m livekit.agents - failed to recognize speech: Azure STT canceled: Connection failed (no connection to the remote host). Internal error: 1. Error details: Failed with error: WS_OPEN_ERROR_UNDERLYING_IO_OPEN_FAILED (code=10013: An attempt was made to access a socket in a way forbidden by its access permissions.)
+wss://southeastasia.stt.speech.microsoft.com/stt/speech/universal/v2
+X-ConnectionId: cbe07352b5334097a1deaea930d770b0 SessionId: cbe07352b5334097a1deaea930d770b0 (CancellationErrorCode.ConnectionFailure), retrying in 2.0s [90m{"stt": "livekit.plugins.azure.stt.STT", "attempt": 2, "streamed": true}[0m
+2026-10-12 06:06:29,948 - [32mINFO[0m livekit.agents - closing agent session due to participant disconnect (disable via `RoomInputOptions.close_on_disconnect=False`) [90m{"room": "parrotgo-call-74b71195", "participant": "caller-0912345678", "reason": "CLIENT_INITIATED"}[0m
+2026-10-12 06:06:29,958 - [36mDEBUG[0m livekit.agents - input stream detached [90m{"participant": "caller-0912345678", "source": "SOURCE_UNKNOWN", "accepted_sources": ["SOURCE_MICROPHONE"]}[0m
+2026-10-12 06:06:32,320 - [36mDEBUG[0m livekit.agents - session closed [90m{"reason": "participant_disconnected", "error": null}[0m
+2026-10-12 06:06:49,323 - [36mDEBUG[0m livekit.agents - shutting down job task [90m{"reason": "parent process shutdown", "user_initiated": false}[0m
+2026-10-12 06:06:49,334 - [36mDEBUG[0m livekit.agents - job exiting [90m{"reason": "parent process shutdown", "tid": 9264, "job_id": "AJ_aGn7Z5zCMLAd", "room": "parrotgo-call-74b71195", "room_id": "RM_gCXfmGoh2TwE"}[0m
+2026-10-12 06:06:49,338 - [36mDEBUG[0m livekit.agents - http_session(): closing the httpclient ctx [90m[0m
+2026-10-12 07:06:52,368 - [33mWARNING[0m livekit.agents - event loop blocked for 143ms; synchronous work on the agent loop delays audio and turn handling, move it to a thread or an async client [90m{"duration": 0.1426, "threshold": 0.1, "gc_time": 0.0, "cpu_time": 0.0, "stack": "# no sample: the block ended before the watchdog looked"}[0m
+2026-10-12 07:09:23,387 - [33mWARNING[0m livekit.agents - failed to connect to livekit, retrying in 0s [90m{"retry_count": 1, "max_retry": 16, "error": "message='worker connection closed unexpectedly', status_code=1006, retryable=True, body=msg.data=None msg.extra=None"}[0m
+2026-10-12 07:09:25,444 - [33mWARNING[0m livekit.agents - failed to connect to livekit, retrying in 2s [90m{"retry_count": 2, "max_retry": 16, "error": "Cannot connect to host 127.0.0.1:7880 ssl:default [The remote computer refused the network connection]"}[0m
+2026-10-12 07:09:29,503 - [33mWARNING[0m livekit.agents - failed to connect to livekit, retrying in 4s [90m{"retry_count": 3, "max_retry": 16, "error": "Cannot connect to host 127.0.0.1:7880 ssl:default [The remote computer refused the network connection]"}[0m
+2026-10-12 07:09:35,560 - [33mWARNING[0m livekit.agents - failed to connect to livekit, retrying in 6s [90m{"retry_count": 4, "max_retry": 16, "error": "Cannot connect to host 127.0.0.1:7880 ssl:default [The remote computer refused the network connection]"}[0m
+2026-10-12 07:09:43,596 - [33mWARNING[0m livekit.agents - failed to connect to livekit, retrying in 8s [90m{"retry_count": 5, "max_retry": 16, "error": "Cannot connect to host 127.0.0.1:7880 ssl:default [The remote computer refused the network connection]"}[0m
+2026-10-12 07:09:53,644 - [33mWARNING[0m livekit.agents - failed to connect to livekit, retrying in 10s [90m{"retry_count": 6, "max_retry": 16, "error": "Cannot connect to host 127.0.0.1:7880 ssl:default [The remote computer refused the network connection]"}[0m
+2026-10-12 07:10:05,690 - [33mWARNING[0m livekit.agents - failed to connect to livekit, retrying in 10s [90m{"retry_count": 7, "max_retry": 16, "error": "Cannot connect to host 127.0.0.1:7880 ssl:default [The remote computer refused the network connection]"}[0m
+2026-10-12 07:10:17,754 - [33mWARNING[0m livekit.agents - failed to connect to livekit, retrying in 10s [90m{"retry_count": 8, "max_retry": 16, "error": "Cannot connect to host 127.0.0.1:7880 ssl:default [The remote computer refused the network connection]"}[0m
+2026-10-12 07:10:29,796 - [33mWARNING[0m livekit.agents - failed to connect to livekit, retrying in 10s [90m{"retry_count": 9, "max_retry": 16, "error": "Cannot connect to host 127.0.0.1:7880 ssl:default [The remote computer refused the network connection]"}[0m
+2026-10-12 07:10:41,862 - [33mWARNING[0m livekit.agents - failed to connect to livekit, retrying in 10s [90m{"retry_count": 10, "max_retry": 16, "error": "Cannot connect to host 127.0.0.1:7880 ssl:default [The remote computer refused the network connection]"}[0m
+2026-10-12 07:10:53,911 - [33mWARNING[0m livekit.agents - failed to connect to livekit, retrying in 10s [90m{"retry_count": 11, "max_retry": 16, "error": "Cannot connect to host 127.0.0.1:7880 ssl:default [The remote computer refused the network connection]"}[0m
+2026-10-12 07:11:05,964 - [33mWARNING[0m livekit.agents - failed to connect to livekit, retrying in 10s [90m{"retry_count": 12, "max_retry": 16, "error": "Cannot connect to host 127.0.0.1:7880 ssl:default [The remote computer refused the network connection]"}[0m
+2026-10-12 07:11:18,004 - [33mWARNING[0m livekit.agents - failed to connect to livekit, retrying in 10s [90m{"retry_count": 13, "max_retry": 16, "error": "Cannot connect to host 127.0.0.1:7880 ssl:default [The remote computer refused the network connection]"}[0m
+2026-10-12 07:11:30,045 - [33mWARNING[0m livekit.agents - failed to connect to livekit, retrying in 10s [90m{"retry_count": 14, "max_retry": 16, "error": "Cannot connect to host 127.0.0.1:7880 ssl:default [The remote computer refused the network connection]"}[0m
+2026-10-12 07:11:42,084 - [33mWARNING[0m livekit.agents - failed to connect to livekit, retrying in 10s [90m{"retry_count": 15, "max_retry": 16, "error": "Cannot connect to host 127.0.0.1:7880 ssl:default [The remote computer refused the network connection]"}[0m
+2026-10-12 07:11:54,126 - [33mWARNING[0m livekit.agents - failed to connect to livekit, retrying in 10s [90m{"retry_count": 16, "max_retry": 16, "error": "Cannot connect to host 127.0.0.1:7880 ssl:default [The remote computer refused the network connection]"}[0m
+2026-10-12 07:12:06,185 - [31mERROR[0m livekit.agents - Error in _connection_task [90m[0m
+Traceback (most recent call last):
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\utils\log.py", line 17, in async_fn_logs
+    return await fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\worker.py", line 1158, in _connection_task
+    raise RuntimeError(
+        f"failed to connect to livekit after {retry_count} attempts",
+    ) from None
+RuntimeError: failed to connect to livekit after 16 attempts
+2026-10-12 07:12:06,205 - [31mERROR[0m livekit.agents - worker failed [90m[0m
+Traceback (most recent call last):
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\cli\cli.py", line 395, in _worker_run
+    await server.run(devmode=devmode, unregistered=False)
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\worker.py", line 855, in run
+    await self._close_future
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\utils\log.py", line 17, in async_fn_logs
+    return await fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\worker.py", line 1158, in _connection_task
+    raise RuntimeError(
+        f"failed to connect to livekit after {retry_count} attempts",
+    ) from None
+RuntimeError: failed to connect to livekit after 16 attempts
+2026-10-12 07:12:06,209 - [32mINFO[0m livekit.agents - shutting down worker [90m{"id": "AW_MGZVv8efAvcD"}[0m
+2026-10-12 07:12:06,589 - [31mERROR[0m asyncio - Task exception was never retrieved
+future: <Task finished name='AgentActivity.tts_say' coro=<AgentActivity._create_speech_task.<locals>._context_aware_coro() done, defined at E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\voice\agent_activity.py:959> exception=APIConnectionError('Cannot connect to host southeastasia.tts.speech.microsoft.com:443 ssl:default [Access is denied]', body=None, retryable=True)> [90m[0m
+Traceback (most recent call last):
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\connector.py", line 1322, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohappyeyeballs\impl.py", line 124, in start_connection
+    raise first_exception
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohappyeyeballs\impl.py", line 75, in start_connection
+    sock = await _connect_sock(
+           ^^^^^^^^^^^^^^^^^^^^
+    ...<6 lines>...
+    )
+    ^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohappyeyeballs\impl.py", line 210, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File "C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\asyncio\proactor_events.py", line 724, in sock_connect
+    return await self._proactor.connect(sock, address)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\asyncio\windows_events.py", line 807, in _poll
+    value = callback(transferred, key, ov)
+  File "C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\asyncio\windows_events.py", line 600, in finish_connect
+    ov.getresult()
+    ~~~~~~~~~~~~^^
+PermissionError: [WinError 5] Access is denied
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\plugins\azure\tts.py", line 315, in _run
+    async with self._tts._ensure_session().post(
+               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        url=self._opts.get_endpoint_url(),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+        timeout=aiohttp.ClientTimeout(total=30, sock_connect=self._conn_options.timeout),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ) as resp:
+    ^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\client.py", line 1756, in __aenter__
+    self._resp: _RetType_co = await self._coro
+                              ^^^^^^^^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\client.py", line 900, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\client.py", line 854, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\connector.py", line 665, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\connector.py", line 1263, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\connector.py", line 1641, in _create_direct_connection
+    raise last_exc
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\connector.py", line 1610, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "E:\ParrotGo\.venv\Lib\site-packages\aiohttp\connector.py", line 1345, in _wrap_create_connection
+    raise client_error(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host southeastasia.tts.speech.microsoft.com:443 ssl:default [Access is denied]
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\voice\agent_activity.py", line 963, in _context_aware_coro
+    return await coro
+           ^^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\utils\log.py", line 17, in async_fn_logs
+    return await fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\voice\agent_activity.py", line 3127, in _tts_task
+    await self._tts_task_impl(
+    ...<6 lines>...
+    )
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\voice\agent_activity.py", line 3280, in _tts_task_impl
+    raise exc
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\utils\log.py", line 17, in async_fn_logs
+    return await fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\opentelemetry\util\_decorator.py", line 61, in async_wrapper
+    return await func(*args, **kwargs)  # type: ignore
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\voice\generation.py", line 509, in _tts_inference_task
+    async for audio_frame in tts_node:
+    ...<19 lines>...
+        audio_duration += audio_frame.duration
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\voice\agent.py", line 630, in tts_node
+    async for ev in stream:
+        yield ev.frame
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\tts\tts.py", line 802, in __anext__
+    raise exc  # noqa: B904
+    ^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\tts\tts.py", line 546, in _traceable_main_task
+    await self._main_task()
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\tts\tts.py", line 591, in _main_task
+    await self._run(output_emitter)
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\tts\stream_adapter.py", line 195, in _run
+    await asyncio.gather(*tasks)
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\tts\stream_adapter.py", line 185, in _synthesize
+    async for audio in tts_stream:
+        output_emitter.push_frame(audio.frame)
+        duration += audio.frame.duration
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\tts\tts.py", line 467, in __anext__
+    raise exc  # noqa: B904
+    ^^^^^^^^^
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\tts\tts.py", line 302, in _traceable_main_task
+    await self._main_task()
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\agents\tts\tts.py", line 394, in _main_task
+    await self._run(output_emitter)
+  File "E:\ParrotGo\.venv\Lib\site-packages\livekit\plugins\azure\tts.py", line 335, in _run
+    raise APIConnectionError(str(e)) from e
+livekit.agents._exceptions.APIConnectionError: Cannot connect to host southeastasia.tts.speech.microsoft.com:443 ssl:default [Access is denied] (caused by PermissionError: [WinError 5] Access is denied)

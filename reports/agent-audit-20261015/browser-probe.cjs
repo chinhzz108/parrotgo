@@ -1,0 +1,18 @@
+const fs = require('node:fs');
+const assert = require('node:assert/strict');
+const source = fs.readFileSync('src/web/static/js/app.js','utf8');
+const marker = "els.btnSpeakerToggle.addEventListener('click', () => {";
+const start = source.indexOf(marker) + marker.length;
+const end = source.indexOf('\n    });',start);
+assert(start >= marker.length && end > start);
+const sent = [];
+const audio = {muted:false};
+let stopped = false;
+const state = {speakerMuted:false,lkRoom:{startAudio:()=>Promise.resolve(),localParticipant:{publishData:(x)=>sent.push(x)}}};
+const els = {btnSpeakerToggle:{classList:{remove(){},add(){}}},speakerLabel:{textContent:''}};
+const handler = new Function('state','els','document','testEvidence','stopBotSpeaking',source.slice(start,end));
+handler(state,els,{getElementById:()=>audio},()=>{},()=>{stopped=true;});
+assert(audio.muted && state.speakerMuted && stopped && sent.length===0);
+const result = {browser_handler_from_actual_source:true,local_audio_muted:audio.muted,mute_messages_to_worker:sent.length,local_webspeech_stop_called:stopped};
+fs.writeFileSync('reports/agent-audit-20261015/browser-probe.json',JSON.stringify(result,null,2));
+console.log(JSON.stringify(result));

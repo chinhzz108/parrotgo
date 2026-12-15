@@ -1,0 +1,35 @@
+{
+  "kind": "offline_simulated_io",
+  "delay_ms": 30,
+  "provider_request_limit": 3,
+  "measurements": [
+    {
+      "load": 1,
+      "parallel": false,
+      "n": 12,
+      "p50_ms": 91.25,
+      "p95_ms": 91.68
+    },
+    {
+      "load": 1,
+      "parallel": true,
+      "n": 12,
+      "p50_ms": 30.82,
+      "p95_ms": 31.86
+    },
+    {
+      "load": 4,
+      "parallel": false,
+      "n": 48,
+      "p50_ms": 92.16,
+      "p95_ms": 186.42
+    },
+    {
+      "load": 4,
+      "parallel": true,
+      "n": 48,
+      "p50_ms": 76.99,
+      "p95_ms": 122.95
+    }
+  ]
+}

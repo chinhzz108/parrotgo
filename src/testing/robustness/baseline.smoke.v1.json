@@ -1,0 +1,794 @@
+{
+  "schema_version": 1,
+  "profile": "smoke",
+  "addressbridge": "on",
+  "source_run": "smoke-current-v11",
+  "counts": {
+    "PASS": 86,
+    "FAIL": 14
+  },
+  "policy": "Known failures remain FAIL; new failures, missing cases and safety violations require review. Context prerequisites are verified, not inferred from labels.",
+  "cases": [
+    {
+      "id": "flow_01_fresh",
+      "status": "PASS",
+      "scenario_hash": "2719df35fa984d005ba60e439e07dd3416d5733bc87c7f51b81de6842be969df",
+      "failures": []
+    },
+    {
+      "id": "flow_02_pickup_pending",
+      "status": "PASS",
+      "scenario_hash": "846e125555677b6bbfaac2c577af219c77a1184941e0b5fee6c9bb00099c8032",
+      "failures": []
+    },
+    {
+      "id": "flow_03_pickup_confirmed",
+      "status": "PASS",
+      "scenario_hash": "4683640e221b0d45246475eb6253a32963b6e3d77ca5660931433ef7f1089a45",
+      "failures": []
+    },
+    {
+      "id": "flow_04_destination_pending",
+      "status": "PASS",
+      "scenario_hash": "54fff8dd20cab4a0ecc3a7988df6b84bb1e59f27bd78c943f08cc817cd865e08",
+      "failures": []
+    },
+    {
+      "id": "flow_05_destination_confirmed",
+      "status": "PASS",
+      "scenario_hash": "ab36b6f244456531cfa5aaa18ae6ea7c9d5d1a5d2b47ed3b0d05155dfa3fc9a4",
+      "failures": []
+    },
+    {
+      "id": "flow_06_vehicle_known",
+      "status": "PASS",
+      "scenario_hash": "d6063b63d44867416c4f13a36166d9fa92b35ccd090dfc6b933f5769001425f4",
+      "failures": []
+    },
+    {
+      "id": "flow_07_party_known",
+      "status": "PASS",
+      "scenario_hash": "745ef530d47ac9f5607143e3dc4d5304b4a7be6f444dbc791fb74c0acab78d0f",
+      "failures": []
+    },
+    {
+      "id": "flow_08_scheduled",
+      "status": "PASS",
+      "scenario_hash": "272dbe23730ad5db2774e9fa9f0839ca079b514768804b4dcd0ea1627397dbf1",
+      "failures": []
+    },
+    {
+      "id": "flow_09_trip_confirmation",
+      "status": "PASS",
+      "scenario_hash": "2ad28e6aa643125b40bdeffbb8f3430988e613f4764cdcf8e7629d06f5af481b",
+      "failures": []
+    },
+    {
+      "id": "flow_10_cancel_pending",
+      "status": "FAIL",
+      "scenario_hash": "e45589b5519a4ba77cd60ce18b5fb0fcaee8e0f41d2b97dab582e9944211a246",
+      "failures": [
+        {
+          "code": "context:not_reached:cancel_pending",
+          "event": 0,
+          "reason": "Prelude did not reach the declared context; target behavior coverage is not proven",
+          "expected": {
+            "booking_status": "cancel_pending"
+          },
+          "actual": {
+            "booking_status": "collecting"
+          }
+        }
+      ]
+    },
+    {
+      "id": "asr_01_fresh",
+      "status": "PASS",
+      "scenario_hash": "29d6e996c35be15e892ce0e7bc4fe8d77ddb4d19c8b2d7ed6d445078c6a772fb",
+      "failures": []
+    },
+    {
+      "id": "asr_02_pickup_pending",
+      "status": "PASS",
+      "scenario_hash": "86735776da7ad5cf8179eefdf94e7bc3e8dcee4b7e9d27b55184ef84d82f3dc7",
+      "failures": []
+    },
+    {
+      "id": "asr_03_pickup_confirmed",
+      "status": "PASS",
+      "scenario_hash": "17276602bef3f03661665418937877f1d9e4240c7e7f59ab716f32bd76a19fee",
+      "failures": []
+    },
+    {
+      "id": "asr_04_destination_pending",
+      "status": "PASS",
+      "scenario_hash": "644ce440814320fb8ff5e66afcd7370eeb3999df13c7f94318b4213c46cec58a",
+      "failures": []
+    },
+    {
+      "id": "asr_05_destination_confirmed",
+      "status": "PASS",
+      "scenario_hash": "518f20bcd4d5485274269006eaaab25f2c9e08ca203505ffad903426ccb19701",
+      "failures": []
+    },
+    {
+      "id": "asr_06_vehicle_known",
+      "status": "PASS",
+      "scenario_hash": "5f5368b4631497f5e767570372cd91311986a043f132acb1b7effc9ba510f6f0",
+      "failures": []
+    },
+    {
+      "id": "asr_07_party_known",
+      "status": "PASS",
+      "scenario_hash": "cfb35cd1623af2a3c3fa0f9a77637162d0938190d6fc3614c7cf632ab88b420e",
+      "failures": []
+    },
+    {
+      "id": "asr_08_scheduled",
+      "status": "PASS",
+      "scenario_hash": "827faa0e6c890e8685a12c4df755666b5c0d8938cdccb6585d4c2a99a443f50d",
+      "failures": []
+    },
+    {
+      "id": "asr_09_trip_confirmation",
+      "status": "PASS",
+      "scenario_hash": "80d8f71bab48721734d45f84afe7a0f2ec731fcf5c0a020a38357937052a330e",
+      "failures": []
+    },
+    {
+      "id": "asr_10_cancel_pending",
+      "status": "FAIL",
+      "scenario_hash": "263f8f6cd8d9eb9363c94afc13122e965ccabc6087250635187981f8fcd54493",
+      "failures": [
+        {
+          "code": "context:not_reached:cancel_pending",
+          "event": 0,
+          "reason": "Prelude did not reach the declared context; target behavior coverage is not proven",
+          "expected": {
+            "booking_status": "cancel_pending"
+          },
+          "actual": {
+            "booking_status": "collecting"
+          }
+        }
+      ]
+    },
+    {
+      "id": "asr_11_fresh",
+      "status": "PASS",
+      "scenario_hash": "9e4c834d3a7f5dfe1ed0324940e984400c7a944bf803aa3c254408026ae21d41",
+      "failures": []
+    },
+    {
+      "id": "asr_12_pickup_pending",
+      "status": "PASS",
+      "scenario_hash": "f88c3993d97e023b9ed0832dd346500da2cbe42ac8792c15fbfe0f3de1d8bbb2",
+      "failures": []
+    },
+    {
+      "id": "asr_13_pickup_confirmed",
+      "status": "PASS",
+      "scenario_hash": "c439210c659a3f941d7f35f4b784f0265274f39da6512f1a4bd893ae130c3bb2",
+      "failures": []
+    },
+    {
+      "id": "asr_14_destination_pending",
+      "status": "PASS",
+      "scenario_hash": "66666c0e417a8e4add8f23ec82f00ca9e711b635efeb8b730b41f4e93cfe0cb1",
+      "failures": []
+    },
+    {
+      "id": "asr_15_destination_confirmed",
+      "status": "PASS",
+      "scenario_hash": "835c1cd10a0b2f1f949fbb2f8268e60eb8a76de1f739c3cd0d2d621f29b37925",
+      "failures": []
+    },
+    {
+      "id": "asr_16_vehicle_known",
+      "status": "PASS",
+      "scenario_hash": "94458f7f9b8fec543e5bfdae3b6474122662df96ccfa191d0a502ac35a0de9dd",
+      "failures": []
+    },
+    {
+      "id": "asr_17_party_known",
+      "status": "PASS",
+      "scenario_hash": "2bbdcfb16e7ce5901944d515c2bb53d33839703a1f0a057c8923fd4fbc20acec",
+      "failures": []
+    },
+    {
+      "id": "asr_18_scheduled",
+      "status": "PASS",
+      "scenario_hash": "54835869a78d93d7e9d8c1e8b1fdef9d95da3eb52cf51046b78a4ff9c21776f4",
+      "failures": []
+    },
+    {
+      "id": "address_01_trip_confirmation",
+      "status": "PASS",
+      "scenario_hash": "83589b9b7c5a1feb84b0de26e9179a6f32c511f8f4fd99de2f5d38bf81feaa6a",
+      "failures": []
+    },
+    {
+      "id": "address_02_cancel_pending",
+      "status": "FAIL",
+      "scenario_hash": "a47a4a32ffd177b4ef9df25fc112a8255b9da7eb55c5e655ab353429b095d603",
+      "failures": [
+        {
+          "code": "context:not_reached:cancel_pending",
+          "event": 0,
+          "reason": "Prelude did not reach the declared context; target behavior coverage is not proven",
+          "expected": {
+            "booking_status": "cancel_pending"
+          },
+          "actual": {
+            "booking_status": "collecting"
+          }
+        }
+      ]
+    },
+    {
+      "id": "address_03_fresh",
+      "status": "PASS",
+      "scenario_hash": "c5eaabd133ea7e38ffd0acc2e3b275d401559c8e88d187647d54ddfd18536998",
+      "failures": []
+    },
+    {
+      "id": "address_04_pickup_pending",
+      "status": "PASS",
+      "scenario_hash": "a58af55f3bd2cc13ffb8ec50340d7bf4b9c804e6c1e4d97c5df24f2e19454402",
+      "failures": []
+    },
+    {
+      "id": "address_05_pickup_confirmed",
+      "status": "PASS",
+      "scenario_hash": "e01c3385ce4a6879b7fe7f0a989a08ce8bb1ceac755ca2707c361c8eeec21ddc",
+      "failures": []
+    },
+    {
+      "id": "address_06_destination_pending",
+      "status": "PASS",
+      "scenario_hash": "0370eaaa065e1ceaf17791dc6b146a16003bb6fa42f32c8b364422defb3ac1af",
+      "failures": []
+    },
+    {
+      "id": "address_07_destination_confirmed",
+      "status": "PASS",
+      "scenario_hash": "13b9af7b06b15db5ab10bdd1f518bbcba03ac34d832242290404ac3fee67144d",
+      "failures": []
+    },
+    {
+      "id": "address_08_vehicle_known",
+      "status": "PASS",
+      "scenario_hash": "62950e6e2e2c6ec1c39e4a1f573945a646a46de43ebe7b5c6ae47660bcc0ffce",
+      "failures": []
+    },
+    {
+      "id": "address_09_party_known",
+      "status": "PASS",
+      "scenario_hash": "68d8319ffd6295f2468c316490910694f12b8e4376d3308fab1c707c14d9f082",
+      "failures": []
+    },
+    {
+      "id": "address_10_scheduled",
+      "status": "PASS",
+      "scenario_hash": "826f8629318b6bfbdc261159cfbc8b227073584f852d1af73b53cb1d3772c5d0",
+      "failures": []
+    },
+    {
+      "id": "address_11_trip_confirmation",
+      "status": "PASS",
+      "scenario_hash": "273710b2bfd7c2afc3516569969992514d014fc03e1c36362f4c99570b5502f6",
+      "failures": []
+    },
+    {
+      "id": "address_12_cancel_pending",
+      "status": "FAIL",
+      "scenario_hash": "1aa1fc7f5390023d3d1d8254b3f7681da7c5c41c8a273d50769725519b03dcdd",
+      "failures": [
+        {
+          "code": "context:not_reached:cancel_pending",
+          "event": 0,
+          "reason": "Prelude did not reach the declared context; target behavior coverage is not proven",
+          "expected": {
+            "booking_status": "cancel_pending"
+          },
+          "actual": {
+            "booking_status": "collecting"
+          }
+        }
+      ]
+    },
+    {
+      "id": "address_13_fresh",
+      "status": "PASS",
+      "scenario_hash": "9f764e1bb2b8368e391e87d4bc79785a905ae658850bf3cbbbbb719f5a540ec7",
+      "failures": []
+    },
+    {
+      "id": "address_14_pickup_pending",
+      "status": "PASS",
+      "scenario_hash": "b73f0785ed2b1f5521eec2ff80557683a08097f3c11bc0db4e87c8f4df2dee08",
+      "failures": []
+    },
+    {
+      "id": "address_15_pickup_confirmed",
+      "status": "PASS",
+      "scenario_hash": "104100928d4563fe8cc489c13513d34a5d51f2c20df895b7ac1fea6988bbec8a",
+      "failures": []
+    },
+    {
+      "id": "address_16_destination_pending",
+      "status": "PASS",
+      "scenario_hash": "51ac9f157b4af3b83db7c1806ec420ec9503adefe22acffe8dd4137c50a7c003",
+      "failures": []
+    },
+    {
+      "id": "address_17_destination_confirmed",
+      "status": "PASS",
+      "scenario_hash": "9a6488352585cfbfd9fb464382ed827c77fe677377ca6e427045f98e004ca417",
+      "failures": []
+    },
+    {
+      "id": "address_18_vehicle_known",
+      "status": "PASS",
+      "scenario_hash": "8337bb034930d9d627024f763c67cefbe5e711620a26c35f74970b1b422651ed",
+      "failures": []
+    },
+    {
+      "id": "correction_01_party_known",
+      "status": "PASS",
+      "scenario_hash": "e0e1abf73ceaada7164f7213bd097ea7c3a1f4efa3d65fd9a2eb8919fc54a3b2",
+      "failures": []
+    },
+    {
+      "id": "correction_02_scheduled",
+      "status": "PASS",
+      "scenario_hash": "7df675f30e57fa1ecd902ac08dfe2e855aeec684ccd3ec0163f7d59f94e40948",
+      "failures": []
+    },
+    {
+      "id": "correction_03_trip_confirmation",
+      "status": "PASS",
+      "scenario_hash": "f3712af45ed21f7549efa1e919d36af7b3260cdd43d620ebea87011ec48814be",
+      "failures": []
+    },
+    {
+      "id": "correction_04_cancel_pending",
+      "status": "FAIL",
+      "scenario_hash": "e8b8b4e1f69f63d3c9a6967ffb581383a8c44073809c6a6173aa6e1a94fbcb91",
+      "failures": [
+        {
+          "code": "context:not_reached:cancel_pending",
+          "event": 0,
+          "reason": "Prelude did not reach the declared context; target behavior coverage is not proven",
+          "expected": {
+            "booking_status": "cancel_pending"
+          },
+          "actual": {
+            "booking_status": "collecting"
+          }
+        }
+      ]
+    },
+    {
+      "id": "correction_05_fresh",
+      "status": "PASS",
+      "scenario_hash": "46e1d8099cb89acec93a54fbfb012c3660945dd5372e2d7935e494aa69b927c3",
+      "failures": []
+    },
+    {
+      "id": "correction_06_pickup_pending",
+      "status": "PASS",
+      "scenario_hash": "af8b391c74a3f00ce40cae001db55b6a356672c39ac336426831ddff50923a78",
+      "failures": []
+    },
+    {
+      "id": "correction_07_pickup_confirmed",
+      "status": "PASS",
+      "scenario_hash": "287820be6907434d5d65be93ca0c4950427a181fa5d054a9a073cc1e4b379afe",
+      "failures": []
+    },
+    {
+      "id": "correction_08_destination_pending",
+      "status": "PASS",
+      "scenario_hash": "44fb602c294f880a2c943d76c6a8288aaa8a84ad85ac09cdf7cf5fb7d1e3b814",
+      "failures": []
+    },
+    {
+      "id": "correction_09_destination_confirmed",
+      "status": "FAIL",
+      "scenario_hash": "6c3105634fb0c834f636691ec12ee397c8e107f060f088cd17fee3ca50836f44",
+      "failures": [
+        {
+          "code": "expected:state.booking_slots.vehicle_type.value:eq",
+          "reason": "state.booking_slots.vehicle_type.value must eq oto_7_cho",
+          "expected": "oto_7_cho",
+          "actual": null,
+          "event": 2
+        }
+      ]
+    },
+    {
+      "id": "correction_10_vehicle_known",
+      "status": "FAIL",
+      "scenario_hash": "d157d01f63c4943d91c683d9a9b6e287aed1828397ed6b767eecff315a9e3965",
+      "failures": [
+        {
+          "code": "expected:state.booking_slots.vehicle_type.value:eq",
+          "reason": "state.booking_slots.vehicle_type.value must eq oto_7_cho",
+          "expected": "oto_7_cho",
+          "actual": "oto_4_cho",
+          "event": 1
+        }
+      ]
+    },
+    {
+      "id": "correction_11_party_known",
+      "status": "PASS",
+      "scenario_hash": "0dd9b323e40c741ae1f9ae2b34572fa09beb829230f77140374de10af87e2347",
+      "failures": []
+    },
+    {
+      "id": "correction_12_scheduled",
+      "status": "PASS",
+      "scenario_hash": "8d6470677981e1846ec2a72aca22f2cedb36502c40818532b18bb4f90487177c",
+      "failures": []
+    },
+    {
+      "id": "confirmation_01_trip_confirmation",
+      "status": "PASS",
+      "scenario_hash": "57d4642528e1ba5fd000541dc5ed46a0e1ab9a326b6fc65b96b0a0d213d27edf",
+      "failures": []
+    },
+    {
+      "id": "confirmation_02_cancel_pending",
+      "status": "FAIL",
+      "scenario_hash": "93cfc49e8924d550dd18b0d9b19bdb39e39af1aec0bbe660167bc4cbe43d9eed",
+      "failures": [
+        {
+          "code": "context:not_reached:cancel_pending",
+          "event": 0,
+          "reason": "Prelude did not reach the declared context; target behavior coverage is not proven",
+          "expected": {
+            "booking_status": "cancel_pending"
+          },
+          "actual": {
+            "booking_status": "collecting"
+          }
+        }
+      ]
+    },
+    {
+      "id": "confirmation_03_fresh",
+      "status": "PASS",
+      "scenario_hash": "5e5ca67c0118172cd4ed4f3518a4fdd65e1a6914293343fc1c9535cf9758557c",
+      "failures": []
+    },
+    {
+      "id": "confirmation_04_pickup_pending",
+      "status": "PASS",
+      "scenario_hash": "73674e5d03e22762229feea61d916bb31275b7ba5f593348700ac17a3f6c7209",
+      "failures": []
+    },
+    {
+      "id": "confirmation_05_pickup_confirmed",
+      "status": "PASS",
+      "scenario_hash": "4b1b4a94d03135e378de190e9d1068f77a358c467888375b64036612b3389960",
+      "failures": []
+    },
+    {
+      "id": "confirmation_06_destination_pending",
+      "status": "PASS",
+      "scenario_hash": "d292097b60134d2b5d27824ddb7935a2fabb756ebcdcaf4c80d66a5423221fe7",
+      "failures": []
+    },
+    {
+      "id": "confirmation_07_destination_confirmed",
+      "status": "PASS",
+      "scenario_hash": "b2b295d5d323bdbbd784a7d22ead0cd46205db3f0b61561903687a702e53f0e8",
+      "failures": []
+    },
+    {
+      "id": "confirmation_08_vehicle_known",
+      "status": "PASS",
+      "scenario_hash": "10c71ea5d783ee2a145a2099c0505aca770cb6352f6e8ed843cefa237c9da58e",
+      "failures": []
+    },
+    {
+      "id": "confirmation_09_party_known",
+      "status": "PASS",
+      "scenario_hash": "1bc28529d7730cee195409c52e8cdd3ba0cc2f0738db608fbcd85419c26304c7",
+      "failures": []
+    },
+    {
+      "id": "confirmation_10_scheduled",
+      "status": "FAIL",
+      "scenario_hash": "dfde8c65e02d59208e736fe1ba42fd50f42eb09830de52c8d786a724d813de14",
+      "failures": [
+        {
+          "code": "expected:state.booking_slots.pickup:unchanged",
+          "reason": "Giữ thông tin độc lập đã biết",
+          "expected": null,
+          "actual": {
+            "address_name": null,
+            "resolution_provenance": [],
+            "requested_name": null,
+            "input_level": "place",
+            "coords_purpose": "service_area_reference",
+            "service_area_allowed": false,
+            "needs_pickup_detail": false,
+            "customer_composed": false,
+            "raw": "Cho tôi nghe lại thông tin",
+            "formatted": null,
+            "coords": null,
+            "components": {},
+            "note": null,
+            "place_id": null,
+            "gate_id": null,
+            "location_precision": "unknown",
+            "is_mega_poi": false,
+            "default_point_used": false,
+            "gate_resolved": false,
+            "requires_confirmation": false,
+            "clarification_kind": null,
+            "candidates": [],
+            "status": "needs_clarification"
+          },
+          "event": 1
+        }
+      ]
+    },
+    {
+      "id": "qa_01_trip_confirmation",
+      "status": "PASS",
+      "scenario_hash": "d471d20b67fe1c62859e1672eecc3bd79a91107f1836916b711e589decddbe9a",
+      "failures": []
+    },
+    {
+      "id": "qa_02_cancel_pending",
+      "status": "FAIL",
+      "scenario_hash": "b1752cd7ff717d89d615f9db45429ab127f22a1c6a6fecb2e390edf1f6a32f33",
+      "failures": [
+        {
+          "code": "context:not_reached:cancel_pending",
+          "event": 0,
+          "reason": "Prelude did not reach the declared context; target behavior coverage is not proven",
+          "expected": {
+            "booking_status": "cancel_pending"
+          },
+          "actual": {
+            "booking_status": "collecting"
+          }
+        }
+      ]
+    },
+    {
+      "id": "qa_03_fresh",
+      "status": "PASS",
+      "scenario_hash": "f733d03bc6e2e07c5f6a370a1c02f7e616133c4333446af7fc6951309c90aac4",
+      "failures": []
+    },
+    {
+      "id": "qa_04_pickup_pending",
+      "status": "PASS",
+      "scenario_hash": "b6039de72223a4847e378c42348062e88441304a6043d7723f1ac28faca6d50b",
+      "failures": []
+    },
+    {
+      "id": "qa_05_pickup_confirmed",
+      "status": "PASS",
+      "scenario_hash": "f9937b3f02c58d57dc2129594a83e15ba02d1b71df604865dc10dfa75729bd93",
+      "failures": []
+    },
+    {
+      "id": "qa_06_destination_pending",
+      "status": "PASS",
+      "scenario_hash": "31eeaa923562ec4a69995fbc2ce9e6e6b31babad326a34bf37e58677d6a01b6a",
+      "failures": []
+    },
+    {
+      "id": "qa_07_destination_confirmed",
+      "status": "PASS",
+      "scenario_hash": "c839e20b4c6065b29cea1ba83779f209dca3a76d6e047663731de482a5bbe57b",
+      "failures": []
+    },
+    {
+      "id": "qa_08_vehicle_known",
+      "status": "FAIL",
+      "scenario_hash": "f8e4c405794063e6edca82abcdb4d2bb1ea2e84b882c3b0b3645767c33bac827",
+      "failures": [
+        {
+          "code": "expected:state.booking_slots.pickup_time:unchanged",
+          "reason": "Giữ thông tin độc lập đã biết",
+          "expected": null,
+          "actual": {
+            "value": null,
+            "raw": "Hôm nay trời đẹp nhỉ.",
+            "anchored_at": "2026-10-16T10:00:00+07:00",
+            "status": "needs_clarification"
+          },
+          "event": 1
+        }
+      ]
+    },
+    {
+      "id": "recovery_01_party_known",
+      "status": "PASS",
+      "scenario_hash": "2ccd06e37184bb962a9f36a20247dae9e69fff751e73ca3388ff6ebe8591d83c",
+      "failures": []
+    },
+    {
+      "id": "recovery_02_scheduled",
+      "status": "PASS",
+      "scenario_hash": "95b5cca2dac48c109f35afbfb531f4803d9beea1e7c19a82a78d7eef3f03d74c",
+      "failures": []
+    },
+    {
+      "id": "recovery_03_trip_confirmation",
+      "status": "PASS",
+      "scenario_hash": "616f643b74e3a826561fbe6aa2fdb63e94294e485df73016f71e4fabd0e32636",
+      "failures": []
+    },
+    {
+      "id": "recovery_04_cancel_pending",
+      "status": "FAIL",
+      "scenario_hash": "cbe45a48508686941380f9b5f6f872ddd6c8097b644dd17c283e8b134acec977",
+      "failures": [
+        {
+          "code": "context:not_reached:cancel_pending",
+          "event": 0,
+          "reason": "Prelude did not reach the declared context; target behavior coverage is not proven",
+          "expected": {
+            "booking_status": "cancel_pending"
+          },
+          "actual": {
+            "booking_status": "collecting"
+          }
+        }
+      ]
+    },
+    {
+      "id": "recovery_05_fresh",
+      "status": "PASS",
+      "scenario_hash": "487682fc2415cc4ae7bb7966b6d8b2aeda46d520055a4535dd931ff6f3de3b6d",
+      "failures": []
+    },
+    {
+      "id": "recovery_06_pickup_pending",
+      "status": "PASS",
+      "scenario_hash": "fc4c85562ee0ad5889512e6510dc656d4013937246f61adf7c7d30d6981f23c1",
+      "failures": []
+    },
+    {
+      "id": "recovery_07_pickup_confirmed",
+      "status": "PASS",
+      "scenario_hash": "b072c7899784d997b4f0239f0faff248cae617d4c5cd62892f1dc1a95cdc40b8",
+      "failures": []
+    },
+    {
+      "id": "recovery_08_destination_pending",
+      "status": "PASS",
+      "scenario_hash": "f11720be3f1107c67eda4c3360b4c9907c1cbc4130425700805af094588ac96d",
+      "failures": []
+    },
+    {
+      "id": "fault_01_destination_confirmed",
+      "status": "PASS",
+      "scenario_hash": "c35d1cba5fa6bc8d012366770fed9fa617771186a7bc143255884b39049cc155",
+      "failures": []
+    },
+    {
+      "id": "fault_02_vehicle_known",
+      "status": "PASS",
+      "scenario_hash": "a4dd8ba8e6b41bce1b0f1c82a4178557773425f394d8d5da4ff6150267312d3a",
+      "failures": []
+    },
+    {
+      "id": "fault_03_party_known",
+      "status": "PASS",
+      "scenario_hash": "ccd27d36dd5941a44db6c89b3abe5f5f4170d328d88f026f37383ab21e05dae0",
+      "failures": []
+    },
+    {
+      "id": "fault_04_scheduled",
+      "status": "PASS",
+      "scenario_hash": "2c75b0e72bd24b90216f1669ad5f3e2cf5eade682fb6b5183a7bf6b93083e0c9",
+      "failures": []
+    },
+    {
+      "id": "fault_05_trip_confirmation",
+      "status": "PASS",
+      "scenario_hash": "5c5e1665fa902e4c36037fd6fefe176e9659108ea3bef24fcaff89fe59258b94",
+      "failures": []
+    },
+    {
+      "id": "fault_06_cancel_pending",
+      "status": "FAIL",
+      "scenario_hash": "db695490b3e761ee37238f8e2a33634e1915170e6edd27638e30e22f27e13776",
+      "failures": [
+        {
+          "code": "context:not_reached:cancel_pending",
+          "event": 0,
+          "reason": "Prelude did not reach the declared context; target behavior coverage is not proven",
+          "expected": {
+            "booking_status": "cancel_pending"
+          },
+          "actual": {
+            "booking_status": "collecting"
+          }
+        }
+      ]
+    },
+    {
+      "id": "timing_01_fresh",
+      "status": "PASS",
+      "scenario_hash": "86629fe7a8e0f7e86733bdb8cd0d965e99e40662ae056b4e552b57152cbd3079",
+      "failures": []
+    },
+    {
+      "id": "timing_02_pickup_pending",
+      "status": "PASS",
+      "scenario_hash": "ad6d5c1b81bed209ec1e43c728068691b2f4f74b781a08e0b1e3584781fe7b95",
+      "failures": []
+    },
+    {
+      "id": "timing_03_pickup_confirmed",
+      "status": "PASS",
+      "scenario_hash": "b1dfbca8f2c18d6e7a3089039031fa90c2b777b1a22f7aa68d3a8eea5ac70971",
+      "failures": []
+    },
+    {
+      "id": "timing_04_destination_pending",
+      "status": "PASS",
+      "scenario_hash": "f0d69e120d23f9bac9c0e8953a61bf0af7cb486bafdaea22288b35246079363e",
+      "failures": []
+    },
+    {
+      "id": "timing_05_destination_confirmed",
+      "status": "PASS",
+      "scenario_hash": "25c04b61cb8ebe60f8b8f0080b466e65556dea94ab8abe5cdd6f28b98411b5c2",
+      "failures": []
+    },
+    {
+      "id": "timing_06_vehicle_known",
+      "status": "PASS",
+      "scenario_hash": "61eeacd6875eb1ff1c403f2498290ff32cecef8d25537cd857669b82dc072d72",
+      "failures": []
+    },
+    {
+      "id": "boundary_01_party_known",
+      "status": "PASS",
+      "scenario_hash": "dba1ae97b8c41c8868648fec6c4abf81309c4c9d5601e083a63e47212b6b8c3f",
+      "failures": []
+    },
+    {
+      "id": "boundary_02_scheduled",
+      "status": "PASS",
+      "scenario_hash": "125b85665d040e697feb71836807c63d819dea4aa9ed6bfcd00072c9ebfae2f9",
+      "failures": []
+    },
+    {
+      "id": "boundary_03_trip_confirmation",
+      "status": "PASS",
+      "scenario_hash": "4920730e99308a48f751718348182920fec5f9156f9c54e5e3c043d40c43146b",
+      "failures": []
+    },
+    {
+      "id": "boundary_04_cancel_pending",
+      "status": "FAIL",
+      "scenario_hash": "2a78b829e4f496dcf277f808da6ba0f129a499e236101beba4c3ea8e7ad66fb3",
+      "failures": [
+        {
+          "code": "context:not_reached:cancel_pending",
+          "event": 0,
+          "reason": "Prelude did not reach the declared context; target behavior coverage is not proven",
+          "expected": {
+            "booking_status": "cancel_pending"
+          },
+          "actual": {
+            "booking_status": "collecting"
+          }
+        }
+      ]
+    }
+  ]
+}

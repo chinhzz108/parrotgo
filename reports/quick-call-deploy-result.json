@@ -1,0 +1,29 @@
+{
+  "phase": "ready",
+  "image": "parrotgo:quick-call-20261017-0345",
+  "image_id": "sha256:0004a008104c6a1ddaa6ee6960868a2f6a71fe2ecdee5cce1bd86c4fe5fa54d1",
+  "base": "sha256:8fd4d666e0c474a2c7db7cddd3da09925c27876635c5a55c8fbfea90bc9af893",
+  "backup": "/home/nvuoc/parrotgo-backups/quick-call-20261017-0345",
+  "public": {
+    "https://call.parrotgo.me/": {
+      "status": 200,
+      "sha256": "0160d7d26baf762f18d7b4702220780d6092d333ed811539c1580563bf76e8e6"
+    },
+    "https://call.parrotgo.me/static/css/ui-refresh.css?v=20261017_quick_call": {
+      "status": 200,
+      "sha256": "ad47e6d5b9cf8be42da25f9701e9e1c728b2b377e3ea58ff9bb5353aabfa2657"
+    },
+    "https://call.parrotgo.me/static/js/app.js?v=20261017_quick_call": {
+      "status": 200,
+      "sha256": "45fa4606be26620922ed7e2990b3dd051a553dfd15a435e9505f49ec13e60ba4"
+    },
+    "https://call.parrotgo.me/static/js/customer_account.js?v=20261017_quick_call": {
+      "status": 200,
+      "sha256": "d9fda74d3c40e56af46ca8006d3b7dbd301b49283d0c9c4e8934a734afc5c483"
+    }
+  },
+  "dashboard_status": 200,
+  "dashboard_javascript_unchanged": true,
+  "agent_image": "sha256:c73189b415feccb841812e1c96c571506bae4b3e6501415c91bee92f12778e5d",
+  "web_health": "healthy"
+}

@@ -1,0 +1,97 @@
+{
+  "scope": "synthetic offline observations; not historical model evaluation",
+  "checks": [
+    {
+      "name": "hesitant_approval_becomes_address_without_model",
+      "observed": {
+        "intents": [
+          "provide_info"
+        ],
+        "slots": [
+          "destination"
+        ],
+        "provider_calls": 0
+      },
+      "expected_observation": true
+    },
+    {
+      "name": "fixed_approval_now_confirms_without_model",
+      "observed": {
+        "intents": [
+          "confirm"
+        ],
+        "slot_count": 0
+      },
+      "expected_observation": true
+    },
+    {
+      "name": "bare_vehicle_digit_misses_fast_path",
+      "observed": {
+        "fast_path_result": null
+      },
+      "expected_observation": true
+    },
+    {
+      "name": "resume_with_details_rejected_before_nlu",
+      "observed": {
+        "failed_choices": 1,
+        "accepted_choices": 0
+      },
+      "expected_observation": true
+    },
+    {
+      "name": "resume_exact_choice_accepted",
+      "observed": {
+        "failed_choices": 0,
+        "accepted_choices": 1
+      },
+      "expected_observation": true
+    },
+    {
+      "name": "augment_keeps_old_outside_province",
+      "observed": {
+        "retained_outside_province": true
+      },
+      "expected_observation": true
+    },
+    {
+      "name": "outside_area_augment_rejected_without_model_or_map",
+      "observed": {
+        "clarification_kind": "out_of_area",
+        "map_calls": 0
+      },
+      "expected_observation": true
+    },
+    {
+      "name": "natural_distance_wording_misses_route_tool",
+      "observed": {
+        "route_tool_matched": false
+      },
+      "expected_observation": true
+    },
+    {
+      "name": "distance_synonym_reaches_tool",
+      "observed": {
+        "route_tool_matched": true
+      },
+      "expected_observation": true
+    },
+    {
+      "name": "session_city_not_forwarded_to_map_call",
+      "observed": {
+        "address_city_forwarded": false
+      },
+      "expected_observation": true
+    },
+    {
+      "name": "delivery_guard_changes_approval_before_model",
+      "observed": {
+        "before_delivery": "backchannel",
+        "after_delivery": "content"
+      },
+      "expected_observation": true
+    }
+  ],
+  "passed": 11,
+  "failed": 0
+}

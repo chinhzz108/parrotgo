@@ -1,0 +1,3502 @@
+...........F..F.....FFFFFFF..F.FFFFFFFFFFFFFFFFFF.FFFF                   [100%]
+================================== FAILURES ===================================
+__________ test_wrapper_check_only_validates_without_key_or_network ___________
+
+    def test_wrapper_check_only_validates_without_key_or_network():
+        out = tmp()
+        approval = out / "approval.json"
+        approval.write_text(json.dumps({"approval_ref": "", "dataset_sha256": SHA}), encoding="utf-8")
+        env = {k: v for k, v in os.environ.items() if k != "VIETMAP_API_KEY"}
+        run = subprocess.run(["bash", str(ROOT / "scripts/run_exploratory_live.sh"), "--check-only", str(approval)],
+                             capture_output=True, text=True, env=env, cwd=ROOT)
+>       assert run.returncode != 0 and "approval_ref" in run.stderr
+E       AssertionError: assert (1 != 0 and 'approval_ref' in '')
+E        +  where 1 = CompletedProcess(args=['bash', 'E:\\ParrotGo\\.tmp\\confirmation-baseline\\scripts\\run_exploratory_live.sh', '--check...\x00n\x00c\x00e\x00/\x00E\x00_\x00A\x00C\x00C\x00E\x00S\x00S\x00D\x00E\x00N\x00I\x00E\x00D\x00\n\x00\n\x00', stderr='').returncode
+E        +  and   '' = CompletedProcess(args=['bash', 'E:\\ParrotGo\\.tmp\\confirmation-baseline\\scripts\\run_exploratory_live.sh', '--check...\x00n\x00c\x00e\x00/\x00E\x00_\x00A\x00C\x00C\x00E\x00S\x00S\x00D\x00E\x00N\x00I\x00E\x00D\x00\n\x00\n\x00', stderr='').stderr
+
+.tmp\confirmation-baseline\tests\test_live_safety_gate.py:155: AssertionError
+_________ test_wrapper_check_only_rejects_flag_off_or_local_approval __________
+
+    def test_wrapper_check_only_rejects_flag_off_or_local_approval():
+        out = tmp()
+        approval = out / "approval.json"
+        approval.write_text(json.dumps({"approval_ref": "fixture", "approved_by": "fixture", "dataset_sha256": SHA,
+                                        "run_id": "exploratory-live-01-development", "max_requests": 14, "provider": "vietmap_v4",
+                                        "address_verification_enabled": False, "environment": "local",
+                                        "evaluation_mode": "exploratory", "split": "development", "stage": "resolver"}), encoding="utf-8")
+        env = {k: v for k, v in os.environ.items() if k != "VIETMAP_API_KEY"}
+        run = subprocess.run(["bash", str(ROOT / "scripts/run_exploratory_live.sh"), "--check-only", str(approval)],
+                             capture_output=True, text=True, env=env, cwd=ROOT)
+        assert run.returncode != 0
+>       assert "address_verification_enabled" in run.stderr and "environment" in run.stderr
+E       AssertionError: assert ('address_verification_enabled' in '')
+E        +  where '' = CompletedProcess(args=['bash', 'E:\\ParrotGo\\.tmp\\confirmation-baseline\\scripts\\run_exploratory_live.sh', '--check...\x00n\x00c\x00e\x00/\x00E\x00_\x00A\x00C\x00C\x00E\x00S\x00S\x00D\x00E\x00N\x00I\x00E\x00D\x00\n\x00\n\x00', stderr='').stderr
+
+.tmp\confirmation-baseline\tests\test_live_safety_gate.py:197: AssertionError
+__________ test_wrapper_launcher_passes_exact_key_via_stdin_not_argv __________
+
+tmp_path = WindowsPath('E:/ParrotGo/.tmp/baseline-shell/test_wrapper_launcher_passes_e0')
+
+    def test_wrapper_launcher_passes_exact_key_via_stdin_not_argv(tmp_path):
+        # Run the wrapper's own -c launcher against a stub evaluator: proves the bytes that arrive, without network.
+        text = WRAPPER.read_text(encoding="utf-8")
+        launcher = re.search(r"\"\$PY\" -c '\n(.*?)\n' --cases", text, re.S).group(1)
+        stub = tmp_path / "eval" / "address"
+        stub.mkdir(parents=True)
+        (tmp_path / "eval" / "__init__.py").write_text("")
+        (stub / "__init__.py").write_text("")
+        (stub / "evaluate.py").write_text(
+            "import hashlib, json, os, sys\n"
+            "def main(argv):\n"
+            "    k = os.environ.get('VIETMAP_API_KEY', '')\n"
+            "    print(json.dumps({'sha': hashlib.sha256(k.encode()).hexdigest(), 'in_argv': any(k in a for a in sys.argv)}))\n")
+        env = {k: v for k, v in os.environ.items() if k != "VIETMAP_API_KEY"}
+        run = subprocess.run(["bash", "-c", f"printf '%s\\n' \"$K\" | env -u K {sys.executable} -c \"$L\" --cases x"],
+                             cwd=tmp_path, env={**env, "K": PLACEHOLDER, "L": launcher}, capture_output=True, text=True)
+>       assert run.returncode == 0, run.stderr
+E       AssertionError: 
+E       assert 1 == 0
+E        +  where 1 = CompletedProcess(args=['bash', '-c', 'printf \'%s\\n\' "$K" | env -u K E:\\ParrotGo\\.venv\\Scripts\\python.exe -c "$L...\x00n\x00c\x00e\x00/\x00E\x00_\x00A\x00C\x00C\x00E\x00S\x00S\x00D\x00E\x00N\x00I\x00E\x00D\x00\n\x00\n\x00', stderr='').returncode
+
+.tmp\confirmation-baseline\tests\test_vietmap_auth.py:130: AssertionError
+_______________ test_auth_smoke_profile_dataset_and_check_only ________________
+
+    def test_auth_smoke_profile_dataset_and_check_only():
+        assert hashlib.sha256(SMOKE.read_bytes()).hexdigest() == SMOKE_SHA
+        assert [json.loads(l)["case_id"] for l in SMOKE.read_text(encoding="utf-8").splitlines()] == ["cli-building_floor"]
+        approval = _signed_smoke_approval(tmp() / "a.json")
+        env = {k: v for k, v in os.environ.items() if k != "VIETMAP_API_KEY"}
+        run = subprocess.run(["bash", str(WRAPPER), "--profile", "auth-smoke", "--check-only", str(approval)],
+                             capture_output=True, text=True, env=env, cwd=ROOT)
+>       assert run.returncode == 0, run.stderr
+E       AssertionError: 
+E       assert 1 == 0
+E        +  where 1 = CompletedProcess(args=['bash', 'E:\\ParrotGo\\.tmp\\confirmation-baseline\\scripts\\run_exploratory_live.sh', '--profi...\x00n\x00c\x00e\x00/\x00E\x00_\x00A\x00C\x00C\x00E\x00S\x00S\x00D\x00E\x00N\x00I\x00E\x00D\x00\n\x00\n\x00', stderr='').returncode
+
+.tmp\confirmation-baseline\tests\test_vietmap_auth.py:151: AssertionError
+_ test_wrapper_refuses_malformed_key_before_starting_the_evaluator["placeholderKEY0123456789abcdef"] _
+
+bad = '"placeholderKEY0123456789abcdef"'
+
+    @pytest.mark.parametrize("bad", [f'"{PLACEHOLDER}"', f"{PLACEHOLDER} ", f"{PLACEHOLDER}\r", "short", f"{PLACEHOLDER}#x"])
+    def test_wrapper_refuses_malformed_key_before_starting_the_evaluator(bad):
+        approval = _signed_smoke_approval(tmp() / "a.json")
+        metrics = ROOT / ".tmp/exploratory-auth-smoke-01/metrics.json"
+        before = hashlib.sha256(metrics.read_bytes()).hexdigest() if metrics.exists() else None
+        env = {**os.environ, "VIETMAP_API_KEY": bad}
+        run = subprocess.run(["bash", str(WRAPPER), "--profile", "auth-smoke", "--key-source", "shell", str(approval)], stdin=subprocess.DEVNULL,
+                             capture_output=True, text=True, env=env, cwd=ROOT)
+>       assert run.returncode != 0 and "unexpected format" in run.stderr and "from shell" in run.stderr
+E       AssertionError: assert (1 != 0 and 'unexpected format' in '')
+E        +  where 1 = CompletedProcess(args=['bash', 'E:\\ParrotGo\\.tmp\\confirmation-baseline\\scripts\\run_exploratory_live.sh', '--profi...\x00n\x00c\x00e\x00/\x00E\x00_\x00A\x00C\x00C\x00E\x00S\x00S\x00D\x00E\x00N\x00I\x00E\x00D\x00\n\x00\n\x00', stderr='').returncode
+E        +  and   '' = CompletedProcess(args=['bash', 'E:\\ParrotGo\\.tmp\\confirmation-baseline\\scripts\\run_exploratory_live.sh', '--profi...\x00n\x00c\x00e\x00/\x00E\x00_\x00A\x00C\x00C\x00E\x00S\x00S\x00D\x00E\x00N\x00I\x00E\x00D\x00\n\x00\n\x00', stderr='').stderr
+
+.tmp\confirmation-baseline\tests\test_vietmap_auth.py:163: AssertionError
+_ test_wrapper_refuses_malformed_key_before_starting_the_evaluator[placeholderKEY0123456789abcdef ] _
+
+bad = 'placeholderKEY0123456789abcdef '
+
+    @pytest.mark.parametrize("bad", [f'"{PLACEHOLDER}"', f"{PLACEHOLDER} ", f"{PLACEHOLDER}\r", "short", f"{PLACEHOLDER}#x"])
+    def test_wrapper_refuses_malformed_key_before_starting_the_evaluator(bad):
+        approval = _signed_smoke_approval(tmp() / "a.json")
+        metrics = ROOT / ".tmp/exploratory-auth-smoke-01/metrics.json"
+        before = hashlib.sha256(metrics.read_bytes()).hexdigest() if metrics.exists() else None
+        env = {**os.environ, "VIETMAP_API_KEY": bad}
+        run = subprocess.run(["bash", str(WRAPPER), "--profile", "auth-smoke", "--key-source", "shell", str(approval)], stdin=subprocess.DEVNULL,
+                             capture_output=True, text=True, env=env, cwd=ROOT)
+>       assert run.returncode != 0 and "unexpected format" in run.stderr and "from shell" in run.stderr
+E       AssertionError: assert (1 != 0 and 'unexpected format' in '')
+E        +  where 1 = CompletedProcess(args=['bash', 'E:\\ParrotGo\\.tmp\\confirmation-baseline\\scripts\\run_exploratory_live.sh', '--profi...\x00n\x00c\x00e\x00/\x00E\x00_\x00A\x00C\x00C\x00E\x00S\x00S\x00D\x00E\x00N\x00I\x00E\x00D\x00\n\x00\n\x00', stderr='').returncode
+E        +  and   '' = CompletedProcess(args=['bash', 'E:\\ParrotGo\\.tmp\\confirmation-baseline\\scripts\\run_exploratory_live.sh', '--profi...\x00n\x00c\x00e\x00/\x00E\x00_\x00A\x00C\x00C\x00E\x00S\x00S\x00D\x00E\x00N\x00I\x00E\x00D\x00\n\x00\n\x00', stderr='').stderr
+
+.tmp\confirmation-baseline\tests\test_vietmap_auth.py:163: AssertionError
+_ test_wrapper_refuses_malformed_key_before_starting_the_evaluator[placeholderKEY0123456789abcdef\r] _
+
+bad = 'placeholderKEY0123456789abcdef\r'
+
+    @pytest.mark.parametrize("bad", [f'"{PLACEHOLDER}"', f"{PLACEHOLDER} ", f"{PLACEHOLDER}\r", "short", f"{PLACEHOLDER}#x"])
+    def test_wrapper_refuses_malformed_key_before_starting_the_evaluator(bad):
+        approval = _signed_smoke_approval(tmp() / "a.json")
+        metrics = ROOT / ".tmp/exploratory-auth-smoke-01/metrics.json"
+        before = hashlib.sha256(metrics.read_bytes()).hexdigest() if metrics.exists() else None
+        env = {**os.environ, "VIETMAP_API_KEY": bad}
+        run = subprocess.run(["bash", str(WRAPPER), "--profile", "auth-smoke", "--key-source", "shell", str(approval)], stdin=subprocess.DEVNULL,
+                             capture_output=True, text=True, env=env, cwd=ROOT)
+>       assert run.returncode != 0 and "unexpected format" in run.stderr and "from shell" in run.stderr
+E       AssertionError: assert (1 != 0 and 'unexpected format' in '')
+E        +  where 1 = CompletedProcess(args=['bash', 'E:\\ParrotGo\\.tmp\\confirmation-baseline\\scripts\\run_exploratory_live.sh', '--profi...\x00n\x00c\x00e\x00/\x00E\x00_\x00A\x00C\x00C\x00E\x00S\x00S\x00D\x00E\x00N\x00I\x00E\x00D\x00\n\x00\n\x00', stderr='').returncode
+E        +  and   '' = CompletedProcess(args=['bash', 'E:\\ParrotGo\\.tmp\\confirmation-baseline\\scripts\\run_exploratory_live.sh', '--profi...\x00n\x00c\x00e\x00/\x00E\x00_\x00A\x00C\x00C\x00E\x00S\x00S\x00D\x00E\x00N\x00I\x00E\x00D\x00\n\x00\n\x00', stderr='').stderr
+
+.tmp\confirmation-baseline\tests\test_vietmap_auth.py:163: AssertionError
+___ test_wrapper_refuses_malformed_key_before_starting_the_evaluator[short] ___
+
+bad = 'short'
+
+    @pytest.mark.parametrize("bad", [f'"{PLACEHOLDER}"', f"{PLACEHOLDER} ", f"{PLACEHOLDER}\r", "short", f"{PLACEHOLDER}#x"])
+    def test_wrapper_refuses_malformed_key_before_starting_the_evaluator(bad):
+        approval = _signed_smoke_approval(tmp() / "a.json")
+        metrics = ROOT / ".tmp/exploratory-auth-smoke-01/metrics.json"
+        before = hashlib.sha256(metrics.read_bytes()).hexdigest() if metrics.exists() else None
+        env = {**os.environ, "VIETMAP_API_KEY": bad}
+        run = subprocess.run(["bash", str(WRAPPER), "--profile", "auth-smoke", "--key-source", "shell", str(approval)], stdin=subprocess.DEVNULL,
+                             capture_output=True, text=True, env=env, cwd=ROOT)
+>       assert run.returncode != 0 and "unexpected format" in run.stderr and "from shell" in run.stderr
+E       AssertionError: assert (1 != 0 and 'unexpected format' in '')
+E        +  where 1 = CompletedProcess(args=['bash', 'E:\\ParrotGo\\.tmp\\confirmation-baseline\\scripts\\run_exploratory_live.sh', '--profi...\x00n\x00c\x00e\x00/\x00E\x00_\x00A\x00C\x00C\x00E\x00S\x00S\x00D\x00E\x00N\x00I\x00E\x00D\x00\n\x00\n\x00', stderr='').returncode
+E        +  and   '' = CompletedProcess(args=['bash', 'E:\\ParrotGo\\.tmp\\confirmation-baseline\\scripts\\run_exploratory_live.sh', '--profi...\x00n\x00c\x00e\x00/\x00E\x00_\x00A\x00C\x00C\x00E\x00S\x00S\x00D\x00E\x00N\x00I\x00E\x00D\x00\n\x00\n\x00', stderr='').stderr
+
+.tmp\confirmation-baseline\tests\test_vietmap_auth.py:163: AssertionError
+_ test_wrapper_refuses_malformed_key_before_starting_the_evaluator[placeholderKEY0123456789abcdef#x] _
+
+bad = 'placeholderKEY0123456789abcdef#x'
+
+    @pytest.mark.parametrize("bad", [f'"{PLACEHOLDER}"', f"{PLACEHOLDER} ", f"{PLACEHOLDER}\r", "short", f"{PLACEHOLDER}#x"])
+    def test_wrapper_refuses_malformed_key_before_starting_the_evaluator(bad):
+        approval = _signed_smoke_approval(tmp() / "a.json")
+        metrics = ROOT / ".tmp/exploratory-auth-smoke-01/metrics.json"
+        before = hashlib.sha256(metrics.read_bytes()).hexdigest() if metrics.exists() else None
+        env = {**os.environ, "VIETMAP_API_KEY": bad}
+        run = subprocess.run(["bash", str(WRAPPER), "--profile", "auth-smoke", "--key-source", "shell", str(approval)], stdin=subprocess.DEVNULL,
+                             capture_output=True, text=True, env=env, cwd=ROOT)
+>       assert run.returncode != 0 and "unexpected format" in run.stderr and "from shell" in run.stderr
+E       AssertionError: assert (1 != 0 and 'unexpected format' in '')
+E        +  where 1 = CompletedProcess(args=['bash', 'E:\\ParrotGo\\.tmp\\confirmation-baseline\\scripts\\run_exploratory_live.sh', '--profi...\x00n\x00c\x00e\x00/\x00E\x00_\x00A\x00C\x00C\x00E\x00S\x00S\x00D\x00E\x00N\x00I\x00E\x00D\x00\n\x00\n\x00', stderr='').returncode
+E        +  and   '' = CompletedProcess(args=['bash', 'E:\\ParrotGo\\.tmp\\confirmation-baseline\\scripts\\run_exploratory_live.sh', '--profi...\x00n\x00c\x00e\x00/\x00E\x00_\x00A\x00C\x00C\x00E\x00S\x00S\x00D\x00E\x00N\x00I\x00E\x00D\x00\n\x00\n\x00', stderr='').stderr
+
+.tmp\confirmation-baseline\tests\test_vietmap_auth.py:163: AssertionError
+_________ test_old_development_approval_is_refused_for_the_smoke_run __________
+
+    def test_old_development_approval_is_refused_for_the_smoke_run():
+        old = {"approval_ref": "PARROTGO-VIETMAP-DEV-20261016-02", "approved_by": "fixture", "provider": "vietmap_v4",
+               "dataset_sha256": "fc991bf46074a52e928de8ec1d68b54f5dfda7c97f582c9e34c263f82fbfe33b",
+               "address_verification_enabled": True, "environment": "staging", "max_requests": 14,
+               "run_id": "exploratory-live-01-development", "stage": "resolver", "split": "development", "evaluation_mode": "exploratory"}
+        path = tmp() / "old.json"
+        path.write_text(json.dumps(old), encoding="utf-8")
+        env = {k: v for k, v in os.environ.items() if k != "VIETMAP_API_KEY"}
+        run = subprocess.run(["bash", str(WRAPPER), "--profile", "auth-smoke", "--check-only", str(path)],
+                             capture_output=True, text=True, env=env, cwd=ROOT)
+>       assert run.returncode != 0 and "dataset_sha256" in run.stderr and "run_id" in run.stderr and "max_requests" in run.stderr
+E       AssertionError: assert (1 != 0 and 'dataset_sha256' in '')
+E        +  where 1 = CompletedProcess(args=['bash', 'E:\\ParrotGo\\.tmp\\confirmation-baseline\\scripts\\run_exploratory_live.sh', '--profi...\x00n\x00c\x00e\x00/\x00E\x00_\x00A\x00C\x00C\x00E\x00S\x00S\x00D\x00E\x00N\x00I\x00E\x00D\x00\n\x00\n\x00', stderr='').returncode
+E        +  and   '' = CompletedProcess(args=['bash', 'E:\\ParrotGo\\.tmp\\confirmation-baseline\\scripts\\run_exploratory_live.sh', '--profi...\x00n\x00c\x00e\x00/\x00E\x00_\x00A\x00C\x00C\x00E\x00S\x00S\x00D\x00E\x00N\x00I\x00E\x00D\x00\n\x00\n\x00', stderr='').stderr
+
+.tmp\confirmation-baseline\tests\test_vietmap_auth.py:192: AssertionError
+_________________________ test_runs_on_macos_bash_32 __________________________
+
+    def test_runs_on_macos_bash_32():
+>       out = subprocess.run([BASH, "--version"], capture_output=True, text=True).stdout
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:80: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:555: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Popen: returncode: None args: ['/bin/bash', '--version']>
+args = '/bin/bash --version', executable = None, preexec_fn = None
+close_fds = False, pass_fds = (), cwd = None, env = None
+startupinfo = <subprocess.STARTUPINFO object at 0x0000025777D63800>
+creationflags = 0, shell = False, p2cread = Handle(748), p2cwrite = -1
+c2pread = 11, c2pwrite = Handle(780), errread = 12, errwrite = Handle(784)
+unused_restore_signals = True, unused_gid = None, unused_gids = None
+unused_uid = None, unused_umask = -1, unused_start_new_session = False
+unused_process_group = -1
+
+    def _execute_child(self, args, executable, preexec_fn, close_fds,
+                       pass_fds, cwd, env,
+                       startupinfo, creationflags, shell,
+                       p2cread, p2cwrite,
+                       c2pread, c2pwrite,
+                       errread, errwrite,
+                       unused_restore_signals,
+                       unused_gid, unused_gids, unused_uid,
+                       unused_umask,
+                       unused_start_new_session, unused_process_group):
+        """Execute program (MS Windows version)"""
+    
+        assert not pass_fds, "pass_fds not supported on Windows."
+    
+        if isinstance(args, str):
+            pass
+        elif isinstance(args, bytes):
+            if shell:
+                raise TypeError('bytes args is not allowed on Windows')
+            args = list2cmdline([args])
+        elif isinstance(args, os.PathLike):
+            if shell:
+                raise TypeError('path-like args is not allowed when '
+                                'shell is true')
+            args = list2cmdline([args])
+        else:
+            args = list2cmdline(args)
+    
+        if executable is not None:
+            executable = os.fsdecode(executable)
+    
+        # Process startup details
+        if startupinfo is None:
+            startupinfo = STARTUPINFO()
+        else:
+            # bpo-34044: Copy STARTUPINFO since it is modified above,
+            # so the caller can reuse it multiple times.
+            startupinfo = startupinfo.copy()
+    
+        use_std_handles = -1 not in (p2cread, c2pwrite, errwrite)
+        if use_std_handles:
+            startupinfo.dwFlags |= _winapi.STARTF_USESTDHANDLES
+            startupinfo.hStdInput = p2cread
+            startupinfo.hStdOutput = c2pwrite
+            startupinfo.hStdError = errwrite
+    
+        attribute_list = startupinfo.lpAttributeList
+        have_handle_list = bool(attribute_list and
+                                "handle_list" in attribute_list and
+                                attribute_list["handle_list"])
+    
+        # If we were given an handle_list or need to create one
+        if have_handle_list or (use_std_handles and close_fds):
+            if attribute_list is None:
+                attribute_list = startupinfo.lpAttributeList = {}
+            handle_list = attribute_list["handle_list"] = \
+                list(attribute_list.get("handle_list", []))
+    
+            if use_std_handles:
+                handle_list += [int(p2cread), int(c2pwrite), int(errwrite)]
+    
+            handle_list[:] = self._filter_handle_list(handle_list)
+    
+            if handle_list:
+                if not close_fds:
+                    warnings.warn("startupinfo.lpAttributeList['handle_list'] "
+                                  "overriding close_fds", RuntimeWarning)
+    
+                # When using the handle_list we always request to inherit
+                # handles but the only handles that will be inherited are
+                # the ones in the handle_list
+                close_fds = False
+    
+        if shell:
+            startupinfo.dwFlags |= _winapi.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = _winapi.SW_HIDE
+            if not executable:
+                # gh-101283: without a fully-qualified path, before Windows
+                # checks the system directories, it first looks in the
+                # application directory, and also the current directory if
+                # NeedCurrentDirectoryForExePathW(ExeName) is true, so try
+                # to avoid executing unqualified "cmd.exe".
+                comspec = os.environ.get('ComSpec')
+                if not comspec:
+                    system_root = os.environ.get('SystemRoot', '')
+                    comspec = os.path.join(system_root, 'System32', 'cmd.exe')
+                    if not os.path.isabs(comspec):
+                        raise FileNotFoundError('shell not found: neither %ComSpec% nor %SystemRoot% is set')
+                if os.path.isabs(comspec):
+                    executable = comspec
+            else:
+                comspec = executable
+    
+            args = '{} /c "{}"'.format (comspec, args)
+    
+        if cwd is not None:
+            cwd = os.fsdecode(cwd)
+    
+        sys.audit("subprocess.Popen", executable, args, cwd, env)
+    
+        # Start the process
+        try:
+>           hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                                     # no special security
+                                     None, None,
+                                     int(not close_fds),
+                                     creationflags,
+                                     env,
+                                     cwd,
+                                     startupinfo)
+E                                    FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1553: FileNotFoundError
+_ test_env_file_reads_only_the_vietmap_line_exactly[VIETMAP_API_KEY=[REDACTED_TEST_KEY]] _
+
+tmp_path = WindowsPath('E:/ParrotGo/.tmp/baseline-shell/test_env_file_reads_only_the_v0')
+line = 'VIETMAP_API_KEY=[REDACTED_TEST_KEY]'
+
+    @pytest.mark.parametrize("line", [f"VIETMAP_API_KEY={KEY}", f'VIETMAP_API_KEY="{KEY}"', f"VIETMAP_API_KEY='{KEY}'",
+                                      f"export VIETMAP_API_KEY={KEY}", f"  VIETMAP_API_KEY = {KEY}".replace(f"= {KEY}", f"={KEY}"),
+                                      f"VIETMAP_API_KEY={KEY}\r"])
+    def test_env_file_reads_only_the_vietmap_line_exactly(tmp_path, line):
+        env = f"# comment\nOTHER_SECRET={OTHER}\nPWN=$(touch {tmp_path}/pwned)\n{line}\nLAST=1"
+        root = make_root(tmp_path, env)
+>       proc = run(root, "--key-source", "env-file")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:90: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:65: in run
+    return subprocess.run([BASH, str(root / "scripts/run_exploratory_live.sh"), "--profile", "auth-smoke", *args,
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:555: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Popen: returncode: None args: ['/bin/bash', 'E:\\ParrotGo\\.tmp\\baseline-s...>
+args = '/bin/bash E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_reads_only_the_v0\\root\\scripts\\run_exploratory_live.sh...h-smoke --key-source env-file E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_reads_only_the_v0\\root\\approval.json'
+executable = None, preexec_fn = None, close_fds = False, pass_fds = ()
+cwd = 'E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_reads_only_the_v0\\root'
+env = {'ALLUSERSPROFILE': 'C:\\ProgramData', 'APPDATA': 'C:\\Users\\vanuo\\AppData\\Roaming', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'CHOCOLATEYINSTALL': 'C:\\ProgramData\\chocolatey', ...}
+startupinfo = <subprocess.STARTUPINFO object at 0x0000025777DC4050>
+creationflags = 0, shell = False, p2cread = Handle(768), p2cwrite = -1
+c2pread = 12, c2pwrite = Handle(796), errread = 13, errwrite = Handle(808)
+unused_restore_signals = True, unused_gid = None, unused_gids = None
+unused_uid = None, unused_umask = -1, unused_start_new_session = False
+unused_process_group = -1
+
+    def _execute_child(self, args, executable, preexec_fn, close_fds,
+                       pass_fds, cwd, env,
+                       startupinfo, creationflags, shell,
+                       p2cread, p2cwrite,
+                       c2pread, c2pwrite,
+                       errread, errwrite,
+                       unused_restore_signals,
+                       unused_gid, unused_gids, unused_uid,
+                       unused_umask,
+                       unused_start_new_session, unused_process_group):
+        """Execute program (MS Windows version)"""
+    
+        assert not pass_fds, "pass_fds not supported on Windows."
+    
+        if isinstance(args, str):
+            pass
+        elif isinstance(args, bytes):
+            if shell:
+                raise TypeError('bytes args is not allowed on Windows')
+            args = list2cmdline([args])
+        elif isinstance(args, os.PathLike):
+            if shell:
+                raise TypeError('path-like args is not allowed when '
+                                'shell is true')
+            args = list2cmdline([args])
+        else:
+            args = list2cmdline(args)
+    
+        if executable is not None:
+            executable = os.fsdecode(executable)
+    
+        # Process startup details
+        if startupinfo is None:
+            startupinfo = STARTUPINFO()
+        else:
+            # bpo-34044: Copy STARTUPINFO since it is modified above,
+            # so the caller can reuse it multiple times.
+            startupinfo = startupinfo.copy()
+    
+        use_std_handles = -1 not in (p2cread, c2pwrite, errwrite)
+        if use_std_handles:
+            startupinfo.dwFlags |= _winapi.STARTF_USESTDHANDLES
+            startupinfo.hStdInput = p2cread
+            startupinfo.hStdOutput = c2pwrite
+            startupinfo.hStdError = errwrite
+    
+        attribute_list = startupinfo.lpAttributeList
+        have_handle_list = bool(attribute_list and
+                                "handle_list" in attribute_list and
+                                attribute_list["handle_list"])
+    
+        # If we were given an handle_list or need to create one
+        if have_handle_list or (use_std_handles and close_fds):
+            if attribute_list is None:
+                attribute_list = startupinfo.lpAttributeList = {}
+            handle_list = attribute_list["handle_list"] = \
+                list(attribute_list.get("handle_list", []))
+    
+            if use_std_handles:
+                handle_list += [int(p2cread), int(c2pwrite), int(errwrite)]
+    
+            handle_list[:] = self._filter_handle_list(handle_list)
+    
+            if handle_list:
+                if not close_fds:
+                    warnings.warn("startupinfo.lpAttributeList['handle_list'] "
+                                  "overriding close_fds", RuntimeWarning)
+    
+                # When using the handle_list we always request to inherit
+                # handles but the only handles that will be inherited are
+                # the ones in the handle_list
+                close_fds = False
+    
+        if shell:
+            startupinfo.dwFlags |= _winapi.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = _winapi.SW_HIDE
+            if not executable:
+                # gh-101283: without a fully-qualified path, before Windows
+                # checks the system directories, it first looks in the
+                # application directory, and also the current directory if
+                # NeedCurrentDirectoryForExePathW(ExeName) is true, so try
+                # to avoid executing unqualified "cmd.exe".
+                comspec = os.environ.get('ComSpec')
+                if not comspec:
+                    system_root = os.environ.get('SystemRoot', '')
+                    comspec = os.path.join(system_root, 'System32', 'cmd.exe')
+                    if not os.path.isabs(comspec):
+                        raise FileNotFoundError('shell not found: neither %ComSpec% nor %SystemRoot% is set')
+                if os.path.isabs(comspec):
+                    executable = comspec
+            else:
+                comspec = executable
+    
+            args = '{} /c "{}"'.format (comspec, args)
+    
+        if cwd is not None:
+            cwd = os.fsdecode(cwd)
+    
+        sys.audit("subprocess.Popen", executable, args, cwd, env)
+    
+        # Start the process
+        try:
+>           hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                                     # no special security
+                                     None, None,
+                                     int(not close_fds),
+                                     creationflags,
+                                     env,
+                                     cwd,
+                                     startupinfo)
+E                                    FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1553: FileNotFoundError
+_ test_env_file_reads_only_the_vietmap_line_exactly[VIETMAP_API_KEY="[REDACTED_TEST_KEY]"] _
+
+tmp_path = WindowsPath('E:/ParrotGo/.tmp/baseline-shell/test_env_file_reads_only_the_v1')
+line = 'VIETMAP_API_KEY="[REDACTED_TEST_KEY]"'
+
+    @pytest.mark.parametrize("line", [f"VIETMAP_API_KEY={KEY}", f'VIETMAP_API_KEY="{KEY}"', f"VIETMAP_API_KEY='{KEY}'",
+                                      f"export VIETMAP_API_KEY={KEY}", f"  VIETMAP_API_KEY = {KEY}".replace(f"= {KEY}", f"={KEY}"),
+                                      f"VIETMAP_API_KEY={KEY}\r"])
+    def test_env_file_reads_only_the_vietmap_line_exactly(tmp_path, line):
+        env = f"# comment\nOTHER_SECRET={OTHER}\nPWN=$(touch {tmp_path}/pwned)\n{line}\nLAST=1"
+        root = make_root(tmp_path, env)
+>       proc = run(root, "--key-source", "env-file")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:90: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:65: in run
+    return subprocess.run([BASH, str(root / "scripts/run_exploratory_live.sh"), "--profile", "auth-smoke", *args,
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:555: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Popen: returncode: None args: ['/bin/bash', 'E:\\ParrotGo\\.tmp\\baseline-s...>
+args = '/bin/bash E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_reads_only_the_v1\\root\\scripts\\run_exploratory_live.sh...h-smoke --key-source env-file E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_reads_only_the_v1\\root\\approval.json'
+executable = None, preexec_fn = None, close_fds = False, pass_fds = ()
+cwd = 'E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_reads_only_the_v1\\root'
+env = {'ALLUSERSPROFILE': 'C:\\ProgramData', 'APPDATA': 'C:\\Users\\vanuo\\AppData\\Roaming', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'CHOCOLATEYINSTALL': 'C:\\ProgramData\\chocolatey', ...}
+startupinfo = <subprocess.STARTUPINFO object at 0x0000025777D5F250>
+creationflags = 0, shell = False, p2cread = Handle(764), p2cwrite = -1
+c2pread = 12, c2pwrite = Handle(800), errread = 13, errwrite = Handle(720)
+unused_restore_signals = True, unused_gid = None, unused_gids = None
+unused_uid = None, unused_umask = -1, unused_start_new_session = False
+unused_process_group = -1
+
+    def _execute_child(self, args, executable, preexec_fn, close_fds,
+                       pass_fds, cwd, env,
+                       startupinfo, creationflags, shell,
+                       p2cread, p2cwrite,
+                       c2pread, c2pwrite,
+                       errread, errwrite,
+                       unused_restore_signals,
+                       unused_gid, unused_gids, unused_uid,
+                       unused_umask,
+                       unused_start_new_session, unused_process_group):
+        """Execute program (MS Windows version)"""
+    
+        assert not pass_fds, "pass_fds not supported on Windows."
+    
+        if isinstance(args, str):
+            pass
+        elif isinstance(args, bytes):
+            if shell:
+                raise TypeError('bytes args is not allowed on Windows')
+            args = list2cmdline([args])
+        elif isinstance(args, os.PathLike):
+            if shell:
+                raise TypeError('path-like args is not allowed when '
+                                'shell is true')
+            args = list2cmdline([args])
+        else:
+            args = list2cmdline(args)
+    
+        if executable is not None:
+            executable = os.fsdecode(executable)
+    
+        # Process startup details
+        if startupinfo is None:
+            startupinfo = STARTUPINFO()
+        else:
+            # bpo-34044: Copy STARTUPINFO since it is modified above,
+            # so the caller can reuse it multiple times.
+            startupinfo = startupinfo.copy()
+    
+        use_std_handles = -1 not in (p2cread, c2pwrite, errwrite)
+        if use_std_handles:
+            startupinfo.dwFlags |= _winapi.STARTF_USESTDHANDLES
+            startupinfo.hStdInput = p2cread
+            startupinfo.hStdOutput = c2pwrite
+            startupinfo.hStdError = errwrite
+    
+        attribute_list = startupinfo.lpAttributeList
+        have_handle_list = bool(attribute_list and
+                                "handle_list" in attribute_list and
+                                attribute_list["handle_list"])
+    
+        # If we were given an handle_list or need to create one
+        if have_handle_list or (use_std_handles and close_fds):
+            if attribute_list is None:
+                attribute_list = startupinfo.lpAttributeList = {}
+            handle_list = attribute_list["handle_list"] = \
+                list(attribute_list.get("handle_list", []))
+    
+            if use_std_handles:
+                handle_list += [int(p2cread), int(c2pwrite), int(errwrite)]
+    
+            handle_list[:] = self._filter_handle_list(handle_list)
+    
+            if handle_list:
+                if not close_fds:
+                    warnings.warn("startupinfo.lpAttributeList['handle_list'] "
+                                  "overriding close_fds", RuntimeWarning)
+    
+                # When using the handle_list we always request to inherit
+                # handles but the only handles that will be inherited are
+                # the ones in the handle_list
+                close_fds = False
+    
+        if shell:
+            startupinfo.dwFlags |= _winapi.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = _winapi.SW_HIDE
+            if not executable:
+                # gh-101283: without a fully-qualified path, before Windows
+                # checks the system directories, it first looks in the
+                # application directory, and also the current directory if
+                # NeedCurrentDirectoryForExePathW(ExeName) is true, so try
+                # to avoid executing unqualified "cmd.exe".
+                comspec = os.environ.get('ComSpec')
+                if not comspec:
+                    system_root = os.environ.get('SystemRoot', '')
+                    comspec = os.path.join(system_root, 'System32', 'cmd.exe')
+                    if not os.path.isabs(comspec):
+                        raise FileNotFoundError('shell not found: neither %ComSpec% nor %SystemRoot% is set')
+                if os.path.isabs(comspec):
+                    executable = comspec
+            else:
+                comspec = executable
+    
+            args = '{} /c "{}"'.format (comspec, args)
+    
+        if cwd is not None:
+            cwd = os.fsdecode(cwd)
+    
+        sys.audit("subprocess.Popen", executable, args, cwd, env)
+    
+        # Start the process
+        try:
+>           hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                                     # no special security
+                                     None, None,
+                                     int(not close_fds),
+                                     creationflags,
+                                     env,
+                                     cwd,
+                                     startupinfo)
+E                                    FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1553: FileNotFoundError
+_ test_env_file_reads_only_the_vietmap_line_exactly[VIETMAP_API_KEY='[REDACTED_TEST_KEY]'] _
+
+tmp_path = WindowsPath('E:/ParrotGo/.tmp/baseline-shell/test_env_file_reads_only_the_v2')
+line = "VIETMAP_API_KEY='[REDACTED_TEST_KEY]'"
+
+    @pytest.mark.parametrize("line", [f"VIETMAP_API_KEY={KEY}", f'VIETMAP_API_KEY="{KEY}"', f"VIETMAP_API_KEY='{KEY}'",
+                                      f"export VIETMAP_API_KEY={KEY}", f"  VIETMAP_API_KEY = {KEY}".replace(f"= {KEY}", f"={KEY}"),
+                                      f"VIETMAP_API_KEY={KEY}\r"])
+    def test_env_file_reads_only_the_vietmap_line_exactly(tmp_path, line):
+        env = f"# comment\nOTHER_SECRET={OTHER}\nPWN=$(touch {tmp_path}/pwned)\n{line}\nLAST=1"
+        root = make_root(tmp_path, env)
+>       proc = run(root, "--key-source", "env-file")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:90: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:65: in run
+    return subprocess.run([BASH, str(root / "scripts/run_exploratory_live.sh"), "--profile", "auth-smoke", *args,
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:555: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Popen: returncode: None args: ['/bin/bash', 'E:\\ParrotGo\\.tmp\\baseline-s...>
+args = '/bin/bash E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_reads_only_the_v2\\root\\scripts\\run_exploratory_live.sh...h-smoke --key-source env-file E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_reads_only_the_v2\\root\\approval.json'
+executable = None, preexec_fn = None, close_fds = False, pass_fds = ()
+cwd = 'E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_reads_only_the_v2\\root'
+env = {'ALLUSERSPROFILE': 'C:\\ProgramData', 'APPDATA': 'C:\\Users\\vanuo\\AppData\\Roaming', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'CHOCOLATEYINSTALL': 'C:\\ProgramData\\chocolatey', ...}
+startupinfo = <subprocess.STARTUPINFO object at 0x0000025777D5F890>
+creationflags = 0, shell = False, p2cread = Handle(808), p2cwrite = -1
+c2pread = 12, c2pwrite = Handle(784), errread = 13, errwrite = Handle(816)
+unused_restore_signals = True, unused_gid = None, unused_gids = None
+unused_uid = None, unused_umask = -1, unused_start_new_session = False
+unused_process_group = -1
+
+    def _execute_child(self, args, executable, preexec_fn, close_fds,
+                       pass_fds, cwd, env,
+                       startupinfo, creationflags, shell,
+                       p2cread, p2cwrite,
+                       c2pread, c2pwrite,
+                       errread, errwrite,
+                       unused_restore_signals,
+                       unused_gid, unused_gids, unused_uid,
+                       unused_umask,
+                       unused_start_new_session, unused_process_group):
+        """Execute program (MS Windows version)"""
+    
+        assert not pass_fds, "pass_fds not supported on Windows."
+    
+        if isinstance(args, str):
+            pass
+        elif isinstance(args, bytes):
+            if shell:
+                raise TypeError('bytes args is not allowed on Windows')
+            args = list2cmdline([args])
+        elif isinstance(args, os.PathLike):
+            if shell:
+                raise TypeError('path-like args is not allowed when '
+                                'shell is true')
+            args = list2cmdline([args])
+        else:
+            args = list2cmdline(args)
+    
+        if executable is not None:
+            executable = os.fsdecode(executable)
+    
+        # Process startup details
+        if startupinfo is None:
+            startupinfo = STARTUPINFO()
+        else:
+            # bpo-34044: Copy STARTUPINFO since it is modified above,
+            # so the caller can reuse it multiple times.
+            startupinfo = startupinfo.copy()
+    
+        use_std_handles = -1 not in (p2cread, c2pwrite, errwrite)
+        if use_std_handles:
+            startupinfo.dwFlags |= _winapi.STARTF_USESTDHANDLES
+            startupinfo.hStdInput = p2cread
+            startupinfo.hStdOutput = c2pwrite
+            startupinfo.hStdError = errwrite
+    
+        attribute_list = startupinfo.lpAttributeList
+        have_handle_list = bool(attribute_list and
+                                "handle_list" in attribute_list and
+                                attribute_list["handle_list"])
+    
+        # If we were given an handle_list or need to create one
+        if have_handle_list or (use_std_handles and close_fds):
+            if attribute_list is None:
+                attribute_list = startupinfo.lpAttributeList = {}
+            handle_list = attribute_list["handle_list"] = \
+                list(attribute_list.get("handle_list", []))
+    
+            if use_std_handles:
+                handle_list += [int(p2cread), int(c2pwrite), int(errwrite)]
+    
+            handle_list[:] = self._filter_handle_list(handle_list)
+    
+            if handle_list:
+                if not close_fds:
+                    warnings.warn("startupinfo.lpAttributeList['handle_list'] "
+                                  "overriding close_fds", RuntimeWarning)
+    
+                # When using the handle_list we always request to inherit
+                # handles but the only handles that will be inherited are
+                # the ones in the handle_list
+                close_fds = False
+    
+        if shell:
+            startupinfo.dwFlags |= _winapi.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = _winapi.SW_HIDE
+            if not executable:
+                # gh-101283: without a fully-qualified path, before Windows
+                # checks the system directories, it first looks in the
+                # application directory, and also the current directory if
+                # NeedCurrentDirectoryForExePathW(ExeName) is true, so try
+                # to avoid executing unqualified "cmd.exe".
+                comspec = os.environ.get('ComSpec')
+                if not comspec:
+                    system_root = os.environ.get('SystemRoot', '')
+                    comspec = os.path.join(system_root, 'System32', 'cmd.exe')
+                    if not os.path.isabs(comspec):
+                        raise FileNotFoundError('shell not found: neither %ComSpec% nor %SystemRoot% is set')
+                if os.path.isabs(comspec):
+                    executable = comspec
+            else:
+                comspec = executable
+    
+            args = '{} /c "{}"'.format (comspec, args)
+    
+        if cwd is not None:
+            cwd = os.fsdecode(cwd)
+    
+        sys.audit("subprocess.Popen", executable, args, cwd, env)
+    
+        # Start the process
+        try:
+>           hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                                     # no special security
+                                     None, None,
+                                     int(not close_fds),
+                                     creationflags,
+                                     env,
+                                     cwd,
+                                     startupinfo)
+E                                    FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1553: FileNotFoundError
+_ test_env_file_reads_only_the_vietmap_line_exactly[export VIETMAP_API_KEY=[REDACTED_TEST_KEY]] _
+
+tmp_path = WindowsPath('E:/ParrotGo/.tmp/baseline-shell/test_env_file_reads_only_the_v3')
+line = 'export VIETMAP_API_KEY=[REDACTED_TEST_KEY]'
+
+    @pytest.mark.parametrize("line", [f"VIETMAP_API_KEY={KEY}", f'VIETMAP_API_KEY="{KEY}"', f"VIETMAP_API_KEY='{KEY}'",
+                                      f"export VIETMAP_API_KEY={KEY}", f"  VIETMAP_API_KEY = {KEY}".replace(f"= {KEY}", f"={KEY}"),
+                                      f"VIETMAP_API_KEY={KEY}\r"])
+    def test_env_file_reads_only_the_vietmap_line_exactly(tmp_path, line):
+        env = f"# comment\nOTHER_SECRET={OTHER}\nPWN=$(touch {tmp_path}/pwned)\n{line}\nLAST=1"
+        root = make_root(tmp_path, env)
+>       proc = run(root, "--key-source", "env-file")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:90: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:65: in run
+    return subprocess.run([BASH, str(root / "scripts/run_exploratory_live.sh"), "--profile", "auth-smoke", *args,
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:555: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Popen: returncode: None args: ['/bin/bash', 'E:\\ParrotGo\\.tmp\\baseline-s...>
+args = '/bin/bash E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_reads_only_the_v3\\root\\scripts\\run_exploratory_live.sh...h-smoke --key-source env-file E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_reads_only_the_v3\\root\\approval.json'
+executable = None, preexec_fn = None, close_fds = False, pass_fds = ()
+cwd = 'E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_reads_only_the_v3\\root'
+env = {'ALLUSERSPROFILE': 'C:\\ProgramData', 'APPDATA': 'C:\\Users\\vanuo\\AppData\\Roaming', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'CHOCOLATEYINSTALL': 'C:\\ProgramData\\chocolatey', ...}
+startupinfo = <subprocess.STARTUPINFO object at 0x0000025777E64710>
+creationflags = 0, shell = False, p2cread = Handle(812), p2cwrite = -1
+c2pread = 12, c2pwrite = Handle(820), errread = 13, errwrite = Handle(832)
+unused_restore_signals = True, unused_gid = None, unused_gids = None
+unused_uid = None, unused_umask = -1, unused_start_new_session = False
+unused_process_group = -1
+
+    def _execute_child(self, args, executable, preexec_fn, close_fds,
+                       pass_fds, cwd, env,
+                       startupinfo, creationflags, shell,
+                       p2cread, p2cwrite,
+                       c2pread, c2pwrite,
+                       errread, errwrite,
+                       unused_restore_signals,
+                       unused_gid, unused_gids, unused_uid,
+                       unused_umask,
+                       unused_start_new_session, unused_process_group):
+        """Execute program (MS Windows version)"""
+    
+        assert not pass_fds, "pass_fds not supported on Windows."
+    
+        if isinstance(args, str):
+            pass
+        elif isinstance(args, bytes):
+            if shell:
+                raise TypeError('bytes args is not allowed on Windows')
+            args = list2cmdline([args])
+        elif isinstance(args, os.PathLike):
+            if shell:
+                raise TypeError('path-like args is not allowed when '
+                                'shell is true')
+            args = list2cmdline([args])
+        else:
+            args = list2cmdline(args)
+    
+        if executable is not None:
+            executable = os.fsdecode(executable)
+    
+        # Process startup details
+        if startupinfo is None:
+            startupinfo = STARTUPINFO()
+        else:
+            # bpo-34044: Copy STARTUPINFO since it is modified above,
+            # so the caller can reuse it multiple times.
+            startupinfo = startupinfo.copy()
+    
+        use_std_handles = -1 not in (p2cread, c2pwrite, errwrite)
+        if use_std_handles:
+            startupinfo.dwFlags |= _winapi.STARTF_USESTDHANDLES
+            startupinfo.hStdInput = p2cread
+            startupinfo.hStdOutput = c2pwrite
+            startupinfo.hStdError = errwrite
+    
+        attribute_list = startupinfo.lpAttributeList
+        have_handle_list = bool(attribute_list and
+                                "handle_list" in attribute_list and
+                                attribute_list["handle_list"])
+    
+        # If we were given an handle_list or need to create one
+        if have_handle_list or (use_std_handles and close_fds):
+            if attribute_list is None:
+                attribute_list = startupinfo.lpAttributeList = {}
+            handle_list = attribute_list["handle_list"] = \
+                list(attribute_list.get("handle_list", []))
+    
+            if use_std_handles:
+                handle_list += [int(p2cread), int(c2pwrite), int(errwrite)]
+    
+            handle_list[:] = self._filter_handle_list(handle_list)
+    
+            if handle_list:
+                if not close_fds:
+                    warnings.warn("startupinfo.lpAttributeList['handle_list'] "
+                                  "overriding close_fds", RuntimeWarning)
+    
+                # When using the handle_list we always request to inherit
+                # handles but the only handles that will be inherited are
+                # the ones in the handle_list
+                close_fds = False
+    
+        if shell:
+            startupinfo.dwFlags |= _winapi.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = _winapi.SW_HIDE
+            if not executable:
+                # gh-101283: without a fully-qualified path, before Windows
+                # checks the system directories, it first looks in the
+                # application directory, and also the current directory if
+                # NeedCurrentDirectoryForExePathW(ExeName) is true, so try
+                # to avoid executing unqualified "cmd.exe".
+                comspec = os.environ.get('ComSpec')
+                if not comspec:
+                    system_root = os.environ.get('SystemRoot', '')
+                    comspec = os.path.join(system_root, 'System32', 'cmd.exe')
+                    if not os.path.isabs(comspec):
+                        raise FileNotFoundError('shell not found: neither %ComSpec% nor %SystemRoot% is set')
+                if os.path.isabs(comspec):
+                    executable = comspec
+            else:
+                comspec = executable
+    
+            args = '{} /c "{}"'.format (comspec, args)
+    
+        if cwd is not None:
+            cwd = os.fsdecode(cwd)
+    
+        sys.audit("subprocess.Popen", executable, args, cwd, env)
+    
+        # Start the process
+        try:
+>           hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                                     # no special security
+                                     None, None,
+                                     int(not close_fds),
+                                     creationflags,
+                                     env,
+                                     cwd,
+                                     startupinfo)
+E                                    FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1553: FileNotFoundError
+_ test_env_file_reads_only_the_vietmap_line_exactly[  VIETMAP_API_KEY =[REDACTED_TEST_KEY]] _
+
+tmp_path = WindowsPath('E:/ParrotGo/.tmp/baseline-shell/test_env_file_reads_only_the_v4')
+line = '  VIETMAP_API_KEY =[REDACTED_TEST_KEY]'
+
+    @pytest.mark.parametrize("line", [f"VIETMAP_API_KEY={KEY}", f'VIETMAP_API_KEY="{KEY}"', f"VIETMAP_API_KEY='{KEY}'",
+                                      f"export VIETMAP_API_KEY={KEY}", f"  VIETMAP_API_KEY = {KEY}".replace(f"= {KEY}", f"={KEY}"),
+                                      f"VIETMAP_API_KEY={KEY}\r"])
+    def test_env_file_reads_only_the_vietmap_line_exactly(tmp_path, line):
+        env = f"# comment\nOTHER_SECRET={OTHER}\nPWN=$(touch {tmp_path}/pwned)\n{line}\nLAST=1"
+        root = make_root(tmp_path, env)
+>       proc = run(root, "--key-source", "env-file")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:90: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:65: in run
+    return subprocess.run([BASH, str(root / "scripts/run_exploratory_live.sh"), "--profile", "auth-smoke", *args,
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:555: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Popen: returncode: None args: ['/bin/bash', 'E:\\ParrotGo\\.tmp\\baseline-s...>
+args = '/bin/bash E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_reads_only_the_v4\\root\\scripts\\run_exploratory_live.sh...h-smoke --key-source env-file E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_reads_only_the_v4\\root\\approval.json'
+executable = None, preexec_fn = None, close_fds = False, pass_fds = ()
+cwd = 'E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_reads_only_the_v4\\root'
+env = {'ALLUSERSPROFILE': 'C:\\ProgramData', 'APPDATA': 'C:\\Users\\vanuo\\AppData\\Roaming', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'CHOCOLATEYINSTALL': 'C:\\ProgramData\\chocolatey', ...}
+startupinfo = <subprocess.STARTUPINFO object at 0x0000025777E89850>
+creationflags = 0, shell = False, p2cread = Handle(824), p2cwrite = -1
+c2pread = 12, c2pwrite = Handle(812), errread = 13, errwrite = Handle(844)
+unused_restore_signals = True, unused_gid = None, unused_gids = None
+unused_uid = None, unused_umask = -1, unused_start_new_session = False
+unused_process_group = -1
+
+    def _execute_child(self, args, executable, preexec_fn, close_fds,
+                       pass_fds, cwd, env,
+                       startupinfo, creationflags, shell,
+                       p2cread, p2cwrite,
+                       c2pread, c2pwrite,
+                       errread, errwrite,
+                       unused_restore_signals,
+                       unused_gid, unused_gids, unused_uid,
+                       unused_umask,
+                       unused_start_new_session, unused_process_group):
+        """Execute program (MS Windows version)"""
+    
+        assert not pass_fds, "pass_fds not supported on Windows."
+    
+        if isinstance(args, str):
+            pass
+        elif isinstance(args, bytes):
+            if shell:
+                raise TypeError('bytes args is not allowed on Windows')
+            args = list2cmdline([args])
+        elif isinstance(args, os.PathLike):
+            if shell:
+                raise TypeError('path-like args is not allowed when '
+                                'shell is true')
+            args = list2cmdline([args])
+        else:
+            args = list2cmdline(args)
+    
+        if executable is not None:
+            executable = os.fsdecode(executable)
+    
+        # Process startup details
+        if startupinfo is None:
+            startupinfo = STARTUPINFO()
+        else:
+            # bpo-34044: Copy STARTUPINFO since it is modified above,
+            # so the caller can reuse it multiple times.
+            startupinfo = startupinfo.copy()
+    
+        use_std_handles = -1 not in (p2cread, c2pwrite, errwrite)
+        if use_std_handles:
+            startupinfo.dwFlags |= _winapi.STARTF_USESTDHANDLES
+            startupinfo.hStdInput = p2cread
+            startupinfo.hStdOutput = c2pwrite
+            startupinfo.hStdError = errwrite
+    
+        attribute_list = startupinfo.lpAttributeList
+        have_handle_list = bool(attribute_list and
+                                "handle_list" in attribute_list and
+                                attribute_list["handle_list"])
+    
+        # If we were given an handle_list or need to create one
+        if have_handle_list or (use_std_handles and close_fds):
+            if attribute_list is None:
+                attribute_list = startupinfo.lpAttributeList = {}
+            handle_list = attribute_list["handle_list"] = \
+                list(attribute_list.get("handle_list", []))
+    
+            if use_std_handles:
+                handle_list += [int(p2cread), int(c2pwrite), int(errwrite)]
+    
+            handle_list[:] = self._filter_handle_list(handle_list)
+    
+            if handle_list:
+                if not close_fds:
+                    warnings.warn("startupinfo.lpAttributeList['handle_list'] "
+                                  "overriding close_fds", RuntimeWarning)
+    
+                # When using the handle_list we always request to inherit
+                # handles but the only handles that will be inherited are
+                # the ones in the handle_list
+                close_fds = False
+    
+        if shell:
+            startupinfo.dwFlags |= _winapi.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = _winapi.SW_HIDE
+            if not executable:
+                # gh-101283: without a fully-qualified path, before Windows
+                # checks the system directories, it first looks in the
+                # application directory, and also the current directory if
+                # NeedCurrentDirectoryForExePathW(ExeName) is true, so try
+                # to avoid executing unqualified "cmd.exe".
+                comspec = os.environ.get('ComSpec')
+                if not comspec:
+                    system_root = os.environ.get('SystemRoot', '')
+                    comspec = os.path.join(system_root, 'System32', 'cmd.exe')
+                    if not os.path.isabs(comspec):
+                        raise FileNotFoundError('shell not found: neither %ComSpec% nor %SystemRoot% is set')
+                if os.path.isabs(comspec):
+                    executable = comspec
+            else:
+                comspec = executable
+    
+            args = '{} /c "{}"'.format (comspec, args)
+    
+        if cwd is not None:
+            cwd = os.fsdecode(cwd)
+    
+        sys.audit("subprocess.Popen", executable, args, cwd, env)
+    
+        # Start the process
+        try:
+>           hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                                     # no special security
+                                     None, None,
+                                     int(not close_fds),
+                                     creationflags,
+                                     env,
+                                     cwd,
+                                     startupinfo)
+E                                    FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1553: FileNotFoundError
+_ test_env_file_reads_only_the_vietmap_line_exactly[VIETMAP_API_KEY=[REDACTED_TEST_KEY]\r] _
+
+tmp_path = WindowsPath('E:/ParrotGo/.tmp/baseline-shell/test_env_file_reads_only_the_v5')
+line = 'VIETMAP_API_KEY=[REDACTED_TEST_KEY]\r'
+
+    @pytest.mark.parametrize("line", [f"VIETMAP_API_KEY={KEY}", f'VIETMAP_API_KEY="{KEY}"', f"VIETMAP_API_KEY='{KEY}'",
+                                      f"export VIETMAP_API_KEY={KEY}", f"  VIETMAP_API_KEY = {KEY}".replace(f"= {KEY}", f"={KEY}"),
+                                      f"VIETMAP_API_KEY={KEY}\r"])
+    def test_env_file_reads_only_the_vietmap_line_exactly(tmp_path, line):
+        env = f"# comment\nOTHER_SECRET={OTHER}\nPWN=$(touch {tmp_path}/pwned)\n{line}\nLAST=1"
+        root = make_root(tmp_path, env)
+>       proc = run(root, "--key-source", "env-file")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:90: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:65: in run
+    return subprocess.run([BASH, str(root / "scripts/run_exploratory_live.sh"), "--profile", "auth-smoke", *args,
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:555: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Popen: returncode: None args: ['/bin/bash', 'E:\\ParrotGo\\.tmp\\baseline-s...>
+args = '/bin/bash E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_reads_only_the_v5\\root\\scripts\\run_exploratory_live.sh...h-smoke --key-source env-file E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_reads_only_the_v5\\root\\approval.json'
+executable = None, preexec_fn = None, close_fds = False, pass_fds = ()
+cwd = 'E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_reads_only_the_v5\\root'
+env = {'ALLUSERSPROFILE': 'C:\\ProgramData', 'APPDATA': 'C:\\Users\\vanuo\\AppData\\Roaming', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'CHOCOLATEYINSTALL': 'C:\\ProgramData\\chocolatey', ...}
+startupinfo = <subprocess.STARTUPINFO object at 0x0000025777D53CD0>
+creationflags = 0, shell = False, p2cread = Handle(816), p2cwrite = -1
+c2pread = 12, c2pwrite = Handle(808), errread = 13, errwrite = Handle(764)
+unused_restore_signals = True, unused_gid = None, unused_gids = None
+unused_uid = None, unused_umask = -1, unused_start_new_session = False
+unused_process_group = -1
+
+    def _execute_child(self, args, executable, preexec_fn, close_fds,
+                       pass_fds, cwd, env,
+                       startupinfo, creationflags, shell,
+                       p2cread, p2cwrite,
+                       c2pread, c2pwrite,
+                       errread, errwrite,
+                       unused_restore_signals,
+                       unused_gid, unused_gids, unused_uid,
+                       unused_umask,
+                       unused_start_new_session, unused_process_group):
+        """Execute program (MS Windows version)"""
+    
+        assert not pass_fds, "pass_fds not supported on Windows."
+    
+        if isinstance(args, str):
+            pass
+        elif isinstance(args, bytes):
+            if shell:
+                raise TypeError('bytes args is not allowed on Windows')
+            args = list2cmdline([args])
+        elif isinstance(args, os.PathLike):
+            if shell:
+                raise TypeError('path-like args is not allowed when '
+                                'shell is true')
+            args = list2cmdline([args])
+        else:
+            args = list2cmdline(args)
+    
+        if executable is not None:
+            executable = os.fsdecode(executable)
+    
+        # Process startup details
+        if startupinfo is None:
+            startupinfo = STARTUPINFO()
+        else:
+            # bpo-34044: Copy STARTUPINFO since it is modified above,
+            # so the caller can reuse it multiple times.
+            startupinfo = startupinfo.copy()
+    
+        use_std_handles = -1 not in (p2cread, c2pwrite, errwrite)
+        if use_std_handles:
+            startupinfo.dwFlags |= _winapi.STARTF_USESTDHANDLES
+            startupinfo.hStdInput = p2cread
+            startupinfo.hStdOutput = c2pwrite
+            startupinfo.hStdError = errwrite
+    
+        attribute_list = startupinfo.lpAttributeList
+        have_handle_list = bool(attribute_list and
+                                "handle_list" in attribute_list and
+                                attribute_list["handle_list"])
+    
+        # If we were given an handle_list or need to create one
+        if have_handle_list or (use_std_handles and close_fds):
+            if attribute_list is None:
+                attribute_list = startupinfo.lpAttributeList = {}
+            handle_list = attribute_list["handle_list"] = \
+                list(attribute_list.get("handle_list", []))
+    
+            if use_std_handles:
+                handle_list += [int(p2cread), int(c2pwrite), int(errwrite)]
+    
+            handle_list[:] = self._filter_handle_list(handle_list)
+    
+            if handle_list:
+                if not close_fds:
+                    warnings.warn("startupinfo.lpAttributeList['handle_list'] "
+                                  "overriding close_fds", RuntimeWarning)
+    
+                # When using the handle_list we always request to inherit
+                # handles but the only handles that will be inherited are
+                # the ones in the handle_list
+                close_fds = False
+    
+        if shell:
+            startupinfo.dwFlags |= _winapi.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = _winapi.SW_HIDE
+            if not executable:
+                # gh-101283: without a fully-qualified path, before Windows
+                # checks the system directories, it first looks in the
+                # application directory, and also the current directory if
+                # NeedCurrentDirectoryForExePathW(ExeName) is true, so try
+                # to avoid executing unqualified "cmd.exe".
+                comspec = os.environ.get('ComSpec')
+                if not comspec:
+                    system_root = os.environ.get('SystemRoot', '')
+                    comspec = os.path.join(system_root, 'System32', 'cmd.exe')
+                    if not os.path.isabs(comspec):
+                        raise FileNotFoundError('shell not found: neither %ComSpec% nor %SystemRoot% is set')
+                if os.path.isabs(comspec):
+                    executable = comspec
+            else:
+                comspec = executable
+    
+            args = '{} /c "{}"'.format (comspec, args)
+    
+        if cwd is not None:
+            cwd = os.fsdecode(cwd)
+    
+        sys.audit("subprocess.Popen", executable, args, cwd, env)
+    
+        # Start the process
+        try:
+>           hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                                     # no special security
+                                     None, None,
+                                     int(not close_fds),
+                                     creationflags,
+                                     env,
+                                     cwd,
+                                     startupinfo)
+E                                    FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1553: FileNotFoundError
+_ test_env_file_problems_stop_before_the_evaluator[VIETMAP_API_KEY=[REDACTED_TEST_KEY]\nVIETMAP_API_KEY=[REDACTED_TEST_KEY]x\n-exactly one VIETMAP_API_KEY line, found 2] _
+
+tmp_path = WindowsPath('E:/ParrotGo/.tmp/baseline-shell/test_env_file_problems_stop_be0')
+env_text = 'VIETMAP_API_KEY=[REDACTED_TEST_KEY]\nVIETMAP_API_KEY=[REDACTED_TEST_KEY]x\n'
+needle = 'exactly one VIETMAP_API_KEY line, found 2'
+
+    @pytest.mark.parametrize("env_text,needle", [
+        (f"VIETMAP_API_KEY={KEY}\nVIETMAP_API_KEY={KEY}x\n", "exactly one VIETMAP_API_KEY line, found 2"),
+        ("OTHER=1\n", "found 0"),
+        (None, "not readable"),
+        ("VIETMAP_API_KEY=\n", "missing from env-file"),
+        (f"VIETMAP_API_KEY={KEY} # note\n", "unexpected format"),
+        (f'VIETMAP_API_KEY="{KEY}\n', "unexpected format"),
+    ])
+    def test_env_file_problems_stop_before_the_evaluator(tmp_path, env_text, needle):
+        root = make_root(tmp_path, env_text)
+>       proc = run(root, "--key-source", "env-file")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:110: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:65: in run
+    return subprocess.run([BASH, str(root / "scripts/run_exploratory_live.sh"), "--profile", "auth-smoke", *args,
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:555: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Popen: returncode: None args: ['/bin/bash', 'E:\\ParrotGo\\.tmp\\baseline-s...>
+args = '/bin/bash E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_problems_stop_be0\\root\\scripts\\run_exploratory_live.sh...h-smoke --key-source env-file E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_problems_stop_be0\\root\\approval.json'
+executable = None, preexec_fn = None, close_fds = False, pass_fds = ()
+cwd = 'E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_problems_stop_be0\\root'
+env = {'ALLUSERSPROFILE': 'C:\\ProgramData', 'APPDATA': 'C:\\Users\\vanuo\\AppData\\Roaming', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'CHOCOLATEYINSTALL': 'C:\\ProgramData\\chocolatey', ...}
+startupinfo = <subprocess.STARTUPINFO object at 0x0000025777DA2A50>
+creationflags = 0, shell = False, p2cread = Handle(776), p2cwrite = -1
+c2pread = 12, c2pwrite = Handle(764), errread = 13, errwrite = Handle(844)
+unused_restore_signals = True, unused_gid = None, unused_gids = None
+unused_uid = None, unused_umask = -1, unused_start_new_session = False
+unused_process_group = -1
+
+    def _execute_child(self, args, executable, preexec_fn, close_fds,
+                       pass_fds, cwd, env,
+                       startupinfo, creationflags, shell,
+                       p2cread, p2cwrite,
+                       c2pread, c2pwrite,
+                       errread, errwrite,
+                       unused_restore_signals,
+                       unused_gid, unused_gids, unused_uid,
+                       unused_umask,
+                       unused_start_new_session, unused_process_group):
+        """Execute program (MS Windows version)"""
+    
+        assert not pass_fds, "pass_fds not supported on Windows."
+    
+        if isinstance(args, str):
+            pass
+        elif isinstance(args, bytes):
+            if shell:
+                raise TypeError('bytes args is not allowed on Windows')
+            args = list2cmdline([args])
+        elif isinstance(args, os.PathLike):
+            if shell:
+                raise TypeError('path-like args is not allowed when '
+                                'shell is true')
+            args = list2cmdline([args])
+        else:
+            args = list2cmdline(args)
+    
+        if executable is not None:
+            executable = os.fsdecode(executable)
+    
+        # Process startup details
+        if startupinfo is None:
+            startupinfo = STARTUPINFO()
+        else:
+            # bpo-34044: Copy STARTUPINFO since it is modified above,
+            # so the caller can reuse it multiple times.
+            startupinfo = startupinfo.copy()
+    
+        use_std_handles = -1 not in (p2cread, c2pwrite, errwrite)
+        if use_std_handles:
+            startupinfo.dwFlags |= _winapi.STARTF_USESTDHANDLES
+            startupinfo.hStdInput = p2cread
+            startupinfo.hStdOutput = c2pwrite
+            startupinfo.hStdError = errwrite
+    
+        attribute_list = startupinfo.lpAttributeList
+        have_handle_list = bool(attribute_list and
+                                "handle_list" in attribute_list and
+                                attribute_list["handle_list"])
+    
+        # If we were given an handle_list or need to create one
+        if have_handle_list or (use_std_handles and close_fds):
+            if attribute_list is None:
+                attribute_list = startupinfo.lpAttributeList = {}
+            handle_list = attribute_list["handle_list"] = \
+                list(attribute_list.get("handle_list", []))
+    
+            if use_std_handles:
+                handle_list += [int(p2cread), int(c2pwrite), int(errwrite)]
+    
+            handle_list[:] = self._filter_handle_list(handle_list)
+    
+            if handle_list:
+                if not close_fds:
+                    warnings.warn("startupinfo.lpAttributeList['handle_list'] "
+                                  "overriding close_fds", RuntimeWarning)
+    
+                # When using the handle_list we always request to inherit
+                # handles but the only handles that will be inherited are
+                # the ones in the handle_list
+                close_fds = False
+    
+        if shell:
+            startupinfo.dwFlags |= _winapi.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = _winapi.SW_HIDE
+            if not executable:
+                # gh-101283: without a fully-qualified path, before Windows
+                # checks the system directories, it first looks in the
+                # application directory, and also the current directory if
+                # NeedCurrentDirectoryForExePathW(ExeName) is true, so try
+                # to avoid executing unqualified "cmd.exe".
+                comspec = os.environ.get('ComSpec')
+                if not comspec:
+                    system_root = os.environ.get('SystemRoot', '')
+                    comspec = os.path.join(system_root, 'System32', 'cmd.exe')
+                    if not os.path.isabs(comspec):
+                        raise FileNotFoundError('shell not found: neither %ComSpec% nor %SystemRoot% is set')
+                if os.path.isabs(comspec):
+                    executable = comspec
+            else:
+                comspec = executable
+    
+            args = '{} /c "{}"'.format (comspec, args)
+    
+        if cwd is not None:
+            cwd = os.fsdecode(cwd)
+    
+        sys.audit("subprocess.Popen", executable, args, cwd, env)
+    
+        # Start the process
+        try:
+>           hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                                     # no special security
+                                     None, None,
+                                     int(not close_fds),
+                                     creationflags,
+                                     env,
+                                     cwd,
+                                     startupinfo)
+E                                    FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1553: FileNotFoundError
+_____ test_env_file_problems_stop_before_the_evaluator[OTHER=1\n-found 0] _____
+
+tmp_path = WindowsPath('E:/ParrotGo/.tmp/baseline-shell/test_env_file_problems_stop_be1')
+env_text = 'OTHER=1\n', needle = 'found 0'
+
+    @pytest.mark.parametrize("env_text,needle", [
+        (f"VIETMAP_API_KEY={KEY}\nVIETMAP_API_KEY={KEY}x\n", "exactly one VIETMAP_API_KEY line, found 2"),
+        ("OTHER=1\n", "found 0"),
+        (None, "not readable"),
+        ("VIETMAP_API_KEY=\n", "missing from env-file"),
+        (f"VIETMAP_API_KEY={KEY} # note\n", "unexpected format"),
+        (f'VIETMAP_API_KEY="{KEY}\n', "unexpected format"),
+    ])
+    def test_env_file_problems_stop_before_the_evaluator(tmp_path, env_text, needle):
+        root = make_root(tmp_path, env_text)
+>       proc = run(root, "--key-source", "env-file")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:110: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:65: in run
+    return subprocess.run([BASH, str(root / "scripts/run_exploratory_live.sh"), "--profile", "auth-smoke", *args,
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:555: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Popen: returncode: None args: ['/bin/bash', 'E:\\ParrotGo\\.tmp\\baseline-s...>
+args = '/bin/bash E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_problems_stop_be1\\root\\scripts\\run_exploratory_live.sh...h-smoke --key-source env-file E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_problems_stop_be1\\root\\approval.json'
+executable = None, preexec_fn = None, close_fds = False, pass_fds = ()
+cwd = 'E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_problems_stop_be1\\root'
+env = {'ALLUSERSPROFILE': 'C:\\ProgramData', 'APPDATA': 'C:\\Users\\vanuo\\AppData\\Roaming', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'CHOCOLATEYINSTALL': 'C:\\ProgramData\\chocolatey', ...}
+startupinfo = <subprocess.STARTUPINFO object at 0x0000025778067DD0>
+creationflags = 0, shell = False, p2cread = Handle(760), p2cwrite = -1
+c2pread = 12, c2pwrite = Handle(848), errread = 13, errwrite = Handle(860)
+unused_restore_signals = True, unused_gid = None, unused_gids = None
+unused_uid = None, unused_umask = -1, unused_start_new_session = False
+unused_process_group = -1
+
+    def _execute_child(self, args, executable, preexec_fn, close_fds,
+                       pass_fds, cwd, env,
+                       startupinfo, creationflags, shell,
+                       p2cread, p2cwrite,
+                       c2pread, c2pwrite,
+                       errread, errwrite,
+                       unused_restore_signals,
+                       unused_gid, unused_gids, unused_uid,
+                       unused_umask,
+                       unused_start_new_session, unused_process_group):
+        """Execute program (MS Windows version)"""
+    
+        assert not pass_fds, "pass_fds not supported on Windows."
+    
+        if isinstance(args, str):
+            pass
+        elif isinstance(args, bytes):
+            if shell:
+                raise TypeError('bytes args is not allowed on Windows')
+            args = list2cmdline([args])
+        elif isinstance(args, os.PathLike):
+            if shell:
+                raise TypeError('path-like args is not allowed when '
+                                'shell is true')
+            args = list2cmdline([args])
+        else:
+            args = list2cmdline(args)
+    
+        if executable is not None:
+            executable = os.fsdecode(executable)
+    
+        # Process startup details
+        if startupinfo is None:
+            startupinfo = STARTUPINFO()
+        else:
+            # bpo-34044: Copy STARTUPINFO since it is modified above,
+            # so the caller can reuse it multiple times.
+            startupinfo = startupinfo.copy()
+    
+        use_std_handles = -1 not in (p2cread, c2pwrite, errwrite)
+        if use_std_handles:
+            startupinfo.dwFlags |= _winapi.STARTF_USESTDHANDLES
+            startupinfo.hStdInput = p2cread
+            startupinfo.hStdOutput = c2pwrite
+            startupinfo.hStdError = errwrite
+    
+        attribute_list = startupinfo.lpAttributeList
+        have_handle_list = bool(attribute_list and
+                                "handle_list" in attribute_list and
+                                attribute_list["handle_list"])
+    
+        # If we were given an handle_list or need to create one
+        if have_handle_list or (use_std_handles and close_fds):
+            if attribute_list is None:
+                attribute_list = startupinfo.lpAttributeList = {}
+            handle_list = attribute_list["handle_list"] = \
+                list(attribute_list.get("handle_list", []))
+    
+            if use_std_handles:
+                handle_list += [int(p2cread), int(c2pwrite), int(errwrite)]
+    
+            handle_list[:] = self._filter_handle_list(handle_list)
+    
+            if handle_list:
+                if not close_fds:
+                    warnings.warn("startupinfo.lpAttributeList['handle_list'] "
+                                  "overriding close_fds", RuntimeWarning)
+    
+                # When using the handle_list we always request to inherit
+                # handles but the only handles that will be inherited are
+                # the ones in the handle_list
+                close_fds = False
+    
+        if shell:
+            startupinfo.dwFlags |= _winapi.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = _winapi.SW_HIDE
+            if not executable:
+                # gh-101283: without a fully-qualified path, before Windows
+                # checks the system directories, it first looks in the
+                # application directory, and also the current directory if
+                # NeedCurrentDirectoryForExePathW(ExeName) is true, so try
+                # to avoid executing unqualified "cmd.exe".
+                comspec = os.environ.get('ComSpec')
+                if not comspec:
+                    system_root = os.environ.get('SystemRoot', '')
+                    comspec = os.path.join(system_root, 'System32', 'cmd.exe')
+                    if not os.path.isabs(comspec):
+                        raise FileNotFoundError('shell not found: neither %ComSpec% nor %SystemRoot% is set')
+                if os.path.isabs(comspec):
+                    executable = comspec
+            else:
+                comspec = executable
+    
+            args = '{} /c "{}"'.format (comspec, args)
+    
+        if cwd is not None:
+            cwd = os.fsdecode(cwd)
+    
+        sys.audit("subprocess.Popen", executable, args, cwd, env)
+    
+        # Start the process
+        try:
+>           hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                                     # no special security
+                                     None, None,
+                                     int(not close_fds),
+                                     creationflags,
+                                     env,
+                                     cwd,
+                                     startupinfo)
+E                                    FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1553: FileNotFoundError
+_____ test_env_file_problems_stop_before_the_evaluator[None-not readable] _____
+
+tmp_path = WindowsPath('E:/ParrotGo/.tmp/baseline-shell/test_env_file_problems_stop_be2')
+env_text = None, needle = 'not readable'
+
+    @pytest.mark.parametrize("env_text,needle", [
+        (f"VIETMAP_API_KEY={KEY}\nVIETMAP_API_KEY={KEY}x\n", "exactly one VIETMAP_API_KEY line, found 2"),
+        ("OTHER=1\n", "found 0"),
+        (None, "not readable"),
+        ("VIETMAP_API_KEY=\n", "missing from env-file"),
+        (f"VIETMAP_API_KEY={KEY} # note\n", "unexpected format"),
+        (f'VIETMAP_API_KEY="{KEY}\n', "unexpected format"),
+    ])
+    def test_env_file_problems_stop_before_the_evaluator(tmp_path, env_text, needle):
+        root = make_root(tmp_path, env_text)
+>       proc = run(root, "--key-source", "env-file")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:110: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:65: in run
+    return subprocess.run([BASH, str(root / "scripts/run_exploratory_live.sh"), "--profile", "auth-smoke", *args,
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:555: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Popen: returncode: None args: ['/bin/bash', 'E:\\ParrotGo\\.tmp\\baseline-s...>
+args = '/bin/bash E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_problems_stop_be2\\root\\scripts\\run_exploratory_live.sh...h-smoke --key-source env-file E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_problems_stop_be2\\root\\approval.json'
+executable = None, preexec_fn = None, close_fds = False, pass_fds = ()
+cwd = 'E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_problems_stop_be2\\root'
+env = {'ALLUSERSPROFILE': 'C:\\ProgramData', 'APPDATA': 'C:\\Users\\vanuo\\AppData\\Roaming', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'CHOCOLATEYINSTALL': 'C:\\ProgramData\\chocolatey', ...}
+startupinfo = <subprocess.STARTUPINFO object at 0x0000025777E8B9D0>
+creationflags = 0, shell = False, p2cread = Handle(764), p2cwrite = -1
+c2pread = 12, c2pwrite = Handle(808), errread = 13, errwrite = Handle(796)
+unused_restore_signals = True, unused_gid = None, unused_gids = None
+unused_uid = None, unused_umask = -1, unused_start_new_session = False
+unused_process_group = -1
+
+    def _execute_child(self, args, executable, preexec_fn, close_fds,
+                       pass_fds, cwd, env,
+                       startupinfo, creationflags, shell,
+                       p2cread, p2cwrite,
+                       c2pread, c2pwrite,
+                       errread, errwrite,
+                       unused_restore_signals,
+                       unused_gid, unused_gids, unused_uid,
+                       unused_umask,
+                       unused_start_new_session, unused_process_group):
+        """Execute program (MS Windows version)"""
+    
+        assert not pass_fds, "pass_fds not supported on Windows."
+    
+        if isinstance(args, str):
+            pass
+        elif isinstance(args, bytes):
+            if shell:
+                raise TypeError('bytes args is not allowed on Windows')
+            args = list2cmdline([args])
+        elif isinstance(args, os.PathLike):
+            if shell:
+                raise TypeError('path-like args is not allowed when '
+                                'shell is true')
+            args = list2cmdline([args])
+        else:
+            args = list2cmdline(args)
+    
+        if executable is not None:
+            executable = os.fsdecode(executable)
+    
+        # Process startup details
+        if startupinfo is None:
+            startupinfo = STARTUPINFO()
+        else:
+            # bpo-34044: Copy STARTUPINFO since it is modified above,
+            # so the caller can reuse it multiple times.
+            startupinfo = startupinfo.copy()
+    
+        use_std_handles = -1 not in (p2cread, c2pwrite, errwrite)
+        if use_std_handles:
+            startupinfo.dwFlags |= _winapi.STARTF_USESTDHANDLES
+            startupinfo.hStdInput = p2cread
+            startupinfo.hStdOutput = c2pwrite
+            startupinfo.hStdError = errwrite
+    
+        attribute_list = startupinfo.lpAttributeList
+        have_handle_list = bool(attribute_list and
+                                "handle_list" in attribute_list and
+                                attribute_list["handle_list"])
+    
+        # If we were given an handle_list or need to create one
+        if have_handle_list or (use_std_handles and close_fds):
+            if attribute_list is None:
+                attribute_list = startupinfo.lpAttributeList = {}
+            handle_list = attribute_list["handle_list"] = \
+                list(attribute_list.get("handle_list", []))
+    
+            if use_std_handles:
+                handle_list += [int(p2cread), int(c2pwrite), int(errwrite)]
+    
+            handle_list[:] = self._filter_handle_list(handle_list)
+    
+            if handle_list:
+                if not close_fds:
+                    warnings.warn("startupinfo.lpAttributeList['handle_list'] "
+                                  "overriding close_fds", RuntimeWarning)
+    
+                # When using the handle_list we always request to inherit
+                # handles but the only handles that will be inherited are
+                # the ones in the handle_list
+                close_fds = False
+    
+        if shell:
+            startupinfo.dwFlags |= _winapi.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = _winapi.SW_HIDE
+            if not executable:
+                # gh-101283: without a fully-qualified path, before Windows
+                # checks the system directories, it first looks in the
+                # application directory, and also the current directory if
+                # NeedCurrentDirectoryForExePathW(ExeName) is true, so try
+                # to avoid executing unqualified "cmd.exe".
+                comspec = os.environ.get('ComSpec')
+                if not comspec:
+                    system_root = os.environ.get('SystemRoot', '')
+                    comspec = os.path.join(system_root, 'System32', 'cmd.exe')
+                    if not os.path.isabs(comspec):
+                        raise FileNotFoundError('shell not found: neither %ComSpec% nor %SystemRoot% is set')
+                if os.path.isabs(comspec):
+                    executable = comspec
+            else:
+                comspec = executable
+    
+            args = '{} /c "{}"'.format (comspec, args)
+    
+        if cwd is not None:
+            cwd = os.fsdecode(cwd)
+    
+        sys.audit("subprocess.Popen", executable, args, cwd, env)
+    
+        # Start the process
+        try:
+>           hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                                     # no special security
+                                     None, None,
+                                     int(not close_fds),
+                                     creationflags,
+                                     env,
+                                     cwd,
+                                     startupinfo)
+E                                    FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1553: FileNotFoundError
+_ test_env_file_problems_stop_before_the_evaluator[VIETMAP_API_KEY=\n-missing from env-file] _
+
+tmp_path = WindowsPath('E:/ParrotGo/.tmp/baseline-shell/test_env_file_problems_stop_be3')
+env_text = 'VIETMAP_API_KEY=\n', needle = 'missing from env-file'
+
+    @pytest.mark.parametrize("env_text,needle", [
+        (f"VIETMAP_API_KEY={KEY}\nVIETMAP_API_KEY={KEY}x\n", "exactly one VIETMAP_API_KEY line, found 2"),
+        ("OTHER=1\n", "found 0"),
+        (None, "not readable"),
+        ("VIETMAP_API_KEY=\n", "missing from env-file"),
+        (f"VIETMAP_API_KEY={KEY} # note\n", "unexpected format"),
+        (f'VIETMAP_API_KEY="{KEY}\n', "unexpected format"),
+    ])
+    def test_env_file_problems_stop_before_the_evaluator(tmp_path, env_text, needle):
+        root = make_root(tmp_path, env_text)
+>       proc = run(root, "--key-source", "env-file")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:110: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:65: in run
+    return subprocess.run([BASH, str(root / "scripts/run_exploratory_live.sh"), "--profile", "auth-smoke", *args,
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:555: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Popen: returncode: None args: ['/bin/bash', 'E:\\ParrotGo\\.tmp\\baseline-s...>
+args = '/bin/bash E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_problems_stop_be3\\root\\scripts\\run_exploratory_live.sh...h-smoke --key-source env-file E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_problems_stop_be3\\root\\approval.json'
+executable = None, preexec_fn = None, close_fds = False, pass_fds = ()
+cwd = 'E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_problems_stop_be3\\root'
+env = {'ALLUSERSPROFILE': 'C:\\ProgramData', 'APPDATA': 'C:\\Users\\vanuo\\AppData\\Roaming', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'CHOCOLATEYINSTALL': 'C:\\ProgramData\\chocolatey', ...}
+startupinfo = <subprocess.STARTUPINFO object at 0x0000025777E29250>
+creationflags = 0, shell = False, p2cread = Handle(852), p2cwrite = -1
+c2pread = 12, c2pwrite = Handle(808), errread = 13, errwrite = Handle(828)
+unused_restore_signals = True, unused_gid = None, unused_gids = None
+unused_uid = None, unused_umask = -1, unused_start_new_session = False
+unused_process_group = -1
+
+    def _execute_child(self, args, executable, preexec_fn, close_fds,
+                       pass_fds, cwd, env,
+                       startupinfo, creationflags, shell,
+                       p2cread, p2cwrite,
+                       c2pread, c2pwrite,
+                       errread, errwrite,
+                       unused_restore_signals,
+                       unused_gid, unused_gids, unused_uid,
+                       unused_umask,
+                       unused_start_new_session, unused_process_group):
+        """Execute program (MS Windows version)"""
+    
+        assert not pass_fds, "pass_fds not supported on Windows."
+    
+        if isinstance(args, str):
+            pass
+        elif isinstance(args, bytes):
+            if shell:
+                raise TypeError('bytes args is not allowed on Windows')
+            args = list2cmdline([args])
+        elif isinstance(args, os.PathLike):
+            if shell:
+                raise TypeError('path-like args is not allowed when '
+                                'shell is true')
+            args = list2cmdline([args])
+        else:
+            args = list2cmdline(args)
+    
+        if executable is not None:
+            executable = os.fsdecode(executable)
+    
+        # Process startup details
+        if startupinfo is None:
+            startupinfo = STARTUPINFO()
+        else:
+            # bpo-34044: Copy STARTUPINFO since it is modified above,
+            # so the caller can reuse it multiple times.
+            startupinfo = startupinfo.copy()
+    
+        use_std_handles = -1 not in (p2cread, c2pwrite, errwrite)
+        if use_std_handles:
+            startupinfo.dwFlags |= _winapi.STARTF_USESTDHANDLES
+            startupinfo.hStdInput = p2cread
+            startupinfo.hStdOutput = c2pwrite
+            startupinfo.hStdError = errwrite
+    
+        attribute_list = startupinfo.lpAttributeList
+        have_handle_list = bool(attribute_list and
+                                "handle_list" in attribute_list and
+                                attribute_list["handle_list"])
+    
+        # If we were given an handle_list or need to create one
+        if have_handle_list or (use_std_handles and close_fds):
+            if attribute_list is None:
+                attribute_list = startupinfo.lpAttributeList = {}
+            handle_list = attribute_list["handle_list"] = \
+                list(attribute_list.get("handle_list", []))
+    
+            if use_std_handles:
+                handle_list += [int(p2cread), int(c2pwrite), int(errwrite)]
+    
+            handle_list[:] = self._filter_handle_list(handle_list)
+    
+            if handle_list:
+                if not close_fds:
+                    warnings.warn("startupinfo.lpAttributeList['handle_list'] "
+                                  "overriding close_fds", RuntimeWarning)
+    
+                # When using the handle_list we always request to inherit
+                # handles but the only handles that will be inherited are
+                # the ones in the handle_list
+                close_fds = False
+    
+        if shell:
+            startupinfo.dwFlags |= _winapi.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = _winapi.SW_HIDE
+            if not executable:
+                # gh-101283: without a fully-qualified path, before Windows
+                # checks the system directories, it first looks in the
+                # application directory, and also the current directory if
+                # NeedCurrentDirectoryForExePathW(ExeName) is true, so try
+                # to avoid executing unqualified "cmd.exe".
+                comspec = os.environ.get('ComSpec')
+                if not comspec:
+                    system_root = os.environ.get('SystemRoot', '')
+                    comspec = os.path.join(system_root, 'System32', 'cmd.exe')
+                    if not os.path.isabs(comspec):
+                        raise FileNotFoundError('shell not found: neither %ComSpec% nor %SystemRoot% is set')
+                if os.path.isabs(comspec):
+                    executable = comspec
+            else:
+                comspec = executable
+    
+            args = '{} /c "{}"'.format (comspec, args)
+    
+        if cwd is not None:
+            cwd = os.fsdecode(cwd)
+    
+        sys.audit("subprocess.Popen", executable, args, cwd, env)
+    
+        # Start the process
+        try:
+>           hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                                     # no special security
+                                     None, None,
+                                     int(not close_fds),
+                                     creationflags,
+                                     env,
+                                     cwd,
+                                     startupinfo)
+E                                    FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1553: FileNotFoundError
+_ test_env_file_problems_stop_before_the_evaluator[VIETMAP_API_KEY=[REDACTED_TEST_KEY] # note\n-unexpected format] _
+
+tmp_path = WindowsPath('E:/ParrotGo/.tmp/baseline-shell/test_env_file_problems_stop_be4')
+env_text = 'VIETMAP_API_KEY=[REDACTED_TEST_KEY] # note\n'
+needle = 'unexpected format'
+
+    @pytest.mark.parametrize("env_text,needle", [
+        (f"VIETMAP_API_KEY={KEY}\nVIETMAP_API_KEY={KEY}x\n", "exactly one VIETMAP_API_KEY line, found 2"),
+        ("OTHER=1\n", "found 0"),
+        (None, "not readable"),
+        ("VIETMAP_API_KEY=\n", "missing from env-file"),
+        (f"VIETMAP_API_KEY={KEY} # note\n", "unexpected format"),
+        (f'VIETMAP_API_KEY="{KEY}\n', "unexpected format"),
+    ])
+    def test_env_file_problems_stop_before_the_evaluator(tmp_path, env_text, needle):
+        root = make_root(tmp_path, env_text)
+>       proc = run(root, "--key-source", "env-file")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:110: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:65: in run
+    return subprocess.run([BASH, str(root / "scripts/run_exploratory_live.sh"), "--profile", "auth-smoke", *args,
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:555: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Popen: returncode: None args: ['/bin/bash', 'E:\\ParrotGo\\.tmp\\baseline-s...>
+args = '/bin/bash E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_problems_stop_be4\\root\\scripts\\run_exploratory_live.sh...h-smoke --key-source env-file E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_problems_stop_be4\\root\\approval.json'
+executable = None, preexec_fn = None, close_fds = False, pass_fds = ()
+cwd = 'E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_problems_stop_be4\\root'
+env = {'ALLUSERSPROFILE': 'C:\\ProgramData', 'APPDATA': 'C:\\Users\\vanuo\\AppData\\Roaming', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'CHOCOLATEYINSTALL': 'C:\\ProgramData\\chocolatey', ...}
+startupinfo = <subprocess.STARTUPINFO object at 0x000002577804D5D0>
+creationflags = 0, shell = False, p2cread = Handle(796), p2cwrite = -1
+c2pread = 12, c2pwrite = Handle(784), errread = 13, errwrite = Handle(836)
+unused_restore_signals = True, unused_gid = None, unused_gids = None
+unused_uid = None, unused_umask = -1, unused_start_new_session = False
+unused_process_group = -1
+
+    def _execute_child(self, args, executable, preexec_fn, close_fds,
+                       pass_fds, cwd, env,
+                       startupinfo, creationflags, shell,
+                       p2cread, p2cwrite,
+                       c2pread, c2pwrite,
+                       errread, errwrite,
+                       unused_restore_signals,
+                       unused_gid, unused_gids, unused_uid,
+                       unused_umask,
+                       unused_start_new_session, unused_process_group):
+        """Execute program (MS Windows version)"""
+    
+        assert not pass_fds, "pass_fds not supported on Windows."
+    
+        if isinstance(args, str):
+            pass
+        elif isinstance(args, bytes):
+            if shell:
+                raise TypeError('bytes args is not allowed on Windows')
+            args = list2cmdline([args])
+        elif isinstance(args, os.PathLike):
+            if shell:
+                raise TypeError('path-like args is not allowed when '
+                                'shell is true')
+            args = list2cmdline([args])
+        else:
+            args = list2cmdline(args)
+    
+        if executable is not None:
+            executable = os.fsdecode(executable)
+    
+        # Process startup details
+        if startupinfo is None:
+            startupinfo = STARTUPINFO()
+        else:
+            # bpo-34044: Copy STARTUPINFO since it is modified above,
+            # so the caller can reuse it multiple times.
+            startupinfo = startupinfo.copy()
+    
+        use_std_handles = -1 not in (p2cread, c2pwrite, errwrite)
+        if use_std_handles:
+            startupinfo.dwFlags |= _winapi.STARTF_USESTDHANDLES
+            startupinfo.hStdInput = p2cread
+            startupinfo.hStdOutput = c2pwrite
+            startupinfo.hStdError = errwrite
+    
+        attribute_list = startupinfo.lpAttributeList
+        have_handle_list = bool(attribute_list and
+                                "handle_list" in attribute_list and
+                                attribute_list["handle_list"])
+    
+        # If we were given an handle_list or need to create one
+        if have_handle_list or (use_std_handles and close_fds):
+            if attribute_list is None:
+                attribute_list = startupinfo.lpAttributeList = {}
+            handle_list = attribute_list["handle_list"] = \
+                list(attribute_list.get("handle_list", []))
+    
+            if use_std_handles:
+                handle_list += [int(p2cread), int(c2pwrite), int(errwrite)]
+    
+            handle_list[:] = self._filter_handle_list(handle_list)
+    
+            if handle_list:
+                if not close_fds:
+                    warnings.warn("startupinfo.lpAttributeList['handle_list'] "
+                                  "overriding close_fds", RuntimeWarning)
+    
+                # When using the handle_list we always request to inherit
+                # handles but the only handles that will be inherited are
+                # the ones in the handle_list
+                close_fds = False
+    
+        if shell:
+            startupinfo.dwFlags |= _winapi.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = _winapi.SW_HIDE
+            if not executable:
+                # gh-101283: without a fully-qualified path, before Windows
+                # checks the system directories, it first looks in the
+                # application directory, and also the current directory if
+                # NeedCurrentDirectoryForExePathW(ExeName) is true, so try
+                # to avoid executing unqualified "cmd.exe".
+                comspec = os.environ.get('ComSpec')
+                if not comspec:
+                    system_root = os.environ.get('SystemRoot', '')
+                    comspec = os.path.join(system_root, 'System32', 'cmd.exe')
+                    if not os.path.isabs(comspec):
+                        raise FileNotFoundError('shell not found: neither %ComSpec% nor %SystemRoot% is set')
+                if os.path.isabs(comspec):
+                    executable = comspec
+            else:
+                comspec = executable
+    
+            args = '{} /c "{}"'.format (comspec, args)
+    
+        if cwd is not None:
+            cwd = os.fsdecode(cwd)
+    
+        sys.audit("subprocess.Popen", executable, args, cwd, env)
+    
+        # Start the process
+        try:
+>           hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                                     # no special security
+                                     None, None,
+                                     int(not close_fds),
+                                     creationflags,
+                                     env,
+                                     cwd,
+                                     startupinfo)
+E                                    FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1553: FileNotFoundError
+_ test_env_file_problems_stop_before_the_evaluator[VIETMAP_API_KEY="[REDACTED_TEST_KEY]\n-unexpected format] _
+
+tmp_path = WindowsPath('E:/ParrotGo/.tmp/baseline-shell/test_env_file_problems_stop_be5')
+env_text = 'VIETMAP_API_KEY="[REDACTED_TEST_KEY]\n'
+needle = 'unexpected format'
+
+    @pytest.mark.parametrize("env_text,needle", [
+        (f"VIETMAP_API_KEY={KEY}\nVIETMAP_API_KEY={KEY}x\n", "exactly one VIETMAP_API_KEY line, found 2"),
+        ("OTHER=1\n", "found 0"),
+        (None, "not readable"),
+        ("VIETMAP_API_KEY=\n", "missing from env-file"),
+        (f"VIETMAP_API_KEY={KEY} # note\n", "unexpected format"),
+        (f'VIETMAP_API_KEY="{KEY}\n', "unexpected format"),
+    ])
+    def test_env_file_problems_stop_before_the_evaluator(tmp_path, env_text, needle):
+        root = make_root(tmp_path, env_text)
+>       proc = run(root, "--key-source", "env-file")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:110: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:65: in run
+    return subprocess.run([BASH, str(root / "scripts/run_exploratory_live.sh"), "--profile", "auth-smoke", *args,
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:555: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Popen: returncode: None args: ['/bin/bash', 'E:\\ParrotGo\\.tmp\\baseline-s...>
+args = '/bin/bash E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_problems_stop_be5\\root\\scripts\\run_exploratory_live.sh...h-smoke --key-source env-file E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_problems_stop_be5\\root\\approval.json'
+executable = None, preexec_fn = None, close_fds = False, pass_fds = ()
+cwd = 'E:\\ParrotGo\\.tmp\\baseline-shell\\test_env_file_problems_stop_be5\\root'
+env = {'ALLUSERSPROFILE': 'C:\\ProgramData', 'APPDATA': 'C:\\Users\\vanuo\\AppData\\Roaming', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'CHOCOLATEYINSTALL': 'C:\\ProgramData\\chocolatey', ...}
+startupinfo = <subprocess.STARTUPINFO object at 0x0000025777607B50>
+creationflags = 0, shell = False, p2cread = Handle(820), p2cwrite = -1
+c2pread = 12, c2pwrite = Handle(860), errread = 13, errwrite = Handle(796)
+unused_restore_signals = True, unused_gid = None, unused_gids = None
+unused_uid = None, unused_umask = -1, unused_start_new_session = False
+unused_process_group = -1
+
+    def _execute_child(self, args, executable, preexec_fn, close_fds,
+                       pass_fds, cwd, env,
+                       startupinfo, creationflags, shell,
+                       p2cread, p2cwrite,
+                       c2pread, c2pwrite,
+                       errread, errwrite,
+                       unused_restore_signals,
+                       unused_gid, unused_gids, unused_uid,
+                       unused_umask,
+                       unused_start_new_session, unused_process_group):
+        """Execute program (MS Windows version)"""
+    
+        assert not pass_fds, "pass_fds not supported on Windows."
+    
+        if isinstance(args, str):
+            pass
+        elif isinstance(args, bytes):
+            if shell:
+                raise TypeError('bytes args is not allowed on Windows')
+            args = list2cmdline([args])
+        elif isinstance(args, os.PathLike):
+            if shell:
+                raise TypeError('path-like args is not allowed when '
+                                'shell is true')
+            args = list2cmdline([args])
+        else:
+            args = list2cmdline(args)
+    
+        if executable is not None:
+            executable = os.fsdecode(executable)
+    
+        # Process startup details
+        if startupinfo is None:
+            startupinfo = STARTUPINFO()
+        else:
+            # bpo-34044: Copy STARTUPINFO since it is modified above,
+            # so the caller can reuse it multiple times.
+            startupinfo = startupinfo.copy()
+    
+        use_std_handles = -1 not in (p2cread, c2pwrite, errwrite)
+        if use_std_handles:
+            startupinfo.dwFlags |= _winapi.STARTF_USESTDHANDLES
+            startupinfo.hStdInput = p2cread
+            startupinfo.hStdOutput = c2pwrite
+            startupinfo.hStdError = errwrite
+    
+        attribute_list = startupinfo.lpAttributeList
+        have_handle_list = bool(attribute_list and
+                                "handle_list" in attribute_list and
+                                attribute_list["handle_list"])
+    
+        # If we were given an handle_list or need to create one
+        if have_handle_list or (use_std_handles and close_fds):
+            if attribute_list is None:
+                attribute_list = startupinfo.lpAttributeList = {}
+            handle_list = attribute_list["handle_list"] = \
+                list(attribute_list.get("handle_list", []))
+    
+            if use_std_handles:
+                handle_list += [int(p2cread), int(c2pwrite), int(errwrite)]
+    
+            handle_list[:] = self._filter_handle_list(handle_list)
+    
+            if handle_list:
+                if not close_fds:
+                    warnings.warn("startupinfo.lpAttributeList['handle_list'] "
+                                  "overriding close_fds", RuntimeWarning)
+    
+                # When using the handle_list we always request to inherit
+                # handles but the only handles that will be inherited are
+                # the ones in the handle_list
+                close_fds = False
+    
+        if shell:
+            startupinfo.dwFlags |= _winapi.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = _winapi.SW_HIDE
+            if not executable:
+                # gh-101283: without a fully-qualified path, before Windows
+                # checks the system directories, it first looks in the
+                # application directory, and also the current directory if
+                # NeedCurrentDirectoryForExePathW(ExeName) is true, so try
+                # to avoid executing unqualified "cmd.exe".
+                comspec = os.environ.get('ComSpec')
+                if not comspec:
+                    system_root = os.environ.get('SystemRoot', '')
+                    comspec = os.path.join(system_root, 'System32', 'cmd.exe')
+                    if not os.path.isabs(comspec):
+                        raise FileNotFoundError('shell not found: neither %ComSpec% nor %SystemRoot% is set')
+                if os.path.isabs(comspec):
+                    executable = comspec
+            else:
+                comspec = executable
+    
+            args = '{} /c "{}"'.format (comspec, args)
+    
+        if cwd is not None:
+            cwd = os.fsdecode(cwd)
+    
+        sys.audit("subprocess.Popen", executable, args, cwd, env)
+    
+        # Start the process
+        try:
+>           hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                                     # no special security
+                                     None, None,
+                                     int(not close_fds),
+                                     creationflags,
+                                     env,
+                                     cwd,
+                                     startupinfo)
+E                                    FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1553: FileNotFoundError
+__________________ test_unspecified_or_unknown_source_stops ___________________
+
+tmp_path = WindowsPath('E:/ParrotGo/.tmp/baseline-shell/test_unspecified_or_unknown_so0')
+
+    def test_unspecified_or_unknown_source_stops(tmp_path):
+        root = make_root(tmp_path, f"VIETMAP_API_KEY={KEY}\n")
+>       proc = run(root, env_extra={"VIETMAP_API_KEY": KEY})
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:117: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:65: in run
+    return subprocess.run([BASH, str(root / "scripts/run_exploratory_live.sh"), "--profile", "auth-smoke", *args,
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:555: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Popen: returncode: None args: ['/bin/bash', 'E:\\ParrotGo\\.tmp\\baseline-s...>
+args = '/bin/bash E:\\ParrotGo\\.tmp\\baseline-shell\\test_unspecified_or_unknown_so0\\root\\scripts\\run_exploratory_live.sh --profile auth-smoke E:\\ParrotGo\\.tmp\\baseline-shell\\test_unspecified_or_unknown_so0\\root\\approval.json'
+executable = None, preexec_fn = None, close_fds = False, pass_fds = ()
+cwd = 'E:\\ParrotGo\\.tmp\\baseline-shell\\test_unspecified_or_unknown_so0\\root'
+env = {'ALLUSERSPROFILE': 'C:\\ProgramData', 'APPDATA': 'C:\\Users\\vanuo\\AppData\\Roaming', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'CHOCOLATEYINSTALL': 'C:\\ProgramData\\chocolatey', ...}
+startupinfo = <subprocess.STARTUPINFO object at 0x0000025777E2AFD0>
+creationflags = 0, shell = False, p2cread = Handle(816), p2cwrite = -1
+c2pread = 12, c2pwrite = Handle(824), errread = 13, errwrite = Handle(820)
+unused_restore_signals = True, unused_gid = None, unused_gids = None
+unused_uid = None, unused_umask = -1, unused_start_new_session = False
+unused_process_group = -1
+
+    def _execute_child(self, args, executable, preexec_fn, close_fds,
+                       pass_fds, cwd, env,
+                       startupinfo, creationflags, shell,
+                       p2cread, p2cwrite,
+                       c2pread, c2pwrite,
+                       errread, errwrite,
+                       unused_restore_signals,
+                       unused_gid, unused_gids, unused_uid,
+                       unused_umask,
+                       unused_start_new_session, unused_process_group):
+        """Execute program (MS Windows version)"""
+    
+        assert not pass_fds, "pass_fds not supported on Windows."
+    
+        if isinstance(args, str):
+            pass
+        elif isinstance(args, bytes):
+            if shell:
+                raise TypeError('bytes args is not allowed on Windows')
+            args = list2cmdline([args])
+        elif isinstance(args, os.PathLike):
+            if shell:
+                raise TypeError('path-like args is not allowed when '
+                                'shell is true')
+            args = list2cmdline([args])
+        else:
+            args = list2cmdline(args)
+    
+        if executable is not None:
+            executable = os.fsdecode(executable)
+    
+        # Process startup details
+        if startupinfo is None:
+            startupinfo = STARTUPINFO()
+        else:
+            # bpo-34044: Copy STARTUPINFO since it is modified above,
+            # so the caller can reuse it multiple times.
+            startupinfo = startupinfo.copy()
+    
+        use_std_handles = -1 not in (p2cread, c2pwrite, errwrite)
+        if use_std_handles:
+            startupinfo.dwFlags |= _winapi.STARTF_USESTDHANDLES
+            startupinfo.hStdInput = p2cread
+            startupinfo.hStdOutput = c2pwrite
+            startupinfo.hStdError = errwrite
+    
+        attribute_list = startupinfo.lpAttributeList
+        have_handle_list = bool(attribute_list and
+                                "handle_list" in attribute_list and
+                                attribute_list["handle_list"])
+    
+        # If we were given an handle_list or need to create one
+        if have_handle_list or (use_std_handles and close_fds):
+            if attribute_list is None:
+                attribute_list = startupinfo.lpAttributeList = {}
+            handle_list = attribute_list["handle_list"] = \
+                list(attribute_list.get("handle_list", []))
+    
+            if use_std_handles:
+                handle_list += [int(p2cread), int(c2pwrite), int(errwrite)]
+    
+            handle_list[:] = self._filter_handle_list(handle_list)
+    
+            if handle_list:
+                if not close_fds:
+                    warnings.warn("startupinfo.lpAttributeList['handle_list'] "
+                                  "overriding close_fds", RuntimeWarning)
+    
+                # When using the handle_list we always request to inherit
+                # handles but the only handles that will be inherited are
+                # the ones in the handle_list
+                close_fds = False
+    
+        if shell:
+            startupinfo.dwFlags |= _winapi.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = _winapi.SW_HIDE
+            if not executable:
+                # gh-101283: without a fully-qualified path, before Windows
+                # checks the system directories, it first looks in the
+                # application directory, and also the current directory if
+                # NeedCurrentDirectoryForExePathW(ExeName) is true, so try
+                # to avoid executing unqualified "cmd.exe".
+                comspec = os.environ.get('ComSpec')
+                if not comspec:
+                    system_root = os.environ.get('SystemRoot', '')
+                    comspec = os.path.join(system_root, 'System32', 'cmd.exe')
+                    if not os.path.isabs(comspec):
+                        raise FileNotFoundError('shell not found: neither %ComSpec% nor %SystemRoot% is set')
+                if os.path.isabs(comspec):
+                    executable = comspec
+            else:
+                comspec = executable
+    
+            args = '{} /c "{}"'.format (comspec, args)
+    
+        if cwd is not None:
+            cwd = os.fsdecode(cwd)
+    
+        sys.audit("subprocess.Popen", executable, args, cwd, env)
+    
+        # Start the process
+        try:
+>           hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                                     # no special security
+                                     None, None,
+                                     int(not close_fds),
+                                     creationflags,
+                                     env,
+                                     cwd,
+                                     startupinfo)
+E                                    FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1553: FileNotFoundError
+_______________ test_shell_source_uses_only_the_shell_variable ________________
+
+tmp_path = WindowsPath('E:/ParrotGo/.tmp/baseline-shell/test_shell_source_uses_only_th0')
+
+    def test_shell_source_uses_only_the_shell_variable(tmp_path):
+        root = make_root(tmp_path, "VIETMAP_API_KEY=envfileVALUE0123456789abcdef\n")
+>       proc = run(root, "--key-source", "shell", env_extra={"VIETMAP_API_KEY": KEY})
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:125: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:65: in run
+    return subprocess.run([BASH, str(root / "scripts/run_exploratory_live.sh"), "--profile", "auth-smoke", *args,
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:555: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Popen: returncode: None args: ['/bin/bash', 'E:\\ParrotGo\\.tmp\\baseline-s...>
+args = '/bin/bash E:\\ParrotGo\\.tmp\\baseline-shell\\test_shell_source_uses_only_th0\\root\\scripts\\run_exploratory_live.sh...auth-smoke --key-source shell E:\\ParrotGo\\.tmp\\baseline-shell\\test_shell_source_uses_only_th0\\root\\approval.json'
+executable = None, preexec_fn = None, close_fds = False, pass_fds = ()
+cwd = 'E:\\ParrotGo\\.tmp\\baseline-shell\\test_shell_source_uses_only_th0\\root'
+env = {'ALLUSERSPROFILE': 'C:\\ProgramData', 'APPDATA': 'C:\\Users\\vanuo\\AppData\\Roaming', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'CHOCOLATEYINSTALL': 'C:\\ProgramData\\chocolatey', ...}
+startupinfo = <subprocess.STARTUPINFO object at 0x000002577804E850>
+creationflags = 0, shell = False, p2cread = Handle(820), p2cwrite = -1
+c2pread = 12, c2pwrite = Handle(860), errread = 13, errwrite = Handle(712)
+unused_restore_signals = True, unused_gid = None, unused_gids = None
+unused_uid = None, unused_umask = -1, unused_start_new_session = False
+unused_process_group = -1
+
+    def _execute_child(self, args, executable, preexec_fn, close_fds,
+                       pass_fds, cwd, env,
+                       startupinfo, creationflags, shell,
+                       p2cread, p2cwrite,
+                       c2pread, c2pwrite,
+                       errread, errwrite,
+                       unused_restore_signals,
+                       unused_gid, unused_gids, unused_uid,
+                       unused_umask,
+                       unused_start_new_session, unused_process_group):
+        """Execute program (MS Windows version)"""
+    
+        assert not pass_fds, "pass_fds not supported on Windows."
+    
+        if isinstance(args, str):
+            pass
+        elif isinstance(args, bytes):
+            if shell:
+                raise TypeError('bytes args is not allowed on Windows')
+            args = list2cmdline([args])
+        elif isinstance(args, os.PathLike):
+            if shell:
+                raise TypeError('path-like args is not allowed when '
+                                'shell is true')
+            args = list2cmdline([args])
+        else:
+            args = list2cmdline(args)
+    
+        if executable is not None:
+            executable = os.fsdecode(executable)
+    
+        # Process startup details
+        if startupinfo is None:
+            startupinfo = STARTUPINFO()
+        else:
+            # bpo-34044: Copy STARTUPINFO since it is modified above,
+            # so the caller can reuse it multiple times.
+            startupinfo = startupinfo.copy()
+    
+        use_std_handles = -1 not in (p2cread, c2pwrite, errwrite)
+        if use_std_handles:
+            startupinfo.dwFlags |= _winapi.STARTF_USESTDHANDLES
+            startupinfo.hStdInput = p2cread
+            startupinfo.hStdOutput = c2pwrite
+            startupinfo.hStdError = errwrite
+    
+        attribute_list = startupinfo.lpAttributeList
+        have_handle_list = bool(attribute_list and
+                                "handle_list" in attribute_list and
+                                attribute_list["handle_list"])
+    
+        # If we were given an handle_list or need to create one
+        if have_handle_list or (use_std_handles and close_fds):
+            if attribute_list is None:
+                attribute_list = startupinfo.lpAttributeList = {}
+            handle_list = attribute_list["handle_list"] = \
+                list(attribute_list.get("handle_list", []))
+    
+            if use_std_handles:
+                handle_list += [int(p2cread), int(c2pwrite), int(errwrite)]
+    
+            handle_list[:] = self._filter_handle_list(handle_list)
+    
+            if handle_list:
+                if not close_fds:
+                    warnings.warn("startupinfo.lpAttributeList['handle_list'] "
+                                  "overriding close_fds", RuntimeWarning)
+    
+                # When using the handle_list we always request to inherit
+                # handles but the only handles that will be inherited are
+                # the ones in the handle_list
+                close_fds = False
+    
+        if shell:
+            startupinfo.dwFlags |= _winapi.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = _winapi.SW_HIDE
+            if not executable:
+                # gh-101283: without a fully-qualified path, before Windows
+                # checks the system directories, it first looks in the
+                # application directory, and also the current directory if
+                # NeedCurrentDirectoryForExePathW(ExeName) is true, so try
+                # to avoid executing unqualified "cmd.exe".
+                comspec = os.environ.get('ComSpec')
+                if not comspec:
+                    system_root = os.environ.get('SystemRoot', '')
+                    comspec = os.path.join(system_root, 'System32', 'cmd.exe')
+                    if not os.path.isabs(comspec):
+                        raise FileNotFoundError('shell not found: neither %ComSpec% nor %SystemRoot% is set')
+                if os.path.isabs(comspec):
+                    executable = comspec
+            else:
+                comspec = executable
+    
+            args = '{} /c "{}"'.format (comspec, args)
+    
+        if cwd is not None:
+            cwd = os.fsdecode(cwd)
+    
+        sys.audit("subprocess.Popen", executable, args, cwd, env)
+    
+        # Start the process
+        try:
+>           hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                                     # no special security
+                                     None, None,
+                                     int(not close_fds),
+                                     creationflags,
+                                     env,
+                                     cwd,
+                                     startupinfo)
+E                                    FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1553: FileNotFoundError
+_________________ test_keychain_source_with_stubbed_security __________________
+
+tmp_path = WindowsPath('E:/ParrotGo/.tmp/baseline-shell/test_keychain_source_with_stub0')
+
+    def test_keychain_source_with_stubbed_security(tmp_path):
+        root = make_root(tmp_path, None)
+        bin_dir = tmp_path / "bin"
+        bin_dir.mkdir()
+        fake = bin_dir / "security"
+        fake.write_text(f"#!/bin/bash\n[ \"$1\" = find-generic-password ] && printf '%s\\n' '{KEY}'\n")
+        fake.chmod(0o755)
+>       proc = run(root, "--key-source", "keychain", path_prefix=str(bin_dir))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:139: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:65: in run
+    return subprocess.run([BASH, str(root / "scripts/run_exploratory_live.sh"), "--profile", "auth-smoke", *args,
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:555: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Popen: returncode: None args: ['/bin/bash', 'E:\\ParrotGo\\.tmp\\baseline-s...>
+args = '/bin/bash E:\\ParrotGo\\.tmp\\baseline-shell\\test_keychain_source_with_stub0\\root\\scripts\\run_exploratory_live.sh...h-smoke --key-source keychain E:\\ParrotGo\\.tmp\\baseline-shell\\test_keychain_source_with_stub0\\root\\approval.json'
+executable = None, preexec_fn = None, close_fds = False, pass_fds = ()
+cwd = 'E:\\ParrotGo\\.tmp\\baseline-shell\\test_keychain_source_with_stub0\\root'
+env = {'ALLUSERSPROFILE': 'C:\\ProgramData', 'APPDATA': 'C:\\Users\\vanuo\\AppData\\Roaming', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'CHOCOLATEYINSTALL': 'C:\\ProgramData\\chocolatey', ...}
+startupinfo = <subprocess.STARTUPINFO object at 0x0000025777DA09D0>
+creationflags = 0, shell = False, p2cread = Handle(832), p2cwrite = -1
+c2pread = 12, c2pwrite = Handle(864), errread = 13, errwrite = Handle(876)
+unused_restore_signals = True, unused_gid = None, unused_gids = None
+unused_uid = None, unused_umask = -1, unused_start_new_session = False
+unused_process_group = -1
+
+    def _execute_child(self, args, executable, preexec_fn, close_fds,
+                       pass_fds, cwd, env,
+                       startupinfo, creationflags, shell,
+                       p2cread, p2cwrite,
+                       c2pread, c2pwrite,
+                       errread, errwrite,
+                       unused_restore_signals,
+                       unused_gid, unused_gids, unused_uid,
+                       unused_umask,
+                       unused_start_new_session, unused_process_group):
+        """Execute program (MS Windows version)"""
+    
+        assert not pass_fds, "pass_fds not supported on Windows."
+    
+        if isinstance(args, str):
+            pass
+        elif isinstance(args, bytes):
+            if shell:
+                raise TypeError('bytes args is not allowed on Windows')
+            args = list2cmdline([args])
+        elif isinstance(args, os.PathLike):
+            if shell:
+                raise TypeError('path-like args is not allowed when '
+                                'shell is true')
+            args = list2cmdline([args])
+        else:
+            args = list2cmdline(args)
+    
+        if executable is not None:
+            executable = os.fsdecode(executable)
+    
+        # Process startup details
+        if startupinfo is None:
+            startupinfo = STARTUPINFO()
+        else:
+            # bpo-34044: Copy STARTUPINFO since it is modified above,
+            # so the caller can reuse it multiple times.
+            startupinfo = startupinfo.copy()
+    
+        use_std_handles = -1 not in (p2cread, c2pwrite, errwrite)
+        if use_std_handles:
+            startupinfo.dwFlags |= _winapi.STARTF_USESTDHANDLES
+            startupinfo.hStdInput = p2cread
+            startupinfo.hStdOutput = c2pwrite
+            startupinfo.hStdError = errwrite
+    
+        attribute_list = startupinfo.lpAttributeList
+        have_handle_list = bool(attribute_list and
+                                "handle_list" in attribute_list and
+                                attribute_list["handle_list"])
+    
+        # If we were given an handle_list or need to create one
+        if have_handle_list or (use_std_handles and close_fds):
+            if attribute_list is None:
+                attribute_list = startupinfo.lpAttributeList = {}
+            handle_list = attribute_list["handle_list"] = \
+                list(attribute_list.get("handle_list", []))
+    
+            if use_std_handles:
+                handle_list += [int(p2cread), int(c2pwrite), int(errwrite)]
+    
+            handle_list[:] = self._filter_handle_list(handle_list)
+    
+            if handle_list:
+                if not close_fds:
+                    warnings.warn("startupinfo.lpAttributeList['handle_list'] "
+                                  "overriding close_fds", RuntimeWarning)
+    
+                # When using the handle_list we always request to inherit
+                # handles but the only handles that will be inherited are
+                # the ones in the handle_list
+                close_fds = False
+    
+        if shell:
+            startupinfo.dwFlags |= _winapi.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = _winapi.SW_HIDE
+            if not executable:
+                # gh-101283: without a fully-qualified path, before Windows
+                # checks the system directories, it first looks in the
+                # application directory, and also the current directory if
+                # NeedCurrentDirectoryForExePathW(ExeName) is true, so try
+                # to avoid executing unqualified "cmd.exe".
+                comspec = os.environ.get('ComSpec')
+                if not comspec:
+                    system_root = os.environ.get('SystemRoot', '')
+                    comspec = os.path.join(system_root, 'System32', 'cmd.exe')
+                    if not os.path.isabs(comspec):
+                        raise FileNotFoundError('shell not found: neither %ComSpec% nor %SystemRoot% is set')
+                if os.path.isabs(comspec):
+                    executable = comspec
+            else:
+                comspec = executable
+    
+            args = '{} /c "{}"'.format (comspec, args)
+    
+        if cwd is not None:
+            cwd = os.fsdecode(cwd)
+    
+        sys.audit("subprocess.Popen", executable, args, cwd, env)
+    
+        # Start the process
+        try:
+>           hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                                     # no special security
+                                     None, None,
+                                     int(not close_fds),
+                                     creationflags,
+                                     env,
+                                     cwd,
+                                     startupinfo)
+E                                    FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1553: FileNotFoundError
+____________________ test_hidden_input_requires_a_terminal ____________________
+
+tmp_path = WindowsPath('E:/ParrotGo/.tmp/baseline-shell/test_hidden_input_requires_a_t0')
+
+    def test_hidden_input_requires_a_terminal(tmp_path):
+        root = make_root(tmp_path, None)
+>       proc = run(root, "--key-source", "hidden-input")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:145: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:65: in run
+    return subprocess.run([BASH, str(root / "scripts/run_exploratory_live.sh"), "--profile", "auth-smoke", *args,
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:555: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Popen: returncode: None args: ['/bin/bash', 'E:\\ParrotGo\\.tmp\\baseline-s...>
+args = '/bin/bash E:\\ParrotGo\\.tmp\\baseline-shell\\test_hidden_input_requires_a_t0\\root\\scripts\\run_exploratory_live.sh...oke --key-source hidden-input E:\\ParrotGo\\.tmp\\baseline-shell\\test_hidden_input_requires_a_t0\\root\\approval.json'
+executable = None, preexec_fn = None, close_fds = False, pass_fds = ()
+cwd = 'E:\\ParrotGo\\.tmp\\baseline-shell\\test_hidden_input_requires_a_t0\\root'
+env = {'ALLUSERSPROFILE': 'C:\\ProgramData', 'APPDATA': 'C:\\Users\\vanuo\\AppData\\Roaming', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'CHOCOLATEYINSTALL': 'C:\\ProgramData\\chocolatey', ...}
+startupinfo = <subprocess.STARTUPINFO object at 0x00000257775CDE50>
+creationflags = 0, shell = False, p2cread = Handle(800), p2cwrite = -1
+c2pread = 12, c2pwrite = Handle(712), errread = 13, errwrite = Handle(828)
+unused_restore_signals = True, unused_gid = None, unused_gids = None
+unused_uid = None, unused_umask = -1, unused_start_new_session = False
+unused_process_group = -1
+
+    def _execute_child(self, args, executable, preexec_fn, close_fds,
+                       pass_fds, cwd, env,
+                       startupinfo, creationflags, shell,
+                       p2cread, p2cwrite,
+                       c2pread, c2pwrite,
+                       errread, errwrite,
+                       unused_restore_signals,
+                       unused_gid, unused_gids, unused_uid,
+                       unused_umask,
+                       unused_start_new_session, unused_process_group):
+        """Execute program (MS Windows version)"""
+    
+        assert not pass_fds, "pass_fds not supported on Windows."
+    
+        if isinstance(args, str):
+            pass
+        elif isinstance(args, bytes):
+            if shell:
+                raise TypeError('bytes args is not allowed on Windows')
+            args = list2cmdline([args])
+        elif isinstance(args, os.PathLike):
+            if shell:
+                raise TypeError('path-like args is not allowed when '
+                                'shell is true')
+            args = list2cmdline([args])
+        else:
+            args = list2cmdline(args)
+    
+        if executable is not None:
+            executable = os.fsdecode(executable)
+    
+        # Process startup details
+        if startupinfo is None:
+            startupinfo = STARTUPINFO()
+        else:
+            # bpo-34044: Copy STARTUPINFO since it is modified above,
+            # so the caller can reuse it multiple times.
+            startupinfo = startupinfo.copy()
+    
+        use_std_handles = -1 not in (p2cread, c2pwrite, errwrite)
+        if use_std_handles:
+            startupinfo.dwFlags |= _winapi.STARTF_USESTDHANDLES
+            startupinfo.hStdInput = p2cread
+            startupinfo.hStdOutput = c2pwrite
+            startupinfo.hStdError = errwrite
+    
+        attribute_list = startupinfo.lpAttributeList
+        have_handle_list = bool(attribute_list and
+                                "handle_list" in attribute_list and
+                                attribute_list["handle_list"])
+    
+        # If we were given an handle_list or need to create one
+        if have_handle_list or (use_std_handles and close_fds):
+            if attribute_list is None:
+                attribute_list = startupinfo.lpAttributeList = {}
+            handle_list = attribute_list["handle_list"] = \
+                list(attribute_list.get("handle_list", []))
+    
+            if use_std_handles:
+                handle_list += [int(p2cread), int(c2pwrite), int(errwrite)]
+    
+            handle_list[:] = self._filter_handle_list(handle_list)
+    
+            if handle_list:
+                if not close_fds:
+                    warnings.warn("startupinfo.lpAttributeList['handle_list'] "
+                                  "overriding close_fds", RuntimeWarning)
+    
+                # When using the handle_list we always request to inherit
+                # handles but the only handles that will be inherited are
+                # the ones in the handle_list
+                close_fds = False
+    
+        if shell:
+            startupinfo.dwFlags |= _winapi.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = _winapi.SW_HIDE
+            if not executable:
+                # gh-101283: without a fully-qualified path, before Windows
+                # checks the system directories, it first looks in the
+                # application directory, and also the current directory if
+                # NeedCurrentDirectoryForExePathW(ExeName) is true, so try
+                # to avoid executing unqualified "cmd.exe".
+                comspec = os.environ.get('ComSpec')
+                if not comspec:
+                    system_root = os.environ.get('SystemRoot', '')
+                    comspec = os.path.join(system_root, 'System32', 'cmd.exe')
+                    if not os.path.isabs(comspec):
+                        raise FileNotFoundError('shell not found: neither %ComSpec% nor %SystemRoot% is set')
+                if os.path.isabs(comspec):
+                    executable = comspec
+            else:
+                comspec = executable
+    
+            args = '{} /c "{}"'.format (comspec, args)
+    
+        if cwd is not None:
+            cwd = os.fsdecode(cwd)
+    
+        sys.audit("subprocess.Popen", executable, args, cwd, env)
+    
+        # Start the process
+        try:
+>           hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                                     # no special security
+                                     None, None,
+                                     int(not close_fds),
+                                     creationflags,
+                                     env,
+                                     cwd,
+                                     startupinfo)
+E                                    FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1553: FileNotFoundError
+_________________ test_check_only_never_reads_any_key_source __________________
+
+tmp_path = WindowsPath('E:/ParrotGo/.tmp/baseline-shell/test_check_only_never_reads_an0')
+
+    def test_check_only_never_reads_any_key_source(tmp_path):
+        root = make_root(tmp_path, f"VIETMAP_API_KEY={KEY}\nVIETMAP_API_KEY=dup\n")   # would fail if read
+>       proc = run(root, "--key-source", "env-file", "--check-only")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:151: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:65: in run
+    return subprocess.run([BASH, str(root / "scripts/run_exploratory_live.sh"), "--profile", "auth-smoke", *args,
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:555: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Popen: returncode: None args: ['/bin/bash', 'E:\\ParrotGo\\.tmp\\baseline-s...>
+args = '/bin/bash E:\\ParrotGo\\.tmp\\baseline-shell\\test_check_only_never_reads_an0\\root\\scripts\\run_exploratory_live.sh...-source env-file --check-only E:\\ParrotGo\\.tmp\\baseline-shell\\test_check_only_never_reads_an0\\root\\approval.json'
+executable = None, preexec_fn = None, close_fds = False, pass_fds = ()
+cwd = 'E:\\ParrotGo\\.tmp\\baseline-shell\\test_check_only_never_reads_an0\\root'
+env = {'ALLUSERSPROFILE': 'C:\\ProgramData', 'APPDATA': 'C:\\Users\\vanuo\\AppData\\Roaming', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'CHOCOLATEYINSTALL': 'C:\\ProgramData\\chocolatey', ...}
+startupinfo = <subprocess.STARTUPINFO object at 0x0000025777EFE350>
+creationflags = 0, shell = False, p2cread = Handle(804), p2cwrite = -1
+c2pread = 12, c2pwrite = Handle(712), errread = 13, errwrite = Handle(832)
+unused_restore_signals = True, unused_gid = None, unused_gids = None
+unused_uid = None, unused_umask = -1, unused_start_new_session = False
+unused_process_group = -1
+
+    def _execute_child(self, args, executable, preexec_fn, close_fds,
+                       pass_fds, cwd, env,
+                       startupinfo, creationflags, shell,
+                       p2cread, p2cwrite,
+                       c2pread, c2pwrite,
+                       errread, errwrite,
+                       unused_restore_signals,
+                       unused_gid, unused_gids, unused_uid,
+                       unused_umask,
+                       unused_start_new_session, unused_process_group):
+        """Execute program (MS Windows version)"""
+    
+        assert not pass_fds, "pass_fds not supported on Windows."
+    
+        if isinstance(args, str):
+            pass
+        elif isinstance(args, bytes):
+            if shell:
+                raise TypeError('bytes args is not allowed on Windows')
+            args = list2cmdline([args])
+        elif isinstance(args, os.PathLike):
+            if shell:
+                raise TypeError('path-like args is not allowed when '
+                                'shell is true')
+            args = list2cmdline([args])
+        else:
+            args = list2cmdline(args)
+    
+        if executable is not None:
+            executable = os.fsdecode(executable)
+    
+        # Process startup details
+        if startupinfo is None:
+            startupinfo = STARTUPINFO()
+        else:
+            # bpo-34044: Copy STARTUPINFO since it is modified above,
+            # so the caller can reuse it multiple times.
+            startupinfo = startupinfo.copy()
+    
+        use_std_handles = -1 not in (p2cread, c2pwrite, errwrite)
+        if use_std_handles:
+            startupinfo.dwFlags |= _winapi.STARTF_USESTDHANDLES
+            startupinfo.hStdInput = p2cread
+            startupinfo.hStdOutput = c2pwrite
+            startupinfo.hStdError = errwrite
+    
+        attribute_list = startupinfo.lpAttributeList
+        have_handle_list = bool(attribute_list and
+                                "handle_list" in attribute_list and
+                                attribute_list["handle_list"])
+    
+        # If we were given an handle_list or need to create one
+        if have_handle_list or (use_std_handles and close_fds):
+            if attribute_list is None:
+                attribute_list = startupinfo.lpAttributeList = {}
+            handle_list = attribute_list["handle_list"] = \
+                list(attribute_list.get("handle_list", []))
+    
+            if use_std_handles:
+                handle_list += [int(p2cread), int(c2pwrite), int(errwrite)]
+    
+            handle_list[:] = self._filter_handle_list(handle_list)
+    
+            if handle_list:
+                if not close_fds:
+                    warnings.warn("startupinfo.lpAttributeList['handle_list'] "
+                                  "overriding close_fds", RuntimeWarning)
+    
+                # When using the handle_list we always request to inherit
+                # handles but the only handles that will be inherited are
+                # the ones in the handle_list
+                close_fds = False
+    
+        if shell:
+            startupinfo.dwFlags |= _winapi.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = _winapi.SW_HIDE
+            if not executable:
+                # gh-101283: without a fully-qualified path, before Windows
+                # checks the system directories, it first looks in the
+                # application directory, and also the current directory if
+                # NeedCurrentDirectoryForExePathW(ExeName) is true, so try
+                # to avoid executing unqualified "cmd.exe".
+                comspec = os.environ.get('ComSpec')
+                if not comspec:
+                    system_root = os.environ.get('SystemRoot', '')
+                    comspec = os.path.join(system_root, 'System32', 'cmd.exe')
+                    if not os.path.isabs(comspec):
+                        raise FileNotFoundError('shell not found: neither %ComSpec% nor %SystemRoot% is set')
+                if os.path.isabs(comspec):
+                    executable = comspec
+            else:
+                comspec = executable
+    
+            args = '{} /c "{}"'.format (comspec, args)
+    
+        if cwd is not None:
+            cwd = os.fsdecode(cwd)
+    
+        sys.audit("subprocess.Popen", executable, args, cwd, env)
+    
+        # Start the process
+        try:
+>           hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                                     # no special security
+                                     None, None,
+                                     int(not close_fds),
+                                     creationflags,
+                                     env,
+                                     cwd,
+                                     startupinfo)
+E                                    FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1553: FileNotFoundError
+______ test_verify_key_only_checks_format_without_approval_or_evaluator _______
+
+tmp_path = WindowsPath('E:/ParrotGo/.tmp/baseline-shell/test_verify_key_only_checks_fo0')
+
+    def test_verify_key_only_checks_format_without_approval_or_evaluator(tmp_path):
+        root = make_root(tmp_path, f"OTHER_SECRET={OTHER}\nVIETMAP_API_KEY={KEY}\n")
+        (root / "approval.json").unlink()                                  # not needed for this mode
+>       proc = _run_verify(root, "--key-source", "env-file", "--verify-key-only")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:175: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:168: in _run_verify
+    return subprocess.run([BASH, str(root / "scripts/run_exploratory_live.sh"), *args], capture_output=True, text=True,
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:555: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Popen: returncode: None args: ['/bin/bash', 'E:\\ParrotGo\\.tmp\\baseline-s...>
+args = '/bin/bash E:\\ParrotGo\\.tmp\\baseline-shell\\test_verify_key_only_checks_fo0\\root\\scripts\\run_exploratory_live.sh --key-source env-file --verify-key-only'
+executable = None, preexec_fn = None, close_fds = False, pass_fds = ()
+cwd = 'E:\\ParrotGo\\.tmp\\baseline-shell\\test_verify_key_only_checks_fo0\\root'
+env = {'ALLUSERSPROFILE': 'C:\\ProgramData', 'APPDATA': 'C:\\Users\\vanuo\\AppData\\Roaming', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'CHOCOLATEYINSTALL': 'C:\\ProgramData\\chocolatey', ...}
+startupinfo = <subprocess.STARTUPINFO object at 0x0000025777E8ACD0>
+creationflags = 0, shell = False, p2cread = Handle(848), p2cwrite = -1
+c2pread = 12, c2pwrite = Handle(824), errread = 13, errwrite = Handle(812)
+unused_restore_signals = True, unused_gid = None, unused_gids = None
+unused_uid = None, unused_umask = -1, unused_start_new_session = False
+unused_process_group = -1
+
+    def _execute_child(self, args, executable, preexec_fn, close_fds,
+                       pass_fds, cwd, env,
+                       startupinfo, creationflags, shell,
+                       p2cread, p2cwrite,
+                       c2pread, c2pwrite,
+                       errread, errwrite,
+                       unused_restore_signals,
+                       unused_gid, unused_gids, unused_uid,
+                       unused_umask,
+                       unused_start_new_session, unused_process_group):
+        """Execute program (MS Windows version)"""
+    
+        assert not pass_fds, "pass_fds not supported on Windows."
+    
+        if isinstance(args, str):
+            pass
+        elif isinstance(args, bytes):
+            if shell:
+                raise TypeError('bytes args is not allowed on Windows')
+            args = list2cmdline([args])
+        elif isinstance(args, os.PathLike):
+            if shell:
+                raise TypeError('path-like args is not allowed when '
+                                'shell is true')
+            args = list2cmdline([args])
+        else:
+            args = list2cmdline(args)
+    
+        if executable is not None:
+            executable = os.fsdecode(executable)
+    
+        # Process startup details
+        if startupinfo is None:
+            startupinfo = STARTUPINFO()
+        else:
+            # bpo-34044: Copy STARTUPINFO since it is modified above,
+            # so the caller can reuse it multiple times.
+            startupinfo = startupinfo.copy()
+    
+        use_std_handles = -1 not in (p2cread, c2pwrite, errwrite)
+        if use_std_handles:
+            startupinfo.dwFlags |= _winapi.STARTF_USESTDHANDLES
+            startupinfo.hStdInput = p2cread
+            startupinfo.hStdOutput = c2pwrite
+            startupinfo.hStdError = errwrite
+    
+        attribute_list = startupinfo.lpAttributeList
+        have_handle_list = bool(attribute_list and
+                                "handle_list" in attribute_list and
+                                attribute_list["handle_list"])
+    
+        # If we were given an handle_list or need to create one
+        if have_handle_list or (use_std_handles and close_fds):
+            if attribute_list is None:
+                attribute_list = startupinfo.lpAttributeList = {}
+            handle_list = attribute_list["handle_list"] = \
+                list(attribute_list.get("handle_list", []))
+    
+            if use_std_handles:
+                handle_list += [int(p2cread), int(c2pwrite), int(errwrite)]
+    
+            handle_list[:] = self._filter_handle_list(handle_list)
+    
+            if handle_list:
+                if not close_fds:
+                    warnings.warn("startupinfo.lpAttributeList['handle_list'] "
+                                  "overriding close_fds", RuntimeWarning)
+    
+                # When using the handle_list we always request to inherit
+                # handles but the only handles that will be inherited are
+                # the ones in the handle_list
+                close_fds = False
+    
+        if shell:
+            startupinfo.dwFlags |= _winapi.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = _winapi.SW_HIDE
+            if not executable:
+                # gh-101283: without a fully-qualified path, before Windows
+                # checks the system directories, it first looks in the
+                # application directory, and also the current directory if
+                # NeedCurrentDirectoryForExePathW(ExeName) is true, so try
+                # to avoid executing unqualified "cmd.exe".
+                comspec = os.environ.get('ComSpec')
+                if not comspec:
+                    system_root = os.environ.get('SystemRoot', '')
+                    comspec = os.path.join(system_root, 'System32', 'cmd.exe')
+                    if not os.path.isabs(comspec):
+                        raise FileNotFoundError('shell not found: neither %ComSpec% nor %SystemRoot% is set')
+                if os.path.isabs(comspec):
+                    executable = comspec
+            else:
+                comspec = executable
+    
+            args = '{} /c "{}"'.format (comspec, args)
+    
+        if cwd is not None:
+            cwd = os.fsdecode(cwd)
+    
+        sys.audit("subprocess.Popen", executable, args, cwd, env)
+    
+        # Start the process
+        try:
+>           hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                                     # no special security
+                                     None, None,
+                                     int(not close_fds),
+                                     creationflags,
+                                     env,
+                                     cwd,
+                                     startupinfo)
+E                                    FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1553: FileNotFoundError
+_ test_verify_key_only_reports_problems[VIETMAP_API_KEY=[REDACTED_TEST_KEY]\nVIETMAP_API_KEY=[REDACTED_TEST_KEY]\n-found 2] _
+
+tmp_path = WindowsPath('E:/ParrotGo/.tmp/baseline-shell/test_verify_key_only_reports_p0')
+env_text = 'VIETMAP_API_KEY=[REDACTED_TEST_KEY]\nVIETMAP_API_KEY=[REDACTED_TEST_KEY]\n'
+needle = 'found 2'
+
+    @pytest.mark.parametrize("env_text,needle", [(f"VIETMAP_API_KEY={KEY}\nVIETMAP_API_KEY={KEY}\n", "found 2"),
+                                                 (f"VIETMAP_API_KEY='{KEY}\n", "unexpected format")])
+    def test_verify_key_only_reports_problems(tmp_path, env_text, needle):
+        root = make_root(tmp_path, env_text)
+>       proc = _run_verify(root, "--key-source", "env-file", "--verify-key-only")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:184: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:168: in _run_verify
+    return subprocess.run([BASH, str(root / "scripts/run_exploratory_live.sh"), *args], capture_output=True, text=True,
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:555: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Popen: returncode: None args: ['/bin/bash', 'E:\\ParrotGo\\.tmp\\baseline-s...>
+args = '/bin/bash E:\\ParrotGo\\.tmp\\baseline-shell\\test_verify_key_only_reports_p0\\root\\scripts\\run_exploratory_live.sh --key-source env-file --verify-key-only'
+executable = None, preexec_fn = None, close_fds = False, pass_fds = ()
+cwd = 'E:\\ParrotGo\\.tmp\\baseline-shell\\test_verify_key_only_reports_p0\\root'
+env = {'ALLUSERSPROFILE': 'C:\\ProgramData', 'APPDATA': 'C:\\Users\\vanuo\\AppData\\Roaming', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'CHOCOLATEYINSTALL': 'C:\\ProgramData\\chocolatey', ...}
+startupinfo = <subprocess.STARTUPINFO object at 0x0000025777DA09D0>
+creationflags = 0, shell = False, p2cread = Handle(884), p2cwrite = -1
+c2pread = 12, c2pwrite = Handle(896), errread = 13, errwrite = Handle(908)
+unused_restore_signals = True, unused_gid = None, unused_gids = None
+unused_uid = None, unused_umask = -1, unused_start_new_session = False
+unused_process_group = -1
+
+    def _execute_child(self, args, executable, preexec_fn, close_fds,
+                       pass_fds, cwd, env,
+                       startupinfo, creationflags, shell,
+                       p2cread, p2cwrite,
+                       c2pread, c2pwrite,
+                       errread, errwrite,
+                       unused_restore_signals,
+                       unused_gid, unused_gids, unused_uid,
+                       unused_umask,
+                       unused_start_new_session, unused_process_group):
+        """Execute program (MS Windows version)"""
+    
+        assert not pass_fds, "pass_fds not supported on Windows."
+    
+        if isinstance(args, str):
+            pass
+        elif isinstance(args, bytes):
+            if shell:
+                raise TypeError('bytes args is not allowed on Windows')
+            args = list2cmdline([args])
+        elif isinstance(args, os.PathLike):
+            if shell:
+                raise TypeError('path-like args is not allowed when '
+                                'shell is true')
+            args = list2cmdline([args])
+        else:
+            args = list2cmdline(args)
+    
+        if executable is not None:
+            executable = os.fsdecode(executable)
+    
+        # Process startup details
+        if startupinfo is None:
+            startupinfo = STARTUPINFO()
+        else:
+            # bpo-34044: Copy STARTUPINFO since it is modified above,
+            # so the caller can reuse it multiple times.
+            startupinfo = startupinfo.copy()
+    
+        use_std_handles = -1 not in (p2cread, c2pwrite, errwrite)
+        if use_std_handles:
+            startupinfo.dwFlags |= _winapi.STARTF_USESTDHANDLES
+            startupinfo.hStdInput = p2cread
+            startupinfo.hStdOutput = c2pwrite
+            startupinfo.hStdError = errwrite
+    
+        attribute_list = startupinfo.lpAttributeList
+        have_handle_list = bool(attribute_list and
+                                "handle_list" in attribute_list and
+                                attribute_list["handle_list"])
+    
+        # If we were given an handle_list or need to create one
+        if have_handle_list or (use_std_handles and close_fds):
+            if attribute_list is None:
+                attribute_list = startupinfo.lpAttributeList = {}
+            handle_list = attribute_list["handle_list"] = \
+                list(attribute_list.get("handle_list", []))
+    
+            if use_std_handles:
+                handle_list += [int(p2cread), int(c2pwrite), int(errwrite)]
+    
+            handle_list[:] = self._filter_handle_list(handle_list)
+    
+            if handle_list:
+                if not close_fds:
+                    warnings.warn("startupinfo.lpAttributeList['handle_list'] "
+                                  "overriding close_fds", RuntimeWarning)
+    
+                # When using the handle_list we always request to inherit
+                # handles but the only handles that will be inherited are
+                # the ones in the handle_list
+                close_fds = False
+    
+        if shell:
+            startupinfo.dwFlags |= _winapi.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = _winapi.SW_HIDE
+            if not executable:
+                # gh-101283: without a fully-qualified path, before Windows
+                # checks the system directories, it first looks in the
+                # application directory, and also the current directory if
+                # NeedCurrentDirectoryForExePathW(ExeName) is true, so try
+                # to avoid executing unqualified "cmd.exe".
+                comspec = os.environ.get('ComSpec')
+                if not comspec:
+                    system_root = os.environ.get('SystemRoot', '')
+                    comspec = os.path.join(system_root, 'System32', 'cmd.exe')
+                    if not os.path.isabs(comspec):
+                        raise FileNotFoundError('shell not found: neither %ComSpec% nor %SystemRoot% is set')
+                if os.path.isabs(comspec):
+                    executable = comspec
+            else:
+                comspec = executable
+    
+            args = '{} /c "{}"'.format (comspec, args)
+    
+        if cwd is not None:
+            cwd = os.fsdecode(cwd)
+    
+        sys.audit("subprocess.Popen", executable, args, cwd, env)
+    
+        # Start the process
+        try:
+>           hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                                     # no special security
+                                     None, None,
+                                     int(not close_fds),
+                                     creationflags,
+                                     env,
+                                     cwd,
+                                     startupinfo)
+E                                    FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1553: FileNotFoundError
+_ test_verify_key_only_reports_problems[VIETMAP_API_KEY='[REDACTED_TEST_KEY]\n-unexpected format] _
+
+tmp_path = WindowsPath('E:/ParrotGo/.tmp/baseline-shell/test_verify_key_only_reports_p1')
+env_text = "VIETMAP_API_KEY='[REDACTED_TEST_KEY]\n"
+needle = 'unexpected format'
+
+    @pytest.mark.parametrize("env_text,needle", [(f"VIETMAP_API_KEY={KEY}\nVIETMAP_API_KEY={KEY}\n", "found 2"),
+                                                 (f"VIETMAP_API_KEY='{KEY}\n", "unexpected format")])
+    def test_verify_key_only_reports_problems(tmp_path, env_text, needle):
+        root = make_root(tmp_path, env_text)
+>       proc = _run_verify(root, "--key-source", "env-file", "--verify-key-only")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:184: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:168: in _run_verify
+    return subprocess.run([BASH, str(root / "scripts/run_exploratory_live.sh"), *args], capture_output=True, text=True,
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:555: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Popen: returncode: None args: ['/bin/bash', 'E:\\ParrotGo\\.tmp\\baseline-s...>
+args = '/bin/bash E:\\ParrotGo\\.tmp\\baseline-shell\\test_verify_key_only_reports_p1\\root\\scripts\\run_exploratory_live.sh --key-source env-file --verify-key-only'
+executable = None, preexec_fn = None, close_fds = False, pass_fds = ()
+cwd = 'E:\\ParrotGo\\.tmp\\baseline-shell\\test_verify_key_only_reports_p1\\root'
+env = {'ALLUSERSPROFILE': 'C:\\ProgramData', 'APPDATA': 'C:\\Users\\vanuo\\AppData\\Roaming', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'CHOCOLATEYINSTALL': 'C:\\ProgramData\\chocolatey', ...}
+startupinfo = <subprocess.STARTUPINFO object at 0x0000025778067750>
+creationflags = 0, shell = False, p2cread = Handle(776), p2cwrite = -1
+c2pread = 12, c2pwrite = Handle(672), errread = 13, errwrite = Handle(764)
+unused_restore_signals = True, unused_gid = None, unused_gids = None
+unused_uid = None, unused_umask = -1, unused_start_new_session = False
+unused_process_group = -1
+
+    def _execute_child(self, args, executable, preexec_fn, close_fds,
+                       pass_fds, cwd, env,
+                       startupinfo, creationflags, shell,
+                       p2cread, p2cwrite,
+                       c2pread, c2pwrite,
+                       errread, errwrite,
+                       unused_restore_signals,
+                       unused_gid, unused_gids, unused_uid,
+                       unused_umask,
+                       unused_start_new_session, unused_process_group):
+        """Execute program (MS Windows version)"""
+    
+        assert not pass_fds, "pass_fds not supported on Windows."
+    
+        if isinstance(args, str):
+            pass
+        elif isinstance(args, bytes):
+            if shell:
+                raise TypeError('bytes args is not allowed on Windows')
+            args = list2cmdline([args])
+        elif isinstance(args, os.PathLike):
+            if shell:
+                raise TypeError('path-like args is not allowed when '
+                                'shell is true')
+            args = list2cmdline([args])
+        else:
+            args = list2cmdline(args)
+    
+        if executable is not None:
+            executable = os.fsdecode(executable)
+    
+        # Process startup details
+        if startupinfo is None:
+            startupinfo = STARTUPINFO()
+        else:
+            # bpo-34044: Copy STARTUPINFO since it is modified above,
+            # so the caller can reuse it multiple times.
+            startupinfo = startupinfo.copy()
+    
+        use_std_handles = -1 not in (p2cread, c2pwrite, errwrite)
+        if use_std_handles:
+            startupinfo.dwFlags |= _winapi.STARTF_USESTDHANDLES
+            startupinfo.hStdInput = p2cread
+            startupinfo.hStdOutput = c2pwrite
+            startupinfo.hStdError = errwrite
+    
+        attribute_list = startupinfo.lpAttributeList
+        have_handle_list = bool(attribute_list and
+                                "handle_list" in attribute_list and
+                                attribute_list["handle_list"])
+    
+        # If we were given an handle_list or need to create one
+        if have_handle_list or (use_std_handles and close_fds):
+            if attribute_list is None:
+                attribute_list = startupinfo.lpAttributeList = {}
+            handle_list = attribute_list["handle_list"] = \
+                list(attribute_list.get("handle_list", []))
+    
+            if use_std_handles:
+                handle_list += [int(p2cread), int(c2pwrite), int(errwrite)]
+    
+            handle_list[:] = self._filter_handle_list(handle_list)
+    
+            if handle_list:
+                if not close_fds:
+                    warnings.warn("startupinfo.lpAttributeList['handle_list'] "
+                                  "overriding close_fds", RuntimeWarning)
+    
+                # When using the handle_list we always request to inherit
+                # handles but the only handles that will be inherited are
+                # the ones in the handle_list
+                close_fds = False
+    
+        if shell:
+            startupinfo.dwFlags |= _winapi.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = _winapi.SW_HIDE
+            if not executable:
+                # gh-101283: without a fully-qualified path, before Windows
+                # checks the system directories, it first looks in the
+                # application directory, and also the current directory if
+                # NeedCurrentDirectoryForExePathW(ExeName) is true, so try
+                # to avoid executing unqualified "cmd.exe".
+                comspec = os.environ.get('ComSpec')
+                if not comspec:
+                    system_root = os.environ.get('SystemRoot', '')
+                    comspec = os.path.join(system_root, 'System32', 'cmd.exe')
+                    if not os.path.isabs(comspec):
+                        raise FileNotFoundError('shell not found: neither %ComSpec% nor %SystemRoot% is set')
+                if os.path.isabs(comspec):
+                    executable = comspec
+            else:
+                comspec = executable
+    
+            args = '{} /c "{}"'.format (comspec, args)
+    
+        if cwd is not None:
+            cwd = os.fsdecode(cwd)
+    
+        sys.audit("subprocess.Popen", executable, args, cwd, env)
+    
+        # Start the process
+        try:
+>           hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                                     # no special security
+                                     None, None,
+                                     int(not close_fds),
+                                     creationflags,
+                                     env,
+                                     cwd,
+                                     startupinfo)
+E                                    FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1553: FileNotFoundError
+_____________ test_verify_key_only_still_requires_a_named_source ______________
+
+tmp_path = WindowsPath('E:/ParrotGo/.tmp/baseline-shell/test_verify_key_only_still_req0')
+
+    def test_verify_key_only_still_requires_a_named_source(tmp_path):
+        root = make_root(tmp_path, f"VIETMAP_API_KEY={KEY}\n")
+>       proc = _run_verify(root, "--verify-key-only")
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:190: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+.tmp\confirmation-baseline\tests\test_wrapper_key_sources.py:168: in _run_verify
+    return subprocess.run([BASH, str(root / "scripts/run_exploratory_live.sh"), *args], capture_output=True, text=True,
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:555: in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1039: in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = <Popen: returncode: None args: ['/bin/bash', 'E:\\ParrotGo\\.tmp\\baseline-s...>
+args = '/bin/bash E:\\ParrotGo\\.tmp\\baseline-shell\\test_verify_key_only_still_req0\\root\\scripts\\run_exploratory_live.sh --verify-key-only'
+executable = None, preexec_fn = None, close_fds = False, pass_fds = ()
+cwd = 'E:\\ParrotGo\\.tmp\\baseline-shell\\test_verify_key_only_still_req0\\root'
+env = {'ALLUSERSPROFILE': 'C:\\ProgramData', 'APPDATA': 'C:\\Users\\vanuo\\AppData\\Roaming', 'APPLICATION_INSIGHTS_NO_STATSBEAT': 'true', 'CHOCOLATEYINSTALL': 'C:\\ProgramData\\chocolatey', ...}
+startupinfo = <subprocess.STARTUPINFO object at 0x0000025777E2A9D0>
+creationflags = 0, shell = False, p2cread = Handle(832), p2cwrite = -1
+c2pread = 12, c2pwrite = Handle(856), errread = 13, errwrite = Handle(668)
+unused_restore_signals = True, unused_gid = None, unused_gids = None
+unused_uid = None, unused_umask = -1, unused_start_new_session = False
+unused_process_group = -1
+
+    def _execute_child(self, args, executable, preexec_fn, close_fds,
+                       pass_fds, cwd, env,
+                       startupinfo, creationflags, shell,
+                       p2cread, p2cwrite,
+                       c2pread, c2pwrite,
+                       errread, errwrite,
+                       unused_restore_signals,
+                       unused_gid, unused_gids, unused_uid,
+                       unused_umask,
+                       unused_start_new_session, unused_process_group):
+        """Execute program (MS Windows version)"""
+    
+        assert not pass_fds, "pass_fds not supported on Windows."
+    
+        if isinstance(args, str):
+            pass
+        elif isinstance(args, bytes):
+            if shell:
+                raise TypeError('bytes args is not allowed on Windows')
+            args = list2cmdline([args])
+        elif isinstance(args, os.PathLike):
+            if shell:
+                raise TypeError('path-like args is not allowed when '
+                                'shell is true')
+            args = list2cmdline([args])
+        else:
+            args = list2cmdline(args)
+    
+        if executable is not None:
+            executable = os.fsdecode(executable)
+    
+        # Process startup details
+        if startupinfo is None:
+            startupinfo = STARTUPINFO()
+        else:
+            # bpo-34044: Copy STARTUPINFO since it is modified above,
+            # so the caller can reuse it multiple times.
+            startupinfo = startupinfo.copy()
+    
+        use_std_handles = -1 not in (p2cread, c2pwrite, errwrite)
+        if use_std_handles:
+            startupinfo.dwFlags |= _winapi.STARTF_USESTDHANDLES
+            startupinfo.hStdInput = p2cread
+            startupinfo.hStdOutput = c2pwrite
+            startupinfo.hStdError = errwrite
+    
+        attribute_list = startupinfo.lpAttributeList
+        have_handle_list = bool(attribute_list and
+                                "handle_list" in attribute_list and
+                                attribute_list["handle_list"])
+    
+        # If we were given an handle_list or need to create one
+        if have_handle_list or (use_std_handles and close_fds):
+            if attribute_list is None:
+                attribute_list = startupinfo.lpAttributeList = {}
+            handle_list = attribute_list["handle_list"] = \
+                list(attribute_list.get("handle_list", []))
+    
+            if use_std_handles:
+                handle_list += [int(p2cread), int(c2pwrite), int(errwrite)]
+    
+            handle_list[:] = self._filter_handle_list(handle_list)
+    
+            if handle_list:
+                if not close_fds:
+                    warnings.warn("startupinfo.lpAttributeList['handle_list'] "
+                                  "overriding close_fds", RuntimeWarning)
+    
+                # When using the handle_list we always request to inherit
+                # handles but the only handles that will be inherited are
+                # the ones in the handle_list
+                close_fds = False
+    
+        if shell:
+            startupinfo.dwFlags |= _winapi.STARTF_USESHOWWINDOW
+            startupinfo.wShowWindow = _winapi.SW_HIDE
+            if not executable:
+                # gh-101283: without a fully-qualified path, before Windows
+                # checks the system directories, it first looks in the
+                # application directory, and also the current directory if
+                # NeedCurrentDirectoryForExePathW(ExeName) is true, so try
+                # to avoid executing unqualified "cmd.exe".
+                comspec = os.environ.get('ComSpec')
+                if not comspec:
+                    system_root = os.environ.get('SystemRoot', '')
+                    comspec = os.path.join(system_root, 'System32', 'cmd.exe')
+                    if not os.path.isabs(comspec):
+                        raise FileNotFoundError('shell not found: neither %ComSpec% nor %SystemRoot% is set')
+                if os.path.isabs(comspec):
+                    executable = comspec
+            else:
+                comspec = executable
+    
+            args = '{} /c "{}"'.format (comspec, args)
+    
+        if cwd is not None:
+            cwd = os.fsdecode(cwd)
+    
+        sys.audit("subprocess.Popen", executable, args, cwd, env)
+    
+        # Start the process
+        try:
+>           hp, ht, pid, tid = _winapi.CreateProcess(executable, args,
+                                     # no special security
+                                     None, None,
+                                     int(not close_fds),
+                                     creationflags,
+                                     env,
+                                     cwd,
+                                     startupinfo)
+E                                    FileNotFoundError: [WinError 2] The system cannot find the file specified
+
+C:\Users\vanuo\AppData\Local\Programs\Python\Python314\Lib\subprocess.py:1553: FileNotFoundError
+=========================== short test summary info ===========================
+FAILED .tmp\confirmation-baseline\tests\test_live_safety_gate.py::test_wrapper_check_only_validates_without_key_or_network
+FAILED .tmp\confirmation-baseline\tests\test_live_safety_gate.py::test_wrapper_check_only_rejects_flag_off_or_local_approval
+FAILED .tmp\confirmation-baseline\tests\test_vietmap_auth.py::test_wrapper_launcher_passes_exact_key_via_stdin_not_argv
+FAILED .tmp\confirmation-baseline\tests\test_vietmap_auth.py::test_auth_smoke_profile_dataset_and_check_only
+FAILED .tmp\confirmation-baseline\tests\test_vietmap_auth.py::test_wrapper_refuses_malformed_key_before_starting_the_evaluator["placeholderKEY0123456789abcdef"]
+FAILED .tmp\confirmation-baseline\tests\test_vietmap_auth.py::test_wrapper_refuses_malformed_key_before_starting_the_evaluator[placeholderKEY0123456789abcdef ]
+FAILED .tmp\confirmation-baseline\tests\test_vietmap_auth.py::test_wrapper_refuses_malformed_key_before_starting_the_evaluator[placeholderKEY0123456789abcdef\r]
+FAILED .tmp\confirmation-baseline\tests\test_vietmap_auth.py::test_wrapper_refuses_malformed_key_before_starting_the_evaluator[short]
+FAILED .tmp\confirmation-baseline\tests\test_vietmap_auth.py::test_wrapper_refuses_malformed_key_before_starting_the_evaluator[placeholderKEY0123456789abcdef#x]
+FAILED .tmp\confirmation-baseline\tests\test_vietmap_auth.py::test_old_development_approval_is_refused_for_the_smoke_run
+FAILED .tmp\confirmation-baseline\tests\test_wrapper_key_sources.py::test_runs_on_macos_bash_32
+FAILED .tmp\confirmation-baseline\tests\test_wrapper_key_sources.py::test_env_file_reads_only_the_vietmap_line_exactly[VIETMAP_API_KEY=[REDACTED_TEST_KEY]]
+FAILED .tmp\confirmation-baseline\tests\test_wrapper_key_sources.py::test_env_file_reads_only_the_vietmap_line_exactly[VIETMAP_API_KEY="[REDACTED_TEST_KEY]"]
+FAILED .tmp\confirmation-baseline\tests\test_wrapper_key_sources.py::test_env_file_reads_only_the_vietmap_line_exactly[VIETMAP_API_KEY='[REDACTED_TEST_KEY]']
+FAILED .tmp\confirmation-baseline\tests\test_wrapper_key_sources.py::test_env_file_reads_only_the_vietmap_line_exactly[export VIETMAP_API_KEY=[REDACTED_TEST_KEY]]
+FAILED .tmp\confirmation-baseline\tests\test_wrapper_key_sources.py::test_env_file_reads_only_the_vietmap_line_exactly[  VIETMAP_API_KEY =[REDACTED_TEST_KEY]]
+FAILED .tmp\confirmation-baseline\tests\test_wrapper_key_sources.py::test_env_file_reads_only_the_vietmap_line_exactly[VIETMAP_API_KEY=[REDACTED_TEST_KEY]\r]
+FAILED .tmp\confirmation-baseline\tests\test_wrapper_key_sources.py::test_env_file_problems_stop_before_the_evaluator[VIETMAP_API_KEY=[REDACTED_TEST_KEY]\nVIETMAP_API_KEY=[REDACTED_TEST_KEY]x\n-exactly one VIETMAP_API_KEY line, found 2]
+FAILED .tmp\confirmation-baseline\tests\test_wrapper_key_sources.py::test_env_file_problems_stop_before_the_evaluator[OTHER=1\n-found 0]
+FAILED .tmp\confirmation-baseline\tests\test_wrapper_key_sources.py::test_env_file_problems_stop_before_the_evaluator[None-not readable]
+FAILED .tmp\confirmation-baseline\tests\test_wrapper_key_sources.py::test_env_file_problems_stop_before_the_evaluator[VIETMAP_API_KEY=\n-missing from env-file]
+FAILED .tmp\confirmation-baseline\tests\test_wrapper_key_sources.py::test_env_file_problems_stop_before_the_evaluator[VIETMAP_API_KEY=[REDACTED_TEST_KEY] # note\n-unexpected format]
+FAILED .tmp\confirmation-baseline\tests\test_wrapper_key_sources.py::test_env_file_problems_stop_before_the_evaluator[VIETMAP_API_KEY="[REDACTED_TEST_KEY]\n-unexpected format]
+FAILED .tmp\confirmation-baseline\tests\test_wrapper_key_sources.py::test_unspecified_or_unknown_source_stops
+FAILED .tmp\confirmation-baseline\tests\test_wrapper_key_sources.py::test_shell_source_uses_only_the_shell_variable
+FAILED .tmp\confirmation-baseline\tests\test_wrapper_key_sources.py::test_keychain_source_with_stubbed_security
+FAILED .tmp\confirmation-baseline\tests\test_wrapper_key_sources.py::test_hidden_input_requires_a_terminal
+FAILED .tmp\confirmation-baseline\tests\test_wrapper_key_sources.py::test_check_only_never_reads_any_key_source
+FAILED .tmp\confirmation-baseline\tests\test_wrapper_key_sources.py::test_verify_key_only_checks_format_without_approval_or_evaluator
+FAILED .tmp\confirmation-baseline\tests\test_wrapper_key_sources.py::test_verify_key_only_reports_problems[VIETMAP_API_KEY=[REDACTED_TEST_KEY]\nVIETMAP_API_KEY=[REDACTED_TEST_KEY]\n-found 2]
+FAILED .tmp\confirmation-baseline\tests\test_wrapper_key_sources.py::test_verify_key_only_reports_problems[VIETMAP_API_KEY='[REDACTED_TEST_KEY]\n-unexpected format]
+FAILED .tmp\confirmation-baseline\tests\test_wrapper_key_sources.py::test_verify_key_only_still_requires_a_named_source
+32 failed, 22 passed in 5.13s

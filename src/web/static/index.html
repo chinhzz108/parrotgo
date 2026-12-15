@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tổng Đài Đặt Xe ParrotGo</title>
+  <meta name="description"
+    content="Trải nghiệm đặt xe qua hội thoại tiếng Việt với ParrotGo. Nói bằng micro hoặc nhập nội dung ngay trên trình duyệt.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css?v=20261014_ui_v5">
+  <link rel="stylesheet" href="/static/css/ui-refresh.css?v=20261017_compact_notes">
+  <link rel="icon" href="/static/images/favicon.ico?v=20261016_transparent" sizes="any">
+  <link rel="icon" type="image/svg+xml" href="/static/images/parrotgo-logo.svg?v=20261016_transparent">
+  <link rel="apple-touch-icon" href="/static/images/apple-touch-icon.png">
+  <meta property="og:title" content="Tổng Đài Đặt Xe ParrotGo">
+  <meta property="og:description"
+    content="Trải nghiệm đặt xe qua hội thoại tiếng Việt. Nói bằng micro hoặc nhập nội dung ngay trên trình duyệt.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://call.parrotgo.me/">
+  <meta property="og:site_name" content="ParrotGo">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:image" content="https://call.parrotgo.me/static/images/parrotgo-social-v1.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ParrotGo — Đặt xe bằng một cuộc trò chuyện tiếng Việt">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://call.parrotgo.me/static/images/parrotgo-social-v1.png">
+  <link rel="stylesheet" href="/static/css/page-transition.css?v=20261016_transition_v3">
+  <script src="/static/js/page-transition.js?v=20261016_transition_v3"></script>
+</head>
+
+<body class="call-app">
+  <a class="call-skip" href="#call-setup-form">Đến phần chuẩn bị</a>
+  <div class="call-container">
+    <header class="app-topbar"><a class="app-brand" href="https://c4-app-t016.parrotgo.me"><img
+          src="/static/images/parrotgo-logo.svg" width="32" height="32" alt="">ParrotGo</a><span class="app-edition">Bản
+        trải nghiệm</span><a class="app-help" href="https://c4-app-t016.parrotgo.me/#cach-su-dung">Hướng dẫn sử dụng
+        <span aria-hidden="true">↗</span></a></header>
+
+    <!-- SCREEN 1: PRE-CALL SETUP (Màn hình chuẩn bị cuộc gọi) -->
+    <div class="screen setup-screen" id="screen-setup">
+      <section class="welcome-panel" aria-labelledby="welcome-title">
+        <p class="welcome-eyebrow">MỘT CUỘC TRÒ CHUYỆN. MỘT HÀNH TRÌNH.</p>
+        <h1 id="welcome-title">Đi đâu,<br><span>cứ nói.</span></h1>
+        <p class="welcome-lead">Nói tiếng Việt hoặc nhập điều bạn cần. ParrotGo cùng bạn chuẩn bị thông tin cho chuyến
+          đi.</p>
+        <div class="welcome-example"><span class="example-mark" aria-hidden="true">“</span>
+          <p>Cho tôi đi từ Nhà hát Lớn Hà Nội đến sân bay Nội Bài, lúc 8 giờ sáng mai.</p><span
+            class="example-caption">Ví dụ cách bắt đầu cuộc trò chuyện</span>
+        </div>
+        <ol class="welcome-steps">
+          <li><span>1</span>Nhập tên và số điện thoại</li>
+          <li><span>2</span>Bấm bắt đầu cuộc gọi</li>
+          <li><span>3</span>Kiểm tra trước khi xác nhận</li>
+        </ol>
+        <p class="welcome-note">Ô tô 4 &amp; 7 chỗ · Hỗ trợ toàn quốc Việt Nam</p>
+      </section>
+      <div class="phone-frame">
+        <div class="brand-header">
+          <div class="brand-avatar">
+            <img class="brand-icon" src="/static/images/parrotgo-logo.svg" alt="" />
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">ParrotGo</span>
+          </div>
+        </div>
+
+        <div class="card-intro">
+          <p class="form-eyebrow">CHUẨN BỊ HÀNH TRÌNH</p>
+          <h2 class="card-title">Bắt đầu cuộc gọi</h2>
+          <p class="card-desc" id="setup-description">Nhập tên và số điện thoại để trò chuyện cùng ParrotGo.</p>
+        </div>
+
+        <form class="setup-form" id="call-setup-form" novalidate>
+          <div id="local-profile" class="contact-fields">
+            <label for="input-name">Tên người gọi</label>
+            <input id="input-name" type="text" autocomplete="name" maxlength="100" placeholder="Nhập tên của bạn"
+              aria-describedby="name-error" required>
+            <p id="name-error" class="field-error" hidden></p>
+            <label for="input-phone">Số điện thoại liên hệ</label>
+            <input id="input-phone" type="tel" inputmode="numeric" autocomplete="tel" maxlength="40"
+              placeholder="Ví dụ: 0900000000" aria-describedby="phone-hint phone-error" required>
+            <p id="phone-hint" class="field-hint">Số điện thoại gồm 10 chữ số, bắt đầu bằng 0.</p>
+            <p id="phone-error" class="field-error" hidden></p>
+          </div>
+          <p id="call-error" class="call-error" role="alert" tabindex="-1" hidden></p>
+          <button type="submit" class="btn-call-action" id="btn-call-start" disabled>
+            <svg class="phone-svg-icon" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.02-.24c1.12.37 2.33.57 3.57.57a1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.45.57 3.57a1 1 0 01-.24 1.02l-2.21 2.2z" />
+            </svg>
+            <span id="call-start-label">Đang chuẩn bị…</span>
+          </button>
+          <p id="setup-status" class="field-hint" role="status">Đang chuẩn bị biểu mẫu…</p>
+          <details class="contact-notice">
+            <summary>Thông tin cuộc gọi</summary>
+            <p>Cho phép micro khi trình duyệt hỏi.</p>
+          </details>
+        </form>
+
+        <div class="setup-footer" id="setup-support-anchor">
+          <span>Cuộc gọi qua Internet • Có thể cần quyền micro</span>
+          <a href="https://c4-app-t016.parrotgo.me">Tìm hiểu về ParrotGo</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- SCREEN 2: ACTIVE CALL SCREEN (Màn hình đang gọi điện thoại) -->
+    <div class="screen active-call-screen" id="screen-active-call" style="display: none;">
+
+      <div class="call-overview">
+        <button id="mic-text-fallback" type="button" class="account-button" hidden>Chuyển sang nhập chữ</button>
+        <!-- Call Header -->
+        <div class="call-header">
+          <div class="call-connection-status">
+            <span class="status-dot"></span>
+            <span id="call-status-badge" role="status">Đang kết nối...</span>
+          </div>
+          <h2 class="caller-title">Tổng Đài ParrotGo</h2>
+          <div class="caller-subtitle" id="caller-display-id">Cuộc gọi qua trình duyệt</div>
+          <div class="call-timer" id="call-duration">00:00</div>
+        </div>
+
+        <!-- Caller Avatar & Natural Audio Ring -->
+        <div class="call-body">
+          <div class="caller-avatar-wrapper">
+            <div class="avatar-ring ring-3"></div>
+            <div class="avatar-ring ring-2"></div>
+            <div class="avatar-ring ring-1"></div>
+            <div class="caller-avatar">
+              <svg class="avatar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M3 18v-6a9 9 0 0 1 18 0v6" />
+                <path
+                  d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z" />
+                <path d="M19 16v2a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-2" />
+              </svg>
+            </div>
+          </div>
+
+        </div>
+      </div>
+      <section class="conversation" aria-label="Hội thoại">
+        <div class="conversation-heading"><span class="conversation-spark" aria-hidden="true">✦</span>
+          <h2>Cuộc trò chuyện của bạn</h2>
+        </div>
+        <p class="conversation-hint">Nói điểm đón, điểm đến và thời gian. Bạn có thể bổ sung hoặc sửa thông tin trước
+          khi xác nhận.</p>
+        <!-- Live Captions Bubble (Phụ đề hội thoại) -->
+        <div class="captions-bubble" id="subtitles-container">
+          <div class="caption-sender">Bạn:</div>
+          <div class="caption-body" id="user-subtitle-text" aria-live="polite">Chưa có lời nói.</div>
+          <hr />
+          <div class="caption-sender" id="subtitle-speaker">Tổng đài:</div>
+          <div class="caption-body" id="subtitle-text">Đang kết nối cuộc gọi...</div>
+        </div>
+        <div id="text-history" aria-live="polite"></div>
+        <button id="toggle-text" type="button" aria-expanded="false" aria-controls="customer-text-form">Nhập nội
+          dung</button>
+        <button id="enable-voice" type="button" hidden>Bật lại giọng nói</button>
+        <form id="customer-text-form" hidden>
+          <label for="customer-text">Nhập lời nói</label>
+          <textarea id="customer-text" maxlength="4000" required placeholder="Nhập nội dung muốn nói..."></textarea>
+          <button type="submit">Gửi</button>
+          <p id="text-status" role="status"></p>
+        </form>
+      </section>
+
+      <!-- Call Action Bar (Các nút bấm giống bàn phím gọi điện thoại) -->
+      <div class="call-actions">
+
+        <!-- Mic Toggle -->
+        <div class="action-item">
+          <button class="action-btn btn-mic active" id="btn-mic-toggle" aria-label="Bật hoặc tắt micro"
+            title="Tắt / Bật Micro">
+            <svg class="action-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z" />
+              <path d="M19 10v2a7 7 0 0 1-14 0v-2" />
+              <line x1="12" y1="19" x2="12" y2="22" />
+              <line x1="8" y1="22" x2="16" y2="22" />
+            </svg>
+          </button>
+          <span class="action-label" id="mic-label">Tắt tiếng</span>
+        </div>
+
+        <!-- End Call (Nút cúp máy đỏ) -->
+        <div class="action-item">
+          <button class="action-btn btn-hangup" id="btn-end-call" aria-label="Kết thúc cuộc gọi"
+            title="Kết thúc cuộc gọi">
+            <svg class="action-svg hangup-svg" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M12 9c-1.6 0-3.15.25-4.6.72v3.1c0 .39-.23.74-.56.9-.98.49-1.87 1.12-2.66 1.85-.18.18-.43.28-.7.28-.28 0-.53-.11-.71-.29L.29 13.08a.996.996 0 010-1.41C3.28 8.77 7.42 7 12 7s8.72 1.77 11.71 4.67c.39.39.39 1.02 0 1.41l-2.48 2.48c-.18.18-.43.29-.71.29-.27 0-.52-.11-.7-.28-.79-.74-1.69-1.36-2.67-1.85-.33-.16-.56-.5-.56-.9v-3.1C15.15 9.25 13.6 9 12 9z" />
+            </svg>
+          </button>
+          <span class="action-label">Cúp máy</span>
+        </div>
+
+        <!-- Speaker Toggle -->
+        <div class="action-item">
+          <button class="action-btn btn-speaker active" id="btn-speaker-toggle" aria-label="Bật hoặc tắt loa"
+            title="Loa ngoài">
+            <svg class="action-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" />
+              <path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07" />
+            </svg>
+          </button>
+          <span class="action-label" id="speaker-label">Loa ngoài</span>
+        </div>
+
+      </div>
+      <div id="active-support-anchor"></div>
+      <section id="dashboard-customer" class="customer-call-panel" aria-live="polite" hidden></section>
+      <p class="call-reassurance">Kiểm tra thông tin trợ lý đọc lại trước khi xác nhận yêu cầu.</p>
+    </div>
+
+    <section id="booking-result" class="booking-result" role="status" aria-live="polite" hidden>
+      <h2 id="booking-result-title">Đã lưu yêu cầu đặt xe thành công</h2>
+      <p id="booking-result-text"></p>
+      <p>Mã đơn: <strong id="booking-result-id"></strong></p>
+      <p id="booking-result-audio"></p>
+      <p class="result-disclaimer">Yêu cầu đã lưu chưa có nghĩa đã có tài xế nhận chuyến. ParrotGo hiện là bản trải
+        nghiệm.</p>
+      <button id="booking-result-copy" type="button">Sao chép mã đơn</button>
+      <button id="booking-result-new" type="button">Đặt chuyến mới</button>
+    </section>
+    <footer class="app-footer">Bản trải nghiệm · Chưa tích hợp điều phối tài xế thực.</footer>
+  </div>
+
+  <!-- Audio Player for TTS (Web Speech Fallback) -->
+  <audio id="tts-audio-player" style="display: none;"></audio>
+
+  <!-- LiveKit Client SDK -->
+  <script src="https://cdn.jsdelivr.net/npm/livekit-client/dist/livekit-client.umd.min.js"></script>
+
+  <!-- Application Script -->
+  <script src="/static/js/app.js?v=20261018_pg_reference"></script>
+  <script src="/static/js/dashboard_customer.js?v=20261018_pg_reference"></script>
+  <script src="/static/js/customer_account.js?v=20261017_compact_notes"></script>
+  <script src="/static/js/motion.js?v=20261016_accounts_v2" defer></script>
+</body>
+
+</html>

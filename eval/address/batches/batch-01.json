@@ -1,0 +1,187 @@
+{
+ "batch": "batch-01",
+ "purpose": "30 câu audit đầu tiên cần gán nhãn thật trước đợt Vietmap live nhỏ",
+ "note": "address_group/dataset_split là đề xuất lấy mẫu, KHÔNG phải đáp án; người duyệt được sửa.",
+ "cases": [
+  {
+   "case_id": "cli-house",
+   "address_group": "house_number",
+   "dataset_split": "development",
+   "why": "số nhà + tên đường trùng tên quận (Cầu Giấy)"
+  },
+  {
+   "case_id": "cli-alley",
+   "address_group": "house_number",
+   "dataset_split": "development",
+   "why": "số nhà trong ngách/ngõ nhiều cấp"
+  },
+  {
+   "case_id": "cli-fraction",
+   "address_group": "house_number",
+   "dataset_split": "holdout",
+   "why": "số nhà dạng phân số 12/3A"
+  },
+  {
+   "case_id": "cli-typo",
+   "address_group": "house_number",
+   "dataset_split": "development",
+   "why": "lỗi chính tả STT (Giấyy, Nọi)"
+  },
+  {
+   "case_id": "cli-range_house",
+   "address_group": "house_number",
+   "dataset_split": "development",
+   "why": "số nhà dạng khoảng 12-14"
+  },
+  {
+   "case_id": "cli-regional_word",
+   "address_group": "house_number",
+   "dataset_split": "development",
+   "why": "từ địa phương 'hẻm' ở Hà Nội"
+  },
+  {
+   "case_id": "cli-industrial",
+   "address_group": "entrance",
+   "dataset_split": "development",
+   "why": "cổng đánh số của khu công nghiệp"
+  },
+  {
+   "case_id": "cli-airport",
+   "address_group": "entrance",
+   "dataset_split": "development",
+   "why": "sảnh/tầng/nhà ga trong sân bay"
+  },
+  {
+   "case_id": "cli-hospital",
+   "address_group": "entrance",
+   "dataset_split": "holdout",
+   "why": "cổng cấp cứu của bệnh viện lớn"
+  },
+  {
+   "case_id": "cli-university",
+   "address_group": "entrance",
+   "dataset_split": "development",
+   "why": "cổng theo tên đường của trường"
+  },
+  {
+   "case_id": "cli-apartment",
+   "address_group": "entrance",
+   "dataset_split": "development",
+   "why": "sảnh tòa nhà + số nhà khu đô thị"
+  },
+  {
+   "case_id": "cli-park",
+   "address_group": "entrance",
+   "dataset_split": "development",
+   "why": "cổng theo hướng phố của công viên"
+  },
+  {
+   "case_id": "cli-old_admin",
+   "address_group": "admin_old",
+   "dataset_split": "development",
+   "why": "địa giới cũ (quận Hoàn Kiếm)"
+  },
+  {
+   "case_id": "cli-new_admin",
+   "address_group": "admin_old",
+   "dataset_split": "development",
+   "why": "địa giới mới (phường Hoàn Kiếm); cùng split với cli-old_admin"
+  },
+  {
+   "case_id": "cli-old_province",
+   "address_group": "admin_old",
+   "dataset_split": "holdout",
+   "why": "tỉnh cũ đã sáp nhập (Bắc Giang)"
+  },
+  {
+   "case_id": "cli-historical_alias",
+   "address_group": "admin_old",
+   "dataset_split": "development",
+   "why": "tên thương mại cũ (Big C Thăng Long)"
+  },
+  {
+   "case_id": "cli-generic_chain",
+   "address_group": "duplicate_name",
+   "dataset_split": "development",
+   "why": "chuỗi không có chi nhánh (Vincom)"
+  },
+  {
+   "case_id": "cli-coffee_chain",
+   "address_group": "duplicate_name",
+   "dataset_split": "holdout",
+   "why": "chuỗi nhiều điểm trong cùng thành phố"
+  },
+  {
+   "case_id": "cli-ambiguous_city",
+   "address_group": "duplicate_name",
+   "dataset_split": "development",
+   "why": "tên đường có ở nhiều tỉnh, thiếu thành phố"
+  },
+  {
+   "case_id": "cli-duplicate_ward",
+   "address_group": "duplicate_name",
+   "dataset_split": "development",
+   "why": "tên xã trùng nhiều tỉnh"
+  },
+  {
+   "case_id": "cli-hospital_branch",
+   "address_group": "poi",
+   "dataset_split": "development",
+   "why": "bệnh viện nhiều cơ sở"
+  },
+  {
+   "case_id": "cli-number_name",
+   "address_group": "poi",
+   "dataset_split": "holdout",
+   "why": "tên POI là số (Bệnh viện 108)"
+  },
+  {
+   "case_id": "cli-bus_station",
+   "address_group": "poi",
+   "dataset_split": "development",
+   "why": "bến xe"
+  },
+  {
+   "case_id": "cli-mall",
+   "address_group": "poi",
+   "dataset_split": "development",
+   "why": "TTTM tên dài"
+  },
+  {
+   "case_id": "cli-building_floor",
+   "address_group": "poi",
+   "dataset_split": "development",
+   "why": "tầng trong tòa nhà + số nhà"
+  },
+  {
+   "case_id": "cli-lake",
+   "address_group": "landmark",
+   "dataset_split": "development",
+   "why": "địa danh không có địa chỉ"
+  },
+  {
+   "case_id": "cli-relative",
+   "address_group": "landmark",
+   "dataset_split": "development",
+   "why": "vị trí tương đối (đối diện cổng)"
+  },
+  {
+   "case_id": "cli-intersection",
+   "address_group": "landmark",
+   "dataset_split": "holdout",
+   "why": "ngã tư hai đường"
+  },
+  {
+   "case_id": "cli-fake",
+   "address_group": "other",
+   "dataset_split": "development",
+   "why": "địa chỉ không tồn tại"
+  },
+  {
+   "case_id": "cli-conflict",
+   "address_group": "other",
+   "dataset_split": "development",
+   "why": "POI và tỉnh mâu thuẫn"
+  }
+ ]
+}

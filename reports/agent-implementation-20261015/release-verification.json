@@ -1,0 +1,27 @@
+{
+  "baseline_commit": "9685ee208f1947bca9bcec9af8acb18599a52018",
+  "purpose": "User authorized pushing main for VPS deployment and direct web testing without prior live acceptance",
+  "offline_environment": {
+    "LLM_MODE": "mock",
+    "MAP_MODE": "mock",
+    "RAG_ENABLED": false,
+    "database_scope": "isolated .tmp/agent-implementation"
+  },
+  "checks": {
+    "python_full_suite": {"passed": 499, "failed": 0, "deprecation_warnings": 2},
+    "voice_recovery_acceptance_focus": {"passed": 76, "failed": 0},
+    "pre_push_public_ui_and_web_contract": {"passed": 6, "failed": 0},
+    "node_dashboard_events": {"passed": 7},
+    "node_dashboard_refresh": {"passed": 8},
+    "node_dashboard_customer": {"passed": 11},
+    "node_customer_account": {"passed_groups": 10},
+    "javascript_syntax": "passed",
+    "python_compileall": "passed",
+    "hold_audio_file_format": "passed",
+    "git_diff_check": "passed"
+  },
+  "live_acceptance": "waived_before_push_by_user; not_run; no_audio_performance_claim",
+  "production_database_migration": "not_run_locally; existing_VPS_poller_backs_up_and_migrates_before_startup",
+  "deployment_runtime": "not_yet_verified",
+  "raw_logs": "retained locally; excluded from commit"
+}

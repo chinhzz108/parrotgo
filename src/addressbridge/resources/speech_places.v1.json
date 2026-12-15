@@ -1,0 +1,4038 @@
+{
+  "schema_version": 1,
+  "catalog_version": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c",
+  "entries": [
+    {
+      "id": "poi-cf20cc311f6ef5c1",
+      "canonical": "Lotte Mall West Lake Hanoi",
+      "aliases": [
+        "lô te mon",
+        "lốt te mall",
+        "lốt te mon",
+        "lốt te tây hồ",
+        "lốt tê hồ tây",
+        "lốt tê mồ"
+      ],
+      "address_hint": "272 Võ Chí Công, phường Tây Hồ, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 2,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-ce260f192bb31c6e",
+      "canonical": "Lotte Center Hanoi",
+      "aliases": [
+        "lotte liễu giai",
+        "lô te center",
+        "lốt te ba đình",
+        "lốt te sen tơ",
+        "lốt tê liễu giai"
+      ],
+      "address_hint": "54 Liễu Giai, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 3,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-df57de2ff90aebee",
+      "canonical": "AEON MALL Long Biên",
+      "aliases": [
+        "a i on long biên",
+        "ai on mon long biên",
+        "eon mon long biên",
+        "ây on long biên",
+        "ê on mall long biên"
+      ],
+      "address_hint": "27 Cổ Linh, phường Long Biên, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 4,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-78f620091739a48f",
+      "canonical": "AEON MALL Hà Đông",
+      "aliases": [
+        "a i on hà đông",
+        "ai on mon hà đông",
+        "eon mall hà đông",
+        "ây on hà đông",
+        "ê on mồ hà đông"
+      ],
+      "address_hint": "Khu đô thị Dương Nội, phường Dương Nội, Hà Nội (cần xác minh cổng đón)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 5,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-58e76a085e3f32b2",
+      "canonical": "Vincom Mega Mall Royal City",
+      "aliases": [
+        "roi an xi ti",
+        "roi âu xi ti",
+        "royal city",
+        "rôi âu si ti",
+        "vin com royal",
+        "vincom roi âu"
+      ],
+      "address_hint": "72A Nguyễn Trãi, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 6,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-f20dcee702c698dc",
+      "canonical": "Vincom Mega Mall Times City",
+      "aliases": [
+        "taim city",
+        "thai mờ si ti",
+        "thai si ti",
+        "times city",
+        "vincom thai sịt ti",
+        "vincom times"
+      ],
+      "address_hint": "458 Minh Khai, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 7,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-05dc7bd61377cd25",
+      "canonical": "Vincom Mega Mall Smart City",
+      "aliases": [
+        "smart city",
+        "sờ mát xi ti",
+        "sờ mạt si ti",
+        "vin com smart city",
+        "vincom sờ mát"
+      ],
+      "address_hint": "Khu đô thị Vinhomes Smart City, Tây Mỗ – Đại Mỗ, Hà Nội (chọn cổng/tòa)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 8,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-ad71f80411ebe2fb",
+      "canonical": "Vincom Mega Mall Ocean Park",
+      "aliases": [
+        "ocean park mall",
+        "vin com đại dương",
+        "vincom ocean",
+        "vincom ô sân pạc",
+        "vincom ô xin pắc"
+      ],
+      "address_hint": "Khu đô thị Vinhomes Ocean Park, Gia Lâm, Hà Nội (chọn cổng)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 9,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-b6ad35ae3e95a3ed",
+      "canonical": "Vincom Mega Mall Ocean City",
+      "aliases": [
+        "vincom ocean 2",
+        "vincom oceancity",
+        "vincom ô sân city",
+        "vincom ô xin xi ti"
+      ],
+      "address_hint": "Khu đô thị Vinhomes Ocean Park 2, Hưng Yên (ngoài Hà Nội; chọn cổng)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 10,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-3df068d0bd52cfc0",
+      "canonical": "Vincom Center Bà Triệu",
+      "aliases": [
+        "vin com bà chị ệu",
+        "vincom bà triệu",
+        "vincom hai bà trưng",
+        "vincom trung tâm bà triệu"
+      ],
+      "address_hint": "191 Bà Triệu, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 11,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-d7b99d596196752d",
+      "canonical": "Vincom Center Phạm Ngọc Thạch",
+      "aliases": [
+        "vin com phạm ngọc",
+        "vincom p n thạch",
+        "vincom phạm ngọc thạch"
+      ],
+      "address_hint": "Số 2 Phạm Ngọc Thạch, Hà Nội (cần đối chiếu số nhà/cơ sở)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 12,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-b9b216373ece55f0",
+      "canonical": "Vincom Center Trần Duy Hưng",
+      "aliases": [
+        "vin com t d hưng",
+        "vincom cầu giấy trần duy hưng",
+        "vincom trần duy hưng"
+      ],
+      "address_hint": "119 Trần Duy Hưng, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 13,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-dc4859c67f1ccb1e",
+      "canonical": "Vincom Center Metropolis",
+      "aliases": [
+        "metropolis",
+        "mét rô pô lis",
+        "mê trô pô lít",
+        "vincom liễu giai",
+        "vincom me tro",
+        "vincom mê trô"
+      ],
+      "address_hint": "29 Liễu Giai, Hà Nội (tổ hợp Vinhomes Metropolis)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 14,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-f453246fbb8ba288",
+      "canonical": "Vincom Plaza Long Biên",
+      "aliases": [
+        "vin com long biên",
+        "vincom long biên",
+        "vincom plazza long biên"
+      ],
+      "address_hint": "Khu đô thị Vinhomes Riverside, Long Biên, Hà Nội (xác minh vị trí TTTM)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 15,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-35e3758f43f8cd3c",
+      "canonical": "Vincom Plaza Bắc Từ Liêm",
+      "aliases": [
+        "vincom bắc từ liêm",
+        "vincom bắc từ liêm cũ",
+        "vincom pla za bắc từ liêm"
+      ],
+      "address_hint": "Khu vực Bắc Từ Liêm cũ, Hà Nội (chưa xác minh địa chỉ cơ sở)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 16,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-3b857c7a732a0fb7",
+      "canonical": "Vincom Plaza Skylake",
+      "aliases": [
+        "sky lake",
+        "sờ kai lếch",
+        "vincom hồ trời",
+        "vincom sky lake",
+        "xkai lêk"
+      ],
+      "address_hint": "Ô đất E1.3, Khu đô thị mới Cầu Giấy, đường Phạm Hùng, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 17,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-0cb804c35446d86a",
+      "canonical": "Vincom Plaza Đan Phượng",
+      "aliases": [
+        "vin com đa phượng",
+        "vincom đan phượng"
+      ],
+      "address_hint": "Vinhomes Wonder City, xã Ô Diên, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 18,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-cb0023233b9e4211",
+      "canonical": "Hanoi Centre Shopping Mall",
+      "aliases": [
+        "ha noi centre",
+        "hanoi center",
+        "hà nội mồ",
+        "hà nội sen tơ"
+      ],
+      "address_hint": "175 Nguyễn Thái Học, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 19,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-3f44921be46cc4dd",
+      "canonical": "The Garden Shopping Center",
+      "aliases": [
+        "dơ ga đen",
+        "ga đần mỹ đình",
+        "the garden",
+        "vườn the garden",
+        "đờ ga đần"
+      ],
+      "address_hint": "Khu đô thị The Manor, đường Mễ Trì, Hà Nội (xác minh số nhà)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 20,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-8498783bd3e29744",
+      "canonical": "Indochina Plaza Hanoi",
+      "aliases": [
+        "i p h",
+        "i pi ét",
+        "in đô chai na",
+        "in đô chi na",
+        "in đô plaza",
+        "indochina plaza"
+      ],
+      "address_hint": "241 Xuân Thủy, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 21,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-6f3e25818cc385a6",
+      "canonical": "Tràng Tiền Plaza",
+      "aliases": [
+        "plaza tràng tiền",
+        "tràng tiền pa la za",
+        "tràng tiền pla za"
+      ],
+      "address_hint": "24 Hai Bà Trưng, Hà Nội (Tràng Tiền Plaza; xác minh cổng vào)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 22,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-26650ca0733f2e43",
+      "canonical": "Lotte World Aquarium Hanoi",
+      "aliases": [
+        "lotte thủy cung",
+        "lốt te wo aquarium",
+        "lốt te wo đờ",
+        "lốt te ắc qua ri um",
+        "thủy cung lotte"
+      ],
+      "address_hint": "Tầng hầm Lotte Mall West Lake, 272 Võ Chí Công, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 23,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-d6be3a49e4df5687",
+      "canonical": "Vinhomes Ocean Park (Gia Lâm)",
+      "aliases": [
+        "ocean park 1",
+        "vịn hôm ô xin",
+        "âu xin pắc",
+        "ô shin pác",
+        "ô sân pác",
+        "ô sần pạc",
+        "ô xin park",
+        "ô xin pắc"
+      ],
+      "address_hint": "Vinhomes Ocean Park, Gia Lâm, Hà Nội (khu đô thị lớn; chọn phân khu/tòa)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 24,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-f9562671df8dfcf7",
+      "canonical": "Vinhomes Ocean Park 2",
+      "aliases": [
+        "ocean 2",
+        "quận hai ocean",
+        "vin hôm ô xin hai",
+        "ô sân pác 2",
+        "ô xin park 2",
+        "ô xin pắc hai"
+      ],
+      "address_hint": "Vinhomes Ocean Park 2, Hưng Yên (ngoài Hà Nội; chọn phân khu)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 25,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-73872ccc56992f08",
+      "canonical": "Vinhomes Ocean Park 3",
+      "aliases": [
+        "ocean ba",
+        "quận ba ocean",
+        "vinhomes ocean 3",
+        "ô sân pác ba",
+        "ô xin park 3",
+        "ô xin pắc ba"
+      ],
+      "address_hint": "Vinhomes Ocean Park 3, Hưng Yên (ngoài Hà Nội; chọn phân khu)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 26,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-53bb0650ce5c6ab0",
+      "canonical": "Vinhomes Smart City",
+      "aliases": [
+        "smart city",
+        "smart tây mỗ",
+        "smat si ti",
+        "sờ mát xi ti",
+        "sờ mắc city",
+        "vịn hôm sờ mát"
+      ],
+      "address_hint": "Tây Mỗ – Đại Mỗ, Hà Nội; khu đô thị Vinhomes Smart City (chọn phân khu/tòa)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 27,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-41b4abb4cc8a9116",
+      "canonical": "Vinhomes Royal City",
+      "aliases": [
+        "roi an xi ti",
+        "roi âu xi ti",
+        "royal city",
+        "rôi âu si ti",
+        "vinhome roi âu"
+      ],
+      "address_hint": "72A Nguyễn Trãi, Hà Nội; khu đô thị Royal City (chọn cổng/tòa)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 28,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-d0de7726b879a722",
+      "canonical": "Vinhomes Times City",
+      "aliases": [
+        "thai mờ xi ti",
+        "thai si ti",
+        "time si ti",
+        "times city",
+        "vịn hôm thái xi ti"
+      ],
+      "address_hint": "458 Minh Khai, Hà Nội; khu đô thị Times City (chọn cổng/tòa)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 29,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-2f5c4e43d29a8170",
+      "canonical": "Ciputra Hanoi",
+      "aliases": [
+        "chi pu tra",
+        "cipu chà",
+        "ciputra",
+        "si pu chà",
+        "si pu tra",
+        "xi pu tra"
+      ],
+      "address_hint": "Khu đô thị Nam Thăng Long – Ciputra, phía tây Hồ Tây, Hà Nội (chọn cổng)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 30,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-179e5443fd2c05e2",
+      "canonical": "The Manor Mỹ Đình",
+      "aliases": [
+        "ma nơ mỹ đình",
+        "manor mỹ đình",
+        "the manor",
+        "đờ ma no",
+        "đờ ma nơ"
+      ],
+      "address_hint": "Đường Mễ Trì, khu Mỹ Đình, Hà Nội; The Manor (chọn tòa)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 31,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-ca02cd8442d9786e",
+      "canonical": "Goldmark City",
+      "aliases": [
+        "gold mark",
+        "gôn ma xi ti",
+        "gôn mác city",
+        "gôn mắc xi ti"
+      ],
+      "address_hint": "136 Hồ Tùng Mậu, Hà Nội; khu Goldmark City",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 32,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-5f43b7de5d97b822",
+      "canonical": "Goldsilk Complex",
+      "aliases": [
+        "gold silk",
+        "gold silk hà đông",
+        "gôn si lắc",
+        "gôn silc",
+        "gôn xin com plex"
+      ],
+      "address_hint": "430 Cầu Am, Hà Đông cũ, Hà Nội; Goldsilk Complex (xác minh số nhà)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 33,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-d2e650de08de8f89",
+      "canonical": "Ecopark",
+      "aliases": [
+        "e cô park",
+        "e cô pắc",
+        "eco park",
+        "ê co pác",
+        "ê cô pắc văn giang"
+      ],
+      "address_hint": "Khu đô thị Ecopark, Văn Giang, Hưng Yên (ngoài Hà Nội; chọn phân khu)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 34,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-a4f2bdbc68395842",
+      "canonical": "Grand World Ocean City",
+      "aliases": [
+        "gran wo",
+        "grand wo đại dương",
+        "grand world",
+        "grăng wo",
+        "gờ ran wo",
+        "quần wo"
+      ],
+      "address_hint": "Grand World, Ocean City, Văn Giang, Hưng Yên (ngoài Hà Nội; chọn lối vào)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 35,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-9b5ffaaf89739359",
+      "canonical": "K-Town Ocean City",
+      "aliases": [
+        "k town",
+        "k tâu",
+        "kê tao",
+        "kê taun",
+        "kê town ocean"
+      ],
+      "address_hint": "K-Town, Ocean City, Hưng Yên (ngoài Hà Nội; chọn phân khu)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 36,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-737de0d1daf2fdec",
+      "canonical": "The Venice Ocean City",
+      "aliases": [
+        "the venice",
+        "venice ocean",
+        "venice đại dương",
+        "vê ni xơ",
+        "đờ ve ni"
+      ],
+      "address_hint": "Phân khu The Venice, Grand World Ocean City, Hưng Yên (ngoài Hà Nội)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 37,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-09a81eb31a047526",
+      "canonical": "Keangnam Hanoi Landmark 72",
+      "aliases": [
+        "keang nam",
+        "keang nam 72",
+        "ki ăng nam",
+        "kiang nam",
+        "kiêng nam",
+        "lan mác bảy hai",
+        "landmark 72"
+      ],
+      "address_hint": "Đường Phạm Hùng, khu Keangnam Landmark72, Hà Nội (chọn sảnh/tòa)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 38,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-3926c7b87663d118",
+      "canonical": "Lotte Center Hanoi",
+      "aliases": [
+        "lot te center",
+        "lotte 65 tầng",
+        "lô te sen tơ",
+        "lốt te liễu giai"
+      ],
+      "address_hint": "54 Liễu Giai, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 39,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-d6fec3cf1fe36a75",
+      "canonical": "Hanoi Landmark 51",
+      "aliases": [
+        "lan mác năm mốt",
+        "lan mạc 51",
+        "lan mắc năm một",
+        "landmark 51"
+      ],
+      "address_hint": "Khu Hà Đông cũ, Hà Nội (tên POI chưa đủ xác thực; không dùng đặt xe tự động)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 40,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-3577e93a20036f43",
+      "canonical": "D'.Capitale Trần Duy Hưng",
+      "aliases": [
+        "ca pi ta trần duy hưng",
+        "d capita",
+        "d capital",
+        "dờ ca pi tan",
+        "đi capita",
+        "đê ca pi ta"
+      ],
+      "address_hint": "119 Trần Duy Hưng, giao Khuất Duy Tiến, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 41,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-b2c75d5f118e6ea5",
+      "canonical": "Discovery Complex",
+      "aliases": [
+        "discovery",
+        "discovery cầu giấy",
+        "đi cô vê ri",
+        "đi sờ co vơ ri",
+        "đít cô vơ ri"
+      ],
+      "address_hint": "302 Cầu Giấy, Hà Nội (Discovery Complex)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 42,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-47ad41fdf4efe23d",
+      "canonical": "Sky City Towers",
+      "aliases": [
+        "sky city",
+        "sky city láng hạ",
+        "sờ kai xi ti",
+        "xờ kai xi ti"
+      ],
+      "address_hint": "88 Láng Hạ, Hà Nội (Sky City Towers)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 43,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-2175a3f5480de3c7",
+      "canonical": "Bệnh viện Đa khoa Quốc tế Vinmec Times City",
+      "aliases": [
+        "bệnh viện vinmec minh khai",
+        "vin mek",
+        "vin méc",
+        "vin mét",
+        "vin mếc time city",
+        "vinmec thái xi ti"
+      ],
+      "address_hint": "458 Minh Khai, Hà Nội; Bệnh viện Vinmec Times City",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 44,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-3a59ab44e4df53d0",
+      "canonical": "Bệnh viện Hồng Ngọc",
+      "aliases": [
+        "hong ngoc hospital",
+        "hồng ngọc",
+        "hồng ngọc quốc tế"
+      ],
+      "address_hint": "Bệnh viện Hồng Ngọc — NHIỀU CƠ SỞ Hà Nội; phải hỏi rõ cơ sở (Phúc Trường Minh / Yên Ninh / khác)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 45,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-fd884927baeb0025",
+      "canonical": "Bệnh viện Đa khoa Phương Đông",
+      "aliases": [
+        "bệnh viện phương đông bắc từ liêm",
+        "phương đông",
+        "phương đông hospital"
+      ],
+      "address_hint": "Số 9 phố Viên, khu Cổ Nhuế, Hà Nội (BV Phương Đông; kiểm chứng cổng đón)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 46,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-82b29cc6e94abaa5",
+      "canonical": "Bệnh viện Đa khoa Quốc tế Thu Cúc TCI",
+      "aliases": [
+        "t si ai",
+        "tci thu cúc",
+        "thu cúc",
+        "thu cúc t c i",
+        "tê xi ai"
+      ],
+      "address_hint": "Thu Cúc TCI — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 47,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-3cb02625c232578f",
+      "canonical": "Bệnh viện E",
+      "aliases": [
+        "bệnh viện i",
+        "bệnh viện ê",
+        "viện e trần cung"
+      ],
+      "address_hint": "89 Trần Cung, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 48,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-664358c9e805dada",
+      "canonical": "Bệnh viện K Tân Triều",
+      "aliases": [
+        "bệnh viện k",
+        "bệnh viện kê",
+        "k tân triều",
+        "viện ca tân triều"
+      ],
+      "address_hint": "Cơ sở Tân Triều, Thanh Trì cũ, Hà Nội; Bệnh viện K (xác minh cổng)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 49,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-ddcc9390f8b42d1a",
+      "canonical": "Bệnh viện K Quán Sứ",
+      "aliases": [
+        "bệnh viện kê quán sứ",
+        "viện ca quán sứ"
+      ],
+      "address_hint": "43 Quán Sứ, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 50,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-cabf690917284a4a",
+      "canonical": "RMIT Hà Nội",
+      "aliases": [
+        "a mít",
+        "r m i t",
+        "rờ mi tê",
+        "rờ mít",
+        "rờ mít hà nội"
+      ],
+      "address_hint": "Tòa nhà Handi Resco, 521 Kim Mã, Hà Nội (RMIT Hà Nội; xác minh cơ sở)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 51,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-ee9bf1029cb4144c",
+      "canonical": "VinUniversity (VinUni)",
+      "aliases": [
+        "vin iu ni",
+        "vin u ni",
+        "vin u ni ô xin pắc",
+        "vin uni",
+        "vin yu ni"
+      ],
+      "address_hint": "Khu đô thị Vinhomes Ocean Park, Gia Lâm, Hà Nội; VinUniversity (chọn cổng)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 52,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-6ffdc141e2ddfe3f",
+      "canonical": "British University Vietnam (BUV)",
+      "aliases": [
+        "b u v",
+        "b u vê ê cô pắc",
+        "bi iu vi",
+        "bi yu vi",
+        "bê u vê",
+        "trường anh quốc"
+      ],
+      "address_hint": "Khu đô thị Ecopark, Văn Giang, Hưng Yên; BUV (ngoài Hà Nội)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 53,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-aa936808104bb386",
+      "canonical": "Đại học Phenikaa",
+      "aliases": [
+        "fe ni ca",
+        "phe ni ca",
+        "phenika",
+        "phê ni ca",
+        "phê ni ka"
+      ],
+      "address_hint": "Đường Nguyễn Trác, phường Dương Nội, Hà Nội; Đại học Phenikaa",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 54,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-74d2eff74cf5fa6a",
+      "canonical": "Đại học FPT Hà Nội (Hòa Lạc)",
+      "aliases": [
+        "f p t",
+        "fpt hoà lạc",
+        "fpt hòa lạc",
+        "ép pi ti",
+        "ép pê tê"
+      ],
+      "address_hint": "Khu Công nghệ cao Hòa Lạc, Hà Nội; Đại học FPT (chọn cổng trường)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 55,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-d1caafbee2d3e10e",
+      "canonical": "Đại học Greenwich Việt Nam - Hà Nội",
+      "aliases": [
+        "greenwich",
+        "grin quýt",
+        "grin uých hà nội",
+        "grin witch",
+        "gờ rin uých"
+      ],
+      "address_hint": "Tòa Golden Park, số 2 Phạm Văn Bạch, phường Cầu Giấy, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 56,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-08163a446d1bcd61",
+      "canonical": "Đại học Swinburne Việt Nam - Hà Nội",
+      "aliases": [
+        "swin burn",
+        "swinburne hà nội",
+        "sờ win bơn",
+        "xuin bơn"
+      ],
+      "address_hint": "Swinburne Việt Nam Hà Nội — cần xác minh chính xác cơ sở đang hoạt động",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 57,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-bef01fc3b33e9210",
+      "canonical": "InterContinental Hanoi Landmark72",
+      "aliases": [
+        "in tơ con land mark",
+        "in tơ con ti nen tồ",
+        "in tơ kôn",
+        "inter continental",
+        "khách sạn inter landmác"
+      ],
+      "address_hint": "Keangnam Landmark72, đường Phạm Hùng, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 58,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-0e700d65ce553a77",
+      "canonical": "InterContinental Hanoi Westlake",
+      "aliases": [
+        "in tơ con hồ tây",
+        "in tơ côn tây hồ",
+        "in tơ west lake",
+        "inter continental west lake"
+      ],
+      "address_hint": "5 Từ Hoa, phường Hồng Hà, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 59,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-9e2a95b1a3f90a91",
+      "canonical": "Mövenpick Hotel Hanoi Centre",
+      "aliases": [
+        "mo ven pick",
+        "movenpick hà nội",
+        "mô ven píc",
+        "mô ven pích",
+        "mô vên píc"
+      ],
+      "address_hint": "83A Lý Thường Kiệt, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 60,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-53d566abbb0ee88e",
+      "canonical": "Meliá Hanoi",
+      "aliases": [
+        "khách sạn mê lia",
+        "me li a",
+        "melia hotel",
+        "mê li á",
+        "mê lia"
+      ],
+      "address_hint": "44 Lý Thường Kiệt, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 61,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-fdd1ce5b2e3d251f",
+      "canonical": "Pullman Hanoi",
+      "aliases": [
+        "phun man",
+        "pul man",
+        "pull man hotel",
+        "pun man",
+        "pùn man"
+      ],
+      "address_hint": "40 Cát Linh, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 62,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-c6583e642b73e61e",
+      "canonical": "Pan Pacific Hanoi",
+      "aliases": [
+        "pan hồ tây",
+        "pan pa si fic",
+        "pan pa xi fic",
+        "pan pa xi phích",
+        "pan pacific"
+      ],
+      "address_hint": "1 đường Thanh Niên, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 63,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-7385e553684a2492",
+      "canonical": "Sofitel Legend Metropole Hanoi",
+      "aliases": [
+        "metropole",
+        "mét rô pôn",
+        "mê trô pôn",
+        "so fi ten",
+        "sofitel metropole",
+        "xô phi ten"
+      ],
+      "address_hint": "15 Ngô Quyền, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 64,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-fd12219a445b05a8",
+      "canonical": "JW Marriott Hotel Hanoi",
+      "aliases": [
+        "chây đắp bờ liu",
+        "giây đôi ma ri ốt",
+        "j w ma ri ốt",
+        "mari ot",
+        "marriott mỹ đình"
+      ],
+      "address_hint": "8 Đỗ Đức Dục, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 65,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-dc808cc0b5f25317",
+      "canonical": "Sheraton Hanoi Hotel",
+      "aliases": [
+        "se ra tơn",
+        "sheraton hồ tây",
+        "sê ra tôn",
+        "sê rát tôn",
+        "xe ra tơn"
+      ],
+      "address_hint": "11 Xuân Diệu, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 66,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-38db9123d340c122",
+      "canonical": "Lotte Hotel Hanoi",
+      "aliases": [
+        "khách sạn lô te",
+        "lotte hotel liễu giai",
+        "lốt te hô ten",
+        "lốt tê hotel"
+      ],
+      "address_hint": "54 Liễu Giai, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 67,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-cfd13518c8d34041",
+      "canonical": "Hanoi Daewoo Hotel",
+      "aliases": [
+        "daewoo kim mã",
+        "de woo",
+        "khách sạn đe u",
+        "đa e u",
+        "đai u",
+        "đe u"
+      ],
+      "address_hint": "360 Kim Mã, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 68,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-82af2ce61ecfdfdc",
+      "canonical": "Apricot Hotel Hanoi",
+      "aliases": [
+        "a pri cọt",
+        "a pri cốt",
+        "a pờ ri cốt",
+        "apricot",
+        "khách sạn apricot"
+      ],
+      "address_hint": "136 Hàng Trống, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 69,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-6542abac006b3753",
+      "canonical": "Hilton Garden Inn Hanoi",
+      "aliases": [
+        "hilton garden",
+        "hin tôn ga den",
+        "hin tơn ga đần",
+        "hìn tần ga đần"
+      ],
+      "address_hint": "20 Phan Chu Trinh, Hà Nội (Hilton Garden Inn; cần xác minh)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 70,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-cef560c5e2c5d9f5",
+      "canonical": "Hanoi Pearl Hotel",
+      "aliases": [
+        "hanoi pơ",
+        "hà nội pơn",
+        "pearl hotel",
+        "peo hotel",
+        "pơ hotel"
+      ],
+      "address_hint": "6 Báo Khánh, Hà Nội (Hanoi Pearl Hotel; cần xác minh)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 71,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-5bb318fc7f508e6d",
+      "canonical": "VinWonders Wave Park",
+      "aliases": [
+        "công viên sóng ocean",
+        "uêv pắc",
+        "vin won đờ",
+        "vin wonder sóng",
+        "wave pắc"
+      ],
+      "address_hint": "Ocean City / Ocean Park 2–3, Hưng Yên (ngoài Hà Nội; cần chọn cổng)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 72,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-7699607724379d07",
+      "canonical": "VinWonders Water Park",
+      "aliases": [
+        "công viên nước ocean",
+        "oa tơ pắc",
+        "vin wonder công viên nước",
+        "water pắc",
+        "wo tơ park"
+      ],
+      "address_hint": "Ocean City / Ocean Park 2–3, Hưng Yên (ngoài Hà Nội; cần chọn cổng)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 73,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-9ff397f35c85ae94",
+      "canonical": "VinKE",
+      "aliases": [
+        "khu vin kê times city",
+        "vin k e",
+        "vin ki",
+        "vin kây",
+        "vin kê"
+      ],
+      "address_hint": "Tầng hầm Vincom Mega Mall Times City, 458 Minh Khai, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 74,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-e0ec06fcbb96d7bd",
+      "canonical": "Vinpearl Aquarium Times City",
+      "aliases": [
+        "thủy cung time city",
+        "thủy cung vinpearl",
+        "vin pearl",
+        "vin pêu",
+        "vin pơn",
+        "ắc qua ri um times"
+      ],
+      "address_hint": "Tầng hầm Vincom Mega Mall Times City, 458 Minh Khai, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 75,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-5cf5320c22269627",
+      "canonical": "CGV Vincom Bà Triệu",
+      "aliases": [
+        "c g v bà triệu",
+        "rạp xi gi vi",
+        "xi gi vi bà triệu",
+        "xi gi vê vincom"
+      ],
+      "address_hint": "Vincom Center Bà Triệu, 191 Bà Triệu, Hà Nội (xác minh tầng rạp)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 76,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-a8a9b0553bc7913c",
+      "canonical": "Lotte Cinema Hà Nội (chưa chỉ rõ cơ sở)",
+      "aliases": [
+        "lotte cinema",
+        "lô te sinê",
+        "lốt te xi nê ma",
+        "lốt tê xem phim"
+      ],
+      "address_hint": "Lotte Cinema — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ rạp",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 77,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-793406506bf79dd8",
+      "canonical": "Hanoi Train Street",
+      "aliases": [
+        "phố train",
+        "phố đường tàu",
+        "train street",
+        "tren sít rít",
+        "trên strít"
+      ],
+      "address_hint": "Phố đường tàu đoạn Trần Phú/Phùng Hưng, Hà Nội (nhiều điểm; xác nhận lối vào)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 78,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-53f9cdff6f59f806",
+      "canonical": "St. Joseph's Cathedral Hanoi",
+      "aliases": [
+        "nhà thờ lớn",
+        "saint joseph",
+        "st joseph",
+        "sên dâu dép",
+        "sên giô dép"
+      ],
+      "address_hint": "40 Nhà Chung, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 79,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-ffd1887e0e480326",
+      "canonical": "Thang Long Water Puppet Theatre",
+      "aliases": [
+        "múa rối nước thăng long",
+        "uốt tơ pắp pịt",
+        "wa tơ pắp pịt",
+        "water puppet"
+      ],
+      "address_hint": "57B Đinh Tiên Hoàng, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 80,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-acab91040c7e0deb",
+      "canonical": "Hanoi Opera House",
+      "aliases": [
+        "nhà hát lớn",
+        "nhà hát ô pê ra",
+        "opera house",
+        "ô pê ra",
+        "ố pơ ra hao"
+      ],
+      "address_hint": "1 Tràng Tiền, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 81,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-465a58fe7439ec4d",
+      "canonical": "Imperial Citadel of Thang Long",
+      "aliases": [
+        "hoàng thành",
+        "im pi ri ồ",
+        "imperial citadel",
+        "thành thăng long",
+        "xít ta đeo"
+      ],
+      "address_hint": "19C Hoàng Diệu, Hà Nội (cổng tham quan Hoàng thành; kiểm tra lịch/cổng)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 82,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-f70662f8e871ea88",
+      "canonical": "Hanoi Old Quarter",
+      "aliases": [
+        "old quarter",
+        "phố cổ",
+        "ô quát tơ",
+        "ôn co tơ",
+        "ôn quót tơ"
+      ],
+      "address_hint": "Khu phố cổ Hoàn Kiếm cũ, Hà Nội (khu vực rộng; chọn phố/điểm)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 83,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-7d22cdcd471a71ee",
+      "canonical": "French Quarter Hanoi",
+      "aliases": [
+        "fren quót tơ",
+        "french quarter",
+        "frenh co tơ",
+        "phố pháp"
+      ],
+      "address_hint": "Khu phố Pháp phía đông/đông nam hồ Hoàn Kiếm, Hà Nội (khu vực rộng; chọn điểm)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 84,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-e95bb03d3bac83e2",
+      "canonical": "Vincom Center Nguyễn Chí Thanh",
+      "aliases": [
+        "vin com chí thanh",
+        "vin cờm nguyễn chí thanh",
+        "vincom láng thượng",
+        "vincom nguyễn chí thanh",
+        "vinh com nguyễn chí thanh"
+      ],
+      "address_hint": "54A Nguyễn Chí Thanh, Hà Nội (xác minh số nhà/tòa)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 85,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-4ff1fffbef6b27ee",
+      "canonical": "Savico Megamall",
+      "aliases": [
+        "sa vi cô mê ga mon",
+        "sa vi cô mô",
+        "sa vi cô mồ",
+        "savico long biên",
+        "xa vi cô mega mall"
+      ],
+      "address_hint": "7–9 Nguyễn Văn Linh, Long Biên, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 86,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-206a470fd7f2bc71",
+      "canonical": "Mipec Rubik 360",
+      "aliases": [
+        "mi péc ru bích",
+        "mi pếch ru bích",
+        "mi pếch rubik",
+        "ru bích ba sáu không",
+        "ru bích ba sáu mươi"
+      ],
+      "address_hint": "122 Xuân Thủy, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 87,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-cd52299e9e94678c",
+      "canonical": "Artemis Lê Trọng Tấn",
+      "aliases": [
+        "a tê mis",
+        "a tê mít",
+        "ác tê mi",
+        "ác tê mít",
+        "ác tê mít lê trọng tấn"
+      ],
+      "address_hint": "3 Lê Trọng Tấn, Hà Nội (xác minh tòa/số nhà)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 88,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-58c729967c38ff86",
+      "canonical": "The Pride Hà Đông",
+      "aliases": [
+        "the prai",
+        "the pride la khê",
+        "thờ prai hà đông",
+        "đờ prai",
+        "đờ pờ rai"
+      ],
+      "address_hint": "Khu đô thị La Khê – An Hưng, Hà Đông, Hà Nội (xác minh tòa/cổng)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 89,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-3dcfb29679808b6b",
+      "canonical": "Times Tower HACC1",
+      "aliases": [
+        "tai mơ tao",
+        "taim tao",
+        "taim tâu hắc xi một",
+        "thai mơ tao",
+        "tòa taim"
+      ],
+      "address_hint": "35 Lê Văn Lương, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 90,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-b8135c56ef398098",
+      "canonical": "Mipec Tower",
+      "aliases": [
+        "mai pếch",
+        "mi péc tao",
+        "mi pét",
+        "mi pếch tao",
+        "mi pếch tây sơn"
+      ],
+      "address_hint": "229 Tây Sơn, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 91,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-0abe1b22beb16d06",
+      "canonical": "Pacific Place Hanoi",
+      "aliases": [
+        "pa si phích",
+        "pa xi fíc",
+        "pa xi phíc pờ lết",
+        "pa xi phích",
+        "pác xi phích"
+      ],
+      "address_hint": "83B Lý Thường Kiệt, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 92,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-0cf31704a8932323",
+      "canonical": "Capital Tower Hanoi",
+      "aliases": [
+        "ca pi tan",
+        "ca pi tan tao",
+        "capital tao",
+        "cáp pi tồ tao",
+        "tòa cáp pi tồ trần hưng đạo"
+      ],
+      "address_hint": "109 Trần Hưng Đạo, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 93,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-7ac0d1cf378a7534",
+      "canonical": "Hapulico Complex",
+      "aliases": [
+        "ha bu li cô",
+        "ha pu li cô",
+        "ha pu li cô com lếch",
+        "hapulico vũ trọng phụng",
+        "hạ pu li cô"
+      ],
+      "address_hint": "85 Vũ Trọng Phụng, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 94,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-e89bf10e09290ba3",
+      "canonical": "Charmvit Tower",
+      "aliases": [
+        "cham vít tao",
+        "charm vít",
+        "chạm vít",
+        "chạm vít tao",
+        "chạm vịt"
+      ],
+      "address_hint": "117 Trần Duy Hưng, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 95,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-308103148a6fad9f",
+      "canonical": "FPT Tower Hà Nội",
+      "aliases": [
+        "f p t tao",
+        "tòa ép pi ti",
+        "ép phi ti",
+        "ép pi ti tao",
+        "ép pê tê tao"
+      ],
+      "address_hint": "10 Phạm Văn Bạch, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 96,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-a685a8824f54e2c9",
+      "canonical": "Hanoi Tower",
+      "aliases": [
+        "ha nôi tao ờ",
+        "ha nôi tháp",
+        "hà nội tao",
+        "hà nội thao",
+        "tòa hà nội tao"
+      ],
+      "address_hint": "49 Hai Bà Trưng, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 97,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-6c99f837a9304ea7",
+      "canonical": "Hồ Gươm Plaza",
+      "aliases": [
+        "hồ gươm bờ la da",
+        "hồ gươm pla za",
+        "hồ gươm plaza hà đông",
+        "hồ gươm plát da",
+        "hồ gươm pờ la da"
+      ],
+      "address_hint": "102 Trần Phú, Hà Đông, Hà Nội (không phải khu Hồ Gươm, Hoàn Kiếm)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 98,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-1df5254429b1e382",
+      "canonical": "Peakview Tower",
+      "aliases": [
+        "peak vu",
+        "phích viu",
+        "pi viu tao",
+        "pích viu",
+        "pích viu tao"
+      ],
+      "address_hint": "36 Hoàng Cầu, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 99,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-3778ef1f8a543e50",
+      "canonical": "Thăng Long Number One",
+      "aliases": [
+        "nam bơ oan",
+        "thăng long nam bơ oăn",
+        "thăng long number 1",
+        "thăng long nâm bơ wan",
+        "thăng long số một"
+      ],
+      "address_hint": "Đại lộ Thăng Long, Cầu Giấy, Hà Nội (xác minh tòa/lối vào)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 100,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-cd25fc12a531e8e6",
+      "canonical": "Hanoi Aqua Central",
+      "aliases": [
+        "a qua xen tran",
+        "a qua xen trơ",
+        "aqua central yên phụ",
+        "ha nôi a qua sen tơ",
+        "hà nội ác qua"
+      ],
+      "address_hint": "44 Yên Phụ, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 101,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-b9ee18ae9aa4a314",
+      "canonical": "Berriver Long Biên",
+      "aliases": [
+        "be ri ve",
+        "be ri vơ",
+        "be ri vờ long biên",
+        "berriver nguyễn văn cừ",
+        "bê ri vơ"
+      ],
+      "address_hint": "390 Nguyễn Văn Cừ, Long Biên, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 102,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-2a227922979f6faf",
+      "canonical": "Sun Grand City Ancora Residence",
+      "aliases": [
+        "an co ra",
+        "san grand city",
+        "sun gran ăng co ra lương yên",
+        "sân gờ ran xi ti",
+        "ăng co ra"
+      ],
+      "address_hint": "3 Lương Yên, Hà Nội (xác minh tòa)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 103,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-f18a79a847c2df26",
+      "canonical": "Imperia Garden",
+      "aliases": [
+        "im pe ri a nguyễn huy tưởng",
+        "im pi ri a",
+        "im pê ri a ga đần",
+        "im pê ria gác đen",
+        "im pờ ri a"
+      ],
+      "address_hint": "203 Nguyễn Huy Tưởng, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 104,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-acdc2e5c8c19a378",
+      "canonical": "Imperia Sky Garden",
+      "aliases": [
+        "im pi ri a ski ga đần",
+        "im pê ri a minh khai",
+        "im pê ri a sờ kai gác đen",
+        "im pê ri a xờ kai"
+      ],
+      "address_hint": "423 Minh Khai, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 105,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-b4f0b0eccc4271c3",
+      "canonical": "Ecolife Capitol",
+      "aliases": [
+        "e cô lai ca pi tan",
+        "e cô lai ca pi tồ",
+        "eco life tố hữu",
+        "ê cô lai",
+        "ê cô lai cáp pi tôn"
+      ],
+      "address_hint": "58 Tố Hữu, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 106,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-62b9736a4184715a",
+      "canonical": "The Zei Mỹ Đình",
+      "aliases": [
+        "the zây",
+        "thê gây",
+        "zây mỹ đình",
+        "đờ dây",
+        "đờ zây"
+      ],
+      "address_hint": "8 Lê Đức Thọ, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 107,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-92e31e5940086559",
+      "canonical": "D'. Le Roi Soleil (Quảng An)",
+      "aliases": [
+        "chung cư quảng an",
+        "le roi soleil",
+        "đi lờ roi sô lây",
+        "đờ le roa",
+        "đờ lơ roa sô lây"
+      ],
+      "address_hint": "59 Xuân Diệu, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 108,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-9dbbae98a0de9371",
+      "canonical": "N01-T1 Ngoại Giao Đoàn",
+      "aliases": [
+        "en không một",
+        "en không một ti một",
+        "n không một tê một",
+        "nờ không một",
+        "ên không một"
+      ],
+      "address_hint": "Khu đô thị Ngoại Giao Đoàn, Xuân Tảo, Hà Nội (xác minh tòa/cổng)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 109,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-3a2b1d62f0a132f3",
+      "canonical": "Mandarin Garden",
+      "aliases": [
+        "man đa rin",
+        "man đa rin gác đen",
+        "mandarin hoàng minh giám",
+        "mân đa rin",
+        "măng đa rin ga đần"
+      ],
+      "address_hint": "Đường Hoàng Minh Giám, Hà Nội (xác minh tòa)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 110,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-c14223ef1d86e57b",
+      "canonical": "Starlake Tây Hồ Tây",
+      "aliases": [
+        "star lake",
+        "sờ ta lếch",
+        "ta lếch tây hồ tây",
+        "xờ ta lây",
+        "xờ ta lây tây hồ tây"
+      ],
+      "address_hint": "Khu đô thị Tây Hồ Tây (Starlake), Hà Nội (chọn cổng/tòa)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 111,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-dcb61bb96e0a3454",
+      "canonical": "Gamuda Gardens",
+      "aliases": [
+        "ga mu đa",
+        "ga mu đa gác đen",
+        "gam mu đa",
+        "gamuda yên sở",
+        "gà mu đa"
+      ],
+      "address_hint": "Khu đô thị Gamuda City, Yên Sở, Hà Nội (chọn tòa)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 112,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-482921f6a03db6cf",
+      "canonical": "Splendora Bắc An Khánh",
+      "aliases": [
+        "splendora an khánh",
+        "sờ len đô ra",
+        "sờ pờ len đô ra",
+        "xờ len đô ra",
+        "xờ plen đô ra"
+      ],
+      "address_hint": "Khu đô thị Bắc An Khánh (Splendora), Hoài Đức, Hà Nội (chọn tòa)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 113,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-6c9ebe9f7d880262",
+      "canonical": "Seasons Avenue",
+      "aliases": [
+        "si dần ave nuy",
+        "sì dần ave",
+        "xi dần a ve nuy",
+        "xi dần mỗ lao",
+        "xi zần a ve nu"
+      ],
+      "address_hint": "Mỗ Lao, Hà Đông, Hà Nội (chọn tòa)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 114,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-b3b31b9b53698300",
+      "canonical": "Mulberry Lane",
+      "aliases": [
+        "man be ri",
+        "mun be ri len",
+        "mun be ri mỗ lao",
+        "mun bê ri lên",
+        "mân be ri lên"
+      ],
+      "address_hint": "Mỗ Lao, Hà Đông, Hà Nội (xác minh tòa)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 115,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-6dcdddf0515aeeee",
+      "canonical": "Hà Nội Garden City",
+      "aliases": [
+        "garden city thạch bàn",
+        "gác đần thạch bàn",
+        "hà nội ga đen si ti",
+        "hà nội ga đần xi ti",
+        "hà nội gác đen city"
+      ],
+      "address_hint": "Đường Thạch Bàn, Long Biên, Hà Nội (xác minh cổng)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 116,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-e394ff39dcfb1961",
+      "canonical": "Vinhomes Riverside",
+      "aliases": [
+        "vin hôm long biên",
+        "vin hôm ri vơ sai",
+        "vin hôm river",
+        "vinh hôm ri vơ",
+        "vịn hôm ri vờ xai"
+      ],
+      "address_hint": "Khu đô thị Vinhomes Riverside, Long Biên, Hà Nội (chọn phân khu/cổng)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 117,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-3b107eacee505554",
+      "canonical": "Vinhomes Gardenia",
+      "aliases": [
+        "vin hôm ga đen nia",
+        "vin hôm ga đê ni a",
+        "vin hôm gác đê nia",
+        "vin hôm gạc đê ni",
+        "vin hôm hàm nghi"
+      ],
+      "address_hint": "Đường Hàm Nghi, Hà Nội; Vinhomes Gardenia (chọn tòa/cổng)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 118,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-aca2590261967165",
+      "canonical": "Vinhomes Green Bay",
+      "aliases": [
+        "green bay mễ trì",
+        "vin hôm gờ rin bây",
+        "vin hôm gờ rin bê",
+        "vin hôm rin bê",
+        "vịn hôm gi rin bây"
+      ],
+      "address_hint": "Đường Mễ Trì, Hà Nội; Vinhomes Green Bay (chọn tòa/cổng)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 119,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-85fbb774aea151e8",
+      "canonical": "Vinhomes West Point",
+      "aliases": [
+        "quét poi phạm hùng",
+        "vin hôm oét pôi",
+        "vin hôm quét poi",
+        "vin hôm west pôi",
+        "vịn hôm vét poi"
+      ],
+      "address_hint": "Đường Phạm Hùng, Hà Nội; Vinhomes West Point (chọn tòa)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 120,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-60b28478647b5f3f",
+      "canonical": "Vinhomes Symphony",
+      "aliases": [
+        "sim phô ni long biên",
+        "vin hôm sim phô ni",
+        "vin hôm xim phô ni",
+        "vin hôm xinh phô ni",
+        "vịn hôm sim phoni"
+      ],
+      "address_hint": "Khu đô thị Vinhomes Riverside, Long Biên, Hà Nội (Symphony; chọn tòa)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 121,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-a389139c623cdbeb",
+      "canonical": "Vinhomes Metropolis",
+      "aliases": [
+        "metropolis liễu giai",
+        "vin hôm mét tro",
+        "vin hôm mê trô",
+        "vin hôm mê trô pô lít",
+        "vinh hôm mê trô"
+      ],
+      "address_hint": "29 Liễu Giai, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 122,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-5ada25bdffa1b8a6",
+      "canonical": "Vinhomes Skylake",
+      "aliases": [
+        "vin hôm hồ trời",
+        "vin hôm ski lây",
+        "vin hôm sky lake",
+        "vin hôm sờ kai lếch",
+        "vin hôm xờ kai lây"
+      ],
+      "address_hint": "Đường Phạm Hùng, Hà Nội; Vinhomes Skylake (chọn tòa)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 123,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-c2838221047f019f",
+      "canonical": "Park Hill Times City",
+      "aliases": [
+        "pa hiu",
+        "pác hil",
+        "pác hiu",
+        "pắc hin",
+        "pắc hiu taim xi ti"
+      ],
+      "address_hint": "458 Minh Khai, Hà Nội; khu Park Hill Times City (chọn tòa)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 124,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-440b02f910fd0d56",
+      "canonical": "Sunshine City Hà Nội",
+      "aliases": [
+        "san sai ciputra",
+        "san sai xi ti",
+        "sunshine xi ti",
+        "sân sai city",
+        "sờ nai sai"
+      ],
+      "address_hint": "Khu đô thị Ciputra, Hà Nội; Sunshine City (xác minh tòa/cổng)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 125,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-aaadcf24ef07159d",
+      "canonical": "Sunshine Riverside",
+      "aliases": [
+        "san sai ri vơ sai",
+        "san sai ri vờ",
+        "sun sai river",
+        "sunshine riverside tây hồ",
+        "sân sai ri vờ xai"
+      ],
+      "address_hint": "Khu vực Nhật Tân, Tây Hồ, Hà Nội (Sunshine Riverside; xác minh số nhà)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 126,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-f682f65a7d22c8d1",
+      "canonical": "Hilton Hanoi Opera",
+      "aliases": [
+        "hin tôn opera",
+        "hin tông ố pơ ra",
+        "hin tơn lê thánh tông",
+        "hin tơn ô pê ra",
+        "hinh tơn"
+      ],
+      "address_hint": "1 Lê Thánh Tông, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 127,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-d227b58894ee735e",
+      "canonical": "Grand Plaza Hanoi",
+      "aliases": [
+        "gran pla za",
+        "grand plaza trần duy hưng",
+        "grăng plaza",
+        "gờ ran plát da",
+        "gờ ran pờ la da"
+      ],
+      "address_hint": "117 Trần Duy Hưng, Hà Nội (trong tòa Charmvit Tower)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 128,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-b3e6052d43a73187",
+      "canonical": "Crowne Plaza West Hanoi",
+      "aliases": [
+        "crown plaza tây hà nội",
+        "cờ rao plaza",
+        "cờ rao pờ la da",
+        "cờ rao west",
+        "cờ roan pla za"
+      ],
+      "address_hint": "36 Lê Đức Thọ, Hà Nội (xác minh số nhà)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 129,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-215a946764274d74",
+      "canonical": "Fraser Suites Hanoi",
+      "aliases": [
+        "fraser suite",
+        "fraser xuân diệu",
+        "phờ ray giơ suýt",
+        "phờ rây giơ sút",
+        "phờ rây zơ sút"
+      ],
+      "address_hint": "51 Xuân Diệu, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 130,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-5f4bbb0f85f53c73",
+      "canonical": "Hotel Nikko Hanoi",
+      "aliases": [
+        "khách sạn ni cô",
+        "nhi cô",
+        "ni cô",
+        "ni cô hotel",
+        "ni kô trần nhân tông"
+      ],
+      "address_hint": "84 Trần Nhân Tông, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 131,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-eed2ffddebe6f58b",
+      "canonical": "La Siesta Hotel Hanoi",
+      "aliases": [
+        "la si ét ta",
+        "la siesta mã mây",
+        "la xi ét ta",
+        "la xi ếch ta",
+        "lạ xi ét"
+      ],
+      "address_hint": "94 Mã Mây, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 132,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-41c843be84680dc0",
+      "canonical": "Novotel Hanoi Thái Hà",
+      "aliases": [
+        "no vô tel",
+        "novotel thai ha",
+        "nô vô ten",
+        "nô vô ten thái hà",
+        "nô vô tồ"
+      ],
+      "address_hint": "Phố Thái Hà, Hà Nội (Novotel Hanoi Thai Ha; xác minh số nhà)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 133,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-3d1969f2d69e767f",
+      "canonical": "Bệnh viện Việt Pháp Hà Nội (Hanoi French Hospital)",
+      "aliases": [
+        "ha nôi phờ rân hốt pi tồ",
+        "hanoi french",
+        "hà nội phờ ren",
+        "viện pháp phương mai",
+        "việt pháp"
+      ],
+      "address_hint": "1 Phương Mai, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 134,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-90e75222b6e013c3",
+      "canonical": "Bệnh viện Đa khoa Tâm Anh Hà Nội",
+      "aliases": [
+        "tam anh hospital",
+        "tâm anh",
+        "tâm anh hospital cầu giấy",
+        "tâm anh hà nội",
+        "tâm anh phạm văn bạch"
+      ],
+      "address_hint": "Tâm Anh — NHIỀU CƠ SỞ tại Hà Nội (108 Hoàng Như Tiếp / 2 Phạm Văn Bạch); phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 135,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-d88949a3392b109b",
+      "canonical": "Family Medical Practice Hà Nội",
+      "aliases": [
+        "f m p",
+        "fa mi ly mê đi cô",
+        "phờ mi li mê đi cồ",
+        "ép em pi",
+        "ép em pi kim mã"
+      ],
+      "address_hint": "298I Kim Mã, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 136,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-511c1d9e7870f1c8",
+      "canonical": "Bệnh viện Quân y 108",
+      "aliases": [
+        "bệnh viện một không tám",
+        "một không tám",
+        "một linh tám",
+        "một trăm linh tám",
+        "viện một lẻ tám"
+      ],
+      "address_hint": "1 Trần Hưng Đạo, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 137,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-5f8dcabf4cde94ca",
+      "canonical": "Đại học Bách khoa Hà Nội (HUST)",
+      "aliases": [
+        "bách khoa",
+        "h u s t",
+        "hust đại cồ việt",
+        "hát u ét",
+        "hát u ét ti"
+      ],
+      "address_hint": "1 Đại Cồ Việt, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 138,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-422797f36583b659",
+      "canonical": "Đại học Kinh tế Quốc dân (NEU)",
+      "aliases": [
+        "en e u",
+        "kinh tế quốc dân",
+        "n e u",
+        "nờ ê u",
+        "ên i u"
+      ],
+      "address_hint": "207 Giải Phóng, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 139,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-894d0170d0aed2a1",
+      "canonical": "Đại học Ngoại thương (FTU)",
+      "aliases": [
+        "f t u",
+        "ngoại thương",
+        "ép ti u",
+        "ép ti yu",
+        "ép tê u"
+      ],
+      "address_hint": "91 Chùa Láng, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 140,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-c5aca7cdc4fd97a7",
+      "canonical": "Học viện Công nghệ Bưu chính Viễn thông (PTIT)",
+      "aliases": [
+        "bưu chính",
+        "p t i t",
+        "pi ti ai ti",
+        "pi ti ai ti hà đông",
+        "pê tê i tê"
+      ],
+      "address_hint": "Km10 Nguyễn Trãi, Hà Đông, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 141,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-7d4f245fba54b1e6",
+      "canonical": "Đại học Công nghệ – ĐHQGHN (UET / VNU)",
+      "aliases": [
+        "du ê ti",
+        "u e t",
+        "v n u",
+        "vi en iu",
+        "vê en u"
+      ],
+      "address_hint": "144 Xuân Thủy, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 142,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-c246f3ebb2c58151",
+      "canonical": "Đại học Hà Nội (HANU)",
+      "aliases": [
+        "ha nu",
+        "ha nu hà nội",
+        "ha nu nguyễn trãi",
+        "ha nâu",
+        "hà nội u"
+      ],
+      "address_hint": "Km9 Nguyễn Trãi, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 143,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-1d9b53824a64f395",
+      "canonical": "UNIS Hanoi",
+      "aliases": [
+        "diu nít",
+        "trường quốc tế liên hợp quốc",
+        "u ni",
+        "u ni s",
+        "u nít"
+      ],
+      "address_hint": "Khu đô thị Ciputra, Block G, Hà Nội (xác minh cổng)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 144,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-af783b440af83cf2",
+      "canonical": "Sân bay Nội Bài – Nhà ga T1",
+      "aliases": [
+        "nhà ga quốc nội",
+        "nhà ga ti 1",
+        "ter mi nồ một",
+        "ti một",
+        "tê một"
+      ],
+      "address_hint": "Sân bay quốc tế Nội Bài, Sóc Sơn, Hà Nội (nhà ga T1; xác minh cổng đón theo hãng bay)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 145,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-d1c58a278f93e7dd",
+      "canonical": "Sân bay Nội Bài – Nhà ga T2",
+      "aliases": [
+        "nhà ga quốc tế",
+        "nhà ga ti 2",
+        "ter mi nồ hai",
+        "ti hai",
+        "tê hai"
+      ],
+      "address_hint": "Sân bay quốc tế Nội Bài, Sóc Sơn, Hà Nội (nhà ga T2; xác minh cổng đón theo hãng bay)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 146,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-cd90a1a94cf13642",
+      "canonical": "Ga Metro Cát Linh",
+      "aliases": [
+        "ga cát linh",
+        "mét trô cát linh",
+        "mê trô cát linh",
+        "mê tơ rô cát linh",
+        "tàu điện cát linh"
+      ],
+      "address_hint": "Ga Cát Linh, phố Cát Linh – Giảng Võ, Hà Nội (xác minh cổng)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 147,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-78e9e794f23fc8a9",
+      "canonical": "Ga Metro Hà Đông",
+      "aliases": [
+        "ga hà đông",
+        "mét trô hà đông",
+        "mê trô hà đông",
+        "mê tơ rô hà đông",
+        "tàu điện hà đông"
+      ],
+      "address_hint": "Ga Hà Đông, đường Quang Trung, Hà Đông, Hà Nội (xác minh cổng)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 148,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-cee6883d9100b716",
+      "canonical": "Hanoi Hilton (Nhà tù Hỏa Lò)",
+      "aliases": [
+        "hanoi hilton",
+        "hin tơn hà nội",
+        "hoả lò hin tơn",
+        "hà nội hin tơn",
+        "hỏa lò"
+      ],
+      "address_hint": "1 Hỏa Lò, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 149,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-b17d620acf7b5e0a",
+      "canonical": "Temple of Literature (Văn Miếu – Quốc Tử Giám)",
+      "aliases": [
+        "temple of literature",
+        "ten pồ",
+        "ten pồ óp lít chờ",
+        "văn miếu",
+        "văn miếu quốc tử giám"
+      ],
+      "address_hint": "58 Quốc Tử Giám, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 150,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-850b5cacb3ac9f9d",
+      "canonical": "Ho Chi Minh Mausoleum (Lăng Bác)",
+      "aliases": [
+        "ho chi minh mau so lium",
+        "hồ chí minh mô dô lê",
+        "lăng bác",
+        "mau sô li um",
+        "mô xô lê"
+      ],
+      "address_hint": "2 Hùng Vương, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 151,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-806a649f726639ec",
+      "canonical": "One Pillar Pagoda (Chùa Một Cột)",
+      "aliases": [
+        "chùa mốt cột",
+        "chùa một cột",
+        "oan pi lờ",
+        "one pillar",
+        "oăn pi la"
+      ],
+      "address_hint": "Chùa Một Cột, khu Lăng Bác, Hà Nội (xác minh cổng)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 152,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-3a6dc6f82cb0c09d",
+      "canonical": "Hanoi Flag Tower (Cột cờ Hà Nội)",
+      "aliases": [
+        "cột cờ",
+        "flac tao",
+        "flag tower",
+        "phờ lác tao",
+        "phờ lắc tao"
+      ],
+      "address_hint": "28A Điện Biên Phủ, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 153,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-816da66557e8926a",
+      "canonical": "Dong Xuan Market (Chợ Đồng Xuân)",
+      "aliases": [
+        "chợ đồng xuân",
+        "dong xuan market",
+        "đông xoan",
+        "đông xuân mác két",
+        "đồng xuân ma két"
+      ],
+      "address_hint": "Phố Đồng Xuân, Hà Nội (xác minh cổng chợ)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 154,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-37db16156df55f72",
+      "canonical": "Hoan Kiem Lake (Hồ Hoàn Kiếm)",
+      "aliases": [
+        "hoan kiem lake",
+        "hoan kiếm lây",
+        "hoàn kiếm lếch",
+        "hồ gươm",
+        "hồ hoàn kiếm"
+      ],
+      "address_hint": "Hồ Hoàn Kiếm, Hà Nội (khu vực rộng; chọn điểm)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 155,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-bcc8bc8b6c38ba43",
+      "canonical": "West Lake (Hồ Tây)",
+      "aliases": [
+        "hồ tây",
+        "oét lây",
+        "quét lây",
+        "vét lây",
+        "west lake"
+      ],
+      "address_hint": "Hồ Tây, Hà Nội (khu vực rộng; chọn điểm)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 156,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-d19ffd20a5fc8fe5",
+      "canonical": "Ho Tay Water Park (Công viên nước Hồ Tây)",
+      "aliases": [
+        "công viên nước hồ tây",
+        "oa tơ pắc hồ tây",
+        "oát tơ park",
+        "wa tơ pác",
+        "water park"
+      ],
+      "address_hint": "614 Lạc Long Quân, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 157,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-2f33499b1c1afb60",
+      "canonical": "Hanoi Beer Street (phố bia Tạ Hiện)",
+      "aliases": [
+        "bia street",
+        "bia sít rít",
+        "bia sờ trít",
+        "phố bia tạ hiện",
+        "tạ hiện beer street"
+      ],
+      "address_hint": "Phố Tạ Hiện, Hà Nội (khu vực; chọn điểm)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 158,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-b4f63ab847bcbfa7",
+      "canonical": "National Convention Center (NCC)",
+      "aliases": [
+        "en xi xi",
+        "hội nghị quốc gia",
+        "national convention",
+        "nê sần con ven sần",
+        "ên xê xê"
+      ],
+      "address_hint": "Đường Phạm Hùng, Hà Nội (Trung tâm Hội nghị Quốc gia; xác minh cổng)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 159,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-b4b144dd5521b549",
+      "canonical": "VEC Giảng Võ",
+      "aliases": [
+        "hội chợ giảng võ",
+        "vi i xi",
+        "véc giảng võ",
+        "vê e xê",
+        "vê ê xê"
+      ],
+      "address_hint": "148 Giảng Võ, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 160,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-de30680fdb2e7096",
+      "canonical": "ICE Hà Nội",
+      "aliases": [
+        "ai sờ",
+        "ai xi i",
+        "ai xơ",
+        "i xê ê",
+        "ây xê e"
+      ],
+      "address_hint": "91 Trần Hưng Đạo, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 161,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-c03779edd67d5f8d",
+      "canonical": "Mỹ Đình National Stadium",
+      "aliases": [
+        "my dinh stadium",
+        "mỹ đình sờ tây đi âm",
+        "mỹ đình xờ tê đi âm",
+        "sân mỹ đình",
+        "sân vận động mỹ đình"
+      ],
+      "address_hint": "Đường Lê Đức Thọ, Hà Nội (Sân vận động Quốc gia Mỹ Đình; xác minh cổng)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 162,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-c555395c5d36970e",
+      "canonical": "Big C Thăng Long (nay GO! Thăng Long)",
+      "aliases": [
+        "big si",
+        "bích sê trần duy hưng",
+        "bích xi thăng long",
+        "bích xê",
+        "gô thăng long"
+      ],
+      "address_hint": "222 Trần Duy Hưng, Hà Nội",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 163,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-f1f353a2ba7d07a1",
+      "canonical": "MM Mega Market Hà Đông",
+      "aliases": [
+        "em em mê ga",
+        "mm mega",
+        "mê ga ma két",
+        "mê ga mác két",
+        "mê ga mạc két hà đông"
+      ],
+      "address_hint": "Hà Đông, Hà Nội (MM Mega Market; xác minh số nhà)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 164,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-cb80f83d60210535",
+      "canonical": "Lotte Mart Đống Đa",
+      "aliases": [
+        "lotte mart",
+        "lô te mác",
+        "lốt te mac",
+        "lốt te mát",
+        "lốt tê mạc đống đa"
+      ],
+      "address_hint": "Đống Đa, Hà Nội (Lotte Mart; xác minh số nhà/cơ sở)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 165,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-88b78572c1c0e30e",
+      "canonical": "WinMart / WinMart+",
+      "aliases": [
+        "oin mát",
+        "uyn mát",
+        "vin mác",
+        "vin mát",
+        "vin mát cộng",
+        "vinh mác"
+      ],
+      "address_hint": "WinMart/WinMart+ — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 166,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-5d4b7d8fbc707990",
+      "canonical": "Circle K",
+      "aliases": [
+        "sơ cồ cây",
+        "xi cô kê",
+        "xi cồ ca",
+        "xơ cồ ca",
+        "xơ cồ kây"
+      ],
+      "address_hint": "Circle K — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 167,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-be418cce05700907",
+      "canonical": "FamilyMart",
+      "aliases": [
+        "fa mi li mat",
+        "pha mi li mát",
+        "pha mi ly mát",
+        "phê mi li mác",
+        "phờ mi li mát"
+      ],
+      "address_hint": "FamilyMart — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 168,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-b52c4d61f54c0354",
+      "canonical": "MiniStop",
+      "aliases": [
+        "mi ni stop",
+        "mi ni sờ tốp",
+        "mi ni xtop",
+        "mi ni xốp",
+        "mi ni xờ tóp"
+      ],
+      "address_hint": "MiniStop — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 169,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-e8c29f245b88509b",
+      "canonical": "GS25",
+      "aliases": [
+        "gi ét hai lăm",
+        "gi ét hai mươi lăm",
+        "gi ét hai nhăm",
+        "gờ ét hai lăm",
+        "ji ét 25"
+      ],
+      "address_hint": "GS25 — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 170,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-0a02b3828b88650f",
+      "canonical": "Pharmacity",
+      "aliases": [
+        "fa ma ci ti",
+        "pha ma si ti",
+        "pha ma xi ti",
+        "pha ma xi ty",
+        "phạc ma xi ty"
+      ],
+      "address_hint": "Pharmacity — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 171,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-a79b6068f651cd6a",
+      "canonical": "FPT Shop",
+      "aliases": [
+        "f p t sóp",
+        "ép phi ti sóp",
+        "ép pi ti sốp",
+        "ép pê tê shop",
+        "ép tê sốp"
+      ],
+      "address_hint": "FPT Shop — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 172,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-f0767c61124d9596",
+      "canonical": "CellphoneS",
+      "aliases": [
+        "cell phone ét",
+        "sen phôn ét",
+        "xen phôn ex",
+        "xen phôn s",
+        "xen phôn ét"
+      ],
+      "address_hint": "CellphoneS — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 173,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-7657d6b48cbcb5e4",
+      "canonical": "Thế Giới Di Động (TGDĐ)",
+      "aliases": [
+        "t g d đ",
+        "thế giới di động",
+        "ti gi di di",
+        "tê gê đê đê",
+        "tê gờ đê đê"
+      ],
+      "address_hint": "Thế Giới Di Động — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 174,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-c60e18de2e804367",
+      "canonical": "Uniqlo",
+      "aliases": [
+        "diu ni clô",
+        "du ni cờ lô",
+        "du ni cờ lô vincom",
+        "i ni cờ lô",
+        "u ni clô"
+      ],
+      "address_hint": "Uniqlo — NHIỀU CƠ SỞ tại Hà Nội (thường trong trung tâm thương mại); phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 175,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-7abe1c7df546be74",
+      "canonical": "Daiso",
+      "aliases": [
+        "da i xô",
+        "đa i xô",
+        "đai sô",
+        "đai xô",
+        "đai zô"
+      ],
+      "address_hint": "Daiso — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 176,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-8e51b32e030d9780",
+      "canonical": "Miniso",
+      "aliases": [
+        "mi ni so",
+        "mi ni sô",
+        "mi ni xô",
+        "mi ni xồ",
+        "mi ni zô"
+      ],
+      "address_hint": "Miniso — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 177,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-22a944a8f46a055b",
+      "canonical": "Watsons",
+      "aliases": [
+        "ouát sơn",
+        "oát sơn",
+        "oát sần",
+        "oát xơn",
+        "wat sần"
+      ],
+      "address_hint": "Watsons — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 178,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-1e86ab100786ce79",
+      "canonical": "Highlands Coffee",
+      "aliases": [
+        "hai lan cop phi",
+        "hai lân",
+        "hai lăng",
+        "hai lờ",
+        "hạ lan",
+        "hải lăng cà phê"
+      ],
+      "address_hint": "Highlands Coffee — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 179,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-57fd48597c7afc2e",
+      "canonical": "The Coffee House",
+      "aliases": [
+        "the cô phi haus",
+        "thê cô phi hao",
+        "thờ cà phê hao",
+        "tờ cốp phi hao",
+        "đờ cốp phi hao"
+      ],
+      "address_hint": "The Coffee House — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 180,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-b2eb4c51385ff474",
+      "canonical": "Starbucks",
+      "aliases": [
+        "sờ ta bắc",
+        "sờ ta bốc",
+        "ta bắc",
+        "xờ ta bắc",
+        "xờ tác bắc"
+      ],
+      "address_hint": "Starbucks — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 181,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-c21f7486cad211d2",
+      "canonical": "Gong Cha",
+      "aliases": [
+        "cong cha",
+        "công cha",
+        "gong chà",
+        "gông cha",
+        "gông chà"
+      ],
+      "address_hint": "Gong Cha — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 182,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-0d517662e13c889d",
+      "canonical": "Katinat",
+      "aliases": [
+        "ca ti nát",
+        "ca ti nát cà phê",
+        "ka ti nat",
+        "ka ti nát",
+        "ka ti nát hà nội"
+      ],
+      "address_hint": "Katinat — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 183,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-78b7bb6bdfa7ef3f",
+      "canonical": "KFC",
+      "aliases": [
+        "ca ép xê",
+        "cờ ép xê",
+        "gà rán ca ép xê",
+        "ka ép xê",
+        "kây ép xi",
+        "kê ép xê"
+      ],
+      "address_hint": "KFC — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 184,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-0ba5a91471d48ec8",
+      "canonical": "Lotteria",
+      "aliases": [
+        "lot te ria",
+        "lót te ri",
+        "lô te ri a",
+        "lốt te ri a",
+        "lốt tê ria"
+      ],
+      "address_hint": "Lotteria — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 185,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-c1f1af3fea2fa066",
+      "canonical": "McDonald's",
+      "aliases": [
+        "mác đô nan",
+        "mạc đô nan",
+        "mất đô nan",
+        "mắc đô nan",
+        "mắc đô nơn"
+      ],
+      "address_hint": "McDonald's — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 186,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-ad4dda04e09a6496",
+      "canonical": "Burger King",
+      "aliases": [
+        "bu gơ kinh",
+        "bơ ga king",
+        "bơ gơ king",
+        "bơ gơ kinh",
+        "bờ gờ kinh"
+      ],
+      "address_hint": "Burger King — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 187,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-265d857ad7bfbb75",
+      "canonical": "Pizza Hut",
+      "aliases": [
+        "pi da hắt",
+        "pi da hớt",
+        "pi za hớt",
+        "pít da hắt",
+        "pít za hốt"
+      ],
+      "address_hint": "Pizza Hut — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 188,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-6fcb21aed791f367",
+      "canonical": "Domino's Pizza",
+      "aliases": [
+        "dô mi nô",
+        "đô mi nô",
+        "đô mi nô pi da",
+        "đô mi nơ",
+        "đồ mi nô"
+      ],
+      "address_hint": "Domino's Pizza — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 189,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-977cf1267df9c0cf",
+      "canonical": "Jollibee",
+      "aliases": [
+        "chô li bi",
+        "dô li bi",
+        "gi li bi",
+        "giô li bi",
+        "giô li bê"
+      ],
+      "address_hint": "Jollibee — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 190,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-ec46824ae329bcad",
+      "canonical": "Pizza 4P's",
+      "aliases": [
+        "pi da bốn pi",
+        "pi da bốn pê",
+        "pi da phô pi",
+        "pi za phô pi",
+        "pít za 4p"
+      ],
+      "address_hint": "Pizza 4P's — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 191,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-8efb935367ceee49",
+      "canonical": "Haidilao",
+      "aliases": [
+        "hai đi lao",
+        "hái đi lao",
+        "hải đế lao",
+        "hải để lao",
+        "hải đệ lao"
+      ],
+      "address_hint": "Haidilao — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 192,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-c626cd3f3f9b0903",
+      "canonical": "Gogi House",
+      "aliases": [
+        "gô chi house",
+        "gô dzi hao",
+        "gô gi",
+        "gô gi hao",
+        "gô gi hau"
+      ],
+      "address_hint": "Gogi House — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 193,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-a7623d08ca32f2b9",
+      "canonical": "King BBQ",
+      "aliases": [
+        "king bi bi cu",
+        "king bi bi kiu",
+        "king bê bê cu",
+        "kinh bi bi kiu",
+        "kinh bê bê que"
+      ],
+      "address_hint": "King BBQ — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 194,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-b51888782f246d6e",
+      "canonical": "Kichi Kichi",
+      "aliases": [
+        "ki chi ki chi",
+        "ki chi kí chi",
+        "kí chi kí chi",
+        "kích kích",
+        "kỉ chi kỉ chi"
+      ],
+      "address_hint": "Kichi Kichi — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 195,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-ad8c737f99f29608",
+      "canonical": "Manwah",
+      "aliases": [
+        "man oa",
+        "man oa lẩu",
+        "man wa",
+        "mang oa",
+        "mân oa"
+      ],
+      "address_hint": "Manwah — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 196,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-bedf359791c05d69",
+      "canonical": "Sumo BBQ",
+      "aliases": [
+        "su mô",
+        "su mô bi bi kiu",
+        "su mô bê bê cu",
+        "su mô nướng",
+        "xu mô bi bi kiu"
+      ],
+      "address_hint": "Sumo BBQ — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 197,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-f63290f07936c51a",
+      "canonical": "California Fitness & Yoga",
+      "aliases": [
+        "ca li pho ni a phít nết",
+        "ca li phoóc ni a",
+        "ca li phít nết",
+        "ca li phô ni",
+        "cali fitness"
+      ],
+      "address_hint": "California Fitness & Yoga — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 198,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-cd238f7c84b459ca",
+      "canonical": "Elite Fitness",
+      "aliases": [
+        "e lai phích nét",
+        "e lít gym",
+        "e lít phít nết",
+        "i lít",
+        "ê lít"
+      ],
+      "address_hint": "Elite Fitness — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 199,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-ac3865dbcb0b9700",
+      "canonical": "Citigym",
+      "aliases": [
+        "ci ty gym",
+        "si ti gim",
+        "xi ti dim",
+        "xi ti gim",
+        "xi ty gờ im"
+      ],
+      "address_hint": "Citigym — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 200,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-11971c9a96cc83b6",
+      "canonical": "Fit24",
+      "aliases": [
+        "fit hai mươi bốn",
+        "fít 24",
+        "phích hai tư",
+        "phít hai bốn",
+        "phít hai mươi tư"
+      ],
+      "address_hint": "Fit24 — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ cơ sở",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 201,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-0d13e469bba9f709",
+      "canonical": "CGV Aeon Mall Long Biên",
+      "aliases": [
+        "c g v ai on",
+        "xi gi vi aeon",
+        "xi gi vi long biên",
+        "xi gi vi ê ôn",
+        "xê gờ vê ê on"
+      ],
+      "address_hint": "AEON MALL Long Biên, 27 Cổ Linh, Long Biên, Hà Nội (xác minh tầng rạp)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 202,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-0fcd81f7e1166c39",
+      "canonical": "CGV Vincom Times City",
+      "aliases": [
+        "c g v time si ti",
+        "xi gi vi minh khai",
+        "xi gi vi times city",
+        "xi gi vi vincom times",
+        "xê gờ vê thai mờ"
+      ],
+      "address_hint": "Vincom Mega Mall Times City, 458 Minh Khai, Hà Nội (xác minh tầng rạp)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 203,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-791be5c032f0b4e5",
+      "canonical": "CGV Vincom Royal City",
+      "aliases": [
+        "c g v royal",
+        "xi gi vi nguyễn trãi",
+        "xi gi vi royal city",
+        "xi gi vi rôi âu xi ti",
+        "xê gờ vê roi âu"
+      ],
+      "address_hint": "Vincom Mega Mall Royal City, 72A Nguyễn Trãi, Hà Nội (xác minh tầng rạp)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 204,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-0e712c6275090cec",
+      "canonical": "BHD Star Phạm Ngọc Thạch",
+      "aliases": [
+        "b h d",
+        "bi hát đê xờ ta",
+        "bi ếch đi",
+        "bê hát đê phạm ngọc thạch",
+        "bê hát đê star"
+      ],
+      "address_hint": "Vincom Center Phạm Ngọc Thạch, Số 2 Phạm Ngọc Thạch, Hà Nội (xác minh tầng rạp)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 205,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-0fc179975d73cc5e",
+      "canonical": "Galaxy Cinema Nguyễn Du",
+      "aliases": [
+        "ga la xi nguyễn du",
+        "ga lắc xi",
+        "ga lắc xi xi nê",
+        "gà lắc xi",
+        "gờ lắc xi"
+      ],
+      "address_hint": "116 Nguyễn Du, Hà Nội (xác minh)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 206,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-a3146953cb72b6b9",
+      "canonical": "Beta Cinemas",
+      "aliases": [
+        "bi ta xi nê",
+        "bét ta xi nê",
+        "bê ta",
+        "bê ta cinema",
+        "bê ta xi nê ma"
+      ],
+      "address_hint": "Beta Cinemas — NHIỀU CƠ SỞ tại Hà Nội; phải hỏi rõ rạp",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 207,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-a3ccf8bd2b9f3f9e",
+      "canonical": "Techcombank",
+      "aliases": [
+        "techcom banh",
+        "tê cờ com bank",
+        "tếch com banh",
+        "tếch com banh quang trung",
+        "tếch com bank"
+      ],
+      "address_hint": "Trụ sở 6 Quang Trung, Hà Nội (xác minh chi nhánh/PGD)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 208,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-2a6cd624b807e421",
+      "canonical": "VPBank",
+      "aliases": [
+        "vi pi banh",
+        "vi pi banh láng hạ",
+        "vi pi bank",
+        "vê pê banh",
+        "vê pê bank"
+      ],
+      "address_hint": "VPBank Tower, 89 Láng Hạ, Hà Nội (trụ sở; xác minh chi nhánh/PGD)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 209,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-7c11a49dce7047bd",
+      "canonical": "MB Bank",
+      "aliases": [
+        "em bi banh",
+        "em bi bank",
+        "em bê banh",
+        "mb banh",
+        "ê em bê bank"
+      ],
+      "address_hint": "Trụ sở 18 Lê Văn Lương, Hà Nội (xác minh chi nhánh/PGD)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 210,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-c3fd697503d18bdf",
+      "canonical": "BIDV",
+      "aliases": [
+        "b i d v",
+        "bi ai di vi",
+        "bi ai đi vi",
+        "bi ai đi vi trần quang khải",
+        "bê i đê vê"
+      ],
+      "address_hint": "Trụ sở 194 Trần Quang Khải, Hà Nội (xác minh chi nhánh/PGD)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 211,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-9b185d64f64ea69b",
+      "canonical": "Vietcombank",
+      "aliases": [
+        "vcb",
+        "vi xi bi",
+        "việt com banh",
+        "việt com bank",
+        "vê xê bê"
+      ],
+      "address_hint": "Trụ sở 198 Trần Quang Khải, Hà Nội (xác minh chi nhánh/PGD)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 212,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-1613eab6e6e82b2a",
+      "canonical": "VietinBank",
+      "aliases": [
+        "vi ti bi",
+        "viet tin bank",
+        "việt tin banh",
+        "việt tin banh trần hưng đạo",
+        "việt tin bank"
+      ],
+      "address_hint": "Trụ sở 108 Trần Hưng Đạo, Hà Nội (xác minh chi nhánh/PGD)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 213,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    },
+    {
+      "id": "poi-b0a5ab3cf8ff8c17",
+      "canonical": "Agribank",
+      "aliases": [
+        "a gri bank",
+        "a gờ ri banh",
+        "a gờ ri bank",
+        "ac ri banh",
+        "ăng ri banh"
+      ],
+      "address_hint": "Trụ sở 2 Láng Hạ, Hà Nội (xác minh chi nhánh/PGD)",
+      "provinces": [
+        "Hà Nội"
+      ],
+      "verification_status": "candidate_only",
+      "source_file": "parrotgo_doc_sai_ten.xlsx",
+      "source_row": 214,
+      "source_sha256": "88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c"
+    }
+  ]
+}

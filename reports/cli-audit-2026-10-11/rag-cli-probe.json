@@ -1,0 +1,71 @@
+[
+  {
+    "input": "Có xe 16 chỗ không?",
+    "reply": "Dạ mình có thể mang theo thú cưng nhưng cần thông báo trước cho tổng đài hoặc tài xế, và thú cưng cần được giữ an toàn trong lồng hoặc túi vận chuyển phù hợp ạ. Dạ mình cho em xin địa chỉ hoặc mốc cụ thể nơi đón ạ?",
+    "seconds": 2.063492599998426,
+    "qa": {
+      "category": "static_faq",
+      "success": true,
+      "answer_text": "Dạ mình có thể mang theo thú cưng nhưng cần thông báo trước cho tổng đài hoặc tài xế, và thú cưng cần được giữ an toàn trong lồng hoặc túi vận chuyển phù hợp ạ.",
+      "source": "rag.md#RULE-01..02",
+      "metadata": {
+        "chunk_id": "faq_pet_policy",
+        "score": 0.8324,
+        "version": "v2"
+      }
+    },
+    "mode": "actual CLI graph / synthetic question NLU / real persistent RAG"
+  },
+  {
+    "input": "Xe có chở đồ dễ cháy không?",
+    "reply": "Dạ mình có thể mang theo thú cưng nhưng cần thông báo trước cho tổng đài hoặc tài xế, và thú cưng cần được giữ an toàn trong lồng hoặc túi vận chuyển phù hợp ạ. Dạ mình cho em xin địa chỉ hoặc mốc cụ thể nơi đón ạ?",
+    "seconds": 0.089348900000914,
+    "qa": {
+      "category": "static_faq",
+      "success": true,
+      "answer_text": "Dạ mình có thể mang theo thú cưng nhưng cần thông báo trước cho tổng đài hoặc tài xế, và thú cưng cần được giữ an toàn trong lồng hoặc túi vận chuyển phù hợp ạ.",
+      "source": "rag.md#RULE-01..02",
+      "metadata": {
+        "chunk_id": "faq_pet_policy",
+        "score": 0.8492,
+        "version": "v2"
+      }
+    },
+    "mode": "actual CLI graph / synthetic question NLU / real persistent RAG"
+  },
+  {
+    "input": "Mang mèo trong lồng được không?",
+    "reply": "Dạ em chưa có đủ thông tin đã xác nhận để trả lời quy định này ạ. Dạ mình cho em xin địa chỉ hoặc mốc cụ thể nơi đón ạ?",
+    "seconds": 0.08950210000330117,
+    "qa": {
+      "category": "static_faq",
+      "success": false,
+      "answer_text": "Dạ em chưa có đủ thông tin đã xác nhận để trả lời quy định này ạ.",
+      "source": "faq_needs_clarification",
+      "metadata": {
+        "chunk_id": "faq_pet_policy",
+        "score": 0.8041,
+        "version": "v2",
+        "reason": "moderate_confidence"
+      }
+    },
+    "mode": "actual CLI graph / synthetic question NLU / real persistent RAG"
+  },
+  {
+    "input": "Có những loại xe nào?",
+    "reply": "Dạ khi đặt qua tổng đài, bên em hỗ trợ hai loại xe là ô tô bốn chỗ và ô tô bảy chỗ ạ. Hiện tổng đài chưa hỗ trợ xe máy, nếu mình cần đặt xe máy em mời mình đặt qua ứng dụng Xanh SM ạ. Dạ mình cho em xin địa chỉ hoặc mốc cụ thể nơi đón ạ?",
+    "seconds": 0.09033009999984642,
+    "qa": {
+      "category": "static_faq",
+      "success": true,
+      "answer_text": "Dạ khi đặt qua tổng đài, bên em hỗ trợ hai loại xe là ô tô bốn chỗ và ô tô bảy chỗ ạ. Hiện tổng đài chưa hỗ trợ xe máy, nếu mình cần đặt xe máy em mời mình đặt qua ứng dụng Xanh SM ạ.",
+      "source": "rag.md#CAR-01..03",
+      "metadata": {
+        "chunk_id": "faq_supported_vehicles",
+        "score": 1.0,
+        "version": "v2"
+      }
+    },
+    "mode": "actual CLI graph / synthetic question NLU / real persistent RAG"
+  }
+]

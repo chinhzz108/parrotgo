@@ -1,0 +1,2 @@
+== smoke {"regressions":[],"improved":[],"missing":[],"safety_failures":[],"new_cases":[]} counts={'PASS': 100}
+== regression {"regressions":[],"improved":[],"missing":[],"safety_failures":[],"new_cases":[]} counts={'PASS': 999, 'FAIL': 1}

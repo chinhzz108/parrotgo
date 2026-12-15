@@ -1,0 +1,89 @@
+{
+ "source": "run exploratory-live-02-development (approval PARROTGO-VIETMAP-DEV-20261016-03), results.jsonl; provider fields only, no key",
+ "note": "Autocomplete rows are rebuilt from the evaluator's candidate views (name, display, ward, ref_id). Place rows carry the coordinates the run selected. cli-fake's first (raw) query left no recorded candidate, so it replays as an empty list.",
+ "autocomplete": {
+  "hẻm 5 ngách 12 phố Tôn Đức Thắng, Hà Nội": [
+   {
+    "ref_id": "vm:ADDRESS:MM00551B0351540702185F095302181A0D06501A52500F5B1408095C0B5F0E570245685E8389F51567A0D65B12E9F6D3D99B4E14615D8297CD0F51427BF5B30B122B5C878ADA4D164F123540D2D8F35612798789CF126A5DF6940E0D2AA2964263D08BFC5B5D73075C165D",
+    "name": "12 Phố Tôn Đức Thắng Văn Miếu - Quốc Tử Giám Hà Nội",
+    "display": "12 Phố Tôn Đức Thắng Văn Miếu - Quốc Tử Giám Hà Nội, Phường Văn Miếu-Quốc Tử Giám, Thành phố Hà Nội",
+    "ward": "Phường Văn Miếu-Quốc Tử Giám",
+    "city": "Thành phố Hà Nội"
+   },
+   {
+    "ref_id": "auto:RAkPYDcwcHd5XFBQVx9RA1ECGFZRAVAVBFZWB1AEAlVTCFMACwAGUFEEAQscBQoEBBkBVAVUT1MDDlAdU1IGCgMDBwJTW1MBVlQOYwuDjqMNMvHWXA3wpdTYhAFBYgrMi58LVV0OVAFLCARWBF0GB1pbDAsUXwtaCRwEABtbHlBZBFcWd1EJQQMOXQ",
+    "name": "Phố Tôn Đức Thắng",
+    "display": "Phố Tôn Đức Thắng Phường Văn Miếu-Quốc Tử Giám, Thành phố Hà Nội",
+    "ward": "Phường Văn Miếu-Quốc Tử Giám",
+    "city": "Thành phố Hà Nội"
+   },
+   {
+    "ref_id": "auto:RAkPcicmZ3d-NQhQcGsGAwNSblcgdSEYAnMjCVMVNliEg6dCZqeBXUOmpdOWz1FCZkXVj5oNSllaBFMDAQJSB1MAUAlcCAZSAlIOAlNXGwoeUgBUBh4NBwVTHVJZDSRMXUMACVMOMvPRVhamooWOmgBCYVrM3J0MVQ",
+    "name": "5 Phố Tôn Đức Thắng",
+    "display": "5 Phố Tôn Đức Thắng Phường Văn Miếu-Quốc Tử Giám, Thành phố Hà Nội",
+    "ward": "Phường Văn Miếu-Quốc Tử Giám",
+    "city": "Thành phố Hà Nội"
+   }
+  ],
+  "Vincom Center Bà Triệu, Phường Hai Bà Trưng, Hà Nội": [
+   {
+    "ref_id": "auto:RAlSCTMtfAhqIX9TAB8MbH8sYlRYBCZlaAI8ay93XgA3DW8vYlB7ciQze38WMFsMUUJZFXYGQxYEREJv8pBFZhRch4viTQ0g8cQVZxEL1ImqEwlQAwMEBAVbGltVBlIdAQBVCl0EVgVLAAJbB1MMBFNSBQIdVgdZdExYRlBYFiCilkJ5Q1mEieFA",
+    "name": "Vincom Center Bà Triệu",
+    "display": "Vincom Center Bà Triệu Bà Triệu, Phường Hai Bà Trưng, Thành phố Hà Nội",
+    "ward": "Phường Hai Bà Trưng",
+    "city": "Thành phố Hà Nội"
+   },
+   {
+    "ref_id": "auto:RAkPYywrDwR7UnkrfhgAYHcmfVRSYCMWYVUBQAkVMFkLW1kPEidQXRcHRxJvpZJCZl9d1I7kWFkj9cINZUIM092yEwtXCRhSAl0HBFBbDgMdUxxaBhQEDQdYawMNRQcWCnKmkkZhFFmEg7EX",
+    "name": "Pedro Vincom Center Bà Triệu",
+    "display": "Pedro Vincom Center Bà Triệu Bà Triệu, Phường Hai Bà Trưng, Thành phố Hà Nội",
+    "ward": "Phường Hai Bà Trưng",
+    "city": "Thành phố Hà Nội"
+   },
+   {
+    "ref_id": "auto:RAkPYywrDwEVX2A3Amd9ZHYhbjAyBS4WfFELVQkVMFkLW1kPEidQXRcHRxJvpZJCZl9d1I7kWFkj9cINZUIM092yEwtXCRhSA1UDA1BZBAIYSApXAhwCBAdYawMNRQcWCnKmkkZhFFmEg7EX",
+    "name": "Mango Vincom Center Bà Triệu",
+    "display": "Mango Vincom Center Bà Triệu Bà Triệu, Phường Hai Bà Trưng, Thành phố Hà Nội",
+    "ward": "Phường Hai Bà Trưng",
+    "city": "Thành phố Hà Nội"
+   }
+  ],
+  "tầng 30 tòa Lotte Center, 54 Liễu Giai, Hà Nội": [
+   {
+    "ref_id": "vm:ADDRESS:MM00551B035050040B145D035207030C0407501551550D2E42454400122B5414444570F5C2122AD488FA0B157148084607400D645DD4D8BC422D5F8396B44545750F540F0B23595A1157",
+    "name": "Lotte Mart Hà Nội Center Phố Liễu Giai",
+    "display": "Lotte Mart Hà Nội Center Phố Liễu Giai, Phường Giảng Võ, Thành phố Hà Nội",
+    "ward": "Phường Giảng Võ",
+    "city": "Thành phố Hà Nội"
+   }
+  ],
+  "số 999999 đường Không Tồn Tại XYZ, Hà Nội": [],
+  "đường Không Tồn Tại XYZ, Hà Nội": [
+   {
+    "ref_id": "vm:ADDRESS:MM00541B0A5A5205031B52095302181A0D05571A5B5401596659F3D15C011532F3D1561636D3DE945A43A6A5F49D8789FF5C4A147B52165483DAB30C0D69598489E55B5D7604544507",
+    "name": "Không Tôn Tại Đường Nguyễn Xiển",
+    "display": "Không Tôn Tại Đường Nguyễn Xiển, Phường Khương Đình, Thành phố Hà Nội",
+    "ward": "Phường Khương Đình",
+    "city": "Thành phố Hà Nội"
+   }
+  ]
+ },
+ "place": {
+  "vm:ADDRESS:MM00551B035050040B145D035207030C0407501551550D2E42454400122B5414444570F5C2122AD488FA0B157148084607400D645DD4D8BC422D5F8396B44545750F540F0B23595A1157": {
+   "lat": 21.032199,
+   "lng": 105.8123834,
+   "display": "Lotte Mart Hà Nội Center Phố Liễu Giai, Phường Giảng Võ, Thành phố Hà Nội",
+   "name": "Lotte Mart Hà Nội Center Phố Liễu Giai",
+   "city": "Thành phố Hà Nội",
+   "ward": "Phường Giảng Võ"
+  },
+  "vm:ADDRESS:MM00541B0A5A5205031B52095302181A0D05571A5B5401596659F3D15C011532F3D1561636D3DE945A43A6A5F49D8789FF5C4A147B52165483DAB30C0D69598489E55B5D7604544507": {
+   "lat": 20.9900164,
+   "lng": 105.8047957,
+   "display": "Không Tôn Tại Đường Nguyễn Xiển, Phường Khương Đình, Thành phố Hà Nội",
+   "name": "Không Tôn Tại Đường Nguyễn Xiển",
+   "city": "Thành phố Hà Nội",
+   "ward": "Phường Khương Đình"
+  }
+ }
+}

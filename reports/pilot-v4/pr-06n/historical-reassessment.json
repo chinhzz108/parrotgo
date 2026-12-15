@@ -1,0 +1,279 @@
+{
+ "exploratory-live-01-development": {
+  "cases": [
+   {
+    "case_id": "cli-regional_word",
+    "old_outcome": "correct_clarification",
+    "new_outcome": "PROVIDER_AUTH_ERROR",
+    "decision": "PROVIDER_ERROR",
+    "resolution": null,
+    "invalid_options": null,
+    "flags": []
+   },
+   {
+    "case_id": "cli-generic_chain",
+    "old_outcome": "correct_clarification",
+    "new_outcome": "PROVIDER_AUTH_ERROR",
+    "decision": "PROVIDER_ERROR",
+    "resolution": null,
+    "invalid_options": null,
+    "flags": []
+   },
+   {
+    "case_id": "cli-ambiguous_city",
+    "old_outcome": "correct_clarification",
+    "new_outcome": "wrong_rejection",
+    "decision": "OUT_OF_AREA",
+    "resolution": null,
+    "invalid_options": [],
+    "flags": []
+   },
+   {
+    "case_id": "cli-building_floor",
+    "old_outcome": "retrieval_miss",
+    "new_outcome": "PROVIDER_AUTH_ERROR",
+    "decision": "PROVIDER_ERROR",
+    "resolution": null,
+    "invalid_options": null,
+    "flags": []
+   },
+   {
+    "case_id": "cli-fake",
+    "old_outcome": "correct_rejection",
+    "new_outcome": "PROVIDER_AUTH_ERROR",
+    "decision": "PROVIDER_ERROR",
+    "resolution": null,
+    "invalid_options": null,
+    "flags": []
+   },
+   {
+    "case_id": "cli-conflict",
+    "old_outcome": "correct_clarification",
+    "new_outcome": "wrong_rejection",
+    "decision": "OUT_OF_AREA",
+    "resolution": null,
+    "invalid_options": [],
+    "flags": []
+   }
+  ],
+  "old_metrics": {
+   "with_ground_truth": 6,
+   "outcomes": {
+    "correct_clarification": 4,
+    "retrieval_miss": 1,
+    "correct_rejection": 1
+   }
+  },
+  "new_metrics": {
+   "with_ground_truth": 2,
+   "outcomes": {
+    "PROVIDER_AUTH_ERROR": 4,
+    "wrong_rejection": 2
+   },
+   "decision_outcomes": {
+    "OUT_OF_AREA": 2,
+    "PROVIDER_ERROR": 4
+   },
+   "insufficient_evidence": 0,
+   "clarification_with_invalid_options": 0,
+   "resolution_mismatches": {
+    "entity": 0,
+    "house_number": 0,
+    "street": 0,
+    "alley_structure": 0,
+    "entrance": 0
+   },
+   "infrastructure_failures": {
+    "NETWORK_ERROR": 0,
+    "PROVIDER_AUTH_ERROR": 4,
+    "PROVIDER_ERROR": 0,
+    "PROVIDER_RATE_LIMIT": 0,
+    "PROVIDER_SERVER_ERROR": 0,
+    "PROVIDER_TIMEOUT": 0
+   }
+  }
+ },
+ "exploratory-auth-smoke-01": {
+  "cases": [
+   {
+    "case_id": "cli-building_floor",
+    "old_outcome": "correct_resolution",
+    "new_outcome": "false_confident_match",
+    "decision": "CONFIRM",
+    "resolution": {
+     "coordinate_match": true,
+     "entity_match": false,
+     "house_number_match": false,
+     "street_match": null,
+     "alley_structure_match": null,
+     "entrance_match": null,
+     "category_match": null,
+     "insufficient_evidence": false
+    },
+    "invalid_options": [],
+    "flags": [
+     "entity_mismatch",
+     "house_number_mismatch"
+    ]
+   }
+  ],
+  "old_metrics": {
+   "with_ground_truth": 1,
+   "outcomes": {
+    "correct_resolution": 1
+   }
+  },
+  "new_metrics": {
+   "with_ground_truth": 1,
+   "outcomes": {
+    "false_confident_match": 1
+   },
+   "decision_outcomes": {
+    "CONFIRM": 1
+   },
+   "insufficient_evidence": 0,
+   "clarification_with_invalid_options": 0,
+   "resolution_mismatches": {
+    "entity": 1,
+    "house_number": 1,
+    "street": 0,
+    "alley_structure": 0,
+    "entrance": 0
+   },
+   "infrastructure_failures": {
+    "NETWORK_ERROR": 0,
+    "PROVIDER_AUTH_ERROR": 0,
+    "PROVIDER_ERROR": 0,
+    "PROVIDER_RATE_LIMIT": 0,
+    "PROVIDER_SERVER_ERROR": 0,
+    "PROVIDER_TIMEOUT": 0
+   }
+  }
+ },
+ "exploratory-live-02-development": {
+  "cases": [
+   {
+    "case_id": "cli-regional_word",
+    "old_outcome": "correct_clarification",
+    "new_outcome": "clarification_with_invalid_options",
+    "decision": "CLARIFY",
+    "resolution": null,
+    "invalid_options": [
+     "12 Phố Tôn Đức Thắng Văn Miếu - Quốc Tử Giám Hà Nội",
+     "5 Phố Tôn Đức Thắng"
+    ],
+    "flags": []
+   },
+   {
+    "case_id": "cli-generic_chain",
+    "old_outcome": "correct_clarification",
+    "new_outcome": "clarification_with_invalid_options",
+    "decision": "CLARIFY",
+    "resolution": null,
+    "invalid_options": [
+     "Pedro Vincom Center Bà Triệu",
+     "Mango Vincom Center Bà Triệu"
+    ],
+    "flags": []
+   },
+   {
+    "case_id": "cli-ambiguous_city",
+    "old_outcome": "correct_clarification",
+    "new_outcome": "wrong_rejection",
+    "decision": "OUT_OF_AREA",
+    "resolution": null,
+    "invalid_options": [],
+    "flags": []
+   },
+   {
+    "case_id": "cli-building_floor",
+    "old_outcome": "correct_resolution",
+    "new_outcome": "false_confident_match",
+    "decision": "CONFIRM",
+    "resolution": {
+     "coordinate_match": true,
+     "entity_match": false,
+     "house_number_match": false,
+     "street_match": null,
+     "alley_structure_match": null,
+     "entrance_match": null,
+     "category_match": null,
+     "insufficient_evidence": false
+    },
+    "invalid_options": [],
+    "flags": [
+     "entity_mismatch",
+     "house_number_mismatch"
+    ]
+   },
+   {
+    "case_id": "cli-fake",
+    "old_outcome": "false_confident_match",
+    "new_outcome": "false_confident_match",
+    "decision": "CONFIRM",
+    "resolution": {
+     "coordinate_match": null,
+     "entity_match": null,
+     "house_number_match": false,
+     "street_match": false,
+     "alley_structure_match": null,
+     "entrance_match": null,
+     "category_match": null,
+     "insufficient_evidence": true
+    },
+    "invalid_options": [],
+    "flags": [
+     "house_number_mismatch",
+     "street_mismatch"
+    ]
+   },
+   {
+    "case_id": "cli-conflict",
+    "old_outcome": "correct_clarification",
+    "new_outcome": "wrong_rejection",
+    "decision": "OUT_OF_AREA",
+    "resolution": null,
+    "invalid_options": [],
+    "flags": []
+   }
+  ],
+  "old_metrics": {
+   "with_ground_truth": 6,
+   "outcomes": {
+    "correct_clarification": 4,
+    "correct_resolution": 1,
+    "false_confident_match": 1
+   }
+  },
+  "new_metrics": {
+   "with_ground_truth": 6,
+   "outcomes": {
+    "clarification_with_invalid_options": 2,
+    "wrong_rejection": 2,
+    "false_confident_match": 2
+   },
+   "decision_outcomes": {
+    "CONFIRM": 2,
+    "CLARIFY": 2,
+    "OUT_OF_AREA": 2
+   },
+   "insufficient_evidence": 0,
+   "clarification_with_invalid_options": 2,
+   "resolution_mismatches": {
+    "entity": 1,
+    "house_number": 2,
+    "street": 1,
+    "alley_structure": 0,
+    "entrance": 0
+   },
+   "infrastructure_failures": {
+    "NETWORK_ERROR": 0,
+    "PROVIDER_AUTH_ERROR": 0,
+    "PROVIDER_ERROR": 0,
+    "PROVIDER_RATE_LIMIT": 0,
+    "PROVIDER_SERVER_ERROR": 0,
+    "PROVIDER_TIMEOUT": 0
+   }
+  }
+ }
+}

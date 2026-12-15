@@ -1,0 +1,136 @@
+{
+  "voice": "vi-VN-HoaiMyNeural",
+  "duration": 88,
+  "segments": [
+    {
+      "segment": 1,
+      "start": 0.15,
+      "scene_end": 9,
+      "raw_duration": 7.914375,
+      "trimmed_duration": 7.011666666666667,
+      "speed_factor": 1,
+      "final_duration": 7.002916666666667,
+      "text": "Trong giờ cao điểm, nhiều khách có thể gọi đặt xe cùng lúc. Làm sao để tổng đài tiếp nhận kịp thời từng yêu cầu?"
+    },
+    {
+      "segment": 2,
+      "start": 9.15,
+      "scene_end": 18,
+      "raw_duration": 8.507166666666667,
+      "trimmed_duration": 7.61225,
+      "speed_factor": 1,
+      "final_duration": 7.596958333333333,
+      "text": "ParrotGo là trợ lý AI hỗ trợ tổng đài đặt xe. Khách chỉ cần nói bằng tiếng Việt, như trong một cuộc gọi thông thường."
+    },
+    {
+      "segment": 3,
+      "start": 18.15,
+      "scene_end": 25,
+      "raw_duration": 7.411291666666667,
+      "trimmed_duration": 6.499395833333334,
+      "speed_factor": 1,
+      "final_duration": 6.488708333333333,
+      "text": "Ví dụ, khách cần xe bảy chỗ, đón tại mười hai Tràng Thi, đi sân bay Nội Bài lúc sáu giờ ba mươi sáng mai."
+    },
+    {
+      "segment": 4,
+      "start": 25.15,
+      "scene_end": 32,
+      "raw_duration": 5.053041666666667,
+      "trimmed_duration": 4.164541666666667,
+      "speed_factor": 1,
+      "final_duration": 4.151375,
+      "text": "ParrotGo tiếp nhận yêu cầu, rồi hỏi lại để xác nhận chính xác điểm đón."
+    },
+    {
+      "segment": 5,
+      "start": 32.15,
+      "scene_end": 39,
+      "raw_duration": 5.99375,
+      "trimmed_duration": 5.078041666666667,
+      "speed_factor": 1,
+      "final_duration": 5.0724375,
+      "text": "Từ lời nói của khách, hệ thống nhận diện loại xe, điểm đón, điểm đến và giờ đi."
+    },
+    {
+      "segment": 6,
+      "start": 39.15,
+      "scene_end": 44,
+      "raw_duration": 3.5443333333333333,
+      "trimmed_duration": 2.668125,
+      "speed_factor": 1,
+      "final_duration": 2.6545833333333335,
+      "text": "Thông tin chưa rõ hoặc còn thiếu sẽ được hỏi thêm."
+    },
+    {
+      "segment": 7,
+      "start": 44.15,
+      "scene_end": 51,
+      "raw_duration": 8.648916666666667,
+      "trimmed_duration": 7.5698125,
+      "speed_factor": 1.1383176691729324,
+      "final_duration": 6.643916666666667,
+      "text": "Nếu thay đổi nhu cầu, khách có thể nói ngay khi trợ lý đang trả lời. Chẳng hạn: “Đổi giúp tôi sang xe bảy chỗ.”"
+    },
+    {
+      "segment": 8,
+      "start": 51.15,
+      "scene_end": 58,
+      "raw_duration": 8.0175,
+      "trimmed_duration": 7.124208333333334,
+      "speed_factor": 1.0713095238095238,
+      "final_duration": 6.649208333333333,
+      "text": "ParrotGo cập nhật loại xe, giữ lại các thông tin còn đúng và tiếp tục cuộc trò chuyện. Khách không cần bắt đầu lại."
+    },
+    {
+      "segment": 9,
+      "start": 58.15,
+      "scene_end": 64,
+      "raw_duration": 4.9370416666666666,
+      "trimmed_duration": 4.0371041666666665,
+      "speed_factor": 1,
+      "final_duration": 4.0209166666666665,
+      "text": "Với địa danh khó đọc, hệ thống gợi ý địa điểm phù hợp để khách xác nhận."
+    },
+    {
+      "segment": 10,
+      "start": 64.15,
+      "scene_end": 68,
+      "raw_duration": 4.382916666666667,
+      "trimmed_duration": 3.4904375,
+      "speed_factor": 1,
+      "final_duration": 3.485520833333333,
+      "text": "Tên địa chỉ cũ cũng được đối chiếu để làm rõ nơi khách muốn đến."
+    },
+    {
+      "segment": 11,
+      "start": 68.15,
+      "scene_end": 75,
+      "raw_duration": 5.3097916666666665,
+      "trimmed_duration": 4.399479166666667,
+      "speed_factor": 1,
+      "final_duration": 4.386875,
+      "text": "Trước khi đặt xe, ParrotGo đọc lại thông tin chuyến đi và hỏi xác nhận giá cước."
+    },
+    {
+      "segment": 12,
+      "start": 75.15,
+      "scene_end": 80,
+      "raw_duration": 4.756625,
+      "trimmed_duration": 3.848625,
+      "speed_factor": 1,
+      "final_duration": 3.8438125,
+      "text": "Khi khách đồng ý, hệ thống ghi nhận yêu cầu và thông báo kết quả."
+    },
+    {
+      "segment": 13,
+      "start": 80.15,
+      "scene_end": 88,
+      "raw_duration": 4.963333333333333,
+      "trimmed_duration": 4.050208333333333,
+      "speed_factor": 1,
+      "final_duration": 4.04775,
+      "text": "ParrotGo. Để mỗi yêu cầu đặt xe được lắng nghe."
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# PR-07C: these four CSV files are written by Python's csv module with CRLF line endings (RFC 4180).
+# Their bytes are evidence (SHA-256 recorded) and are kept as-is; only Git's whitespace check is
+# disabled for exactly these paths. All other files keep the default whitespace checks.
+eval/address/labeling-template.csv -whitespace
+eval/address/labeling-batch-01.csv -whitespace
+eval/address/labeling-batch-01.filled.csv -whitespace
+reports/pilot-v4/pr-05/address-error-taxonomy.csv -whitespace
+
+# AddressBridge resources are hashed byte-for-byte by resources_data.py.
+# Keep checkout/package bytes stable across Windows and Linux.
+src/addressbridge/resources/**/*.json text eol=lf
+src/addressbridge/resources/**/*.csv text eol=lf
+src/addressbridge/resources/**/*.txt text eol=lf
+src/addressbridge/resources/manifest.json text eol=lf
+
+# Preserve the reviewed exploratory dataset checksum on Windows checkouts.
+reports/pilot-v4/pr-06g/batch-01.ready.locked.jsonl text eol=lf
+reports/pilot-v4/pr-06h/auth-smoke.locked.jsonl text eol=lf

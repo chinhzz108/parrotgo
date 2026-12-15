@@ -1,0 +1,53 @@
+{
+  "checks": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "playing": 0,
+      "nodes": 0,
+      "receiptOverlap": 0
+    },
+    {
+      "width": 1536,
+      "height": 864,
+      "overflow": false,
+      "playing": 0,
+      "nodes": 0,
+      "receiptOverlap": 0
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "overflow": false,
+      "playing": 0,
+      "nodes": 0,
+      "receiptOverlap": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "playing": 0,
+      "nodes": 0,
+      "receiptOverlap": 0
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "overflow": false,
+      "playing": 0,
+      "nodes": 0,
+      "receiptOverlap": 0
+    }
+  ],
+  "scenarios": [
+    "no buttons or floating packets",
+    "single active node",
+    "16-second outcome then automatic loop",
+    "reduced motion",
+    "no horizontal overflow",
+    "receipt and content never overlap",
+    "no JavaScript fallback"
+  ]
+}

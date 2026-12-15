@@ -1,0 +1,1148 @@
+[
+  {
+    "case": "valid",
+    "turn": 1,
+    "input": "Đón tôi tại Làng Cổ Đường Lâm, Hà Nội đến Vincom Mega Mall Royal City bằng xe 4 chỗ, 2 người, đi ngay",
+    "reply": "Dạ có phải mình muốn đón tại Làng Cổ Đường Lâm, Phường Sơn Tây, Thành phố Hà Nội không ạ?",
+    "seconds": 0.4378959000023315,
+    "slots": {
+      "pickup": {
+        "address_name": "Làng Cổ Đường Lâm",
+        "requested_name": "Làng Cổ Đường Lâm",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "Làng Cổ Đường Lâm, Hà Nội",
+        "formatted": "Làng Cổ Đường Lâm, Phường Sơn Tây, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.15794819900003,
+          "lng": 105.47184235300006
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Phường Sơn Tây",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAkPZSoueXNqIwhSBB0McHNTbCZRdCMYcAZcCSr2xl4CGHWDifEV9_OkhdOW-1wFEmH3l1hYFlBQGFMYBglRClcMXwBVCAZRCVUFBk1WAgMVUgBRBx4EBQVTG1knVw5eVAte",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": true,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "extracted"
+      },
+      "destination": {
+        "address_name": null,
+        "requested_name": null,
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": false,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "Vincom Mega Mall Royal City",
+        "formatted": null,
+        "coords": null,
+        "components": {},
+        "note": null,
+        "place_id": null,
+        "gate_id": null,
+        "location_precision": "unknown",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": false,
+        "clarification_kind": "ab",
+        "candidates": [
+          {
+            "ref_id": "auto:RAkPYywrDwIbVgVVAxRycAZVGlAiBlsWZ1kLUQlYRn0AX1dCfwVZX0MwWktMChIhW1lNDg5RHExRBlMUCANRA14FVgBVDA1TAlEbC1JXBAMeVwVSAh0EBQJYawMNRQcWCg",
+            "name": "Vincom Mega Mall Royal City",
+            "formatted": "Vincom Mega Mall Royal City, Phường Thanh Xuân, Thành phố Hà Nội",
+            "components": {
+              "detail": null,
+              "street": null,
+              "ward": "Phường Thanh Xuân",
+              "province_city": "Thành phố Hà Nội",
+              "district": null
+            },
+            "city": "Thành phố Hà Nội",
+            "entry_points": [],
+            "distance": 4.647638579477797,
+            "source": "vietmap_v4"
+          },
+          {
+            "ref_id": "auto:RAkPYywrDwEZIAZVcGgAcAxaG1FWAScWZ1kLQgNUFFwJWVgGEiZaRA8LW1UNMFsMUUJZFXgGSgNBewNBXRA3XR9UChAmUUIbCV8HAk1SBQAUUgZaBR8EBQVTGFVaB1IYHwhUB1cCXwBcAAZSAlQBCCUDWUFIXQk",
+            "name": "Vinpearlland Bowling Vincom Mega Mall Royal City",
+            "formatted": "Vinpearlland Bowling Vincom Mega Mall Royal City, Phường Thanh Xuân, Thành phố Hà Nội",
+            "components": {
+              "detail": null,
+              "street": null,
+              "ward": "Phường Thanh Xuân",
+              "province_city": "Thành phố Hà Nội",
+              "district": null
+            },
+            "city": "Thành phố Hà Nội",
+            "entry_points": [],
+            "distance": 4.5545650517337375,
+            "source": "vietmap_v4"
+          }
+        ],
+        "status": "needs_clarification"
+      },
+      "pickup_time": {
+        "value": "now",
+        "raw": "Đón tôi tại Làng Cổ Đường Lâm, Hà Nội đến Vincom Mega Mall Royal City bằng xe 4 chỗ, 2 người, đi ngay",
+        "anchored_at": "2026-10-11T21:44:23.829415+07:00",
+        "status": "extracted"
+      },
+      "vehicle_type": {
+        "value": "oto_4_cho",
+        "status": "extracted"
+      },
+      "stopovers": [],
+      "passengers": {
+        "value": 2,
+        "status": "extracted"
+      },
+      "general_note": null,
+      "distance_km": null,
+      "duration_minutes": null
+    },
+    "action": {
+      "action_type": "confirm_slots",
+      "target_slots": [
+        "pickup"
+      ],
+      "metadata": {
+        "type": "proposed_address"
+      }
+    },
+    "status": "collecting",
+    "booking_count": 0,
+    "mode": "mock NLU / live Vietmap / actual CLI graph and isolated SQLite"
+  },
+  {
+    "case": "valid",
+    "turn": 2,
+    "input": "đúng rồi",
+    "reply": "Dạ một là Vincom Mega Mall Royal City; hai là Vinpearlland Bowling Vincom Mega Mall Royal City. Cả hai đều ở Phường Thanh Xuân, Thành phố Hà Nội. Mình chọn địa điểm một hay hai ạ?",
+    "seconds": 0.022381499999028165,
+    "slots": {
+      "pickup": {
+        "address_name": "Làng Cổ Đường Lâm",
+        "requested_name": "Làng Cổ Đường Lâm",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "Làng Cổ Đường Lâm, Hà Nội",
+        "formatted": "Làng Cổ Đường Lâm, Phường Sơn Tây, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.15794819900003,
+          "lng": 105.47184235300006
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Phường Sơn Tây",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAkPZSoueXNqIwhSBB0McHNTbCZRdCMYcAZcCSr2xl4CGHWDifEV9_OkhdOW-1wFEmH3l1hYFlBQGFMYBglRClcMXwBVCAZRCVUFBk1WAgMVUgBRBx4EBQVTG1knVw5eVAte",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": false,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "confirmed"
+      },
+      "destination": {
+        "address_name": null,
+        "requested_name": null,
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": false,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "Vincom Mega Mall Royal City",
+        "formatted": null,
+        "coords": null,
+        "components": {},
+        "note": null,
+        "place_id": null,
+        "gate_id": null,
+        "location_precision": "unknown",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": false,
+        "clarification_kind": "ab",
+        "candidates": [
+          {
+            "ref_id": "auto:RAkPYywrDwIbVgVVAxRycAZVGlAiBlsWZ1kLUQlYRn0AX1dCfwVZX0MwWktMChIhW1lNDg5RHExRBlMUCANRA14FVgBVDA1TAlEbC1JXBAMeVwVSAh0EBQJYawMNRQcWCg",
+            "name": "Vincom Mega Mall Royal City",
+            "formatted": "Vincom Mega Mall Royal City, Phường Thanh Xuân, Thành phố Hà Nội",
+            "components": {
+              "detail": null,
+              "street": null,
+              "ward": "Phường Thanh Xuân",
+              "province_city": "Thành phố Hà Nội",
+              "district": null
+            },
+            "city": "Thành phố Hà Nội",
+            "entry_points": [],
+            "distance": 4.647638579477797,
+            "source": "vietmap_v4"
+          },
+          {
+            "ref_id": "auto:RAkPYywrDwEZIAZVcGgAcAxaG1FWAScWZ1kLQgNUFFwJWVgGEiZaRA8LW1UNMFsMUUJZFXgGSgNBewNBXRA3XR9UChAmUUIbCV8HAk1SBQAUUgZaBR8EBQVTGFVaB1IYHwhUB1cCXwBcAAZSAlQBCCUDWUFIXQk",
+            "name": "Vinpearlland Bowling Vincom Mega Mall Royal City",
+            "formatted": "Vinpearlland Bowling Vincom Mega Mall Royal City, Phường Thanh Xuân, Thành phố Hà Nội",
+            "components": {
+              "detail": null,
+              "street": null,
+              "ward": "Phường Thanh Xuân",
+              "province_city": "Thành phố Hà Nội",
+              "district": null
+            },
+            "city": "Thành phố Hà Nội",
+            "entry_points": [],
+            "distance": 4.5545650517337375,
+            "source": "vietmap_v4"
+          }
+        ],
+        "status": "needs_clarification"
+      },
+      "pickup_time": {
+        "value": "now",
+        "raw": "Đón tôi tại Làng Cổ Đường Lâm, Hà Nội đến Vincom Mega Mall Royal City bằng xe 4 chỗ, 2 người, đi ngay",
+        "anchored_at": "2026-10-11T21:44:23.829415+07:00",
+        "status": "extracted"
+      },
+      "vehicle_type": {
+        "value": "oto_4_cho",
+        "status": "extracted"
+      },
+      "stopovers": [],
+      "passengers": {
+        "value": 2,
+        "status": "extracted"
+      },
+      "general_note": null,
+      "distance_km": null,
+      "duration_minutes": null
+    },
+    "action": {
+      "action_type": "clarify_address",
+      "target_slots": [
+        "destination"
+      ],
+      "metadata": {
+        "type": "ab"
+      }
+    },
+    "status": "collecting",
+    "booking_count": 0,
+    "mode": "mock NLU / live Vietmap / actual CLI graph and isolated SQLite"
+  },
+  {
+    "case": "valid",
+    "turn": 3,
+    "input": "một",
+    "reply": "Dạ có phải mình muốn đến tại Vincom Mega Mall Royal City, Phường Thanh Xuân, Thành phố Hà Nội không ạ?",
+    "seconds": 0.06366169999819249,
+    "slots": {
+      "pickup": {
+        "address_name": "Làng Cổ Đường Lâm",
+        "requested_name": "Làng Cổ Đường Lâm",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "Làng Cổ Đường Lâm, Hà Nội",
+        "formatted": "Làng Cổ Đường Lâm, Phường Sơn Tây, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.15794819900003,
+          "lng": 105.47184235300006
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Phường Sơn Tây",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAkPZSoueXNqIwhSBB0McHNTbCZRdCMYcAZcCSr2xl4CGHWDifEV9_OkhdOW-1wFEmH3l1hYFlBQGFMYBglRClcMXwBVCAZRCVUFBk1WAgMVUgBRBx4EBQVTG1knVw5eVAte",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": false,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "confirmed"
+      },
+      "destination": {
+        "address_name": "Vincom Mega Mall Royal City",
+        "requested_name": "Vincom Mega Mall Royal City",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "Vincom Mega Mall Royal City",
+        "formatted": "Vincom Mega Mall Royal City, Phường Thanh Xuân, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.00199341800004,
+          "lng": 105.81511317000007
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Phường Thanh Xuân",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAkPYywrDwIbVgVVAxRycAZVGlAiBlsWZ1kLUQlYRn0AX1dCfwVZX0MwWktMChIhW1lNDg5RHExRBlMUCANRA14FVgBVDA1TAlEbC1JXBAMeVwVSAh0EBQJYawMNRQcWCg",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": true,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": true,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "extracted"
+      },
+      "pickup_time": {
+        "value": "now",
+        "raw": "Đón tôi tại Làng Cổ Đường Lâm, Hà Nội đến Vincom Mega Mall Royal City bằng xe 4 chỗ, 2 người, đi ngay",
+        "anchored_at": "2026-10-11T21:44:23.829415+07:00",
+        "status": "extracted"
+      },
+      "vehicle_type": {
+        "value": "oto_4_cho",
+        "status": "extracted"
+      },
+      "stopovers": [],
+      "passengers": {
+        "value": 2,
+        "status": "extracted"
+      },
+      "general_note": null,
+      "distance_km": null,
+      "duration_minutes": null
+    },
+    "action": {
+      "action_type": "confirm_slots",
+      "target_slots": [
+        "destination"
+      ],
+      "metadata": {
+        "type": "proposed_address"
+      }
+    },
+    "status": "collecting",
+    "booking_count": 0,
+    "mode": "mock NLU / live Vietmap / actual CLI graph and isolated SQLite"
+  },
+  {
+    "case": "valid",
+    "turn": 4,
+    "input": "đúng rồi",
+    "reply": "Dạ em ghi nhận ô tô bốn chỗ đón tại Làng Cổ Đường Lâm, Phường Sơn Tây, Thành phố Hà Nội, đi đến Vincom Mega Mall Royal City, Phường Thanh Xuân, Thành phố Hà Nội, đón ngay bây giờ., dành cho 2 hành khách Thông tin này đã đúng chưa ạ?",
+    "seconds": 0.019124200000078417,
+    "slots": {
+      "pickup": {
+        "address_name": "Làng Cổ Đường Lâm",
+        "requested_name": "Làng Cổ Đường Lâm",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "Làng Cổ Đường Lâm, Hà Nội",
+        "formatted": "Làng Cổ Đường Lâm, Phường Sơn Tây, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.15794819900003,
+          "lng": 105.47184235300006
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Phường Sơn Tây",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAkPZSoueXNqIwhSBB0McHNTbCZRdCMYcAZcCSr2xl4CGHWDifEV9_OkhdOW-1wFEmH3l1hYFlBQGFMYBglRClcMXwBVCAZRCVUFBk1WAgMVUgBRBx4EBQVTG1knVw5eVAte",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": false,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "confirmed"
+      },
+      "destination": {
+        "address_name": "Vincom Mega Mall Royal City",
+        "requested_name": "Vincom Mega Mall Royal City",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "Vincom Mega Mall Royal City",
+        "formatted": "Vincom Mega Mall Royal City, Phường Thanh Xuân, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.00199341800004,
+          "lng": 105.81511317000007
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Phường Thanh Xuân",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAkPYywrDwIbVgVVAxRycAZVGlAiBlsWZ1kLUQlYRn0AX1dCfwVZX0MwWktMChIhW1lNDg5RHExRBlMUCANRA14FVgBVDA1TAlEbC1JXBAMeVwVSAh0EBQJYawMNRQcWCg",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": true,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": false,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "confirmed"
+      },
+      "pickup_time": {
+        "value": "now",
+        "raw": "Đón tôi tại Làng Cổ Đường Lâm, Hà Nội đến Vincom Mega Mall Royal City bằng xe 4 chỗ, 2 người, đi ngay",
+        "anchored_at": "2026-10-11T21:44:23.829415+07:00",
+        "status": "extracted"
+      },
+      "vehicle_type": {
+        "value": "oto_4_cho",
+        "status": "extracted"
+      },
+      "stopovers": [],
+      "passengers": {
+        "value": 2,
+        "status": "extracted"
+      },
+      "general_note": null,
+      "distance_km": null,
+      "duration_minutes": null
+    },
+    "action": {
+      "action_type": "confirm_booking",
+      "target_slots": [
+        "pickup",
+        "destination",
+        "vehicle_type",
+        "pickup_time"
+      ],
+      "metadata": {
+        "booking_revision": 4,
+        "suppress_action_text": false
+      }
+    },
+    "status": "confirming",
+    "booking_count": 0,
+    "mode": "mock NLU / live Vietmap / actual CLI graph and isolated SQLite"
+  },
+  {
+    "case": "valid",
+    "turn": 5,
+    "input": "đúng rồi",
+    "reply": "Dạ em đã lưu yêu cầu đặt xe của mình thành công ạ.",
+    "seconds": 0.02330690000235336,
+    "slots": {
+      "pickup": {
+        "address_name": "Làng Cổ Đường Lâm",
+        "requested_name": "Làng Cổ Đường Lâm",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "Làng Cổ Đường Lâm, Hà Nội",
+        "formatted": "Làng Cổ Đường Lâm, Phường Sơn Tây, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.15794819900003,
+          "lng": 105.47184235300006
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Phường Sơn Tây",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAkPZSoueXNqIwhSBB0McHNTbCZRdCMYcAZcCSr2xl4CGHWDifEV9_OkhdOW-1wFEmH3l1hYFlBQGFMYBglRClcMXwBVCAZRCVUFBk1WAgMVUgBRBx4EBQVTG1knVw5eVAte",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": false,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "confirmed"
+      },
+      "destination": {
+        "address_name": "Vincom Mega Mall Royal City",
+        "requested_name": "Vincom Mega Mall Royal City",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "Vincom Mega Mall Royal City",
+        "formatted": "Vincom Mega Mall Royal City, Phường Thanh Xuân, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.00199341800004,
+          "lng": 105.81511317000007
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Phường Thanh Xuân",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAkPYywrDwIbVgVVAxRycAZVGlAiBlsWZ1kLUQlYRn0AX1dCfwVZX0MwWktMChIhW1lNDg5RHExRBlMUCANRA14FVgBVDA1TAlEbC1JXBAMeVwVSAh0EBQJYawMNRQcWCg",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": true,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": false,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "confirmed"
+      },
+      "pickup_time": {
+        "value": "now",
+        "raw": "Đón tôi tại Làng Cổ Đường Lâm, Hà Nội đến Vincom Mega Mall Royal City bằng xe 4 chỗ, 2 người, đi ngay",
+        "anchored_at": "2026-10-11T21:44:23.829415+07:00",
+        "status": "confirmed"
+      },
+      "vehicle_type": {
+        "value": "oto_4_cho",
+        "status": "confirmed"
+      },
+      "stopovers": [],
+      "passengers": {
+        "value": 2,
+        "status": "confirmed"
+      },
+      "general_note": null,
+      "distance_km": null,
+      "duration_minutes": null
+    },
+    "action": {
+      "action_type": "inform_success",
+      "target_slots": [],
+      "metadata": {}
+    },
+    "status": "booked",
+    "booking_count": 1,
+    "mode": "mock NLU / live Vietmap / actual CLI graph and isolated SQLite"
+  },
+  {
+    "case": "fake",
+    "turn": 1,
+    "input": "Đón tôi tại số 999999 đường Không Tồn Tại XYZ, Hà Nội đến Làng Cổ Đường Lâm, Hà Nội bằng xe 4 chỗ, 2 người, đi ngay",
+    "reply": "Dạ có phải mình muốn đến tại Làng Cổ Đường Lâm, Phường Sơn Tây, Thành phố Hà Nội không ạ?",
+    "seconds": 0.7354735999979312,
+    "slots": {
+      "pickup": {
+        "address_name": null,
+        "requested_name": null,
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": false,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "số 999999 đường Không Tồn Tại XYZ, Hà Nội",
+        "formatted": null,
+        "coords": null,
+        "components": {},
+        "note": null,
+        "place_id": null,
+        "gate_id": null,
+        "location_precision": "unknown",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": false,
+        "clarification_kind": "ab",
+        "candidates": [
+          {
+            "ref_id": "auto:RAldCSImcWBoNWFYCxxQAAYHTwBMBgcZCB1RVFIHSwhWDwFPAAEBC1FRBlMaXgdWCRoBDBUtShcY19moXxAtXaWVCFdFbPXWXERhUhpCfV0WXQBTHB0DDQFRGFNaB1IYHwddBV8GUAJeflcOQQEOBFZbDnxKE0uDiahaFX0M7sIPUUJ58oQLHkZhB0lFcFk",
+            "name": "759 Nguyễn Hoàng Tôn Tay Ho",
+            "formatted": "759 Nguyễn Hoàng Tôn Tay Ho, Phường Xuân Đỉnh, Thành phố Hà Nội",
+            "components": {
+              "detail": null,
+              "street": null,
+              "ward": "Phường Xuân Đỉnh",
+              "province_city": "Thành phố Hà Nội",
+              "district": null
+            },
+            "city": "Thành phố Hà Nội",
+            "entry_points": [],
+            "distance": 7.177178917235015,
+            "source": "vietmap_v4"
+          },
+          {
+            "ref_id": "auto:RAlSCTMtfAhPVFRQAEkDVBhRHVFSG1YZBgZIC1VQUB0AAAVXAQUGVgFbVAoWMkAXXEoUYfbBQEIy19mAUBAqRgkVMvPRVhY28cRcCFhQBBwdXgFUBhsBDgRTGExWAVcaAgsjUwpGAwte",
+            "name": "Trung Tâm Sửa Oto Tôn Tài",
+            "formatted": "Trung Tâm Sửa Oto Tôn Tài, Phường Đông Ngạc, Thành phố Hà Nội",
+            "components": {
+              "detail": null,
+              "street": null,
+              "ward": "Phường Đông Ngạc",
+              "province_city": "Thành phố Hà Nội",
+              "district": null
+            },
+            "city": "Thành phố Hà Nội",
+            "entry_points": [],
+            "distance": 8.604385128366308,
+            "source": "vietmap_v4"
+          }
+        ],
+        "status": "needs_clarification"
+      },
+      "destination": {
+        "address_name": "Làng Cổ Đường Lâm",
+        "requested_name": "Làng Cổ Đường Lâm",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "Làng Cổ Đường Lâm, Hà Nội",
+        "formatted": "Làng Cổ Đường Lâm, Phường Sơn Tây, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.15794819900003,
+          "lng": 105.47184235300006
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Phường Sơn Tây",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAkPZSoueXNqIwhSBB0McHNTbCZRdCMYcAZcCSr2xl4CGHWDifEV9_OkhdOW-1wFEmH3l1hYFlBQGFMYBglRClcMXwBVCAZRCVUFBk1WAgMVUgBRBx4EBQVTG1knVw5eVAte",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": true,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "extracted"
+      },
+      "pickup_time": {
+        "value": "now",
+        "raw": "Đón tôi tại số 999999 đường Không Tồn Tại XYZ, Hà Nội đến Làng Cổ Đường Lâm, Hà Nội bằng xe 4 chỗ, 2 người, đi ngay",
+        "anchored_at": "2026-10-11T21:44:24.457582+07:00",
+        "status": "extracted"
+      },
+      "vehicle_type": {
+        "value": "oto_4_cho",
+        "status": "extracted"
+      },
+      "stopovers": [],
+      "passengers": {
+        "value": 2,
+        "status": "extracted"
+      },
+      "general_note": null,
+      "distance_km": null,
+      "duration_minutes": null
+    },
+    "action": {
+      "action_type": "confirm_slots",
+      "target_slots": [
+        "destination"
+      ],
+      "metadata": {
+        "type": "proposed_address"
+      }
+    },
+    "status": "collecting",
+    "booking_count": 0,
+    "mode": "mock NLU / live Vietmap / actual CLI graph and isolated SQLite"
+  },
+  {
+    "case": "fake",
+    "turn": 2,
+    "input": "đúng rồi",
+    "reply": "Dạ một là 759 Nguyễn Hoàng Tôn Tay Ho, Phường Xuân Đỉnh; hai là Trung Tâm Sửa Oto Tôn Tài, Phường Đông Ngạc. Cả hai đều ở Thành phố Hà Nội. Mình chọn địa điểm một hay hai ạ?",
+    "seconds": 0.03412150000076508,
+    "slots": {
+      "pickup": {
+        "address_name": null,
+        "requested_name": null,
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": false,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "số 999999 đường Không Tồn Tại XYZ, Hà Nội",
+        "formatted": null,
+        "coords": null,
+        "components": {},
+        "note": null,
+        "place_id": null,
+        "gate_id": null,
+        "location_precision": "unknown",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": false,
+        "clarification_kind": "ab",
+        "candidates": [
+          {
+            "ref_id": "auto:RAldCSImcWBoNWFYCxxQAAYHTwBMBgcZCB1RVFIHSwhWDwFPAAEBC1FRBlMaXgdWCRoBDBUtShcY19moXxAtXaWVCFdFbPXWXERhUhpCfV0WXQBTHB0DDQFRGFNaB1IYHwddBV8GUAJeflcOQQEOBFZbDnxKE0uDiahaFX0M7sIPUUJ58oQLHkZhB0lFcFk",
+            "name": "759 Nguyễn Hoàng Tôn Tay Ho",
+            "formatted": "759 Nguyễn Hoàng Tôn Tay Ho, Phường Xuân Đỉnh, Thành phố Hà Nội",
+            "components": {
+              "detail": null,
+              "street": null,
+              "ward": "Phường Xuân Đỉnh",
+              "province_city": "Thành phố Hà Nội",
+              "district": null
+            },
+            "city": "Thành phố Hà Nội",
+            "entry_points": [],
+            "distance": 7.177178917235015,
+            "source": "vietmap_v4"
+          },
+          {
+            "ref_id": "auto:RAlSCTMtfAhPVFRQAEkDVBhRHVFSG1YZBgZIC1VQUB0AAAVXAQUGVgFbVAoWMkAXXEoUYfbBQEIy19mAUBAqRgkVMvPRVhY28cRcCFhQBBwdXgFUBhsBDgRTGExWAVcaAgsjUwpGAwte",
+            "name": "Trung Tâm Sửa Oto Tôn Tài",
+            "formatted": "Trung Tâm Sửa Oto Tôn Tài, Phường Đông Ngạc, Thành phố Hà Nội",
+            "components": {
+              "detail": null,
+              "street": null,
+              "ward": "Phường Đông Ngạc",
+              "province_city": "Thành phố Hà Nội",
+              "district": null
+            },
+            "city": "Thành phố Hà Nội",
+            "entry_points": [],
+            "distance": 8.604385128366308,
+            "source": "vietmap_v4"
+          }
+        ],
+        "status": "needs_clarification"
+      },
+      "destination": {
+        "address_name": "Làng Cổ Đường Lâm",
+        "requested_name": "Làng Cổ Đường Lâm",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "Làng Cổ Đường Lâm, Hà Nội",
+        "formatted": "Làng Cổ Đường Lâm, Phường Sơn Tây, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.15794819900003,
+          "lng": 105.47184235300006
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Phường Sơn Tây",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAkPZSoueXNqIwhSBB0McHNTbCZRdCMYcAZcCSr2xl4CGHWDifEV9_OkhdOW-1wFEmH3l1hYFlBQGFMYBglRClcMXwBVCAZRCVUFBk1WAgMVUgBRBx4EBQVTG1knVw5eVAte",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": false,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "confirmed"
+      },
+      "pickup_time": {
+        "value": "now",
+        "raw": "Đón tôi tại số 999999 đường Không Tồn Tại XYZ, Hà Nội đến Làng Cổ Đường Lâm, Hà Nội bằng xe 4 chỗ, 2 người, đi ngay",
+        "anchored_at": "2026-10-11T21:44:24.457582+07:00",
+        "status": "extracted"
+      },
+      "vehicle_type": {
+        "value": "oto_4_cho",
+        "status": "extracted"
+      },
+      "stopovers": [],
+      "passengers": {
+        "value": 2,
+        "status": "extracted"
+      },
+      "general_note": null,
+      "distance_km": null,
+      "duration_minutes": null
+    },
+    "action": {
+      "action_type": "clarify_address",
+      "target_slots": [
+        "pickup"
+      ],
+      "metadata": {
+        "type": "ab"
+      }
+    },
+    "status": "collecting",
+    "booking_count": 0,
+    "mode": "mock NLU / live Vietmap / actual CLI graph and isolated SQLite"
+  },
+  {
+    "case": "fake",
+    "turn": 3,
+    "input": "một",
+    "reply": "Dạ có phải mình muốn đón tại số 999999 đường Không Tồn Tại XYZ, Phường Xuân Đỉnh, Thành phố Hà Nội không ạ?",
+    "seconds": 0.07681859999865992,
+    "slots": {
+      "pickup": {
+        "address_name": "số 999999 đường Không Tồn Tại XYZ",
+        "requested_name": "số 999999 đường Không Tồn Tại XYZ",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "số 999999 đường Không Tồn Tại XYZ, Hà Nội",
+        "formatted": "số 999999 đường Không Tồn Tại XYZ, Phường Xuân Đỉnh, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.0784251,
+          "lng": 105.7879362
+        },
+        "components": {
+          "detail": "759",
+          "street": "Nguyễn Hoàng Tôn, Tay Ho",
+          "ward": "Phường Xuân Đỉnh",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAldCSImcWBoNWFYCxxQAAYHTwBMBgcZCB1RVFIHSwhWDwFPAAEBC1FRBlMaXgdWCRoBDBUtShcY19moXxAtXaWVCFdFbPXWXERhUhpCfV0WXQBTHB0DDQFRGFNaB1IYHwddBV8GUAJeflcOQQEOBFZbDnxKE0uDiahaFX0M7sIPUUJ58oQLHkZhB0lFcFk",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": true,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "extracted"
+      },
+      "destination": {
+        "address_name": "Làng Cổ Đường Lâm",
+        "requested_name": "Làng Cổ Đường Lâm",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "Làng Cổ Đường Lâm, Hà Nội",
+        "formatted": "Làng Cổ Đường Lâm, Phường Sơn Tây, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.15794819900003,
+          "lng": 105.47184235300006
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Phường Sơn Tây",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAkPZSoueXNqIwhSBB0McHNTbCZRdCMYcAZcCSr2xl4CGHWDifEV9_OkhdOW-1wFEmH3l1hYFlBQGFMYBglRClcMXwBVCAZRCVUFBk1WAgMVUgBRBx4EBQVTG1knVw5eVAte",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": false,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "confirmed"
+      },
+      "pickup_time": {
+        "value": "now",
+        "raw": "Đón tôi tại số 999999 đường Không Tồn Tại XYZ, Hà Nội đến Làng Cổ Đường Lâm, Hà Nội bằng xe 4 chỗ, 2 người, đi ngay",
+        "anchored_at": "2026-10-11T21:44:24.457582+07:00",
+        "status": "extracted"
+      },
+      "vehicle_type": {
+        "value": "oto_4_cho",
+        "status": "extracted"
+      },
+      "stopovers": [],
+      "passengers": {
+        "value": 2,
+        "status": "extracted"
+      },
+      "general_note": null,
+      "distance_km": null,
+      "duration_minutes": null
+    },
+    "action": {
+      "action_type": "confirm_slots",
+      "target_slots": [
+        "pickup"
+      ],
+      "metadata": {
+        "type": "proposed_address"
+      }
+    },
+    "status": "collecting",
+    "booking_count": 0,
+    "mode": "mock NLU / live Vietmap / actual CLI graph and isolated SQLite"
+  },
+  {
+    "case": "fake",
+    "turn": 4,
+    "input": "đúng rồi",
+    "reply": "Dạ em ghi nhận ô tô bốn chỗ đón tại số 999999 đường Không Tồn Tại XYZ, Phường Xuân Đỉnh, Thành phố Hà Nội, đi đến Làng Cổ Đường Lâm, Phường Sơn Tây, Thành phố Hà Nội, đón ngay bây giờ., dành cho 2 hành khách Thông tin này đã đúng chưa ạ?",
+    "seconds": 0.03131690000009257,
+    "slots": {
+      "pickup": {
+        "address_name": "số 999999 đường Không Tồn Tại XYZ",
+        "requested_name": "số 999999 đường Không Tồn Tại XYZ",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "số 999999 đường Không Tồn Tại XYZ, Hà Nội",
+        "formatted": "số 999999 đường Không Tồn Tại XYZ, Phường Xuân Đỉnh, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.0784251,
+          "lng": 105.7879362
+        },
+        "components": {
+          "detail": "759",
+          "street": "Nguyễn Hoàng Tôn, Tay Ho",
+          "ward": "Phường Xuân Đỉnh",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAldCSImcWBoNWFYCxxQAAYHTwBMBgcZCB1RVFIHSwhWDwFPAAEBC1FRBlMaXgdWCRoBDBUtShcY19moXxAtXaWVCFdFbPXWXERhUhpCfV0WXQBTHB0DDQFRGFNaB1IYHwddBV8GUAJeflcOQQEOBFZbDnxKE0uDiahaFX0M7sIPUUJ58oQLHkZhB0lFcFk",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": false,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "confirmed"
+      },
+      "destination": {
+        "address_name": "Làng Cổ Đường Lâm",
+        "requested_name": "Làng Cổ Đường Lâm",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "Làng Cổ Đường Lâm, Hà Nội",
+        "formatted": "Làng Cổ Đường Lâm, Phường Sơn Tây, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.15794819900003,
+          "lng": 105.47184235300006
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Phường Sơn Tây",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAkPZSoueXNqIwhSBB0McHNTbCZRdCMYcAZcCSr2xl4CGHWDifEV9_OkhdOW-1wFEmH3l1hYFlBQGFMYBglRClcMXwBVCAZRCVUFBk1WAgMVUgBRBx4EBQVTG1knVw5eVAte",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": false,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "confirmed"
+      },
+      "pickup_time": {
+        "value": "now",
+        "raw": "Đón tôi tại số 999999 đường Không Tồn Tại XYZ, Hà Nội đến Làng Cổ Đường Lâm, Hà Nội bằng xe 4 chỗ, 2 người, đi ngay",
+        "anchored_at": "2026-10-11T21:44:24.457582+07:00",
+        "status": "extracted"
+      },
+      "vehicle_type": {
+        "value": "oto_4_cho",
+        "status": "extracted"
+      },
+      "stopovers": [],
+      "passengers": {
+        "value": 2,
+        "status": "extracted"
+      },
+      "general_note": null,
+      "distance_km": null,
+      "duration_minutes": null
+    },
+    "action": {
+      "action_type": "confirm_booking",
+      "target_slots": [
+        "pickup",
+        "destination",
+        "vehicle_type",
+        "pickup_time"
+      ],
+      "metadata": {
+        "booking_revision": 4,
+        "suppress_action_text": false
+      }
+    },
+    "status": "confirming",
+    "booking_count": 0,
+    "mode": "mock NLU / live Vietmap / actual CLI graph and isolated SQLite"
+  },
+  {
+    "case": "fake",
+    "turn": 5,
+    "input": "đúng rồi",
+    "reply": "Dạ em đã lưu yêu cầu đặt xe của mình thành công ạ.",
+    "seconds": 0.05451809999794932,
+    "slots": {
+      "pickup": {
+        "address_name": "số 999999 đường Không Tồn Tại XYZ",
+        "requested_name": "số 999999 đường Không Tồn Tại XYZ",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "số 999999 đường Không Tồn Tại XYZ, Hà Nội",
+        "formatted": "số 999999 đường Không Tồn Tại XYZ, Phường Xuân Đỉnh, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.0784251,
+          "lng": 105.7879362
+        },
+        "components": {
+          "detail": "759",
+          "street": "Nguyễn Hoàng Tôn, Tay Ho",
+          "ward": "Phường Xuân Đỉnh",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAldCSImcWBoNWFYCxxQAAYHTwBMBgcZCB1RVFIHSwhWDwFPAAEBC1FRBlMaXgdWCRoBDBUtShcY19moXxAtXaWVCFdFbPXWXERhUhpCfV0WXQBTHB0DDQFRGFNaB1IYHwddBV8GUAJeflcOQQEOBFZbDnxKE0uDiahaFX0M7sIPUUJ58oQLHkZhB0lFcFk",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": false,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "confirmed"
+      },
+      "destination": {
+        "address_name": "Làng Cổ Đường Lâm",
+        "requested_name": "Làng Cổ Đường Lâm",
+        "input_level": "place",
+        "coords_purpose": "service_area_reference",
+        "service_area_allowed": true,
+        "needs_pickup_detail": false,
+        "customer_composed": false,
+        "raw": "Làng Cổ Đường Lâm, Hà Nội",
+        "formatted": "Làng Cổ Đường Lâm, Phường Sơn Tây, Thành phố Hà Nội",
+        "coords": {
+          "lat": 21.15794819900003,
+          "lng": 105.47184235300006
+        },
+        "components": {
+          "detail": null,
+          "street": null,
+          "ward": "Phường Sơn Tây",
+          "province_city": "Thành phố Hà Nội",
+          "district": null
+        },
+        "note": null,
+        "place_id": "auto:RAkPZSoueXNqIwhSBB0McHNTbCZRdCMYcAZcCSr2xl4CGHWDifEV9_OkhdOW-1wFEmH3l1hYFlBQGFMYBglRClcMXwBVCAZRCVUFBk1WAgMVUgBRBx4EBQVTG1knVw5eVAte",
+        "gate_id": null,
+        "location_precision": "anchor",
+        "is_mega_poi": false,
+        "default_point_used": false,
+        "gate_resolved": false,
+        "requires_confirmation": false,
+        "clarification_kind": null,
+        "candidates": [],
+        "status": "confirmed"
+      },
+      "pickup_time": {
+        "value": "now",
+        "raw": "Đón tôi tại số 999999 đường Không Tồn Tại XYZ, Hà Nội đến Làng Cổ Đường Lâm, Hà Nội bằng xe 4 chỗ, 2 người, đi ngay",
+        "anchored_at": "2026-10-11T21:44:24.457582+07:00",
+        "status": "confirmed"
+      },
+      "vehicle_type": {
+        "value": "oto_4_cho",
+        "status": "confirmed"
+      },
+      "stopovers": [],
+      "passengers": {
+        "value": 2,
+        "status": "confirmed"
+      },
+      "general_note": null,
+      "distance_km": null,
+      "duration_minutes": null
+    },
+    "action": {
+      "action_type": "inform_success",
+      "target_slots": [],
+      "metadata": {}
+    },
+    "status": "booked",
+    "booking_count": 1,
+    "mode": "mock NLU / live Vietmap / actual CLI graph and isolated SQLite"
+  }
+]

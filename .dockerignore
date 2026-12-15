@@ -1,0 +1,71 @@
+# Git & IDE
+.git
+.gitignore
+.vscode
+.idea
+.agents
+.codex
+.aws
+
+# Configuration secrets are supplied at runtime, never baked into the image
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+**/*.pem
+**/*.key
+
+# Virtual Environment & Python cache
+.venv
+venv
+ENV
+__pycache__
+*.py[cod]
+*$py.class
+*.egg-info
+dist
+build
+
+# Test & Lint Cache
+.pytest_cache
+.ruff_cache
+.coverage
+htmlcov
+
+# Local binaries and zip archives
+lk.zip
+lk-server.zip
+lk_cli/
+lk_server/
+*.bat
+*.ps1
+
+# Logs & temp files
+log.txt
+*.log
+.tmp/
+scratch/
+reports/
+outputs/
+# Standalone Remotion project and local media stay outside the app image.
+video/
+data/audit/
+data/backups/
+data/map_live_*.json
+**/*.db
+**/*.db-*
+**/*.sqlite3
+**/*.sqlite3-*
+**/*.sqlite
+**/*.sqlite-*
+
+# Runtime data (mount as volume instead of baking into image)
+data/parrotgo.db
+data/admission.sqlite3*
+data/chroma_data/
+data/rag/
+data/rag/
+
+# PR-08D: exported call/booking/transcript data (potentially real customer data) never enters an image.
+parrotgo_data_user/

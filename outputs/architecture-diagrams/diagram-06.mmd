@@ -1,0 +1,11 @@
+flowchart TB
+    TURN["Một lượt hội thoại"] --> STATE["BotState"]
+    STATE --> SLOTS["booking_slots<br/>5 slot + pickup_note + tọa độ"]
+    STATE --> CONTEXT["intent, candidates, current_focus<br/>last_question_to_user, llm_context"]
+    STATE --> APPROVAL["slot_confirmations, confirmation<br/>quote_confirmed, is_ready_to_book"]
+    STATE --> ARTIFACT["tool_quote, tool_draft<br/>booking_status/result/error"]
+    STATE --> MEMORY[("MemorySaver mặc định<br/>checkpoint theo thread_id")]
+    STATE -.-> SQLITE[("AsyncSqliteSaver tùy chọn<br/>host phải gắn graph riêng")]
+    HOST["Caller đã xác thực"] --> RUNTIME["ToolRuntime<br/>HTTP client + call/token/phone"]
+    RUNTIME --> TOOLS["Tool/backend trong turn"]
+    TOOLS --> STORE[("VoiceStore SQLite<br/>call, quote, draft, booking")]

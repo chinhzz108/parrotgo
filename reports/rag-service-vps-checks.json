@@ -1,0 +1,106 @@
+{
+  "http_checks": [
+    {
+      "host": "c4-app-t016.parrotgo.me",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "host": "c4-app-t016.parrotgo.me",
+      "path": "/api/health",
+      "status": 404
+    },
+    {
+      "host": "c4-app-t016.parrotgo.me",
+      "path": "/static/css/landing.css",
+      "status": 200
+    },
+    {
+      "host": "c4-app-t016.parrotgo.me",
+      "path": "/static/js/app.js",
+      "status": 404
+    },
+    {
+      "host": "call.parrotgo.me",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "host": "call.parrotgo.me",
+      "path": "/api/health",
+      "status": 200
+    },
+    {
+      "host": "call.parrotgo.me",
+      "path": "/api/dashboard/readiness",
+      "status": 404
+    },
+    {
+      "host": "call.parrotgo.me",
+      "path": "/testing",
+      "status": 404
+    },
+    {
+      "host": "call.parrotgo.me",
+      "path": "/docs",
+      "status": 404
+    },
+    {
+      "host": "dashboard.parrotgo.me",
+      "path": "/",
+      "status": 200
+    },
+    {
+      "host": "dashboard.parrotgo.me",
+      "path": "/dashboard",
+      "status": 302
+    },
+    {
+      "host": "c4-app-t016.parrotgo.me",
+      "path": "POST /api/livekit/token",
+      "status": 404
+    },
+    {
+      "host": "call.parrotgo.me",
+      "path": "POST /api/livekit/token",
+      "status": 401
+    },
+    {
+      "oauth_callback_correct": true
+    }
+  ],
+  "rag": {
+    "ready": {
+      "ready": true,
+      "revision": "bf1e3fbfd41b98a941d4f05e3e9189a2b69dc9a4627bc34d6ac4515537124dfe",
+      "reload_state": "ready",
+      "error_type": null,
+      "failed_revision": null,
+      "timings": {
+        "open_seconds": 0.021151994937099516,
+        "model_seconds": 0.000628034002147615,
+        "embedding_seconds": 0.07423195603769273,
+        "query_seconds": 0.0012888399651274085,
+        "build_seconds": 14.804006865015253,
+        "warm_query_seconds": 0.0024071710649877787
+      }
+    },
+    "queries": [
+      {
+        "seconds": 0.08357268502004445,
+        "success": true,
+        "chunk_id": "faq_fares_and_pricing"
+      },
+      {
+        "seconds": 0.08412309398408979,
+        "success": true,
+        "chunk_id": "faq_fares_and_pricing"
+      },
+      {
+        "seconds": 0.08220780198462307,
+        "success": true,
+        "chunk_id": "faq_fares_and_pricing"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "scope": "Synthetic routing probe; groq selected only to examine pre-provider routing, no SDK or network call executed. Not a live model assessment.",
+  "checks": [
+    {
+      "case": "change_time",
+      "configured_mode": "mock",
+      "provider_needed": false,
+      "intents": [
+        "ask_question"
+      ],
+      "updates": []
+    },
+    {
+      "case": "repeat_and_change_vehicle",
+      "configured_mode": "mock",
+      "provider_needed": false,
+      "intents": [
+        "ask_question"
+      ],
+      "updates": []
+    },
+    {
+      "case": "repeat_information",
+      "configured_mode": "mock",
+      "provider_needed": false,
+      "intents": [
+        "ask_question"
+      ],
+      "updates": []
+    },
+    {
+      "case": "noise",
+      "configured_mode": "mock",
+      "provider_needed": false,
+      "intents": [
+        "ask_question"
+      ],
+      "updates": []
+    },
+    {
+      "case": "change_time",
+      "configured_mode": "groq",
+      "provider_needed": false,
+      "intents": [
+        "ask_question"
+      ],
+      "updates": []
+    },
+    {
+      "case": "repeat_and_change_vehicle",
+      "configured_mode": "groq",
+      "provider_needed": false,
+      "intents": [
+        "ask_question"
+      ],
+      "updates": []
+    },
+    {
+      "case": "repeat_information",
+      "configured_mode": "groq",
+      "provider_needed": false,
+      "intents": [
+        "ask_question"
+      ],
+      "updates": []
+    },
+    {
+      "case": "noise",
+      "configured_mode": "groq",
+      "provider_needed": false,
+      "intents": [
+        "ask_question"
+      ],
+      "updates": []
+    }
+  ]
+}

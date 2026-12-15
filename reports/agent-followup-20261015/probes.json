@@ -1,0 +1,194 @@
+{
+  "mock_ý tôi là Lăng Bác": {
+    "stored_role_phrase": "ý tôi là Lăng Bác",
+    "updates": [],
+    "qa_questions": [],
+    "live_nlu_called": false
+  },
+  "groq_ý tôi là Lăng Bác": {
+    "stored_role_phrase": "ý tôi là Lăng Bác",
+    "updates": [],
+    "qa_questions": [],
+    "live_nlu_called": false
+  },
+  "mock_Lăng Bác ở Ba Đình": {
+    "stored_role_phrase": "Lăng Bác ở Ba Đình",
+    "updates": [],
+    "qa_questions": [],
+    "live_nlu_called": false
+  },
+  "groq_Lăng Bác ở Ba Đình": {
+    "stored_role_phrase": "Lăng Bác ở Ba Đình",
+    "updates": [],
+    "qa_questions": [],
+    "live_nlu_called": false
+  },
+  "role_điểm đến": {
+    "recognized_locally": true,
+    "result": {
+      "intents": [
+        "provide_info"
+      ],
+      "primary_intent": "provide_info",
+      "extracted_slots": [
+        {
+          "slot_name": "destination",
+          "value": "Lăng Bác",
+          "source_text": "điểm đến",
+          "metadata": {
+            "operation": "replace",
+            "raw_full": "Lăng Bác",
+            "role_answer": true
+          }
+        }
+      ],
+      "addressed_slots": [
+        "destination"
+      ],
+      "clarification_response": null,
+      "confidence": 0.95
+    }
+  },
+  "role_Đi đến đó": {
+    "recognized_locally": true,
+    "result": {
+      "intents": [
+        "provide_info"
+      ],
+      "primary_intent": "provide_info",
+      "extracted_slots": [
+        {
+          "slot_name": "destination",
+          "value": "Lăng Bác",
+          "source_text": "Đi đến đó",
+          "metadata": {
+            "operation": "replace",
+            "raw_full": "Lăng Bác",
+            "role_answer": true
+          }
+        }
+      ],
+      "addressed_slots": [
+        "destination"
+      ],
+      "clarification_response": null,
+      "confidence": 0.95
+    }
+  },
+  "role_Đi đến đó.": {
+    "recognized_locally": false,
+    "result": null
+  },
+  "role_Đi đến đấy.": {
+    "recognized_locally": false,
+    "result": null
+  },
+  "role_đón tại đó": {
+    "recognized_locally": false,
+    "result": null
+  },
+  "role_đón ở đó.": {
+    "recognized_locally": true,
+    "result": {
+      "intents": [
+        "provide_info"
+      ],
+      "primary_intent": "provide_info",
+      "extracted_slots": [
+        {
+          "slot_name": "pickup",
+          "value": "Lăng Bác",
+          "source_text": "đón ở đó.",
+          "metadata": {
+            "operation": "replace",
+            "raw_full": "Lăng Bác",
+            "role_answer": true
+          }
+        }
+      ],
+      "addressed_slots": [
+        "pickup"
+      ],
+      "clarification_response": null,
+      "confidence": 0.95
+    }
+  },
+  "location_query": {
+    "query_to_map": "Hồ Tây",
+    "success_with_stub": true,
+    "source": "place_lookup_tool",
+    "note": "Provider failure in the actual call is not established."
+  },
+  "discourse_in_map_query": {
+    "query": "ý tôi là Lăng Bác",
+    "provider_stubbed": true
+  },
+  "indirect_rejection_.": {
+    "treated_as_slot_update": true,
+    "intents": [
+      "provide_info"
+    ],
+    "updates": [
+      {
+        "slot_name": "destination",
+        "value": "Hà Nội không có AEON Mall",
+        "source_text": "Hà Nội không có AEON Mall à.",
+        "metadata": {
+          "operation": "augment",
+          "raw_full": "Hà Nội không có AEON Mall",
+          "input_source": "voice"
+        }
+      }
+    ],
+    "questions": []
+  },
+  "indirect_rejection_?": {
+    "treated_as_slot_update": false,
+    "intents": [
+      "ask_question"
+    ],
+    "updates": [],
+    "questions": [
+      "Hà Nội không có AEON Mall à?"
+    ]
+  },
+  "old_confirmation_conditional": {
+    "pending_new_phrase": "Lăng Bác",
+    "slots_unchanged": true,
+    "next_action": {
+      "action_type": "confirm_booking",
+      "target_slots": [
+        "pickup",
+        "destination",
+        "vehicle_type",
+        "pickup_time"
+      ],
+      "metadata": {
+        "booking_revision": 0
+      }
+    },
+    "condition": "Injected provider confirm with no slot update; not proof this provider output occurred in the screenshot."
+  },
+  "transcript_stable_id_False": {
+    "events": 4,
+    "rows": 4,
+    "interim_rows": 3,
+    "final_rows": 1
+  },
+  "transcript_stable_id_True": {
+    "events": 4,
+    "rows": 1,
+    "interim_rows": 0,
+    "final_rows": 1
+  },
+  "logged_does_not_mean_accepted": {
+    "dashboard_rows": 1,
+    "controller_closed": true,
+    "prepare_calls": 0
+  },
+  "limited_filtering": {
+    "known_edge_noise_removed": true,
+    "overlap_ack_class": "backchannel",
+    "long_verbatim_bot_echo_discarded": true
+  }
+}

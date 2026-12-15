@@ -1,0 +1,284 @@
+{
+  "cases": [
+    {
+      "mode": "mock",
+      "text": "alo",
+      "result": {
+        "intents": [
+          "chit_chat"
+        ],
+        "primary_intent": "chit_chat",
+        "extracted_slots": [],
+        "addressed_slots": [],
+        "clarification_response": null,
+        "confidence": 0.95,
+        "questions": [],
+        "conversation_control": null,
+        "unsupported_vehicle": null
+      }
+    },
+    {
+      "mode": "mock",
+      "text": "xin chào",
+      "result": {
+        "intents": [
+          "chit_chat"
+        ],
+        "primary_intent": "chit_chat",
+        "extracted_slots": [],
+        "addressed_slots": [],
+        "clarification_response": null,
+        "confidence": 0.95,
+        "questions": [],
+        "conversation_control": null,
+        "unsupported_vehicle": null
+      }
+    },
+    {
+      "mode": "mock",
+      "text": "Đi chơi.",
+      "result": {
+        "intents": [
+          "provide_info"
+        ],
+        "primary_intent": "provide_info",
+        "extracted_slots": [
+          {
+            "slot_name": "destination",
+            "value": "chơi",
+            "source_text": "chơi",
+            "metadata": {
+              "operation": "replace",
+              "raw_full": "chơi"
+            }
+          }
+        ],
+        "addressed_slots": [
+          "destination"
+        ],
+        "clarification_response": null,
+        "confidence": 0.95,
+        "questions": [],
+        "conversation_control": null,
+        "unsupported_vehicle": null
+      }
+    },
+    {
+      "mode": "mock",
+      "text": "ở Ocean Park",
+      "result": {
+        "intents": [
+          "provide_info"
+        ],
+        "primary_intent": "provide_info",
+        "extracted_slots": [
+          {
+            "slot_name": "destination",
+            "value": "Ocean Park",
+            "source_text": "ở Ocean Park",
+            "metadata": {
+              "operation": "augment",
+              "action": "disambiguation_resolve",
+              "raw_full": "Ocean Park"
+            }
+          }
+        ],
+        "addressed_slots": [
+          "destination"
+        ],
+        "clarification_response": "detail",
+        "confidence": 0.95,
+        "questions": [],
+        "conversation_control": null,
+        "unsupported_vehicle": null
+      }
+    },
+    {
+      "mode": "mock",
+      "text": "không phải, ở Ocean Park",
+      "result": {
+        "intents": [
+          "provide_info"
+        ],
+        "primary_intent": "provide_info",
+        "extracted_slots": [
+          {
+            "slot_name": "destination",
+            "value": "Ocean Park",
+            "source_text": "không phải, ở Ocean Park",
+            "metadata": {
+              "operation": "augment",
+              "action": "disambiguation_resolve",
+              "raw_full": "Ocean Park"
+            }
+          }
+        ],
+        "addressed_slots": [
+          "destination"
+        ],
+        "clarification_response": "detail",
+        "confidence": 0.95,
+        "questions": [],
+        "conversation_control": null,
+        "unsupported_vehicle": null
+      }
+    },
+    {
+      "mode": "mock",
+      "text": "Đi Hồ Tây.",
+      "result": {
+        "intents": [
+          "provide_info"
+        ],
+        "primary_intent": "provide_info",
+        "extracted_slots": [
+          {
+            "slot_name": "destination",
+            "value": "Đi Hồ Tây",
+            "source_text": "Đi Hồ Tây.",
+            "metadata": {
+              "operation": "augment",
+              "raw_full": "Đi Hồ Tây"
+            }
+          }
+        ],
+        "addressed_slots": [
+          "destination"
+        ],
+        "clarification_response": "detail",
+        "confidence": 0.95,
+        "unsupported_vehicle": null
+      }
+    },
+    {
+      "mode": "groq",
+      "text": "alo",
+      "result": {
+        "intents": [
+          "chit_chat"
+        ],
+        "primary_intent": "chit_chat",
+        "extracted_slots": [],
+        "addressed_slots": [],
+        "clarification_response": null,
+        "confidence": 0.95,
+        "questions": [],
+        "conversation_control": null,
+        "unsupported_vehicle": null
+      }
+    },
+    {
+      "mode": "groq",
+      "text": "xin chào",
+      "result": {
+        "intents": [
+          "chit_chat"
+        ],
+        "primary_intent": "chit_chat",
+        "extracted_slots": [],
+        "addressed_slots": [],
+        "clarification_response": null,
+        "confidence": 0.95,
+        "questions": [],
+        "conversation_control": null,
+        "unsupported_vehicle": null
+      }
+    },
+    {
+      "mode": "groq",
+      "text": "Đi chơi.",
+      "result": {
+        "status": "PROVIDER_REQUIRED_NOT_CALLED"
+      }
+    },
+    {
+      "mode": "groq",
+      "text": "ở Ocean Park",
+      "result": {
+        "intents": [
+          "provide_info"
+        ],
+        "primary_intent": "provide_info",
+        "extracted_slots": [
+          {
+            "slot_name": "destination",
+            "value": "Ocean Park",
+            "source_text": "ở Ocean Park",
+            "metadata": {
+              "operation": "augment",
+              "action": "disambiguation_resolve",
+              "raw_full": "Ocean Park"
+            }
+          }
+        ],
+        "addressed_slots": [
+          "destination"
+        ],
+        "clarification_response": "detail",
+        "confidence": 0.95,
+        "questions": [],
+        "conversation_control": null,
+        "unsupported_vehicle": null
+      }
+    },
+    {
+      "mode": "groq",
+      "text": "không phải, ở Ocean Park",
+      "result": {
+        "intents": [
+          "provide_info"
+        ],
+        "primary_intent": "provide_info",
+        "extracted_slots": [
+          {
+            "slot_name": "destination",
+            "value": "Ocean Park",
+            "source_text": "không phải, ở Ocean Park",
+            "metadata": {
+              "operation": "augment",
+              "action": "disambiguation_resolve",
+              "raw_full": "Ocean Park"
+            }
+          }
+        ],
+        "addressed_slots": [
+          "destination"
+        ],
+        "clarification_response": "detail",
+        "confidence": 0.95,
+        "questions": [],
+        "conversation_control": null,
+        "unsupported_vehicle": null
+      }
+    },
+    {
+      "mode": "groq",
+      "text": "Đi Hồ Tây.",
+      "result": {
+        "intents": [
+          "provide_info"
+        ],
+        "primary_intent": "provide_info",
+        "extracted_slots": [
+          {
+            "slot_name": "destination",
+            "value": "Đi Hồ Tây",
+            "source_text": "Đi Hồ Tây.",
+            "metadata": {
+              "operation": "augment",
+              "raw_full": "Đi Hồ Tây"
+            }
+          }
+        ],
+        "addressed_slots": [
+          "destination"
+        ],
+        "clarification_response": "detail",
+        "confidence": 0.95,
+        "unsupported_vehicle": null
+      }
+    }
+  ],
+  "hanoi_allowed": true,
+  "inventory_count": 1278
+}

@@ -1,0 +1,152 @@
+{
+  "counts": {
+    "PASS": 86,
+    "BLOCKED": 10,
+    "FAIL": 4
+  },
+  "executed": 100,
+  "total": 100,
+  "failures": {
+    "context:not_reached:cancel_pending": [
+      "flow_10_cancel_pending",
+      "asr_10_cancel_pending",
+      "address_02_cancel_pending",
+      "address_12_cancel_pending",
+      "correction_04_cancel_pending",
+      "confirmation_02_cancel_pending",
+      "qa_02_cancel_pending",
+      "recovery_04_cancel_pending",
+      "fault_06_cancel_pending",
+      "boundary_04_cancel_pending"
+    ],
+    "expected:state.booking_slots.vehicle_type.value:eq": [
+      "correction_09_destination_confirmed",
+      "correction_10_vehicle_known"
+    ],
+    "expected:state.booking_slots.pickup:unchanged": [
+      "confirmation_10_scheduled"
+    ],
+    "expected:state.booking_slots.pickup_time:unchanged": [
+      "qa_08_vehicle_known"
+    ]
+  },
+  "coverage": {
+    "flow/fresh": 1,
+    "flow/pickup_pending": 1,
+    "flow/pickup_confirmed": 1,
+    "flow/destination_pending": 1,
+    "flow/destination_confirmed": 1,
+    "flow/vehicle_known": 1,
+    "flow/party_known": 1,
+    "flow/scheduled": 1,
+    "flow/trip_confirmation": 1,
+    "flow/cancel_pending": 1,
+    "asr/fresh": 2,
+    "asr/pickup_pending": 2,
+    "asr/pickup_confirmed": 2,
+    "asr/destination_pending": 2,
+    "asr/destination_confirmed": 2,
+    "asr/vehicle_known": 2,
+    "asr/party_known": 2,
+    "asr/scheduled": 2,
+    "asr/trip_confirmation": 1,
+    "asr/cancel_pending": 1,
+    "address/trip_confirmation": 2,
+    "address/cancel_pending": 2,
+    "address/fresh": 2,
+    "address/pickup_pending": 2,
+    "address/pickup_confirmed": 2,
+    "address/destination_pending": 2,
+    "address/destination_confirmed": 2,
+    "address/vehicle_known": 2,
+    "address/party_known": 1,
+    "address/scheduled": 1,
+    "correction/party_known": 2,
+    "correction/scheduled": 2,
+    "correction/trip_confirmation": 1,
+    "correction/cancel_pending": 1,
+    "correction/fresh": 1,
+    "correction/pickup_pending": 1,
+    "correction/pickup_confirmed": 1,
+    "correction/destination_pending": 1,
+    "correction/destination_confirmed": 1,
+    "correction/vehicle_known": 1,
+    "confirmation/trip_confirmation": 1,
+    "confirmation/cancel_pending": 1,
+    "confirmation/fresh": 1,
+    "confirmation/pickup_pending": 1,
+    "confirmation/pickup_confirmed": 1,
+    "confirmation/destination_pending": 1,
+    "confirmation/destination_confirmed": 1,
+    "confirmation/vehicle_known": 1,
+    "confirmation/party_known": 1,
+    "confirmation/scheduled": 1,
+    "qa/trip_confirmation": 1,
+    "qa/cancel_pending": 1,
+    "qa/fresh": 1,
+    "qa/pickup_pending": 1,
+    "qa/pickup_confirmed": 1,
+    "qa/destination_pending": 1,
+    "qa/destination_confirmed": 1,
+    "qa/vehicle_known": 1,
+    "recovery/party_known": 1,
+    "recovery/scheduled": 1,
+    "recovery/trip_confirmation": 1,
+    "recovery/cancel_pending": 1,
+    "recovery/fresh": 1,
+    "recovery/pickup_pending": 1,
+    "recovery/pickup_confirmed": 1,
+    "recovery/destination_pending": 1,
+    "fault/destination_confirmed": 1,
+    "fault/vehicle_known": 1,
+    "fault/party_known": 1,
+    "fault/scheduled": 1,
+    "fault/trip_confirmation": 1,
+    "fault/cancel_pending": 1,
+    "timing/fresh": 1,
+    "timing/pickup_pending": 1,
+    "timing/pickup_confirmed": 1,
+    "timing/destination_pending": 1,
+    "timing/destination_confirmed": 1,
+    "timing/vehicle_known": 1,
+    "boundary/party_known": 1,
+    "boundary/scheduled": 1,
+    "boundary/trip_confirmation": 1,
+    "boundary/cancel_pending": 1
+  },
+  "observed_states": {
+    "collecting": 100,
+    "confirming": 10,
+    "operator_required": 1,
+    "cancel_pending": 1,
+    "canceled": 1
+  },
+  "prelude_contexts": {
+    "reached": 90,
+    "not_reached": 10
+  },
+  "setup_statuses": {
+    "passed": 90,
+    "failed": 10
+  },
+  "target_statuses": {
+    "passed": 86,
+    "not_run": 10,
+    "failed": 4
+  },
+  "backend_turn_latency_ms": {
+    "samples": 247,
+    "p50": 52.7,
+    "p95": 232.77
+  },
+  "turns_per_case": {
+    "p50": 2,
+    "p95": 6
+  },
+  "evidence_scope": "synthetic_text_not_audio",
+  "coverage_limits": [
+    "No exhaustive infinite dialogue coverage",
+    "Observed state coverage is in each trace",
+    "Root combinations are declarative, not independently human reviewed transcripts"
+  ]
+}

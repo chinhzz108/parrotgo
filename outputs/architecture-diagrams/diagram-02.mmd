@@ -1,0 +1,27 @@
+sequenceDiagram
+    autonumber
+    actor User as Khách
+    participant UI as Browser
+    participant API as FastAPI
+    participant Store as SQLite VoiceStore
+    participant LK as LiveKit Server
+    participant Worker as LiveKit Worker
+
+    User->>UI: Nhập số điện thoại, bấm Gọi
+    UI->>API: POST /api/v1/calls {customer_phone}
+    API->>API: Validate phone, rate limit, sinh call_id/room ngẫu nhiên
+    API->>API: Ký room JWT, sinh session_token
+    API->>Store: Lưu call, hash token và expiry
+    API-->>UI: call_id, room, access_token, session_token, URL, expiry
+    UI->>LK: Join bằng access_token, publish microphone
+    opt Token yêu cầu dispatch có tên
+        LK->>Worker: Giao job cho agent đã đăng ký đúng tên
+    end
+    Worker->>LK: Join room, subscribe microphone
+    Note over UI,Worker: Audio WebRTC, event UI qua DataChannel
+    User->>UI: Bấm kết thúc
+    UI->>API: POST /calls/{call_id}/end + Bearer session_token
+    API->>Store: Thu hồi session, xóa quote/draft
+    API-->>UI: HTTP 204
+    UI->>LK: Disconnect, dọn state client
+    Note over LK,Worker: Dọn room/job theo lifecycle LiveKit

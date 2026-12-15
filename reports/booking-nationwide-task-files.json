@@ -1,0 +1,197 @@
+[
+  {
+    "path": "src/livekit_agent.py",
+    "new": false,
+    "sha256": "5cd844c76efa87438dadff533e36a3ad1c7dabfdff2cc3c6af72c89b4518fdc3"
+  },
+  {
+    "path": "src/cli/runner.py",
+    "new": false,
+    "sha256": "95eb63362d52018f6ee14484a1c7e91296d7897ada2884a4dd269aaee5c84e7c"
+  },
+  {
+    "path": "src/db/sqlite_manager.py",
+    "new": false,
+    "sha256": "9c0307541180d6c777469b0ad3ff359b93946fd2a7d803dea64115aa7707c35a"
+  },
+  {
+    "path": "src/services/booking_outcome.py",
+    "new": true,
+    "sha256": "16ef660bbba0bbf4a9b70a265694cf8ad35f95267c8f7340dee71e870047c3cb"
+  },
+  {
+    "path": "src/services/driver_address.py",
+    "new": false,
+    "sha256": "edb35e846ee604daa93e8310769bd23235ec14bcf206041272db328049e09d1e"
+  },
+  {
+    "path": "src/services/map_resolver.py",
+    "new": false,
+    "sha256": "485b9dd45758ed3a0f1eee7dec0517fa8782f28ed2e84a5f5f5ad807e59a244a"
+  },
+  {
+    "path": "src/services/qa_dispatcher.py",
+    "new": false,
+    "sha256": "1be28144db335f003e4407be0af127540bbe5dfa36e301e11be3c785f420f986"
+  },
+  {
+    "path": "src/services/service_area.py",
+    "new": false,
+    "sha256": "82973874f7af81812c5678193181c099afdecf4908c12915ff5209e10ee60c68"
+  },
+  {
+    "path": "src/services/templates.py",
+    "new": false,
+    "sha256": "2ce277a4f6562b3992d2d657214013eca833f30e0913c9fdf14634bb4393794d"
+  },
+  {
+    "path": "src/services/vietmap_v4.py",
+    "new": false,
+    "sha256": "a8da3af82af4a1601d43d7c1b438c0780f48d42872c6b479c064585616217dba"
+  },
+  {
+    "path": "src/services/voice_controller.py",
+    "new": false,
+    "sha256": "04de3e845f646332659401238b9cbc3230811c979acb3bba875f7ed0b9b1eaad"
+  },
+  {
+    "path": "src/testing/catalog.py",
+    "new": false,
+    "sha256": "f0ea52fcd90364b4afc15b4e8d448fc720038e812cb098efb3f287f2acdf6034"
+  },
+  {
+    "path": "src/testing/offline.py",
+    "new": false,
+    "sha256": "28440158775ed8c55286989ea922f3a372660391562d9735aadf21e75cfe90b2"
+  },
+  {
+    "path": "src/web/routes/livekit.py",
+    "new": false,
+    "sha256": "dbd1030f8bfd9b4bf1173d38325378435138f0487e022fe95628389ff7a5c24e"
+  },
+  {
+    "path": "src/web/routes/sessions.py",
+    "new": false,
+    "sha256": "fde0dd53bd422a365660de116b389484c1223212c8bcd52b4f54eee04cbb1a8a"
+  },
+  {
+    "path": "src/web/static/index.html",
+    "new": false,
+    "sha256": "56727d6ea27a6989cc2f885f001a253e32e8ca2b0dc3bafc0915290313e61240"
+  },
+  {
+    "path": "src/web/static/landing.html",
+    "new": false,
+    "sha256": "354a160d333db5cb04a429df24cda5eeae4bd0ccf861a27f7bf2fe0538bed13b"
+  },
+  {
+    "path": "src/web/static/css/ui-refresh.css",
+    "new": false,
+    "sha256": "dd20a0b3e3d760672d8dfce26d67e1996c1d6c3684f3143ed2cfdb436bb9a1e7"
+  },
+  {
+    "path": "src/web/static/js/app.js",
+    "new": false,
+    "sha256": "dd9fe7eb4a30c9eacd406b78d6d525e6e5df32fdb02a9ce1ca885e2dbe053424"
+  },
+  {
+    "path": "src/testing/robustness/engine.py",
+    "new": false,
+    "sha256": "006aeb470866beb9131f7cafd75f4af46352d5785dfc92a2426bfd04290b7782"
+  },
+  {
+    "path": "src/testing/robustness/oracle.py",
+    "new": false,
+    "sha256": "88e21dc719284a520c67f2bc5ae101ff3602a14c788392813c3234f2db17330e"
+  },
+  {
+    "path": "src/testing/robustness/reporting.py",
+    "new": false,
+    "sha256": "351c6e90948c7139fe28787b4cb233a294514192ed28672000810b03700a5db7"
+  },
+  {
+    "path": "src/services/nlu/prompt.py",
+    "new": false,
+    "sha256": "f6f73d1d2edf2ea102e017d818f1814ae31e781f0f70fd09f3d757066462d7d1"
+  },
+  {
+    "path": "src/core/nodes/map_service.py",
+    "new": false,
+    "sha256": "27e62034a8cf5aa0e500eadec28f20652dd3f43f8064aeebdefabe46bfa6e2f3"
+  },
+  {
+    "path": "src/core/nodes/persistence.py",
+    "new": false,
+    "sha256": "6780df20e855adbebc405735efdf989602b070fc1479ae4c8612877a74306d09"
+  },
+  {
+    "path": "tests/test_booking_nationwide.py",
+    "new": true,
+    "sha256": "562ff0b497d0c56ca06edeb7745beade51ccef7103bdbba80447aaf88dfd1b34"
+  },
+  {
+    "path": "tests/test_booking_result.cjs",
+    "new": true,
+    "sha256": "a4e4bce8b0e5afee915c29388b93d1dea2fa8cb2deca73a1c06f666948cad7c3"
+  },
+  {
+    "path": "tests/test_booking_suggestions.py",
+    "new": false,
+    "sha256": "9b04e8dcaabe0a0710573e8944b04b70d7296ffbe7c7238ac06df1549a87ffeb"
+  },
+  {
+    "path": "tests/test_latency_optimization.py",
+    "new": false,
+    "sha256": "98b3d2751780da90edac7cd2bd2cf27759bbaa67663adae30550883c5506a6d8"
+  },
+  {
+    "path": "tests/test_voice_upgrade.py",
+    "new": false,
+    "sha256": "a4fb9f01c953166488597a332385334795c54b8092eaa12b227ced9646ffd85e"
+  },
+  {
+    "path": "docs/AGENT_RESILIENCE.md",
+    "new": false,
+    "sha256": "2f4ba99857e7b6778aace816c818702a42797a2bb84b34f3be987671361022dd"
+  },
+  {
+    "path": "docs/ARCHITECTURE.md",
+    "new": false,
+    "sha256": "162c0e1b1a19a8fab977e8fb4da4f36e4be765427bc9e218f2db2cf13f984f68"
+  },
+  {
+    "path": "docs/BOOKING_COMPLETION.md",
+    "new": true,
+    "sha256": "84309362025e315106b46919619adcf035c20d71f59a1103fa6bc3d4ea2cda0b"
+  },
+  {
+    "path": "docs/REPO_GUIDE.md",
+    "new": false,
+    "sha256": "1a2b9ebac04c39fd9eb13cfbf07fcb2b699acd17b727efe3cdefa8d2c6df5c17"
+  },
+  {
+    "path": "docs/TEXT_ROBUSTNESS.md",
+    "new": false,
+    "sha256": "cc6723b8b81066ffee62e8b0c77c848bf99acccf40089e92a09b5c6b15ab2671"
+  },
+  {
+    "path": "docs/VOICE_UPGRADE.md",
+    "new": false,
+    "sha256": "b478ed953e951dd150c10f85d72faeb709fca4db392f20f9644afb665c46c8bf"
+  },
+  {
+    "path": "docs/changes/2026-10-16-1229-sua-chot-booking-dia-chi-toan-quoc.md",
+    "new": true,
+    "sha256": "0158a1814f6894df3eab6aeb3ea5eb6000dc5445f6f246895bff9fd00f9dc787"
+  },
+  {
+    "path": "scripts/rerun_live_15.py",
+    "new": true,
+    "sha256": "0acfa2e6604085630cd3d27e7cf7dbfe651f7b0722187f72083bdb6b7cadae87"
+  },
+  {
+    "path": "README.md",
+    "new": false,
+    "sha256": "6a7df57f098f4f8c17e09a7ecb892f5277bc9129a94d84dbddd251a9b5bcfdb5"
+  }
+]

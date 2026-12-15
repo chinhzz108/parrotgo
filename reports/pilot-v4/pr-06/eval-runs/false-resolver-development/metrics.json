@@ -1,0 +1,257 @@
+{
+  "meta": {
+    "schema_version": 1,
+    "git": {
+      "commit": "a01377955961b7e96a1ee0edc25d4db65ac85c5e",
+      "dirty": true
+    },
+    "mode": {
+      "map_mode": "mock",
+      "llm_mode": "mock",
+      "rag": "disabled"
+    },
+    "stage": "resolver",
+    "split": "development",
+    "dataset": {
+      "path": "eval/address/cases.example.jsonl",
+      "sha256": "59b54efa4b840f1362b6197a2c8b0a662c35c9ce497ca72409a4d092d1ee721b",
+      "synthetic_cases": 15,
+      "invalid_rows": []
+    },
+    "generated_at": "2026-10-16T02:47:22+0700",
+    "confidence_note": "No calibrated probability exists; 'confident' = extracted without asking."
+  },
+  "overall": {
+    "cases": 15,
+    "with_ground_truth": 15,
+    "missing_ground_truth": 0,
+    "source_recall_at_1": {
+      "value": 0.5556,
+      "numerator": 5,
+      "denominator": 9
+    },
+    "source_recall_at_5": {
+      "value": 0.5556,
+      "numerator": 5,
+      "denominator": 9
+    },
+    "ranking_top1_accuracy": {
+      "value": 0.5556,
+      "numerator": 5,
+      "denominator": 9
+    },
+    "ranking_top5_accuracy": {
+      "value": 0.5556,
+      "numerator": 5,
+      "denominator": 9
+    },
+    "poi_category_mismatch_rate": {
+      "value": null,
+      "numerator": 0,
+      "denominator": 0,
+      "not_evaluable": 15
+    },
+    "house_number_mismatch_rate": {
+      "value": null,
+      "numerator": 0,
+      "denominator": 0,
+      "not_evaluable": 15
+    },
+    "entrance_mismatch_rate": {
+      "value": null,
+      "numerator": 0,
+      "denominator": 0,
+      "not_evaluable": 15
+    },
+    "false_confident_match_rate": {
+      "value": 0.25,
+      "numerator": 1,
+      "denominator": 4
+    },
+    "unnecessary_clarification_rate": {
+      "value": 0.0,
+      "numerator": 0,
+      "denominator": 5
+    },
+    "single_candidate_confirmation_rate": {
+      "value": 0.2222,
+      "numerator": 2,
+      "denominator": 9
+    },
+    "readback_missing_place_name_rate": {
+      "value": 0.5,
+      "numerator": 2,
+      "denominator": 4,
+      "not_evaluable": 11
+    },
+    "e2e_verified_address_accuracy_simulated": {
+      "value": 0.4667,
+      "numerator": 7,
+      "denominator": 15
+    },
+    "query_dropped_house_number": 3,
+    "query_extraction_errors": 0,
+    "outcomes": {
+      "retrieval_miss": 4,
+      "correct_resolution": 3,
+      "confirmation_requested": 2,
+      "correct_clarification": 3,
+      "false_confident_match": 1,
+      "correct_rejection": 2
+    }
+  },
+  "by_split": {
+    "development": {
+      "cases": 15,
+      "with_ground_truth": 15,
+      "missing_ground_truth": 0,
+      "source_recall_at_1": {
+        "value": 0.5556,
+        "numerator": 5,
+        "denominator": 9
+      },
+      "source_recall_at_5": {
+        "value": 0.5556,
+        "numerator": 5,
+        "denominator": 9
+      },
+      "ranking_top1_accuracy": {
+        "value": 0.5556,
+        "numerator": 5,
+        "denominator": 9
+      },
+      "ranking_top5_accuracy": {
+        "value": 0.5556,
+        "numerator": 5,
+        "denominator": 9
+      },
+      "poi_category_mismatch_rate": {
+        "value": null,
+        "numerator": 0,
+        "denominator": 0,
+        "not_evaluable": 15
+      },
+      "house_number_mismatch_rate": {
+        "value": null,
+        "numerator": 0,
+        "denominator": 0,
+        "not_evaluable": 15
+      },
+      "entrance_mismatch_rate": {
+        "value": null,
+        "numerator": 0,
+        "denominator": 0,
+        "not_evaluable": 15
+      },
+      "false_confident_match_rate": {
+        "value": 0.25,
+        "numerator": 1,
+        "denominator": 4
+      },
+      "unnecessary_clarification_rate": {
+        "value": 0.0,
+        "numerator": 0,
+        "denominator": 5
+      },
+      "single_candidate_confirmation_rate": {
+        "value": 0.2222,
+        "numerator": 2,
+        "denominator": 9
+      },
+      "readback_missing_place_name_rate": {
+        "value": 0.5,
+        "numerator": 2,
+        "denominator": 4,
+        "not_evaluable": 11
+      },
+      "e2e_verified_address_accuracy_simulated": {
+        "value": 0.4667,
+        "numerator": 7,
+        "denominator": 15
+      },
+      "query_dropped_house_number": 3,
+      "query_extraction_errors": 0,
+      "outcomes": {
+        "retrieval_miss": 4,
+        "correct_resolution": 3,
+        "confirmation_requested": 2,
+        "correct_clarification": 3,
+        "false_confident_match": 1,
+        "correct_rejection": 2
+      }
+    },
+    "holdout": {
+      "cases": 0,
+      "with_ground_truth": 0,
+      "missing_ground_truth": 0,
+      "source_recall_at_1": {
+        "value": null,
+        "numerator": 0,
+        "denominator": 0
+      },
+      "source_recall_at_5": {
+        "value": null,
+        "numerator": 0,
+        "denominator": 0
+      },
+      "ranking_top1_accuracy": {
+        "value": null,
+        "numerator": 0,
+        "denominator": 0
+      },
+      "ranking_top5_accuracy": {
+        "value": null,
+        "numerator": 0,
+        "denominator": 0
+      },
+      "poi_category_mismatch_rate": {
+        "value": null,
+        "numerator": 0,
+        "denominator": 0,
+        "not_evaluable": 0
+      },
+      "house_number_mismatch_rate": {
+        "value": null,
+        "numerator": 0,
+        "denominator": 0,
+        "not_evaluable": 0
+      },
+      "entrance_mismatch_rate": {
+        "value": null,
+        "numerator": 0,
+        "denominator": 0,
+        "not_evaluable": 0
+      },
+      "false_confident_match_rate": {
+        "value": null,
+        "numerator": 0,
+        "denominator": 0
+      },
+      "unnecessary_clarification_rate": {
+        "value": null,
+        "numerator": 0,
+        "denominator": 0
+      },
+      "single_candidate_confirmation_rate": {
+        "value": null,
+        "numerator": 0,
+        "denominator": 0
+      },
+      "readback_missing_place_name_rate": {
+        "value": null,
+        "numerator": 0,
+        "denominator": 0,
+        "not_evaluable": 0
+      },
+      "e2e_verified_address_accuracy_simulated": {
+        "value": null,
+        "numerator": 0,
+        "denominator": 0
+      },
+      "query_dropped_house_number": 0,
+      "query_extraction_errors": 0,
+      "outcomes": {}
+    }
+  },
+  "holdout_policy": "holdout is report-only; select_tuning_cases() rejects it"
+}

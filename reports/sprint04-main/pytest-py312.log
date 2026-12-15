@@ -1,0 +1,2 @@
+FAILED tests/test_loc01_location_bilingual.py::test_U_english_guest_stays_in_english_for_following_questions
+1 failed, 1549 passed in 72.36s (0:01:12)

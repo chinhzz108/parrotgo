@@ -1,0 +1,338 @@
+{
+  "ai_files": [
+    {
+      "path": "src/cli/runner.py",
+      "lines": 330,
+      "functions": 11
+    },
+    {
+      "path": "src/config.py",
+      "lines": 168,
+      "functions": 4
+    },
+    {
+      "path": "src/core/__init__.py",
+      "lines": 1,
+      "functions": 0
+    },
+    {
+      "path": "src/core/edges.py",
+      "lines": 30,
+      "functions": 3
+    },
+    {
+      "path": "src/core/graph.py",
+      "lines": 82,
+      "functions": 1
+    },
+    {
+      "path": "src/core/nodes/__init__.py",
+      "lines": 1,
+      "functions": 0
+    },
+    {
+      "path": "src/core/nodes/action_policy.py",
+      "lines": 183,
+      "functions": 2
+    },
+    {
+      "path": "src/core/nodes/extractor.py",
+      "lines": 77,
+      "functions": 2
+    },
+    {
+      "path": "src/core/nodes/map_service.py",
+      "lines": 74,
+      "functions": 2
+    },
+    {
+      "path": "src/core/nodes/persistence.py",
+      "lines": 55,
+      "functions": 1
+    },
+    {
+      "path": "src/core/nodes/qa_dispatcher.py",
+      "lines": 17,
+      "functions": 1
+    },
+    {
+      "path": "src/core/nodes/response_synthesizer.py",
+      "lines": 98,
+      "functions": 2
+    },
+    {
+      "path": "src/core/nodes/session_init.py",
+      "lines": 62,
+      "functions": 1
+    },
+    {
+      "path": "src/core/nodes/state_reducer.py",
+      "lines": 283,
+      "functions": 3
+    },
+    {
+      "path": "src/core/state.py",
+      "lines": 335,
+      "functions": 5
+    },
+    {
+      "path": "src/core/time_utils.py",
+      "lines": 159,
+      "functions": 8
+    },
+    {
+      "path": "src/core/validators.py",
+      "lines": 402,
+      "functions": 15
+    },
+    {
+      "path": "src/db/chroma_client.py",
+      "lines": 323,
+      "functions": 11
+    },
+    {
+      "path": "src/db/in_memory_cache.py",
+      "lines": 768,
+      "functions": 23
+    },
+    {
+      "path": "src/db/sqlite_manager.py",
+      "lines": 486,
+      "functions": 10
+    },
+    {
+      "path": "src/livekit_agent.py",
+      "lines": 379,
+      "functions": 17
+    },
+    {
+      "path": "src/rag_server.py",
+      "lines": 61,
+      "functions": 5
+    },
+    {
+      "path": "src/services/__init__.py",
+      "lines": 1,
+      "functions": 0
+    },
+    {
+      "path": "src/services/address_dialogue.py",
+      "lines": 118,
+      "functions": 3
+    },
+    {
+      "path": "src/services/address_inputs.py",
+      "lines": 56,
+      "functions": 1
+    },
+    {
+      "path": "src/services/address_refinement.py",
+      "lines": 114,
+      "functions": 3
+    },
+    {
+      "path": "src/services/admin_normalizer.py",
+      "lines": 204,
+      "functions": 4
+    },
+    {
+      "path": "src/services/admission.py",
+      "lines": 67,
+      "functions": 7
+    },
+    {
+      "path": "src/services/booking_suggestions.py",
+      "lines": 209,
+      "functions": 9
+    },
+    {
+      "path": "src/services/driver_address.py",
+      "lines": 113,
+      "functions": 7
+    },
+    {
+      "path": "src/services/embedding_adapter.py",
+      "lines": 94,
+      "functions": 6
+    },
+    {
+      "path": "src/services/fast_extract.py",
+      "lines": 50,
+      "functions": 1
+    },
+    {
+      "path": "src/services/latency.py",
+      "lines": 60,
+      "functions": 6
+    },
+    {
+      "path": "src/services/llm_extractor.py",
+      "lines": 59,
+      "functions": 0
+    },
+    {
+      "path": "src/services/map_execution.py",
+      "lines": 14,
+      "functions": 1
+    },
+    {
+      "path": "src/services/map_resolver.py",
+      "lines": 189,
+      "functions": 5
+    },
+    {
+      "path": "src/services/maps/__init__.py",
+      "lines": 1,
+      "functions": 0
+    },
+    {
+      "path": "src/services/maps/candidates.py",
+      "lines": 218,
+      "functions": 6
+    },
+    {
+      "path": "src/services/maps/client.py",
+      "lines": 250,
+      "functions": 4
+    },
+    {
+      "path": "src/services/maps/fixtures.py",
+      "lines": 273,
+      "functions": 0
+    },
+    {
+      "path": "src/services/maps/normalization.py",
+      "lines": 186,
+      "functions": 10
+    },
+    {
+      "path": "src/services/nlu/__init__.py",
+      "lines": 1,
+      "functions": 0
+    },
+    {
+      "path": "src/services/nlu/errors.py",
+      "lines": 23,
+      "functions": 2
+    },
+    {
+      "path": "src/services/nlu/extractor.py",
+      "lines": 107,
+      "functions": 3
+    },
+    {
+      "path": "src/services/nlu/mock.py",
+      "lines": 363,
+      "functions": 3
+    },
+    {
+      "path": "src/services/nlu/prompt.py",
+      "lines": 115,
+      "functions": 3
+    },
+    {
+      "path": "src/services/nlu/providers.py",
+      "lines": 258,
+      "functions": 2
+    },
+    {
+      "path": "src/services/nlu/rules.py",
+      "lines": 297,
+      "functions": 8
+    },
+    {
+      "path": "src/services/outing.py",
+      "lines": 104,
+      "functions": 4
+    },
+    {
+      "path": "src/services/provider_clients.py",
+      "lines": 45,
+      "functions": 2
+    },
+    {
+      "path": "src/services/qa_dispatcher.py",
+      "lines": 408,
+      "functions": 8
+    },
+    {
+      "path": "src/services/rag_client.py",
+      "lines": 32,
+      "functions": 2
+    },
+    {
+      "path": "src/services/rag_runtime.py",
+      "lines": 201,
+      "functions": 11
+    },
+    {
+      "path": "src/services/response_planner.py",
+      "lines": 148,
+      "functions": 5
+    },
+    {
+      "path": "src/services/service_area.py",
+      "lines": 76,
+      "functions": 7
+    },
+    {
+      "path": "src/services/stt_aliases.py",
+      "lines": 101,
+      "functions": 5
+    },
+    {
+      "path": "src/services/templates.py",
+      "lines": 407,
+      "functions": 15
+    },
+    {
+      "path": "src/services/ttl_cache.py",
+      "lines": 60,
+      "functions": 5
+    },
+    {
+      "path": "src/services/utterance.py",
+      "lines": 104,
+      "functions": 7
+    },
+    {
+      "path": "src/services/vehicle_advice.py",
+      "lines": 118,
+      "functions": 7
+    },
+    {
+      "path": "src/services/vehicle_policy.py",
+      "lines": 51,
+      "functions": 2
+    },
+    {
+      "path": "src/services/vietmap_client.py",
+      "lines": 63,
+      "functions": 0
+    },
+    {
+      "path": "src/services/vietmap_v4.py",
+      "lines": 170,
+      "functions": 7
+    },
+    {
+      "path": "src/services/voice_controller.py",
+      "lines": 582,
+      "functions": 40
+    },
+    {
+      "path": "src/services/voice_tuning.py",
+      "lines": 18,
+      "functions": 1
+    }
+  ],
+  "other_scope": [
+    "src/services/dashboard_voice.py",
+    "src/services/dashboard_text.py",
+    "src/web/static/js/app.js",
+    "src/web/runtime.py",
+    "src/web/routes/sessions.py",
+    "src/web/routes/livekit.py",
+    "src/web/routes/tts.py"
+  ]
+}

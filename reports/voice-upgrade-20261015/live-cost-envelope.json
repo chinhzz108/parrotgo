@@ -1,0 +1,21 @@
+{
+  "status": "pending_customer_budget_approval",
+  "usage_envelope": {
+    "turns": 480,
+    "stt_hours": 2.0,
+    "tts_characters": 576000,
+    "llm_input_tokens": 1680000,
+    "llm_output_tokens": 240000,
+    "map_requests": 2880
+  },
+  "reserve_multiplier": 1.25,
+  "rates": {
+    "stt_hour": null,
+    "tts_million_chars": null,
+    "llm_million_input": null,
+    "llm_million_output": null,
+    "map_request": null
+  },
+  "estimated_total": null,
+  "notes": "Use deployment billing rates/region/currency; no free-tier assumption. This calculator never authorizes or starts live calls."
+}

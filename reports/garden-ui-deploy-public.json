@@ -1,0 +1,87 @@
+{
+  "https://c4-app-t016.parrotgo.me/": {
+    "status": 200,
+    "sha256": "967b8ed50b7b29f63cf7486951260ed78c5964804a15da8d5b2b570ee0c1e8e8"
+  },
+  "https://c4-app-t016.parrotgo.me/static/css/landing.css?v=20261016_garden_v1": {
+    "status": 200,
+    "bytes": 18255,
+    "sha256": "f47ddb97186f11175fd91b51220de3253731c8bcbf851ace88958c1e95422b7c"
+  },
+  "https://c4-app-t016.parrotgo.me/static/images/apple-touch-icon.png": {
+    "status": 200,
+    "bytes": 6905,
+    "sha256": "abb51e5f90d5252ce66d155d57f865fc1d59a09f3e18570b42f1855453051a93"
+  },
+  "https://c4-app-t016.parrotgo.me/static/images/favicon.ico": {
+    "status": 200,
+    "bytes": 25327,
+    "sha256": "ceae425e85e865f7cf9f9f3253e3ee7b9f77e44ec044f9c9f9810bbf2aef7d08"
+  },
+  "https://c4-app-t016.parrotgo.me/static/images/parrotgo-logo.svg": {
+    "status": 200,
+    "bytes": 410,
+    "sha256": "f9a9bc009e5b2355c031a00ad02076bee938a9a44dd5e3649c4c85e4af97c102"
+  },
+  "https://call.parrotgo.me/": {
+    "status": 200,
+    "sha256": "bcc0746d69f2426957ab3ffda2d01274cd46f6b798c3956ff15e7fcd415a0514"
+  },
+  "https://call.parrotgo.me/static/css/style.css?v=20261014_ui_v5": {
+    "status": 200,
+    "bytes": 14832,
+    "sha256": "8b6f4a4ded5f93fb67af36a96f66e39ad8f0d5895aa2499ad5c8bc240cf15a4c"
+  },
+  "https://call.parrotgo.me/static/css/ui-refresh.css?v=20261016_garden_v1": {
+    "status": 200,
+    "bytes": 21527,
+    "sha256": "3efae34d7242c5a6b52787042c36e772a4cbc648fb60f3793367fe7d63f4acef"
+  },
+  "https://call.parrotgo.me/static/images/apple-touch-icon.png": {
+    "status": 200,
+    "bytes": 6905,
+    "sha256": "abb51e5f90d5252ce66d155d57f865fc1d59a09f3e18570b42f1855453051a93"
+  },
+  "https://call.parrotgo.me/static/images/favicon.ico": {
+    "status": 200,
+    "bytes": 25327,
+    "sha256": "ceae425e85e865f7cf9f9f3253e3ee7b9f77e44ec044f9c9f9810bbf2aef7d08"
+  },
+  "https://call.parrotgo.me/static/images/google-logo.svg": {
+    "status": 200,
+    "bytes": 742,
+    "sha256": "ed9087d76cdc6d1c53698f6068f79872e77e87c8d012c0cfdad13b05b6ccb37c"
+  },
+  "https://call.parrotgo.me/static/images/parrotgo-logo.svg": {
+    "status": 200,
+    "bytes": 410,
+    "sha256": "f9a9bc009e5b2355c031a00ad02076bee938a9a44dd5e3649c4c85e4af97c102"
+  },
+  "https://call.parrotgo.me/static/js/app.js?v=20261016_booking_result_v1": {
+    "status": 200,
+    "bytes": 47160,
+    "sha256": "9fd4f8692c9cef90cd9e5ef80c2386b0391dfaf60cf1a8e4c2d853c78e7544b4"
+  },
+  "https://call.parrotgo.me/static/js/customer_account.js?v=20261015_contact_v1": {
+    "status": 200,
+    "bytes": 7929,
+    "sha256": "bb801ee456ce57fd85e085321db6924e9c6ea58c79007fbf718f37b080f273a6"
+  },
+  "https://call.parrotgo.me/static/js/dashboard_customer.js?v=20261014_ui_v5": {
+    "status": 200,
+    "bytes": 7382,
+    "sha256": "063d9429fe7c2d912971466c53e69de4065d159e0b5bd8433adddf8ae6b6276d"
+  },
+  "https://call.parrotgo.me/api/health": {
+    "status": 200
+  },
+  "https://dashboard.parrotgo.me/": {
+    "status": 200
+  },
+  "https://call.parrotgo.me/dashboard": {
+    "status": 404
+  },
+  "https://c4-app-t016.parrotgo.me/api/health": {
+    "status": 404
+  }
+}

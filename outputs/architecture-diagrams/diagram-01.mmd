@@ -1,0 +1,54 @@
+flowchart TB
+    subgraph Client["Client — trình duyệt"]
+        UI["LiveKit UI<br/>index.html + app.js"]
+        DEMO["Web demo<br/>demo.html + Web Speech API"]
+    end
+    subgraph APIProcess["Backend — FastAPI process"]
+        HTTP["HTTP API<br/>calls / chat / quotes / drafts / bookings"]
+        TOKEN["LiveKit token service<br/>room JWT + session API"]
+        CORE["Core<br/>core_func + LangGraph 6 node"]
+        LLM["LLM module<br/>Extractor + hybrid Planner"]
+        TOOL["Tool module<br/>Map / Fare / Booking"]
+        SERVICES["Domain + Services<br/>pricing, validation, gateways"]
+        MEM[("MemorySaver<br/>hội thoại trong RAM")]
+        DB[("SQLite VoiceStore<br/>call / quote / draft / booking")]
+        SIM["Demo graph<br/>demo_tools=True"]
+    end
+    subgraph VoiceProcess["Voice service — process riêng"]
+        WORKER["LiveKit Worker<br/>AgentSession + RoomIO + Silero VAD"]
+        ADAPTER["Speech adapter<br/>transcript cuối → Core API"]
+        WCORE["Core + LLM + Tool modules<br/>import vào worker"]
+        WMEM[("MemorySaver riêng<br/>state trong worker")]
+    end
+    LK["LiveKit Server / Cloud<br/>SFU, WebRTC, DataChannel"]
+    AZURE["Azure Speech<br/>STT + TTS"]
+    PROVIDER["LLM API / gateway<br/>Structured Outputs"]
+    MAP["VIETMAP / gateway<br/>Geocoding + Routing"]
+    DISPATCH["Dispatch gateway<br/>create + idempotency lookup"]
+
+    UI -->|"HTTP + session token"| HTTP
+    UI <-->|"WebRTC audio + data"| LK
+    DEMO -->|"HTTP voice-turn"| HTTP
+    HTTP --> TOKEN
+    HTTP -->|"chat"| CORE
+    HTTP -->|"voice-turn"| SIM
+    HTTP --> DB
+    SIM --> LLM
+    CORE --> MEM
+    CORE --> LLM
+    CORE --> TOOL
+    LLM --> PROVIDER
+    TOOL --> SERVICES
+    TOOL -->|"Fare / Booking HTTP"| HTTP
+    HTTP --> SERVICES
+    SERVICES --> MAP
+    SERVICES --> DISPATCH
+    WORKER <-->|"audio + data"| LK
+    WORKER <-->|"STT / TTS"| AZURE
+    WORKER --> ADAPTER
+    ADAPTER -->|"Python call trong worker"| WCORE
+    WCORE --> WMEM
+    WCORE --> PROVIDER
+    WCORE -->|"MapTool / Geocoding"| MAP
+    WCORE -.->|"Fare / Booking qua ToolRuntime"| HTTP
+    HTTP -->|"TTS tùy chọn của demo"| AZURE

@@ -1,0 +1,474 @@
+{
+  "two_questions_then_yes": [
+    {
+      "input": "Có 5 người thì đi xe nào?",
+      "response": "Dạ với 5 người, mình có thể đi ô tô bảy chỗ, tối đa 7 hành khách ạ. Điểm đón của mình là 120 Lê Duẩn, Hà Nội, đúng không ạ?",
+      "intents": [
+        "ask_question"
+      ],
+      "updates": [],
+      "qa": {
+        "category": "static_faq",
+        "success": true,
+        "answer_text": "Dạ với 5 người, mình có thể đi ô tô bảy chỗ, tối đa 7 hành khách ạ.",
+        "source": "vehicle_capacity_config",
+        "metadata": {
+          "type": "vehicle_advice",
+          "answered_vehicles": [
+            "oto_7_cho"
+          ],
+          "suitable_vehicles": [
+            "oto_7_cho"
+          ],
+          "advice_passengers": 5,
+          "suggestion_eligible": true,
+          "answers": [
+            {
+              "category": "static_faq",
+              "success": true,
+              "answer_text": "Dạ với 5 người, mình có thể đi ô tô bảy chỗ, tối đa 7 hành khách ạ.",
+              "source": "vehicle_capacity_config",
+              "metadata": {
+                "type": "vehicle_advice",
+                "answered_vehicles": [
+                  "oto_7_cho"
+                ],
+                "suitable_vehicles": [
+                  "oto_7_cho"
+                ],
+                "advice_passengers": 5,
+                "suggestion_eligible": true
+              },
+              "question": "Có 5 người thì đi xe nào?"
+            }
+          ]
+        },
+        "question": "Có 5 người thì đi xe nào?"
+      },
+      "suggestion": null,
+      "action": {
+        "action_type": "confirm_slots",
+        "target_slots": [
+          "pickup"
+        ],
+        "metadata": {
+          "type": "proposed_address",
+          "has_pending_suggestion": false
+        }
+      }
+    },
+    {
+      "input": "Vâng",
+      "response": "Dạ em đã ghi nhận điểm đón tại 120 Lê Duẩn rồi ạ. Mình muốn xe chở đến đâu ạ?",
+      "intents": [
+        "confirm"
+      ],
+      "updates": [],
+      "qa": null,
+      "suggestion": null,
+      "action": {
+        "action_type": "ask_slot",
+        "target_slots": [
+          "destination"
+        ],
+        "metadata": {
+          "has_pending_suggestion": false
+        }
+      }
+    }
+  ],
+  "repeat": [
+    {
+      "input": "Có 5 người thì đi xe nào?",
+      "response": "Dạ với 5 người, mình có thể đi ô tô bảy chỗ, tối đa 7 hành khách ạ. Điểm đón của mình là 120 Lê Duẩn, Hà Nội, đúng không ạ?",
+      "intents": [
+        "ask_question"
+      ],
+      "updates": [],
+      "qa": {
+        "category": "static_faq",
+        "success": true,
+        "answer_text": "Dạ với 5 người, mình có thể đi ô tô bảy chỗ, tối đa 7 hành khách ạ.",
+        "source": "vehicle_capacity_config",
+        "metadata": {
+          "type": "vehicle_advice",
+          "answered_vehicles": [
+            "oto_7_cho"
+          ],
+          "suitable_vehicles": [
+            "oto_7_cho"
+          ],
+          "advice_passengers": 5,
+          "suggestion_eligible": true,
+          "answers": [
+            {
+              "category": "static_faq",
+              "success": true,
+              "answer_text": "Dạ với 5 người, mình có thể đi ô tô bảy chỗ, tối đa 7 hành khách ạ.",
+              "source": "vehicle_capacity_config",
+              "metadata": {
+                "type": "vehicle_advice",
+                "answered_vehicles": [
+                  "oto_7_cho"
+                ],
+                "suitable_vehicles": [
+                  "oto_7_cho"
+                ],
+                "advice_passengers": 5,
+                "suggestion_eligible": true
+              },
+              "question": "Có 5 người thì đi xe nào?"
+            }
+          ]
+        },
+        "question": "Có 5 người thì đi xe nào?"
+      },
+      "suggestion": null,
+      "action": {
+        "action_type": "confirm_slots",
+        "target_slots": [
+          "pickup"
+        ],
+        "metadata": {
+          "type": "proposed_address",
+          "has_pending_suggestion": false
+        }
+      }
+    },
+    {
+      "input": "Nói lại giúp tôi",
+      "response": "Điểm đón của mình là 120 Lê Duẩn, Hà Nội, đúng không ạ?",
+      "intents": [
+        "repeat_request"
+      ],
+      "updates": [],
+      "qa": null,
+      "suggestion": null,
+      "action": {
+        "action_type": "confirm_slots",
+        "target_slots": [
+          "pickup"
+        ],
+        "metadata": {
+          "type": "proposed_address",
+          "has_pending_suggestion": false
+        }
+      }
+    }
+  ],
+  "multiple_state_questions": [
+    {
+      "input": "Điểm đón ở đâu và giờ đón lúc mấy giờ?",
+      "response": "Dạ mình chưa cung cấp điểm đón ạ. Dạ thời gian mình đã chọn là thời gian đón chưa xác định ạ. Dạ mình cho em xin địa chỉ hoặc mốc cụ thể nơi đón ạ?",
+      "intents": [
+        "ask_question"
+      ],
+      "updates": [],
+      "qa": {
+        "category": "static_faq",
+        "success": true,
+        "answer_text": "Dạ mình chưa cung cấp điểm đón ạ. Dạ thời gian mình đã chọn là thời gian đón chưa xác định ạ.",
+        "source": "multi_question",
+        "metadata": {
+          "answers": [
+            {
+              "category": "session_state",
+              "success": true,
+              "answer_text": "Dạ mình chưa cung cấp điểm đón ạ.",
+              "source": "session_state",
+              "metadata": {
+                "slot": "pickup"
+              },
+              "question": "Điểm đón ở đâu"
+            },
+            {
+              "category": "session_state",
+              "success": true,
+              "answer_text": "Dạ thời gian mình đã chọn là thời gian đón chưa xác định ạ.",
+              "source": "session_state",
+              "metadata": {
+                "slot": "pickup_time"
+              },
+              "question": "giờ đón lúc mấy giờ?"
+            }
+          ],
+          "answered_vehicles": []
+        }
+      },
+      "suggestion": null,
+      "action": {
+        "action_type": "ask_slot",
+        "target_slots": [
+          "pickup"
+        ],
+        "metadata": {
+          "has_pending_suggestion": false
+        }
+      }
+    }
+  ],
+  "multiple_domains": [
+    {
+      "input": "Xe 4 chỗ chở mấy người và chuyến đi mất bao lâu?",
+      "response": "Dạ ô tô bốn chỗ tối đa 4 hành khách ạ. Dạ hiện tại em chưa ước tính được quãng đường và thời gian cho tuyến này ạ. Dạ mình cho em xin địa chỉ hoặc mốc cụ thể nơi đón ạ?",
+      "intents": [
+        "ask_question"
+      ],
+      "updates": [],
+      "qa": {
+        "category": "static_faq",
+        "success": false,
+        "answer_text": "Dạ ô tô bốn chỗ tối đa 4 hành khách ạ. Dạ hiện tại em chưa ước tính được quãng đường và thời gian cho tuyến này ạ.",
+        "source": "multi_question",
+        "metadata": {
+          "answers": [
+            {
+              "category": "static_faq",
+              "success": true,
+              "answer_text": "Dạ ô tô bốn chỗ tối đa 4 hành khách ạ.",
+              "source": "vehicle_capacity_config",
+              "metadata": {
+                "type": "vehicle_advice",
+                "answered_vehicles": [
+                  "oto_4_cho"
+                ],
+                "suitable_vehicles": [
+                  "oto_4_cho"
+                ],
+                "advice_passengers": null,
+                "suggestion_eligible": true
+              },
+              "question": "Xe 4 chỗ chở mấy người"
+            },
+            {
+              "category": "dynamic_tool",
+              "success": false,
+              "answer_text": "Dạ hiện tại em chưa ước tính được quãng đường và thời gian cho tuyến này ạ.",
+              "source": "route_tool",
+              "metadata": {
+                "reason": "missing_coords"
+              },
+              "question": "chuyến đi mất bao lâu?"
+            }
+          ],
+          "answered_vehicles": [
+            "oto_4_cho"
+          ]
+        }
+      },
+      "suggestion": null,
+      "action": {
+        "action_type": "ask_slot",
+        "target_slots": [
+          "pickup"
+        ],
+        "metadata": {
+          "has_pending_suggestion": false
+        }
+      }
+    }
+  ],
+  "question_mark_on_request": [
+    {
+      "input": "Chọn xe 7 chỗ, đón tôi tại Ga Hà Nội được không?",
+      "response": "Dạ có phải mình muốn đón tại Lê Duẩn, Văn Miếu, Hà Nội không ạ?",
+      "intents": [
+        "provide_info"
+      ],
+      "updates": [
+        {
+          "slot_name": "vehicle_type",
+          "value": "oto_7_cho",
+          "source_text": "7 chỗ",
+          "metadata": {
+            "operation": "replace"
+          }
+        },
+        {
+          "slot_name": "pickup",
+          "value": "Ga Hà Nội",
+          "source_text": "Ga Hà Nội",
+          "metadata": {
+            "operation": "replace",
+            "raw_full": "Ga Hà Nội"
+          }
+        }
+      ],
+      "qa": null,
+      "suggestion": null,
+      "action": {
+        "action_type": "confirm_slots",
+        "target_slots": [
+          "pickup"
+        ],
+        "metadata": {
+          "type": "proposed_address",
+          "has_pending_suggestion": false
+        }
+      }
+    }
+  ],
+  "passenger_statement_question": [
+    {
+      "input": "Tôi đi 5 người, xe nào phù hợp?",
+      "response": "Dạ với 5 người, mình có thể đi ô tô bảy chỗ, tối đa 7 hành khách ạ. Dạ mình cho em xin địa chỉ hoặc mốc cụ thể nơi đón ạ?",
+      "intents": [
+        "provide_info",
+        "ask_question"
+      ],
+      "updates": [
+        {
+          "slot_name": "passengers",
+          "value": 5,
+          "source_text": "5 người",
+          "metadata": {
+            "operation": "replace"
+          }
+        }
+      ],
+      "qa": {
+        "category": "static_faq",
+        "success": true,
+        "answer_text": "Dạ với 5 người, mình có thể đi ô tô bảy chỗ, tối đa 7 hành khách ạ.",
+        "source": "vehicle_capacity_config",
+        "metadata": {
+          "type": "vehicle_advice",
+          "answered_vehicles": [
+            "oto_7_cho"
+          ],
+          "suitable_vehicles": [
+            "oto_7_cho"
+          ],
+          "advice_passengers": 5,
+          "suggestion_eligible": true,
+          "answers": [
+            {
+              "category": "static_faq",
+              "success": true,
+              "answer_text": "Dạ với 5 người, mình có thể đi ô tô bảy chỗ, tối đa 7 hành khách ạ.",
+              "source": "vehicle_capacity_config",
+              "metadata": {
+                "type": "vehicle_advice",
+                "answered_vehicles": [
+                  "oto_7_cho"
+                ],
+                "suitable_vehicles": [
+                  "oto_7_cho"
+                ],
+                "advice_passengers": 5,
+                "suggestion_eligible": true
+              },
+              "question": "xe nào phù hợp?"
+            }
+          ]
+        },
+        "question": "xe nào phù hợp?"
+      },
+      "suggestion": null,
+      "action": {
+        "action_type": "ask_slot",
+        "target_slots": [
+          "pickup"
+        ],
+        "metadata": {
+          "has_pending_suggestion": false
+        }
+      }
+    }
+  ],
+  "many_details": [
+    {
+      "input": "Đón tôi tại Ga Hà Nội, đến Bệnh viện E, chọn xe 7 chỗ, đi 5 người, đi ngay, ghi chú có vali, giá bao nhiêu?",
+      "response": "Dạ hiện tại em chưa có thông tin đã xác nhận về quy định này ạ. Điểm đón của mình là Lê Duẩn, Văn Miếu, Hà Nội, đúng không ạ?",
+      "intents": [
+        "provide_info",
+        "ask_question"
+      ],
+      "updates": [
+        {
+          "slot_name": "pickup",
+          "value": "Ga Hà Nội",
+          "source_text": "Ga Hà Nội",
+          "metadata": {
+            "operation": "replace",
+            "raw_full": "Ga Hà Nội"
+          }
+        },
+        {
+          "slot_name": "destination",
+          "value": "Bệnh viện E",
+          "source_text": "Bệnh viện E",
+          "metadata": {
+            "operation": "replace",
+            "raw_full": "Bệnh viện E"
+          }
+        },
+        {
+          "slot_name": "vehicle_type",
+          "value": "oto_7_cho",
+          "source_text": "7 chỗ",
+          "metadata": {
+            "operation": "replace"
+          }
+        },
+        {
+          "slot_name": "passengers",
+          "value": 5,
+          "source_text": "5 người",
+          "metadata": {
+            "operation": "replace"
+          }
+        },
+        {
+          "slot_name": "pickup_time",
+          "value": "now",
+          "source_text": "đi ngay",
+          "metadata": {
+            "operation": "replace"
+          }
+        },
+        {
+          "slot_name": "general_note",
+          "value": "có vali",
+          "source_text": "ghi chú có vali",
+          "metadata": {
+            "operation": "replace"
+          }
+        }
+      ],
+      "qa": {
+        "category": "static_faq",
+        "success": false,
+        "answer_text": "Dạ hiện tại em chưa có thông tin đã xác nhận về quy định này ạ.",
+        "source": "empty_kb",
+        "metadata": {
+          "reason": "no_approved_data",
+          "answers": [
+            {
+              "category": "static_faq",
+              "success": false,
+              "answer_text": "Dạ hiện tại em chưa có thông tin đã xác nhận về quy định này ạ.",
+              "source": "empty_kb",
+              "metadata": {
+                "reason": "no_approved_data"
+              },
+              "question": "giá bao nhiêu?"
+            }
+          ]
+        },
+        "question": "giá bao nhiêu?"
+      },
+      "suggestion": null,
+      "action": {
+        "action_type": "confirm_slots",
+        "target_slots": [
+          "pickup"
+        ],
+        "metadata": {
+          "type": "proposed_address",
+          "has_pending_suggestion": false
+        }
+      }
+    }
+  ]
+}

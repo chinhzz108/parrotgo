@@ -1,0 +1,110 @@
+{
+  "full": [
+    {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "3",
+      "skipped": "0",
+      "tests": "736",
+      "time": "89.440",
+      "timestamp": "2026-10-16T21:44:10.595840+07:00",
+      "hostname": "vanuoc"
+    }
+  ],
+  "full-final": [
+    {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "4",
+      "skipped": "0",
+      "tests": "737",
+      "time": "83.111",
+      "timestamp": "2026-10-16T21:53:55.919591+07:00",
+      "hostname": "vanuoc"
+    }
+  ],
+  "full-ci": [
+    {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "tests": "737",
+      "time": "80.720",
+      "timestamp": "2026-10-16T21:55:45.420888+07:00",
+      "hostname": "vanuoc"
+    }
+  ],
+  "targeted": [
+    {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "2",
+      "skipped": "0",
+      "tests": "87",
+      "time": "18.068",
+      "timestamp": "2026-10-16T21:41:29.839681+07:00",
+      "hostname": "vanuoc"
+    }
+  ],
+  "targeted-final": [
+    {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "tests": "102",
+      "time": "19.613",
+      "timestamp": "2026-10-16T21:46:22.974765+07:00",
+      "hostname": "vanuoc"
+    }
+  ],
+  "admin-extra": [
+    {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "tests": "30",
+      "time": "4.264",
+      "timestamp": "2026-10-16T21:51:17.876724+07:00",
+      "hostname": "vanuoc"
+    }
+  ],
+  "final-delta": [
+    {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "tests": "45",
+      "time": "13.580",
+      "timestamp": "2026-10-16T21:58:07.929979+07:00",
+      "hostname": "vanuoc"
+    }
+  ],
+  "migration-final": [
+    {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "0",
+      "skipped": "0",
+      "tests": "61",
+      "time": "10.809",
+      "timestamp": "2026-10-16T21:59:22.014027+07:00",
+      "hostname": "vanuoc"
+    }
+  ],
+  "baseline-final": [
+    {
+      "name": "pytest",
+      "errors": "0",
+      "failures": "3",
+      "skipped": "0",
+      "tests": "3",
+      "time": "2.408",
+      "timestamp": "2026-10-16T21:47:08.315476+07:00",
+      "hostname": "vanuoc"
+    }
+  ]
+}

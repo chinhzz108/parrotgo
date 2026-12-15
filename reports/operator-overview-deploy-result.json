@@ -1,0 +1,27 @@
+{
+  "phase": "ready",
+  "image": "parrotgo:operator-overview-20261017-0445",
+  "image_id": "sha256:ad247a4bab8622c033358b26a7040a987cad2b5175040df1dd3195a72ecb1eca",
+  "base": "sha256:caa680f80890974d568d63cd6d856795a672484ca96ade95bf59761f6f4bec8a",
+  "backup": "/home/nvuoc/parrotgo-backups/operator-overview-20261017-0445",
+  "public": {
+    "https://dashboard.parrotgo.me/": {
+      "status": 200,
+      "sha256": "fd396851e029c728590fea23c27eaafa6930ba46763e56dd8cc2be7e7be72980"
+    },
+    "https://dashboard.parrotgo.me/static/css/dashboard-refresh.css?v=20261017_operator_overview": {
+      "status": 200,
+      "sha256": "df7146e2b891e1fc2e949558408602a40df43c4f4e761443188253fbd50c6f1a"
+    },
+    "https://dashboard.parrotgo.me/static/js/dashboard_admin.js?v=20261017_operator_overview": {
+      "status": 200,
+      "sha256": "b69e6ea9d9d29ed694da5ba9c09d9ff5132fc1ab793ef93468d10b40c4925555"
+    }
+  },
+  "dashboard_status": 200,
+  "call_and_queue_javascript_unchanged": true,
+  "unrelated_services_preserved": true,
+  "environment_preserved": true,
+  "agent_image": "sha256:caa680f80890974d568d63cd6d856795a672484ca96ade95bf59761f6f4bec8a",
+  "web_health": "healthy"
+}

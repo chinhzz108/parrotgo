@@ -1,0 +1,74 @@
+[
+  {
+    "file": "demo-1.wav",
+    "maxVolumeDb": -3.8
+  },
+  {
+    "file": "demo-2.wav",
+    "maxVolumeDb": -4.1
+  },
+  {
+    "file": "demo-3.wav",
+    "maxVolumeDb": -3.3
+  },
+  {
+    "file": "demo-4.wav",
+    "maxVolumeDb": -3.5
+  },
+  {
+    "file": "s1-intro.wav",
+    "maxVolumeDb": -3.2
+  },
+  {
+    "file": "s2-intro.wav",
+    "maxVolumeDb": -2.8
+  },
+  {
+    "file": "s3-intro.wav",
+    "maxVolumeDb": -3.5
+  },
+  {
+    "file": "s3-outro.wav",
+    "maxVolumeDb": -3.8
+  },
+  {
+    "file": "s4-intro.wav",
+    "maxVolumeDb": -2.9
+  },
+  {
+    "file": "s4-outro.wav",
+    "maxVolumeDb": -3.0
+  },
+  {
+    "file": "s5-intro.wav",
+    "maxVolumeDb": -3.2
+  },
+  {
+    "file": "s5-outro.wav",
+    "maxVolumeDb": -2.6
+  },
+  {
+    "file": "s6-intro.wav",
+    "maxVolumeDb": -4.2
+  },
+  {
+    "file": "s6-outro.wav",
+    "maxVolumeDb": -2.0
+  },
+  {
+    "file": "s7-intro.wav",
+    "maxVolumeDb": -3.1
+  },
+  {
+    "file": "s8-intro.wav",
+    "maxVolumeDb": -3.0
+  },
+  {
+    "file": "s9-intro.wav",
+    "maxVolumeDb": -3.4
+  },
+  {
+    "file": "ambient.m4a",
+    "maxVolumeDb": -32.0
+  }
+]

@@ -1,0 +1,55 @@
+{
+  "checks": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "overflow": false,
+      "playing": 0,
+      "future": 0,
+      "nodes": 0
+    },
+    {
+      "width": 1536,
+      "height": 864,
+      "overflow": false,
+      "playing": 0,
+      "future": 0,
+      "nodes": 0
+    },
+    {
+      "width": 1366,
+      "height": 768,
+      "overflow": false,
+      "playing": 0,
+      "future": 0,
+      "nodes": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "overflow": false,
+      "playing": 0,
+      "future": 0,
+      "nodes": 0
+    },
+    {
+      "width": 320,
+      "height": 740,
+      "overflow": false,
+      "playing": 0,
+      "future": 0,
+      "nodes": 0
+    }
+  ],
+  "scenarios": [
+    "transcript completes",
+    "exclusive playback",
+    "manual pause freezes timeline",
+    "replay resets transcript",
+    "16-second playback returns reply then automatically loops",
+    "reduced motion",
+    "desktop and mobile overflow",
+    "node text fits",
+    "no JavaScript fallback"
+  ]
+}

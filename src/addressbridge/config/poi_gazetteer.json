@@ -1,0 +1,20 @@
+[
+  {
+    "canonical_name": "Vinhomes Ocean Park",
+    "aliases": ["vinhomes ocean park", "ocean park", "vin ocean park"],
+    "administrative_hints": ["Gia Lâm"],
+    "fallback_current_unit_codes": ["00565"]
+  },
+  {
+    "canonical_name": "Times City",
+    "aliases": ["times city", "vinhomes times city"],
+    "administrative_hints": [],
+    "fallback_current_unit_codes": []
+  },
+  {
+    "canonical_name": "Royal City",
+    "aliases": ["royal city", "vinhomes royal city"],
+    "administrative_hints": [],
+    "fallback_current_unit_codes": []
+  }
+]

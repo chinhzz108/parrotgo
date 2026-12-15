@@ -1,0 +1,76 @@
+INFO:     127.0.0.1:65162 - "GET /api/health HTTP/1.1" 200 OK
+======================================================================
+🚀 Đang khởi động ParrotGo Voice Assistant Web Playground
+👉 Mở trình duyệt tại: http://0.0.0.0:8000
+======================================================================
+    INFO:     127.0.0.1:62375 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59759 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59759 - "GET /static/css/style.css?v=20261010_light HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54993 - "GET /static/js/app.js?v=20261011_northern_v4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54993 - "GET /api/health HTTP/1.1" 200 OK
+                     INFO:     127.0.0.1:53640 - "GET / HTTP/1.1" 200 OK
+ INFO:     127.0.0.1:58087 - "GET /static/js/livekit-adapter.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62710 - "GET /static/css/base.css?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59369 - "GET /static/js/api.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50165 - "GET /static/css/customer.css?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61371 - "GET /static/css/operator.css?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51866 - "GET /static/js/mock-data.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58087 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50165 - "GET /static/js/app.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62710 - "GET /static/js/chat.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59369 - "GET /static/js/voice-call.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51866 - "GET /static/js/operator-app.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61371 - "GET /static/js/customer-app.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51866 - "GET /static/css/customer.css?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59369 - "GET /static/js/livekit-adapter.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61371 - "GET /static/css/base.css?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50165 - "GET /static/css/operator.css?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51866 - "GET /static/js/chat.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58087 - "GET /static/js/mock-data.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62710 - "GET /static/js/api.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59369 - "GET /static/css/customer.css?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50165 - "GET /static/js/voice-call.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51866 - "GET /static/js/app.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61371 - "GET /static/js/customer-app.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58087 - "GET /static/js/operator-app.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58087 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53880 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53880 - "GET /static/css/base.css?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56561 - "GET /static/css/customer.css?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61172 - "GET /static/js/livekit-adapter.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55446 - "GET /static/js/api.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52812 - "GET /static/css/operator.css?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56414 - "GET /static/js/mock-data.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53880 - "GET /static/js/chat.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56561 - "GET /static/js/voice-call.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56414 - "GET /static/js/operator-app.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55446 - "GET /static/js/app.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61172 - "GET /static/js/customer-app.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61172 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55446 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:64477 - "POST /api/livekit/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53272 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53272 - "GET /static/css/base.css?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57731 - "GET /static/css/customer.css?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52662 - "GET /static/css/operator.css?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58140 - "GET /static/js/api.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51020 - "GET /static/js/mock-data.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51552 - "GET /static/js/livekit-adapter.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53272 - "GET /static/js/chat.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57731 - "GET /static/js/voice-call.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58140 - "GET /static/js/customer-app.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52662 - "GET /static/js/operator-app.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51020 - "GET /static/js/app.js?v=20261012_integrated HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51020 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51020 - "POST /api/livekit/token HTTP/1.1" 200 OK
+  INFO:     127.0.0.1:63253 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63253 - "GET /static/css/style.css?v=20261010_light HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51366 - "GET /static/js/app.js?v=20261011_northern_v4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63253 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63253 - "POST /api/livekit/token HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50961 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50961 - "GET /static/css/style.css?v=20261010_light HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56514 - "GET /static/js/app.js?v=20261011_northern_v4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56514 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56514 - "POST /api/livekit/token HTTP/1.1" 200 OK
+    

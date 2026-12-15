@@ -1,0 +1,30 @@
+{
+  "passed": 6,
+  "failed": 0,
+  "checks": [
+    {
+      "name": "9 scenes / 27000 contiguous frames",
+      "passed": true
+    },
+    {
+      "name": "4 demo slots / 70 seconds",
+      "passed": true
+    },
+    {
+      "name": "audio assets, duration and captions match timeline",
+      "passed": true
+    },
+    {
+      "name": "local media, fonts, render output and dependencies are ignored",
+      "passed": true
+    },
+    {
+      "name": "source files and lockfile are not ignored",
+      "passed": true
+    },
+    {
+      "name": "no tracked video binaries",
+      "passed": true
+    }
+  ]
+}

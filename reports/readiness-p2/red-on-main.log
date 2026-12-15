@@ -1,0 +1,2 @@
+tests/test_readiness_p2.py on origin/main 00d8f81: 22 failed, 2 passed in 3.04s
+tests/test_dashboard_booking_lifecycle.cjs on origin/main: FAIL

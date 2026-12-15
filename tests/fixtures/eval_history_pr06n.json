@@ -1,0 +1,721 @@
+{
+ "source": "results.jsonl of three exploratory runs (read-only copies of provider views; no key)",
+ "runs": {
+  "exploratory-live-01-development": {
+   "approval": "PARROTGO-VIETMAP-DEV-20261016-02 (4 x 401)",
+   "records": [
+    {
+     "case_id": "cli-regional_word",
+     "split": "development",
+     "address_type": "house_number",
+     "difficulty": "medium",
+     "synthetic": false,
+     "stage": "resolver",
+     "expected_outcome": "clarify",
+     "bot_status": "needs_clarification",
+     "clarification_kind": null,
+     "tool_status": "API_ERROR",
+     "extracted_query": "hẻm 5 ngách 12 phố Tôn Đức Thắng, Hà Nội",
+     "provider_queries": [
+      "hẻm 5 ngách 12 phố Tôn Đức Thắng, Hà Nội"
+     ],
+     "retrieved": [],
+     "selected": null,
+     "presented": [],
+     "flags": [],
+     "expected_rank": null,
+     "presented_rank": null,
+     "outcome": "correct_clarification",
+     "e2e_verified_simulated": false,
+     "evaluation_status": "complete",
+     "evaluation_mode": "exploratory",
+     "provider_requests": 1,
+     "provider_events": [
+      {
+       "endpoint": "autocomplete",
+       "status_code": 401,
+       "latency_ms": 146.34
+      }
+     ]
+    },
+    {
+     "case_id": "cli-generic_chain",
+     "split": "development",
+     "address_type": "chain_branch",
+     "difficulty": "medium",
+     "synthetic": false,
+     "stage": "resolver",
+     "expected_outcome": "clarify",
+     "bot_status": "needs_clarification",
+     "clarification_kind": null,
+     "tool_status": "API_ERROR",
+     "extracted_query": "Vincom",
+     "provider_queries": [
+      "Vincom Center Bà Triệu, Phường Hai Bà Trưng, Hà Nội"
+     ],
+     "retrieved": [
+      {
+       "place_id": "vincom_ba_trieu_hn",
+       "name": "Vincom Center Bà Triệu",
+       "formatted": "Vincom Center Bà Triệu, Phường Hai Bà Trưng, Hà Nội",
+       "coords": null,
+       "category": null,
+       "house_number": null,
+       "ward": "Phường Hai Bà Trưng",
+       "gate_id": null,
+       "source": "catalog"
+      },
+      {
+       "place_id": "vincom_royal_city_hn",
+       "name": "Vincom Mega Mall Royal City",
+       "formatted": "Vincom Mega Mall Royal City, Phường Thanh Xuân, Hà Nội",
+       "coords": null,
+       "category": null,
+       "house_number": null,
+       "ward": "Phường Thanh Xuân",
+       "gate_id": null,
+       "source": "catalog"
+      }
+     ],
+     "selected": null,
+     "presented": [],
+     "flags": [],
+     "expected_rank": null,
+     "presented_rank": null,
+     "outcome": "correct_clarification",
+     "e2e_verified_simulated": false,
+     "evaluation_status": "complete",
+     "evaluation_mode": "exploratory",
+     "provider_requests": 1,
+     "provider_events": [
+      {
+       "endpoint": "autocomplete",
+       "status_code": 401,
+       "latency_ms": 31.7
+      }
+     ]
+    },
+    {
+     "case_id": "cli-ambiguous_city",
+     "split": "development",
+     "address_type": "chain_branch",
+     "difficulty": "medium",
+     "synthetic": false,
+     "stage": "resolver",
+     "expected_outcome": "clarify",
+     "bot_status": "needs_clarification",
+     "clarification_kind": "out_of_area",
+     "tool_status": "NOT_FOUND",
+     "extracted_query": "đường Nguyễn Huệ",
+     "provider_queries": [],
+     "retrieved": [],
+     "selected": null,
+     "presented": [],
+     "flags": [],
+     "expected_rank": null,
+     "presented_rank": null,
+     "outcome": "correct_clarification",
+     "e2e_verified_simulated": false,
+     "evaluation_status": "complete",
+     "evaluation_mode": "exploratory",
+     "provider_requests": 0,
+     "provider_events": []
+    },
+    {
+     "case_id": "cli-building_floor",
+     "split": "development",
+     "address_type": "poi",
+     "difficulty": "medium",
+     "synthetic": false,
+     "stage": "resolver",
+     "expected_outcome": "resolve",
+     "bot_status": "needs_clarification",
+     "clarification_kind": null,
+     "tool_status": "API_ERROR",
+     "extracted_query": "tầng 30 tòa Lotte Center, 54 Liễu Giai, Hà Nội",
+     "provider_queries": [
+      "tầng 30 tòa Lotte Center, 54 Liễu Giai, Hà Nội"
+     ],
+     "retrieved": [],
+     "selected": null,
+     "presented": [],
+     "flags": [],
+     "expected_rank": null,
+     "presented_rank": null,
+     "outcome": "retrieval_miss",
+     "e2e_verified_simulated": false,
+     "evaluation_status": "complete",
+     "evaluation_mode": "exploratory",
+     "provider_requests": 1,
+     "provider_events": [
+      {
+       "endpoint": "autocomplete",
+       "status_code": 401,
+       "latency_ms": 31.29
+      }
+     ]
+    },
+    {
+     "case_id": "cli-fake",
+     "split": "development",
+     "address_type": "poi",
+     "difficulty": "medium",
+     "synthetic": false,
+     "stage": "resolver",
+     "expected_outcome": "not_found",
+     "bot_status": "needs_clarification",
+     "clarification_kind": null,
+     "tool_status": "API_ERROR",
+     "extracted_query": "số 999999 đường Không Tồn Tại XYZ, Hà Nội",
+     "provider_queries": [
+      "số 999999 đường Không Tồn Tại XYZ, Hà Nội"
+     ],
+     "retrieved": [],
+     "selected": null,
+     "presented": [],
+     "flags": [],
+     "expected_rank": null,
+     "presented_rank": null,
+     "outcome": "correct_rejection",
+     "e2e_verified_simulated": true,
+     "evaluation_status": "complete",
+     "evaluation_mode": "exploratory",
+     "provider_requests": 1,
+     "provider_events": [
+      {
+       "endpoint": "autocomplete",
+       "status_code": 401,
+       "latency_ms": 31.58
+      }
+     ]
+    },
+    {
+     "case_id": "cli-conflict",
+     "split": "development",
+     "address_type": "poi",
+     "difficulty": "medium",
+     "synthetic": false,
+     "stage": "resolver",
+     "expected_outcome": "clarify",
+     "bot_status": "needs_clarification",
+     "clarification_kind": "out_of_area",
+     "tool_status": "NOT_FOUND",
+     "extracted_query": "sân bay Nội Bài, Thành phố Hồ Chí Minh",
+     "provider_queries": [],
+     "retrieved": [],
+     "selected": null,
+     "presented": [],
+     "flags": [],
+     "expected_rank": null,
+     "presented_rank": null,
+     "outcome": "correct_clarification",
+     "e2e_verified_simulated": false,
+     "evaluation_status": "complete",
+     "evaluation_mode": "exploratory",
+     "provider_requests": 0,
+     "provider_events": []
+    }
+   ]
+  },
+  "exploratory-auth-smoke-01": {
+   "approval": "PARROTGO-VIETMAP-AUTH-20261016-01 (2 x 200)",
+   "records": [
+    {
+     "case_id": "cli-building_floor",
+     "split": "development",
+     "address_type": "poi",
+     "difficulty": "medium",
+     "synthetic": false,
+     "stage": "resolver",
+     "expected_outcome": "resolve",
+     "bot_status": "extracted",
+     "clarification_kind": null,
+     "tool_status": "SUCCESS",
+     "extracted_query": "tầng 30 tòa Lotte Center, 54 Liễu Giai, Hà Nội",
+     "provider_queries": [
+      "tầng 30 tòa Lotte Center, 54 Liễu Giai, Hà Nội"
+     ],
+     "retrieved": [
+      {
+       "place_id": "vm:ADDRESS:MM00551B035050040B145D035207030C0407501551550D2E42454400122B5414444570F5C2122AD488FA0B157148084607400D645DD4D8BC422D5F8396B44545750F540F0B23595A1157",
+       "name": "Lotte Mart Hà Nội Center Phố Liễu Giai",
+       "formatted": "Lotte Mart Hà Nội Center Phố Liễu Giai, Phường Giảng Võ, Thành phố Hà Nội",
+       "coords": {
+        "lat": 21.032199,
+        "lng": 105.8123834
+       },
+       "category": null,
+       "house_number": null,
+       "ward": "Phường Giảng Võ",
+       "gate_id": null,
+       "source": "provider"
+      }
+     ],
+     "selected": {
+      "place_id": "vm:ADDRESS:MM00551B035050040B145D035207030C0407501551550D2E42454400122B5414444570F5C2122AD488FA0B157148084607400D645DD4D8BC422D5F8396B44545750F540F0B23595A1157",
+      "name": "Lotte Mart Hà Nội Center Phố Liễu Giai",
+      "formatted": "Lotte Mart Hà Nội Center Phố Liễu Giai, Phường Giảng Võ, Thành phố Hà Nội",
+      "coords": {
+       "lat": 21.032199,
+       "lng": 105.8123834
+      },
+      "category": null,
+      "house_number": null,
+      "ward": "Phường Giảng Võ",
+      "gate_id": null,
+      "source": "selected"
+     },
+     "presented": [],
+     "flags": [],
+     "expected_rank": 1,
+     "presented_rank": null,
+     "outcome": "correct_resolution",
+     "readback_name_match": false,
+     "house_number_match": null,
+     "e2e_verified_simulated": true,
+     "evaluation_status": "complete",
+     "evaluation_mode": "exploratory",
+     "provider_requests": 2,
+     "provider_events": [
+      {
+       "endpoint": "autocomplete",
+       "status_code": 200,
+       "latency_ms": 397.56
+      },
+      {
+       "endpoint": "place",
+       "status_code": 200,
+       "latency_ms": 36.18
+      }
+     ]
+    }
+   ]
+  },
+  "exploratory-live-02-development": {
+   "approval": "PARROTGO-VIETMAP-DEV-20261016-03 (7 x 200)",
+   "records": [
+    {
+     "case_id": "cli-regional_word",
+     "split": "development",
+     "address_type": "house_number",
+     "difficulty": "medium",
+     "synthetic": false,
+     "stage": "resolver",
+     "expected_outcome": "clarify",
+     "bot_status": "needs_clarification",
+     "clarification_kind": "distinguish",
+     "tool_status": "AMBIGUOUS",
+     "extracted_query": "hẻm 5 ngách 12 phố Tôn Đức Thắng, Hà Nội",
+     "provider_queries": [
+      "hẻm 5 ngách 12 phố Tôn Đức Thắng, Hà Nội"
+     ],
+     "retrieved": [
+      {
+       "place_id": "vm:ADDRESS:MM00551B0351540702185F095302181A0D06501A52500F5B1408095C0B5F0E570245685E8389F51567A0D65B12E9F6D3D99B4E14615D8297CD0F51427BF5B30B122B5C878ADA4D164F123540D2D8F35612798789CF126A5DF6940E0D2AA2964263D08BFC5B5D73075C165D",
+       "name": "12 Phố Tôn Đức Thắng Văn Miếu - Quốc Tử Giám Hà Nội",
+       "formatted": "12 Phố Tôn Đức Thắng Văn Miếu - Quốc Tử Giám Hà Nội, Phường Văn Miếu-Quốc Tử Giám, Thành phố Hà Nội",
+       "coords": null,
+       "category": null,
+       "house_number": null,
+       "ward": "Phường Văn Miếu-Quốc Tử Giám",
+       "gate_id": null,
+       "source": "provider"
+      },
+      {
+       "place_id": "auto:RAkPYDcwcHd5XFBQVx9RA1ECGFZRAVAVBFZWB1AEAlVTCFMACwAGUFEEAQscBQoEBBkBVAVUT1MDDlAdU1IGCgMDBwJTW1MBVlQOYwuDjqMNMvHWXA3wpdTYhAFBYgrMi58LVV0OVAFLCARWBF0GB1pbDAsUXwtaCRwEABtbHlBZBFcWd1EJQQMOXQ",
+       "name": "Phố Tôn Đức Thắng",
+       "formatted": "Phố Tôn Đức Thắng Phường Văn Miếu-Quốc Tử Giám, Thành phố Hà Nội",
+       "coords": null,
+       "category": null,
+       "house_number": null,
+       "ward": "Phường Văn Miếu-Quốc Tử Giám",
+       "gate_id": null,
+       "source": "provider"
+      },
+      {
+       "place_id": "auto:RAkPcicmZ3d-NQhQcGsGAwNSblcgdSEYAnMjCVMVNliEg6dCZqeBXUOmpdOWz1FCZkXVj5oNSllaBFMDAQJSB1MAUAlcCAZSAlIOAlNXGwoeUgBUBh4NBwVTHVJZDSRMXUMACVMOMvPRVhamooWOmgBCYVrM3J0MVQ",
+       "name": "5 Phố Tôn Đức Thắng",
+       "formatted": "5 Phố Tôn Đức Thắng Phường Văn Miếu-Quốc Tử Giám, Thành phố Hà Nội",
+       "coords": null,
+       "category": null,
+       "house_number": null,
+       "ward": "Phường Văn Miếu-Quốc Tử Giám",
+       "gate_id": null,
+       "source": "provider"
+      }
+     ],
+     "selected": null,
+     "presented": [
+      {
+       "place_id": "vm:ADDRESS:MM00551B0351540702185F095302181A0D06501A52500F5B1408095C0B5F0E570245685E8389F51567A0D65B12E9F6D3D99B4E14615D8297CD0F51427BF5B30B122B5C878ADA4D164F123540D2D8F35612798789CF126A5DF6940E0D2AA2964263D08BFC5B5D73075C165D",
+       "name": "12 Phố Tôn Đức Thắng Văn Miếu - Quốc Tử Giám Hà Nội",
+       "formatted": "12 Phố Tôn Đức Thắng Văn Miếu - Quốc Tử Giám Hà Nội, Phường Văn Miếu-Quốc Tử Giám, Thành phố Hà Nội",
+       "coords": null,
+       "category": null,
+       "house_number": null,
+       "ward": "Phường Văn Miếu-Quốc Tử Giám",
+       "gate_id": null,
+       "source": "presented"
+      },
+      {
+       "place_id": "auto:RAkPYDcwcHd5XFBQVx9RA1ECGFZRAVAVBFZWB1AEAlVTCFMACwAGUFEEAQscBQoEBBkBVAVUT1MDDlAdU1IGCgMDBwJTW1MBVlQOYwuDjqMNMvHWXA3wpdTYhAFBYgrMi58LVV0OVAFLCARWBF0GB1pbDAsUXwtaCRwEABtbHlBZBFcWd1EJQQMOXQ",
+       "name": "Phố Tôn Đức Thắng",
+       "formatted": "Phố Tôn Đức Thắng Phường Văn Miếu-Quốc Tử Giám, Thành phố Hà Nội",
+       "coords": null,
+       "category": null,
+       "house_number": null,
+       "ward": "Phường Văn Miếu-Quốc Tử Giám",
+       "gate_id": null,
+       "source": "presented"
+      },
+      {
+       "place_id": "auto:RAkPcicmZ3d-NQhQcGsGAwNSblcgdSEYAnMjCVMVNliEg6dCZqeBXUOmpdOWz1FCZkXVj5oNSllaBFMDAQJSB1MAUAlcCAZSAlIOAlNXGwoeUgBUBh4NBwVTHVJZDSRMXUMACVMOMvPRVhamooWOmgBCYVrM3J0MVQ",
+       "name": "5 Phố Tôn Đức Thắng",
+       "formatted": "5 Phố Tôn Đức Thắng Phường Văn Miếu-Quốc Tử Giám, Thành phố Hà Nội",
+       "coords": null,
+       "category": null,
+       "house_number": null,
+       "ward": "Phường Văn Miếu-Quốc Tử Giám",
+       "gate_id": null,
+       "source": "presented"
+      }
+     ],
+     "flags": [],
+     "expected_rank": null,
+     "presented_rank": null,
+     "outcome": "correct_clarification",
+     "e2e_verified_simulated": false,
+     "evaluation_status": "complete",
+     "evaluation_mode": "exploratory",
+     "provider_requests": 1,
+     "provider_events": [
+      {
+       "endpoint": "autocomplete",
+       "status_code": 200,
+       "latency_ms": 449.52
+      }
+     ]
+    },
+    {
+     "case_id": "cli-generic_chain",
+     "split": "development",
+     "address_type": "chain_branch",
+     "difficulty": "medium",
+     "synthetic": false,
+     "stage": "resolver",
+     "expected_outcome": "clarify",
+     "bot_status": "needs_clarification",
+     "clarification_kind": "distinguish",
+     "tool_status": "AMBIGUOUS",
+     "extracted_query": "Vincom",
+     "provider_queries": [
+      "Vincom Center Bà Triệu, Phường Hai Bà Trưng, Hà Nội"
+     ],
+     "retrieved": [
+      {
+       "place_id": "vincom_ba_trieu_hn",
+       "name": "Vincom Center Bà Triệu",
+       "formatted": "Vincom Center Bà Triệu, Phường Hai Bà Trưng, Hà Nội",
+       "coords": null,
+       "category": null,
+       "house_number": null,
+       "ward": "Phường Hai Bà Trưng",
+       "gate_id": null,
+       "source": "catalog"
+      },
+      {
+       "place_id": "vincom_royal_city_hn",
+       "name": "Vincom Mega Mall Royal City",
+       "formatted": "Vincom Mega Mall Royal City, Phường Thanh Xuân, Hà Nội",
+       "coords": null,
+       "category": null,
+       "house_number": null,
+       "ward": "Phường Thanh Xuân",
+       "gate_id": null,
+       "source": "catalog"
+      },
+      {
+       "place_id": "auto:RAlSCTMtfAhqIX9TAB8MbH8sYlRYBCZlaAI8ay93XgA3DW8vYlB7ciQze38WMFsMUUJZFXYGQxYEREJv8pBFZhRch4viTQ0g8cQVZxEL1ImqEwlQAwMEBAVbGltVBlIdAQBVCl0EVgVLAAJbB1MMBFNSBQIdVgdZdExYRlBYFiCilkJ5Q1mEieFA",
+       "name": "Vincom Center Bà Triệu",
+       "formatted": "Vincom Center Bà Triệu Bà Triệu, Phường Hai Bà Trưng, Thành phố Hà Nội",
+       "coords": null,
+       "category": null,
+       "house_number": null,
+       "ward": "Phường Hai Bà Trưng",
+       "gate_id": null,
+       "source": "provider"
+      },
+      {
+       "place_id": "auto:RAkPYywrDwR7UnkrfhgAYHcmfVRSYCMWYVUBQAkVMFkLW1kPEidQXRcHRxJvpZJCZl9d1I7kWFkj9cINZUIM092yEwtXCRhSAl0HBFBbDgMdUxxaBhQEDQdYawMNRQcWCnKmkkZhFFmEg7EX",
+       "name": "Pedro Vincom Center Bà Triệu",
+       "formatted": "Pedro Vincom Center Bà Triệu Bà Triệu, Phường Hai Bà Trưng, Thành phố Hà Nội",
+       "coords": null,
+       "category": null,
+       "house_number": null,
+       "ward": "Phường Hai Bà Trưng",
+       "gate_id": null,
+       "source": "provider"
+      },
+      {
+       "place_id": "auto:RAkPYywrDwEVX2A3Amd9ZHYhbjAyBS4WfFELVQkVMFkLW1kPEidQXRcHRxJvpZJCZl9d1I7kWFkj9cINZUIM092yEwtXCRhSA1UDA1BZBAIYSApXAhwCBAdYawMNRQcWCnKmkkZhFFmEg7EX",
+       "name": "Mango Vincom Center Bà Triệu",
+       "formatted": "Mango Vincom Center Bà Triệu Bà Triệu, Phường Hai Bà Trưng, Thành phố Hà Nội",
+       "coords": null,
+       "category": null,
+       "house_number": null,
+       "ward": "Phường Hai Bà Trưng",
+       "gate_id": null,
+       "source": "provider"
+      }
+     ],
+     "selected": null,
+     "presented": [
+      {
+       "place_id": "auto:RAlSCTMtfAhqIX9TAB8MbH8sYlRYBCZlaAI8ay93XgA3DW8vYlB7ciQze38WMFsMUUJZFXYGQxYEREJv8pBFZhRch4viTQ0g8cQVZxEL1ImqEwlQAwMEBAVbGltVBlIdAQBVCl0EVgVLAAJbB1MMBFNSBQIdVgdZdExYRlBYFiCilkJ5Q1mEieFA",
+       "name": "Vincom Center Bà Triệu",
+       "formatted": "Vincom Center Bà Triệu Bà Triệu, Phường Hai Bà Trưng, Thành phố Hà Nội",
+       "coords": null,
+       "category": null,
+       "house_number": null,
+       "ward": "Phường Hai Bà Trưng",
+       "gate_id": null,
+       "source": "presented"
+      },
+      {
+       "place_id": "auto:RAkPYywrDwR7UnkrfhgAYHcmfVRSYCMWYVUBQAkVMFkLW1kPEidQXRcHRxJvpZJCZl9d1I7kWFkj9cINZUIM092yEwtXCRhSAl0HBFBbDgMdUxxaBhQEDQdYawMNRQcWCnKmkkZhFFmEg7EX",
+       "name": "Pedro Vincom Center Bà Triệu",
+       "formatted": "Pedro Vincom Center Bà Triệu Bà Triệu, Phường Hai Bà Trưng, Thành phố Hà Nội",
+       "coords": null,
+       "category": null,
+       "house_number": null,
+       "ward": "Phường Hai Bà Trưng",
+       "gate_id": null,
+       "source": "presented"
+      },
+      {
+       "place_id": "auto:RAkPYywrDwEVX2A3Amd9ZHYhbjAyBS4WfFELVQkVMFkLW1kPEidQXRcHRxJvpZJCZl9d1I7kWFkj9cINZUIM092yEwtXCRhSA1UDA1BZBAIYSApXAhwCBAdYawMNRQcWCnKmkkZhFFmEg7EX",
+       "name": "Mango Vincom Center Bà Triệu",
+       "formatted": "Mango Vincom Center Bà Triệu Bà Triệu, Phường Hai Bà Trưng, Thành phố Hà Nội",
+       "coords": null,
+       "category": null,
+       "house_number": null,
+       "ward": "Phường Hai Bà Trưng",
+       "gate_id": null,
+       "source": "presented"
+      }
+     ],
+     "flags": [],
+     "expected_rank": null,
+     "presented_rank": null,
+     "outcome": "correct_clarification",
+     "e2e_verified_simulated": false,
+     "evaluation_status": "complete",
+     "evaluation_mode": "exploratory",
+     "provider_requests": 1,
+     "provider_events": [
+      {
+       "endpoint": "autocomplete",
+       "status_code": 200,
+       "latency_ms": 62.8
+      }
+     ]
+    },
+    {
+     "case_id": "cli-ambiguous_city",
+     "split": "development",
+     "address_type": "chain_branch",
+     "difficulty": "medium",
+     "synthetic": false,
+     "stage": "resolver",
+     "expected_outcome": "clarify",
+     "bot_status": "needs_clarification",
+     "clarification_kind": "out_of_area",
+     "tool_status": "NOT_FOUND",
+     "extracted_query": "đường Nguyễn Huệ",
+     "provider_queries": [],
+     "retrieved": [],
+     "selected": null,
+     "presented": [],
+     "flags": [],
+     "expected_rank": null,
+     "presented_rank": null,
+     "outcome": "correct_clarification",
+     "e2e_verified_simulated": false,
+     "evaluation_status": "complete",
+     "evaluation_mode": "exploratory",
+     "provider_requests": 0,
+     "provider_events": []
+    },
+    {
+     "case_id": "cli-building_floor",
+     "split": "development",
+     "address_type": "poi",
+     "difficulty": "medium",
+     "synthetic": false,
+     "stage": "resolver",
+     "expected_outcome": "resolve",
+     "bot_status": "extracted",
+     "clarification_kind": null,
+     "tool_status": "SUCCESS",
+     "extracted_query": "tầng 30 tòa Lotte Center, 54 Liễu Giai, Hà Nội",
+     "provider_queries": [
+      "tầng 30 tòa Lotte Center, 54 Liễu Giai, Hà Nội"
+     ],
+     "retrieved": [
+      {
+       "place_id": "vm:ADDRESS:MM00551B035050040B145D035207030C0407501551550D2E42454400122B5414444570F5C2122AD488FA0B157148084607400D645DD4D8BC422D5F8396B44545750F540F0B23595A1157",
+       "name": "Lotte Mart Hà Nội Center Phố Liễu Giai",
+       "formatted": "Lotte Mart Hà Nội Center Phố Liễu Giai, Phường Giảng Võ, Thành phố Hà Nội",
+       "coords": {
+        "lat": 21.032199,
+        "lng": 105.8123834
+       },
+       "category": null,
+       "house_number": null,
+       "ward": "Phường Giảng Võ",
+       "gate_id": null,
+       "source": "provider"
+      }
+     ],
+     "selected": {
+      "place_id": "vm:ADDRESS:MM00551B035050040B145D035207030C0407501551550D2E42454400122B5414444570F5C2122AD488FA0B157148084607400D645DD4D8BC422D5F8396B44545750F540F0B23595A1157",
+      "name": "Lotte Mart Hà Nội Center Phố Liễu Giai",
+      "formatted": "Lotte Mart Hà Nội Center Phố Liễu Giai, Phường Giảng Võ, Thành phố Hà Nội",
+      "coords": {
+       "lat": 21.032199,
+       "lng": 105.8123834
+      },
+      "category": null,
+      "house_number": null,
+      "ward": "Phường Giảng Võ",
+      "gate_id": null,
+      "source": "selected"
+     },
+     "presented": [],
+     "flags": [],
+     "expected_rank": 1,
+     "presented_rank": null,
+     "outcome": "correct_resolution",
+     "readback_name_match": false,
+     "house_number_match": null,
+     "e2e_verified_simulated": true,
+     "evaluation_status": "complete",
+     "evaluation_mode": "exploratory",
+     "provider_requests": 2,
+     "provider_events": [
+      {
+       "endpoint": "autocomplete",
+       "status_code": 200,
+       "latency_ms": 205.14
+      },
+      {
+       "endpoint": "place",
+       "status_code": 200,
+       "latency_ms": 48.27
+      }
+     ]
+    },
+    {
+     "case_id": "cli-fake",
+     "split": "development",
+     "address_type": "poi",
+     "difficulty": "medium",
+     "synthetic": false,
+     "stage": "resolver",
+     "expected_outcome": "not_found",
+     "bot_status": "extracted",
+     "clarification_kind": null,
+     "tool_status": "SUCCESS",
+     "extracted_query": "số 999999 đường Không Tồn Tại XYZ, Hà Nội",
+     "provider_queries": [
+      "số 999999 đường Không Tồn Tại XYZ, Hà Nội",
+      "đường Không Tồn Tại XYZ, Hà Nội"
+     ],
+     "retrieved": [
+      {
+       "place_id": "vm:ADDRESS:MM00541B0A5A5205031B52095302181A0D05571A5B5401596659F3D15C011532F3D1561636D3DE945A43A6A5F49D8789FF5C4A147B52165483DAB30C0D69598489E55B5D7604544507",
+       "name": "Không Tôn Tại Đường Nguyễn Xiển",
+       "formatted": "Không Tôn Tại Đường Nguyễn Xiển, Phường Khương Đình, Thành phố Hà Nội",
+       "coords": {
+        "lat": 20.9900164,
+        "lng": 105.8047957
+       },
+       "category": null,
+       "house_number": null,
+       "ward": "Phường Khương Đình",
+       "gate_id": null,
+       "source": "provider"
+      }
+     ],
+     "selected": {
+      "place_id": "vm:ADDRESS:MM00541B0A5A5205031B52095302181A0D05571A5B5401596659F3D15C011532F3D1561636D3DE945A43A6A5F49D8789FF5C4A147B52165483DAB30C0D69598489E55B5D7604544507",
+      "name": "số 999999 đường Không Tồn Tại XYZ",
+      "formatted": "số 999999 đường Không Tồn Tại XYZ, Phường Khương Đình, Thành phố Hà Nội",
+      "coords": {
+       "lat": 20.9900164,
+       "lng": 105.8047957
+      },
+      "category": null,
+      "house_number": null,
+      "ward": "Phường Khương Đình",
+      "gate_id": null,
+      "source": "selected"
+     },
+     "presented": [],
+     "flags": [],
+     "expected_rank": null,
+     "presented_rank": null,
+     "outcome": "false_confident_match",
+     "readback_name_match": null,
+     "e2e_verified_simulated": false,
+     "evaluation_status": "complete",
+     "evaluation_mode": "exploratory",
+     "provider_requests": 3,
+     "provider_events": [
+      {
+       "endpoint": "autocomplete",
+       "status_code": 200,
+       "latency_ms": 661.32
+      },
+      {
+       "endpoint": "autocomplete",
+       "status_code": 200,
+       "latency_ms": 236.26
+      },
+      {
+       "endpoint": "place",
+       "status_code": 200,
+       "latency_ms": 42.36
+      }
+     ]
+    },
+    {
+     "case_id": "cli-conflict",
+     "split": "development",
+     "address_type": "poi",
+     "difficulty": "medium",
+     "synthetic": false,
+     "stage": "resolver",
+     "expected_outcome": "clarify",
+     "bot_status": "needs_clarification",
+     "clarification_kind": "out_of_area",
+     "tool_status": "NOT_FOUND",
+     "extracted_query": "sân bay Nội Bài, Thành phố Hồ Chí Minh",
+     "provider_queries": [],
+     "retrieved": [],
+     "selected": null,
+     "presented": [],
+     "flags": [],
+     "expected_rank": null,
+     "presented_rank": null,
+     "outcome": "correct_clarification",
+     "e2e_verified_simulated": false,
+     "evaluation_status": "complete",
+     "evaluation_mode": "exploratory",
+     "provider_requests": 0,
+     "provider_events": []
+    }
+   ]
+  }
+ }
+}

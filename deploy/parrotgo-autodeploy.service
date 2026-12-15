@@ -1,0 +1,14 @@
+[Unit]
+Description=Poll tested ParrotGo release and deploy with backup and drain
+After=docker.service network-online.target
+Wants=network-online.target
+Requires=docker.service
+
+[Service]
+Type=oneshot
+User=root
+Environment=DOCKER_CONFIG=/home/nvuoc/.docker
+ExecStart=/usr/bin/python3 /opt/parrotgo-autodeploy/autodeploy.py tick
+TimeoutStartSec=2h
+UMask=0077
+

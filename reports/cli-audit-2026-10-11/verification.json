@@ -1,0 +1,21 @@
+{
+  "source_hashes_match": false,
+  "live_turns": 46,
+  "mock_turns": 54,
+  "matrix_rows": 225,
+  "key_leaks": [],
+  "missing_report_links": [],
+  "source_files_changed_since_followup": [
+    "src\\config.py",
+    "src\\services\\llm_extractor.py",
+    ".env"
+  ],
+  "configuration_now": {
+    "LLM_MODE": "gemini",
+    "GROQ_MODEL": "qwen/qwen3.8-27b",
+    "GEMINI_MODEL": "gemini-3.5-flash-lite",
+    "MAP_MODE": "live",
+    "RAG_ENABLED": true
+  },
+  "audit_writes_scope": "reports/cli-audit-2026-10-11 only"
+}

@@ -1,0 +1,10 @@
+[
+  {
+    "street_name": "Lê Ngọc Hân",
+    "former_district": "Hai Bà Trưng",
+    "old_unit_code": "00247",
+    "old_unit_name": "Phạm Đình Hổ",
+    "evidence_status": "STREET_NAME_INFERENCE_REQUIRES_SPATIAL_CONFIRMATION",
+    "source_note": "AddressBridge pilot scenario; not house-level ground truth"
+  }
+]

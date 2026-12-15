@@ -1,0 +1,671 @@
+{
+ "base": "a01377955961b7e96a1ee0edc25d4db65ac85c5e",
+ "branch": "feature/parrotgo-v4-pilot",
+ "revision": "PR-07C final (supersedes the PR-07B draft of this file)",
+ "changes_since_pr07b": [
+  "commit 7: + eval/address/labeling-batch-01.filled.csv and its REVIEW_REQUIRED provenance (owner option A)",
+  "commit 7: + .gitattributes (-whitespace for exactly 4 CRLF CSV files; bytes unchanged)",
+  "commit 2: the 4 docs of 15/10 lose one trailing blank line each (owner approved)",
+  "commit 8: + .gitignore *.sqlite3 rule; message updated",
+  "excluded: reports/pilot-v4/pr-07c/ and the PR-07C change reports (describe the run; stay untracked)"
+ ],
+ "commits": [
+  {
+   "id": "c1-ai-log",
+   "message": "chore(ai-log): Phoenix endpoint and AI-log hook fixes",
+   "tracked": [
+    {
+     "path": ".env.example",
+     "hunks": [
+      1
+     ],
+     "line_split": false
+    },
+    {
+     "path": "scripts/setup_ai_log_hook.sh",
+     "hunks": "all"
+    },
+    {
+     "path": "scripts/submit_ai_log.py",
+     "hunks": "all"
+    }
+   ],
+   "new_files": [
+    "scripts/log_ai_chat.py"
+   ],
+   "special": []
+  },
+  {
+   "id": "c2-docs-baseline",
+   "message": "docs: architecture/spec set and V4.1 pilot baseline",
+   "tracked": [],
+   "new_files": [
+    "docs/ARCHITECTURE_REFERENCE.md",
+    "docs/PRODUCT_FEATURES.md",
+    "docs/README.md",
+    "docs/TECHNICAL_SPEC.md",
+    "docs/changes/2026-10-15-1552-bo-sung-bo-tai-lieu-thong-so-kien-truc-tinh-nang.md",
+    "docs/changes/2026-10-16-0135-audit-baseline-pilot-v4.md",
+    "reports/pilot-v4/repository-baseline.md"
+   ],
+   "special": []
+  },
+  {
+   "id": "c3-pr01",
+   "message": "test: hermetic offline test environment (PR-01)",
+   "tracked": [
+    {
+     "path": "src/config.py",
+     "hunks": [
+      1,
+      2
+     ],
+     "line_split": false
+    },
+    {
+     "path": "src/addressbridge/vietmap.py",
+     "hunks": "all"
+    },
+    {
+     "path": "src/livekit_agent.py",
+     "hunks": "all"
+    },
+    {
+     "path": "src/web/application.py",
+     "hunks": "all"
+    },
+    {
+     "path": "docs/REPO_GUIDE.md",
+     "hunks": [
+      2
+     ],
+     "line_split": false
+    }
+   ],
+   "new_files": [
+    "docs/changes/2026-10-16-0200-pr01-cach-ly-moi-truong-test.md",
+    "src/env_files.py",
+    "tests/conftest.py",
+    "tests/test_env_isolation.py"
+   ],
+   "special": [
+    "tests/conftest.py without the 3 PR-06B lines"
+   ]
+  },
+  {
+   "id": "c4-pr02",
+   "message": "fix(sqlite): busy timeout, WAL operations and backup tooling (PR-02)",
+   "tracked": [
+    {
+     "path": "docs/REPO_GUIDE.md",
+     "hunks": [
+      3
+     ],
+     "line_split": false
+    },
+    {
+     "path": "src/db/dashboard_migrations.py",
+     "hunks": "all"
+    },
+    {
+     "path": "src/services/admission.py",
+     "hunks": "all"
+    },
+    {
+     "path": "src/db/sqlite_manager.py",
+     "hunks": [
+      1,
+      2
+     ],
+     "line_split": false
+    },
+    {
+     "path": "src/db/dashboard_store.py",
+     "hunks": [
+      1,
+      2,
+      3
+     ],
+     "line_split": true
+    }
+   ],
+   "new_files": [
+    "docs/SQLITE_OPERATIONS.md",
+    "docs/changes/2026-10-16-0202-pr02-sqlite-reliability.md",
+    "reports/pilot-v4/pr-02/bench-after-delete.json",
+    "reports/pilot-v4/pr-02/bench-after-wal.json",
+    "reports/pilot-v4/pr-02/bench-before-delete.json",
+    "reports/pilot-v4/pr-02/bench-rep1-delete.json",
+    "reports/pilot-v4/pr-02/bench-rep1-wal.json",
+    "reports/pilot-v4/pr-02/bench-rep2-delete.json",
+    "reports/pilot-v4/pr-02/bench-rep2-wal.json",
+    "reports/pilot-v4/pr-02/bench-rep3-delete.json",
+    "reports/pilot-v4/pr-02/bench-rep3-wal.json",
+    "reports/pilot-v4/pr-02/concurrency-benchmark.md",
+    "reports/pilot-v4/pr-02/sqlite-audit.md",
+    "scripts/benchmark_sqlite_concurrency.py",
+    "src/cli/sqlite_ops.py",
+    "src/db/sqlite_config.py",
+    "tests/sqlite_workers.py",
+    "tests/test_sqlite_concurrency.py"
+   ],
+   "special": []
+  },
+  {
+   "id": "c5-pr03",
+   "message": "fix(handoff): durable handoff recovery and metrics (PR-03)",
+   "tracked": [
+    {
+     "path": "src/db/sqlite_manager.py",
+     "hunks": [
+      6
+     ],
+     "line_split": false
+    },
+    {
+     "path": "src/db/dashboard_store.py",
+     "hunks": [
+      1,
+      4
+     ],
+     "line_split": true
+    },
+    {
+     "path": "src/services/dashboard_transport.py",
+     "hunks": "all"
+    },
+    {
+     "path": "src/web/routes/dashboard.py",
+     "hunks": "all"
+    },
+    {
+     "path": "docs/DASHBOARD.md",
+     "hunks": "all"
+    }
+   ],
+   "new_files": [
+    "docs/changes/2026-10-16-0212-pr03-handoff-recovery.md",
+    "reports/pilot-v4/pr-03/handoff-crash-window.md",
+    "reports/pilot-v4/pr-03/handoff-recovery-tests.md",
+    "src/services/handoff_metrics.py",
+    "tests/handoff_workers.py",
+    "tests/test_handoff_recovery.py"
+   ],
+   "special": []
+  },
+  {
+   "id": "c6-pr04",
+   "message": "fix(checkpoint): operator fencing on resume (PR-04)",
+   "tracked": [
+    {
+     "path": "src/db/sqlite_manager.py",
+     "hunks": [
+      3,
+      4,
+      5
+     ],
+     "line_split": false
+    },
+    {
+     "path": "src/services/dashboard_booking.py",
+     "hunks": "all"
+    },
+    {
+     "path": "docs/AGENT_RESILIENCE.md",
+     "hunks": "all"
+    }
+   ],
+   "new_files": [
+    "docs/changes/2026-10-16-0221-pr04-checkpoint-consistency.md",
+    "reports/pilot-v4/pr-04/checkpoint-consistency-design.md",
+    "reports/pilot-v4/pr-04/checkpoint-race-tests.md",
+    "tests/test_checkpoint_consistency.py"
+   ],
+   "special": []
+  },
+  {
+   "id": "c7-address",
+   "message": "feat(address): verification safety, evaluation and Vietmap tooling (PR-05..06N)",
+   "tracked": [
+    {
+     "path": ".env.example",
+     "hunks": [
+      2
+     ],
+     "line_split": false
+    },
+    {
+     "path": "src/config.py",
+     "hunks": [
+      3
+     ],
+     "line_split": false
+    },
+    {
+     "path": "docs/REPO_GUIDE.md",
+     "hunks": [
+      1
+     ],
+     "line_split": false
+    },
+    {
+     "path": "docs/OPERATIONS.md",
+     "hunks": "all"
+    },
+    {
+     "path": "src/core/nodes/persistence.py",
+     "hunks": "all"
+    },
+    {
+     "path": "src/core/nodes/state_reducer.py",
+     "hunks": "all"
+    },
+    {
+     "path": "src/core/validators.py",
+     "hunks": "all"
+    },
+    {
+     "path": "src/services/driver_address.py",
+     "hunks": "all"
+    },
+    {
+     "path": "src/services/map_resolver.py",
+     "hunks": "all"
+    },
+    {
+     "path": "src/services/templates.py",
+     "hunks": "all"
+    },
+    {
+     "path": "src/services/vietmap_v4.py",
+     "hunks": "all"
+    },
+    {
+     "path": "tests/test_candidate_filter.py",
+     "hunks": "all"
+    },
+    {
+     "path": "tests/test_poi_catalog.py",
+     "hunks": "all"
+    }
+   ],
+   "new_files": [
+    ".gitattributes",
+    "docs/changes/2026-10-16-0233-pr05-address-evaluation.md",
+    "docs/changes/2026-10-16-0248-pr06-address-reliability.md",
+    "docs/changes/2026-10-16-0255-pr06b-address-safety-live-evaluation.md",
+    "docs/changes/2026-10-16-0259-pr06c-eval-checkpoint.md",
+    "docs/changes/2026-10-16-0300-pr06b-vietmap-evaluation.md",
+    "docs/changes/2026-10-16-0308-pr06d-ground-truth.md",
+    "docs/changes/2026-10-16-0315-pr06f-ai-assisted-label-review.md",
+    "docs/changes/2026-10-16-0320-pr06e-ground-truth-labeling.md",
+    "docs/changes/2026-10-16-0405-pr06f-exploratory-evaluation.md",
+    "docs/changes/2026-10-16-0900-khoi-phuc-exploratory-py.md",
+    "docs/changes/2026-10-16-0906-pr06g-exploratory-policy-preflight.md",
+    "docs/changes/2026-10-16-0916-pr06g-final-safety-gate.md",
+    "docs/changes/2026-10-16-0924-pr06g-live-precheck-stop.md",
+    "docs/changes/2026-10-16-0944-pr06h-vietmap-auth.md",
+    "docs/changes/2026-10-16-0949-pr06i-provider-scoring.md",
+    "docs/changes/2026-10-16-1002-pr06h-envfile-key-pr06i-provider-errors.md",
+    "docs/changes/2026-10-16-1007-auth-smoke-preflight.md",
+    "docs/changes/2026-10-16-1019-pr06k-dev-evaluation-preflight.md",
+    "docs/changes/2026-10-16-1100-pr06k-review-live-dev-results.md",
+    "docs/changes/2026-10-16-1119-pr06m-address-safety.md",
+    "docs/changes/2026-10-16-1128-pr06n-metric-integrity.md",
+    "eval/__init__.py",
+    "eval/address/README.md",
+    "eval/address/__init__.py",
+    "eval/address/batches/batch-01.exploratory-review.json",
+    "eval/address/batches/batch-01.json",
+    "eval/address/cases.cli-audit-unlabeled.jsonl",
+    "eval/address/cases.example.jsonl",
+    "eval/address/evaluate.py",
+    "eval/address/exploratory.py",
+    "eval/address/exploratory_review.py",
+    "eval/address/ground_truth.py",
+    "eval/address/labeling-batch-01.csv",
+    "eval/address/labeling-batch-01.filled.PROVENANCE.md",
+    "eval/address/labeling-batch-01.filled.csv",
+    "eval/address/labeling-template.csv",
+    "eval/address/report.py",
+    "eval/address/schema.py",
+    "reports/pilot-v4/pr-05/address-baseline.md",
+    "reports/pilot-v4/pr-05/address-error-taxonomy.csv",
+    "reports/pilot-v4/pr-05/address-pipeline-audit.md",
+    "reports/pilot-v4/pr-05/baseline-graph.md",
+    "reports/pilot-v4/pr-05/baseline-resolver.md",
+    "reports/pilot-v4/pr-05/metrics-graph.json",
+    "reports/pilot-v4/pr-05/metrics-resolver.json",
+    "reports/pilot-v4/pr-05/results-graph.jsonl",
+    "reports/pilot-v4/pr-05/results-resolver.jsonl",
+    "reports/pilot-v4/pr-06/address-fixes.md",
+    "reports/pilot-v4/pr-06/before-after-evaluation.md",
+    "reports/pilot-v4/pr-06/eval-runs/false-graph-development/metrics.json",
+    "reports/pilot-v4/pr-06/eval-runs/false-graph-development/results.jsonl",
+    "reports/pilot-v4/pr-06/eval-runs/false-graph-holdout/metrics.json",
+    "reports/pilot-v4/pr-06/eval-runs/false-graph-holdout/results.jsonl",
+    "reports/pilot-v4/pr-06/eval-runs/false-resolver-development/metrics.json",
+    "reports/pilot-v4/pr-06/eval-runs/false-resolver-development/results.jsonl",
+    "reports/pilot-v4/pr-06/eval-runs/false-resolver-holdout/metrics.json",
+    "reports/pilot-v4/pr-06/eval-runs/false-resolver-holdout/results.jsonl",
+    "reports/pilot-v4/pr-06/eval-runs/false-unlabeled/metrics.json",
+    "reports/pilot-v4/pr-06/eval-runs/false-unlabeled/results.jsonl",
+    "reports/pilot-v4/pr-06/eval-runs/true-graph-development/metrics.json",
+    "reports/pilot-v4/pr-06/eval-runs/true-graph-development/results.jsonl",
+    "reports/pilot-v4/pr-06/eval-runs/true-graph-holdout/metrics.json",
+    "reports/pilot-v4/pr-06/eval-runs/true-graph-holdout/results.jsonl",
+    "reports/pilot-v4/pr-06/eval-runs/true-resolver-development/metrics.json",
+    "reports/pilot-v4/pr-06/eval-runs/true-resolver-development/results.jsonl",
+    "reports/pilot-v4/pr-06/eval-runs/true-resolver-holdout/metrics.json",
+    "reports/pilot-v4/pr-06/eval-runs/true-resolver-holdout/results.jsonl",
+    "reports/pilot-v4/pr-06/eval-runs/true-unlabeled/metrics.json",
+    "reports/pilot-v4/pr-06/eval-runs/true-unlabeled/results.jsonl",
+    "reports/pilot-v4/pr-06/eval-summary.txt",
+    "reports/pilot-v4/pr-06/manual-actions.md",
+    "reports/pilot-v4/pr-06b/request-usage.json",
+    "reports/pilot-v4/pr-06b/vietmap-live-evaluation.md",
+    "reports/pilot-v4/pr-06c/partial-evaluation.md",
+    "reports/pilot-v4/pr-06c/request-analysis.md",
+    "reports/pilot-v4/pr-06d/dataset-reconciliation.md",
+    "reports/pilot-v4/pr-06d/ground-truth-readiness.md",
+    "reports/pilot-v4/pr-06d/next-live-budget.md",
+    "reports/pilot-v4/pr-06e/labeling-guide.md",
+    "reports/pilot-v4/pr-06e/readiness-report.md",
+    "reports/pilot-v4/pr-06e/selected-cases.md",
+    "reports/pilot-v4/pr-06f/ai-label-review.md",
+    "reports/pilot-v4/pr-06f/case-review.json",
+    "reports/pilot-v4/pr-06f/case-review.md",
+    "reports/pilot-v4/pr-06f/exploratory-readiness.md",
+    "reports/pilot-v4/pr-06f/official-validator.md",
+    "reports/pilot-v4/pr-06g/batch-01.ready.locked.jsonl",
+    "reports/pilot-v4/pr-06g/final-safety-gate.md",
+    "reports/pilot-v4/pr-06g/live-run-precheck.md",
+    "reports/pilot-v4/pr-06g/preflight.md",
+    "reports/pilot-v4/pr-06g/review.json",
+    "reports/pilot-v4/pr-06h/auth-smoke.locked.jsonl",
+    "reports/pilot-v4/pr-06h/authentication-test-results.md",
+    "reports/pilot-v4/pr-06h/envfile-key-and-pr06i.md",
+    "reports/pilot-v4/pr-06h/vietmap-401-diagnosis.md",
+    "reports/pilot-v4/pr-06i/invalidated-run-401.md",
+    "reports/pilot-v4/pr-06i/provider-error-scoring.md",
+    "reports/pilot-v4/pr-06k/auth-smoke-preflight.md",
+    "reports/pilot-v4/pr-06k/dev-evaluation-preflight.md",
+    "reports/pilot-v4/pr-06k/dev-live-results-review.md",
+    "reports/pilot-v4/pr-06m/address-safety-fixes.md",
+    "reports/pilot-v4/pr-06m/live-artifact-replay.json",
+    "reports/pilot-v4/pr-06m/live-artifact-replay.md",
+    "reports/pilot-v4/pr-06n/historical-reassessment.json",
+    "reports/pilot-v4/pr-06n/historical-reassessment.md",
+    "reports/pilot-v4/pr-06n/metric-design.md",
+    "reports/pilot-v4/pr-06n/regression-results.md",
+    "scripts/run_exploratory_live.sh",
+    "src/services/address_verification.py",
+    "tests/fixtures/eval_history_pr06n.json",
+    "tests/fixtures/vietmap_live_replay_pr06l.json",
+    "tests/test_address_eval.py",
+    "tests/test_address_reliability.py",
+    "tests/test_address_safety_pr06m.py",
+    "tests/test_exploratory_eval.py",
+    "tests/test_ground_truth.py",
+    "tests/test_live_safety_gate.py",
+    "tests/test_metric_integrity_pr06n.py",
+    "tests/test_provider_failure_scoring.py",
+    "tests/test_vietmap_auth.py",
+    "tests/test_wrapper_key_sources.py"
+   ],
+   "special": [
+    "tests/conftest.py: add the 3 PR-06B lines"
+   ]
+  },
+  {
+   "id": "c8-release-docs",
+   "message": "chore(release): PR-07A/07B readiness reports, ignore *.sqlite3",
+   "tracked": [
+    {
+     "path": ".gitignore",
+     "hunks": "all"
+    }
+   ],
+   "new_files": [
+    "docs/changes/2026-10-16-1142-pr07a-release-preparation.md",
+    "docs/changes/2026-10-16-1211-pr07b-commit-readiness.md",
+    "reports/pilot-v4/pr-07a/commit-plan.md",
+    "reports/pilot-v4/pr-07a/git-inventory.md",
+    "reports/pilot-v4/pr-07a/offline-release-gate.md",
+    "reports/pilot-v4/pr-07a/offline-replay.json",
+    "reports/pilot-v4/pr-07b/commit-manifest.json",
+    "reports/pilot-v4/pr-07b/commit-readiness.md"
+   ],
+   "special": []
+  }
+ ],
+ "excluded": [
+  {
+   "path": "docs/changes/2026-10-16-1231-pr07c-commit-execution-stop.md",
+   "reason": "PR-07C run report (kept untracked)"
+  },
+  {
+   "path": "reports/pilot-v4/baseline-pytest.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/baseline-pytest.xml",
+   "reason": "JUnit XML (generated, hostname)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-01/pytest.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-01/pytest.xml",
+   "reason": "JUnit XML (generated, hostname)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-02/pytest.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-02/pytest.xml",
+   "reason": "JUnit XML (generated, hostname)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-03/pytest.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-03/pytest.xml",
+   "reason": "JUnit XML (generated, hostname)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-04/pytest.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-04/pytest.xml",
+   "reason": "JUnit XML (generated, hostname)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-04/red-before-fix.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-05/pytest.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-05/pytest.xml",
+   "reason": "JUnit XML (generated, hostname)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06/flag-off.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06/pytest.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06/pytest.xml",
+   "reason": "JUnit XML (generated, hostname)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06/red-before-fix.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06d/pytest-full.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06d/pytest-full.xml",
+   "reason": "JUnit XML (generated, hostname)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06e/pytest-full.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06e/pytest-full.xml",
+   "reason": "JUnit XML (generated, hostname)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06f-recovery/pytest-full.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06f-recovery/pytest-full.xml",
+   "reason": "JUnit XML (generated, hostname)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06f/pytest-full.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06f/pytest-full.xml",
+   "reason": "JUnit XML (generated, hostname)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06g/pytest-final-gate.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06g/pytest-final-gate.xml",
+   "reason": "JUnit XML (generated, hostname)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06g/pytest-full.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06g/pytest-full.xml",
+   "reason": "JUnit XML (generated, hostname)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06g/pytest-run-precheck.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06g/pytest-run-precheck.xml",
+   "reason": "JUnit XML (generated, hostname)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06h/pytest-full-envfile-pr06i.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06h/pytest-full-envfile-pr06i.xml",
+   "reason": "JUnit XML (generated, hostname)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06h/pytest-full.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06h/pytest-full.xml",
+   "reason": "JUnit XML (generated, hostname)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06k/pytest-dev-preflight.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06k/pytest-dev-preflight.xml",
+   "reason": "JUnit XML (generated, hostname)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06k/pytest-full.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06k/pytest-full.xml",
+   "reason": "JUnit XML (generated, hostname)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06m/green-after-fix.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06m/pytest-full.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06m/pytest-full.xml",
+   "reason": "JUnit XML (generated, hostname)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06m/red-before-fix.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06n/green-after-fix.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06n/pytest-full.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06n/pytest-full.xml",
+   "reason": "JUnit XML (generated, hostname)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-06n/red-before-fix.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-07a/pytest-full-1.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-07a/pytest-full-1.xml",
+   "reason": "JUnit XML (generated, hostname)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-07a/pytest-full-2.log",
+   "reason": "test log (generated)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-07a/pytest-full-2.xml",
+   "reason": "JUnit XML (generated, hostname)"
+  },
+  {
+   "path": "reports/pilot-v4/pr-07c/commit-execution.md",
+   "reason": "PR-07C run report (kept untracked)"
+  }
+ ],
+ "excluded_outside_untracked": [
+  ".env",
+  ".tmp/",
+  "*.sqlite3 / *.db runtime",
+  "~/parrotgo-approvals/",
+  "approval ledger (.tmp)",
+  "eval/.DS_Store",
+  "stash@{0} (untouched)"
+ ],
+ "whitespace_exceptions": [
+  "eval/address/labeling-template.csv",
+  "eval/address/labeling-batch-01.csv",
+  "eval/address/labeling-batch-01.filled.csv",
+  "reports/pilot-v4/pr-05/address-error-taxonomy.csv"
+ ]
+}

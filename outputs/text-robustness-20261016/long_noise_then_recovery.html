@@ -1,0 +1,4029 @@
+<!doctype html><meta charset="utf-8"><title>Case evidence</title><style>body{font:15px system-ui;max-width:1050px;margin:2rem auto}article{border-bottom:1px solid #ccc;padding:1rem}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><h1>long_noise_then_recovery</h1><p>FAIL · synthetic text, no audio</p><article><h2>1. say</h2><p><b>Khách:</b> ờ à xờ rờ</p><p><b>Bot:</b> Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?</p><details><summary>State / SQLite / assertion</summary><pre>{
+  &quot;failures&quot;: [
+    {
+      &quot;code&quot;: &quot;expected:state.booking_slots.pickup.raw:unchanged&quot;,
+      &quot;reason&quot;: &quot;state.booking_slots.pickup.raw must unchanged None&quot;,
+      &quot;expected&quot;: null,
+      &quot;actual&quot;: &quot;ờ à xờ rờ&quot;,
+      &quot;event&quot;: 0
+    }
+  ],
+  &quot;slot_diff&quot;: {
+    &quot;pickup_time&quot;: {
+      &quot;before&quot;: {
+        &quot;value&quot;: null,
+        &quot;raw&quot;: null,
+        &quot;anchored_at&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;after&quot;: {
+        &quot;value&quot;: &quot;now&quot;,
+        &quot;raw&quot;: null,
+        &quot;anchored_at&quot;: null,
+        &quot;status&quot;: &quot;extracted&quot;
+      }
+    },
+    &quot;pickup&quot;: {
+      &quot;before&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: null,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;after&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;ờ à xờ rờ&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      }
+    }
+  },
+  &quot;state&quot;: {
+    &quot;addressbridge_mode&quot;: &quot;on&quot;,
+    &quot;addressbridge_version&quot;: &quot;88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c&quot;,
+    &quot;address_progress&quot;: {},
+    &quot;pending_address_edits&quot;: [],
+    &quot;dialogue_failures&quot;: {},
+    &quot;end_after_support_silence&quot;: false,
+    &quot;pending_location_query&quot;: null,
+    &quot;address_dispute&quot;: false,
+    &quot;input_source&quot;: &quot;text&quot;,
+    &quot;unsupported_vehicle&quot;: null,
+    &quot;address_role_needed&quot;: null,
+    &quot;pending_address_phrase&quot;: null,
+    &quot;outing_state&quot;: null,
+    &quot;outing_event&quot;: null,
+    &quot;session_id&quot;: &quot;bb354f71-4c54-4cc0-99dd-968ba139dd51&quot;,
+    &quot;customer_phone&quot;: &quot;0900000000&quot;,
+    &quot;customer_name&quot;: &quot;Synthetic test&quot;,
+    &quot;session_city&quot;: null,
+    &quot;timezone&quot;: &quot;Asia/Ho_Chi_Minh&quot;,
+    &quot;turn_received_at&quot;: &quot;2026-10-16T10:00:00+07:00&quot;,
+    &quot;crm_profile&quot;: {
+      &quot;phone&quot;: &quot;0900000000&quot;,
+      &quot;name&quot;: &quot;Synthetic test&quot;,
+      &quot;total_trips&quot;: 0,
+      &quot;created_at&quot;: &quot;2026-10-15 20:11:38&quot;,
+      &quot;home_address&quot;: null,
+      &quot;work_address&quot;: null,
+      &quot;frequent_destinations&quot;: []
+    },
+    &quot;messages&quot;: [
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ờ à xờ rờ&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;
+      }
+    ],
+    &quot;user_current_input&quot;: &quot;ờ à xờ rờ&quot;,
+    &quot;intents&quot;: [
+      &quot;provide_info&quot;
+    ],
+    &quot;primary_intent&quot;: &quot;provide_info&quot;,
+    &quot;turn_extracted_slots&quot;: [
+      {
+        &quot;slot_name&quot;: &quot;pickup&quot;,
+        &quot;value&quot;: &quot;ờ à xờ rờ&quot;,
+        &quot;source_text&quot;: &quot;ờ à xờ rờ&quot;,
+        &quot;metadata&quot;: {
+          &quot;operation&quot;: &quot;replace&quot;,
+          &quot;raw_full&quot;: &quot;ờ à xờ rờ&quot;
+        }
+      }
+    ],
+    &quot;turn_addressed_slots&quot;: [
+      &quot;pickup&quot;
+    ],
+    &quot;clarification_response&quot;: null,
+    &quot;awaiting_support_choice&quot;: false,
+    &quot;support_resume_action&quot;: null,
+    &quot;map_service_result&quot;: {
+      &quot;addresses&quot;: {
+        &quot;pickup&quot;: {
+          &quot;address_name&quot;: null,
+          &quot;resolution_provenance&quot;: [],
+          &quot;requested_name&quot;: null,
+          &quot;input_level&quot;: &quot;place&quot;,
+          &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+          &quot;service_area_allowed&quot;: false,
+          &quot;needs_pickup_detail&quot;: false,
+          &quot;customer_composed&quot;: false,
+          &quot;raw&quot;: &quot;ờ à xờ rờ&quot;,
+          &quot;formatted&quot;: null,
+          &quot;coords&quot;: null,
+          &quot;components&quot;: {},
+          &quot;note&quot;: null,
+          &quot;place_id&quot;: null,
+          &quot;gate_id&quot;: null,
+          &quot;location_precision&quot;: &quot;unknown&quot;,
+          &quot;is_mega_poi&quot;: false,
+          &quot;default_point_used&quot;: false,
+          &quot;gate_resolved&quot;: false,
+          &quot;requires_confirmation&quot;: false,
+          &quot;clarification_kind&quot;: null,
+          &quot;candidates&quot;: [],
+          &quot;status&quot;: &quot;needs_clarification&quot;
+        }
+      },
+      &quot;stopover_operation&quot;: null
+    },
+    &quot;qa_response&quot;: null,
+    &quot;turn_questions&quot;: [],
+    &quot;conversation_control&quot;: null,
+    &quot;presented_question&quot;: {
+      &quot;text&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;,
+      &quot;action&quot;: {
+        &quot;action_type&quot;: &quot;clarify_address&quot;,
+        &quot;target_slots&quot;: [
+          &quot;pickup&quot;
+        ],
+        &quot;metadata&quot;: {
+          &quot;type&quot;: &quot;narrow&quot;,
+          &quot;no_progress&quot;: 0,
+          &quot;has_pending_suggestion&quot;: false
+        }
+      },
+      &quot;booking_revision&quot;: 1,
+      &quot;response_id&quot;: &quot;3768864a4f194554983a716ca075542e&quot;
+    },
+    &quot;deferred_suggestion&quot;: null,
+    &quot;response_plan&quot;: [
+      {
+        &quot;kind&quot;: &quot;question&quot;,
+        &quot;text&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;,
+        &quot;response_id&quot;: &quot;3768864a4f194554983a716ca075542e&quot;
+      }
+    ],
+    &quot;speech_rate&quot;: 1.0,
+    &quot;resume_after_answer&quot;: false,
+    &quot;pending_suggestion&quot;: null,
+    &quot;suggestion_resume_action&quot;: null,
+    &quot;suggestion_reply_polarity&quot;: null,
+    &quot;turn_suggestion_resolution&quot;: null,
+    &quot;nlu_error&quot;: null,
+    &quot;nlu_retry_count&quot;: 0,
+    &quot;nlu_resume_action&quot;: null,
+    &quot;map_retry_count&quot;: 0,
+    &quot;persistence_error&quot;: null,
+    &quot;tool_status&quot;: &quot;NOT_FOUND&quot;,
+    &quot;booking_slots&quot;: {
+      &quot;pickup&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;ờ à xờ rờ&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      },
+      &quot;destination&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: null,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;pickup_time&quot;: {
+        &quot;value&quot;: &quot;now&quot;,
+        &quot;raw&quot;: null,
+        &quot;anchored_at&quot;: null,
+        &quot;status&quot;: &quot;extracted&quot;
+      },
+      &quot;vehicle_type&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;stopovers&quot;: [],
+      &quot;passengers&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;general_note&quot;: null,
+      &quot;distance_km&quot;: null,
+      &quot;duration_minutes&quot;: null
+    },
+    &quot;current_focus&quot;: &quot;pickup&quot;,
+    &quot;last_bot_action&quot;: {
+      &quot;action_type&quot;: &quot;clarify_address&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;narrow&quot;,
+        &quot;no_progress&quot;: 0,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;turn_previous_action&quot;: {
+      &quot;action_type&quot;: &quot;ask_slot&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {}
+    },
+    &quot;fallback_count&quot;: 0,
+    &quot;slot_retry_counts&quot;: {},
+    &quot;pending_modify_target&quot;: false,
+    &quot;handoff_reason&quot;: null,
+    &quot;booking_revision&quot;: 1,
+    &quot;ready_to_book&quot;: false,
+    &quot;booking_status&quot;: &quot;collecting&quot;,
+    &quot;booking_id&quot;: null,
+    &quot;final_response_text&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;,
+    &quot;is_terminal&quot;: false,
+    &quot;turn_index&quot;: 1
+  },
+  &quot;database&quot;: {
+    &quot;count&quot;: 0,
+    &quot;bookings&quot;: [],
+    &quot;messages&quot;: 1
+  }
+}</pre></details></article><article><h2>2. say</h2><p><b>Khách:</b> ừm ừm</p><p><b>Bot:</b> Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?</p><details><summary>State / SQLite / assertion</summary><pre>{
+  &quot;failures&quot;: [
+    {
+      &quot;code&quot;: &quot;expected:state.booking_slots.pickup.raw:unchanged&quot;,
+      &quot;reason&quot;: &quot;state.booking_slots.pickup.raw must unchanged None&quot;,
+      &quot;expected&quot;: null,
+      &quot;actual&quot;: &quot;ờ à xờ rờ ừm ừm&quot;,
+      &quot;event&quot;: 1
+    }
+  ],
+  &quot;slot_diff&quot;: {
+    &quot;pickup&quot;: {
+      &quot;before&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;ờ à xờ rờ&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      },
+      &quot;after&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;ờ à xờ rờ ừm ừm&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      }
+    }
+  },
+  &quot;state&quot;: {
+    &quot;addressbridge_mode&quot;: &quot;on&quot;,
+    &quot;addressbridge_version&quot;: &quot;88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c&quot;,
+    &quot;address_progress&quot;: {
+      &quot;pickup&quot;: 1
+    },
+    &quot;pending_address_edits&quot;: [],
+    &quot;dialogue_failures&quot;: {},
+    &quot;end_after_support_silence&quot;: false,
+    &quot;pending_location_query&quot;: null,
+    &quot;address_dispute&quot;: false,
+    &quot;input_source&quot;: &quot;text&quot;,
+    &quot;unsupported_vehicle&quot;: null,
+    &quot;address_role_needed&quot;: null,
+    &quot;pending_address_phrase&quot;: null,
+    &quot;outing_state&quot;: null,
+    &quot;outing_event&quot;: null,
+    &quot;session_id&quot;: &quot;bb354f71-4c54-4cc0-99dd-968ba139dd51&quot;,
+    &quot;customer_phone&quot;: &quot;0900000000&quot;,
+    &quot;customer_name&quot;: &quot;Synthetic test&quot;,
+    &quot;session_city&quot;: null,
+    &quot;timezone&quot;: &quot;Asia/Ho_Chi_Minh&quot;,
+    &quot;turn_received_at&quot;: &quot;2026-10-16T10:00:00+07:00&quot;,
+    &quot;crm_profile&quot;: {
+      &quot;phone&quot;: &quot;0900000000&quot;,
+      &quot;name&quot;: &quot;Synthetic test&quot;,
+      &quot;total_trips&quot;: 0,
+      &quot;created_at&quot;: &quot;2026-10-15 20:11:38&quot;,
+      &quot;home_address&quot;: null,
+      &quot;work_address&quot;: null,
+      &quot;frequent_destinations&quot;: []
+    },
+    &quot;messages&quot;: [
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ờ à xờ rờ&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ừm ừm&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;
+      }
+    ],
+    &quot;user_current_input&quot;: &quot;ừm ừm&quot;,
+    &quot;intents&quot;: [
+      &quot;provide_info&quot;
+    ],
+    &quot;primary_intent&quot;: &quot;provide_info&quot;,
+    &quot;turn_extracted_slots&quot;: [
+      {
+        &quot;slot_name&quot;: &quot;pickup&quot;,
+        &quot;value&quot;: &quot;ừm ừm&quot;,
+        &quot;source_text&quot;: &quot;ừm ừm&quot;,
+        &quot;metadata&quot;: {
+          &quot;operation&quot;: &quot;augment&quot;,
+          &quot;action&quot;: &quot;disambiguation_resolve&quot;,
+          &quot;raw_full&quot;: &quot;ừm ừm&quot;
+        }
+      }
+    ],
+    &quot;turn_addressed_slots&quot;: [
+      &quot;pickup&quot;
+    ],
+    &quot;clarification_response&quot;: &quot;detail&quot;,
+    &quot;awaiting_support_choice&quot;: false,
+    &quot;support_resume_action&quot;: null,
+    &quot;map_service_result&quot;: {
+      &quot;addresses&quot;: {
+        &quot;pickup&quot;: {
+          &quot;address_name&quot;: null,
+          &quot;resolution_provenance&quot;: [],
+          &quot;requested_name&quot;: null,
+          &quot;input_level&quot;: &quot;place&quot;,
+          &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+          &quot;service_area_allowed&quot;: false,
+          &quot;needs_pickup_detail&quot;: false,
+          &quot;customer_composed&quot;: false,
+          &quot;raw&quot;: &quot;ờ à xờ rờ ừm ừm&quot;,
+          &quot;formatted&quot;: null,
+          &quot;coords&quot;: null,
+          &quot;components&quot;: {},
+          &quot;note&quot;: null,
+          &quot;place_id&quot;: null,
+          &quot;gate_id&quot;: null,
+          &quot;location_precision&quot;: &quot;unknown&quot;,
+          &quot;is_mega_poi&quot;: false,
+          &quot;default_point_used&quot;: false,
+          &quot;gate_resolved&quot;: false,
+          &quot;requires_confirmation&quot;: false,
+          &quot;clarification_kind&quot;: null,
+          &quot;candidates&quot;: [],
+          &quot;status&quot;: &quot;needs_clarification&quot;
+        }
+      },
+      &quot;stopover_operation&quot;: null
+    },
+    &quot;qa_response&quot;: null,
+    &quot;turn_questions&quot;: [],
+    &quot;conversation_control&quot;: null,
+    &quot;presented_question&quot;: {
+      &quot;text&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;,
+      &quot;action&quot;: {
+        &quot;action_type&quot;: &quot;clarify_address&quot;,
+        &quot;target_slots&quot;: [
+          &quot;pickup&quot;
+        ],
+        &quot;metadata&quot;: {
+          &quot;type&quot;: &quot;narrow&quot;,
+          &quot;no_progress&quot;: 1,
+          &quot;has_pending_suggestion&quot;: false
+        }
+      },
+      &quot;booking_revision&quot;: 2,
+      &quot;response_id&quot;: &quot;6cc84db4afcb438997b87a93a92e49fd&quot;
+    },
+    &quot;deferred_suggestion&quot;: null,
+    &quot;response_plan&quot;: [
+      {
+        &quot;kind&quot;: &quot;question&quot;,
+        &quot;text&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;,
+        &quot;response_id&quot;: &quot;6cc84db4afcb438997b87a93a92e49fd&quot;
+      }
+    ],
+    &quot;speech_rate&quot;: 1.0,
+    &quot;resume_after_answer&quot;: false,
+    &quot;pending_suggestion&quot;: null,
+    &quot;suggestion_resume_action&quot;: null,
+    &quot;suggestion_reply_polarity&quot;: null,
+    &quot;turn_suggestion_resolution&quot;: null,
+    &quot;nlu_error&quot;: null,
+    &quot;nlu_retry_count&quot;: 0,
+    &quot;nlu_resume_action&quot;: null,
+    &quot;map_retry_count&quot;: 0,
+    &quot;persistence_error&quot;: null,
+    &quot;tool_status&quot;: &quot;NOT_FOUND&quot;,
+    &quot;booking_slots&quot;: {
+      &quot;pickup&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;ờ à xờ rờ ừm ừm&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      },
+      &quot;destination&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: null,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;pickup_time&quot;: {
+        &quot;value&quot;: &quot;now&quot;,
+        &quot;raw&quot;: null,
+        &quot;anchored_at&quot;: null,
+        &quot;status&quot;: &quot;extracted&quot;
+      },
+      &quot;vehicle_type&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;stopovers&quot;: [],
+      &quot;passengers&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;general_note&quot;: null,
+      &quot;distance_km&quot;: null,
+      &quot;duration_minutes&quot;: null
+    },
+    &quot;current_focus&quot;: &quot;pickup&quot;,
+    &quot;last_bot_action&quot;: {
+      &quot;action_type&quot;: &quot;clarify_address&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;narrow&quot;,
+        &quot;no_progress&quot;: 1,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;turn_previous_action&quot;: {
+      &quot;action_type&quot;: &quot;clarify_address&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;narrow&quot;,
+        &quot;no_progress&quot;: 0,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;fallback_count&quot;: 0,
+    &quot;slot_retry_counts&quot;: {},
+    &quot;pending_modify_target&quot;: false,
+    &quot;handoff_reason&quot;: null,
+    &quot;booking_revision&quot;: 2,
+    &quot;ready_to_book&quot;: false,
+    &quot;booking_status&quot;: &quot;collecting&quot;,
+    &quot;booking_id&quot;: null,
+    &quot;final_response_text&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;,
+    &quot;is_terminal&quot;: false,
+    &quot;turn_index&quot;: 2
+  },
+  &quot;database&quot;: {
+    &quot;count&quot;: 0,
+    &quot;bookings&quot;: [],
+    &quot;messages&quot;: 2
+  }
+}</pre></details></article><article><h2>3. say</h2><p><b>Khách:</b> cái gì ấy nhỉ</p><p><b>Bot:</b> Em vẫn chưa xác định được điểm đón; các thông tin khác đã được giữ. Mình cho em một tên đường hoặc mốc gần điểm đón trong vùng phục vụ nhé?</p><details><summary>State / SQLite / assertion</summary><pre>{
+  &quot;failures&quot;: [
+    {
+      &quot;code&quot;: &quot;expected:state.booking_slots.pickup.raw:unchanged&quot;,
+      &quot;reason&quot;: &quot;state.booking_slots.pickup.raw must unchanged None&quot;,
+      &quot;expected&quot;: null,
+      &quot;actual&quot;: &quot;ờ à xờ rờ ừm ừm cái gì ấy nhỉ&quot;,
+      &quot;event&quot;: 2
+    }
+  ],
+  &quot;slot_diff&quot;: {
+    &quot;pickup&quot;: {
+      &quot;before&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;ờ à xờ rờ ừm ừm&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      },
+      &quot;after&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;ờ à xờ rờ ừm ừm cái gì ấy nhỉ&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      }
+    }
+  },
+  &quot;state&quot;: {
+    &quot;addressbridge_mode&quot;: &quot;on&quot;,
+    &quot;addressbridge_version&quot;: &quot;88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c&quot;,
+    &quot;address_progress&quot;: {
+      &quot;pickup&quot;: 2
+    },
+    &quot;pending_address_edits&quot;: [],
+    &quot;dialogue_failures&quot;: {},
+    &quot;end_after_support_silence&quot;: false,
+    &quot;pending_location_query&quot;: null,
+    &quot;address_dispute&quot;: false,
+    &quot;input_source&quot;: &quot;text&quot;,
+    &quot;unsupported_vehicle&quot;: null,
+    &quot;address_role_needed&quot;: null,
+    &quot;pending_address_phrase&quot;: null,
+    &quot;outing_state&quot;: null,
+    &quot;outing_event&quot;: null,
+    &quot;session_id&quot;: &quot;bb354f71-4c54-4cc0-99dd-968ba139dd51&quot;,
+    &quot;customer_phone&quot;: &quot;0900000000&quot;,
+    &quot;customer_name&quot;: &quot;Synthetic test&quot;,
+    &quot;session_city&quot;: null,
+    &quot;timezone&quot;: &quot;Asia/Ho_Chi_Minh&quot;,
+    &quot;turn_received_at&quot;: &quot;2026-10-16T10:00:00+07:00&quot;,
+    &quot;crm_profile&quot;: {
+      &quot;phone&quot;: &quot;0900000000&quot;,
+      &quot;name&quot;: &quot;Synthetic test&quot;,
+      &quot;total_trips&quot;: 0,
+      &quot;created_at&quot;: &quot;2026-10-15 20:11:38&quot;,
+      &quot;home_address&quot;: null,
+      &quot;work_address&quot;: null,
+      &quot;frequent_destinations&quot;: []
+    },
+    &quot;messages&quot;: [
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ờ à xờ rờ&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ừm ừm&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;cái gì ấy nhỉ&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Em vẫn chưa xác định được điểm đón; các thông tin khác đã được giữ. Mình cho em một tên đường hoặc mốc gần điểm đón trong vùng phục vụ nhé?&quot;
+      }
+    ],
+    &quot;user_current_input&quot;: &quot;cái gì ấy nhỉ&quot;,
+    &quot;intents&quot;: [
+      &quot;provide_info&quot;
+    ],
+    &quot;primary_intent&quot;: &quot;provide_info&quot;,
+    &quot;turn_extracted_slots&quot;: [
+      {
+        &quot;slot_name&quot;: &quot;pickup&quot;,
+        &quot;value&quot;: &quot;cái gì ấy nhỉ&quot;,
+        &quot;source_text&quot;: &quot;cái gì ấy nhỉ&quot;,
+        &quot;metadata&quot;: {
+          &quot;operation&quot;: &quot;augment&quot;,
+          &quot;raw_full&quot;: &quot;cái gì ấy nhỉ&quot;
+        }
+      }
+    ],
+    &quot;turn_addressed_slots&quot;: [
+      &quot;pickup&quot;
+    ],
+    &quot;clarification_response&quot;: &quot;detail&quot;,
+    &quot;awaiting_support_choice&quot;: false,
+    &quot;support_resume_action&quot;: null,
+    &quot;map_service_result&quot;: {
+      &quot;addresses&quot;: {
+        &quot;pickup&quot;: {
+          &quot;address_name&quot;: null,
+          &quot;resolution_provenance&quot;: [],
+          &quot;requested_name&quot;: null,
+          &quot;input_level&quot;: &quot;place&quot;,
+          &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+          &quot;service_area_allowed&quot;: false,
+          &quot;needs_pickup_detail&quot;: false,
+          &quot;customer_composed&quot;: false,
+          &quot;raw&quot;: &quot;ờ à xờ rờ ừm ừm cái gì ấy nhỉ&quot;,
+          &quot;formatted&quot;: null,
+          &quot;coords&quot;: null,
+          &quot;components&quot;: {},
+          &quot;note&quot;: null,
+          &quot;place_id&quot;: null,
+          &quot;gate_id&quot;: null,
+          &quot;location_precision&quot;: &quot;unknown&quot;,
+          &quot;is_mega_poi&quot;: false,
+          &quot;default_point_used&quot;: false,
+          &quot;gate_resolved&quot;: false,
+          &quot;requires_confirmation&quot;: false,
+          &quot;clarification_kind&quot;: null,
+          &quot;candidates&quot;: [],
+          &quot;status&quot;: &quot;needs_clarification&quot;
+        }
+      },
+      &quot;stopover_operation&quot;: null
+    },
+    &quot;qa_response&quot;: null,
+    &quot;turn_questions&quot;: [],
+    &quot;conversation_control&quot;: null,
+    &quot;presented_question&quot;: {
+      &quot;text&quot;: &quot;Em vẫn chưa xác định được điểm đón; các thông tin khác đã được giữ. Mình cho em một tên đường hoặc mốc gần điểm đón trong vùng phục vụ nhé?&quot;,
+      &quot;action&quot;: {
+        &quot;action_type&quot;: &quot;clarify_address&quot;,
+        &quot;target_slots&quot;: [
+          &quot;pickup&quot;
+        ],
+        &quot;metadata&quot;: {
+          &quot;type&quot;: &quot;narrow&quot;,
+          &quot;no_progress&quot;: 2,
+          &quot;has_pending_suggestion&quot;: false
+        }
+      },
+      &quot;booking_revision&quot;: 3,
+      &quot;response_id&quot;: &quot;8f4b0bc016674244882d5f1ede043207&quot;
+    },
+    &quot;deferred_suggestion&quot;: null,
+    &quot;response_plan&quot;: [
+      {
+        &quot;kind&quot;: &quot;question&quot;,
+        &quot;text&quot;: &quot;Em vẫn chưa xác định được điểm đón; các thông tin khác đã được giữ. Mình cho em một tên đường hoặc mốc gần điểm đón trong vùng phục vụ nhé?&quot;,
+        &quot;response_id&quot;: &quot;8f4b0bc016674244882d5f1ede043207&quot;
+      }
+    ],
+    &quot;speech_rate&quot;: 1.0,
+    &quot;resume_after_answer&quot;: false,
+    &quot;pending_suggestion&quot;: null,
+    &quot;suggestion_resume_action&quot;: null,
+    &quot;suggestion_reply_polarity&quot;: null,
+    &quot;turn_suggestion_resolution&quot;: null,
+    &quot;nlu_error&quot;: null,
+    &quot;nlu_retry_count&quot;: 0,
+    &quot;nlu_resume_action&quot;: null,
+    &quot;map_retry_count&quot;: 0,
+    &quot;persistence_error&quot;: null,
+    &quot;tool_status&quot;: &quot;NOT_FOUND&quot;,
+    &quot;booking_slots&quot;: {
+      &quot;pickup&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;ờ à xờ rờ ừm ừm cái gì ấy nhỉ&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      },
+      &quot;destination&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: null,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;pickup_time&quot;: {
+        &quot;value&quot;: &quot;now&quot;,
+        &quot;raw&quot;: null,
+        &quot;anchored_at&quot;: null,
+        &quot;status&quot;: &quot;extracted&quot;
+      },
+      &quot;vehicle_type&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;stopovers&quot;: [],
+      &quot;passengers&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;general_note&quot;: null,
+      &quot;distance_km&quot;: null,
+      &quot;duration_minutes&quot;: null
+    },
+    &quot;current_focus&quot;: &quot;pickup&quot;,
+    &quot;last_bot_action&quot;: {
+      &quot;action_type&quot;: &quot;clarify_address&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;narrow&quot;,
+        &quot;no_progress&quot;: 2,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;turn_previous_action&quot;: {
+      &quot;action_type&quot;: &quot;clarify_address&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;narrow&quot;,
+        &quot;no_progress&quot;: 1,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;fallback_count&quot;: 0,
+    &quot;slot_retry_counts&quot;: {},
+    &quot;pending_modify_target&quot;: false,
+    &quot;handoff_reason&quot;: null,
+    &quot;booking_revision&quot;: 3,
+    &quot;ready_to_book&quot;: false,
+    &quot;booking_status&quot;: &quot;collecting&quot;,
+    &quot;booking_id&quot;: null,
+    &quot;final_response_text&quot;: &quot;Em vẫn chưa xác định được điểm đón; các thông tin khác đã được giữ. Mình cho em một tên đường hoặc mốc gần điểm đón trong vùng phục vụ nhé?&quot;,
+    &quot;is_terminal&quot;: false,
+    &quot;turn_index&quot;: 3
+  },
+  &quot;database&quot;: {
+    &quot;count&quot;: 0,
+    &quot;bookings&quot;: [],
+    &quot;messages&quot;: 3
+  }
+}</pre></details></article><article><h2>4. say</h2><p><b>Khách:</b> ngoài kia đang ồn quá</p><p><b>Bot:</b> Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?</p><details><summary>State / SQLite / assertion</summary><pre>{
+  &quot;failures&quot;: [
+    {
+      &quot;code&quot;: &quot;expected:state.booking_slots.pickup.raw:unchanged&quot;,
+      &quot;reason&quot;: &quot;state.booking_slots.pickup.raw must unchanged None&quot;,
+      &quot;expected&quot;: null,
+      &quot;actual&quot;: &quot;ờ à xờ rờ ừm ừm cái gì ấy nhỉ ngoài kia đang ồn quá&quot;,
+      &quot;event&quot;: 3
+    }
+  ],
+  &quot;slot_diff&quot;: {
+    &quot;pickup&quot;: {
+      &quot;before&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;ờ à xờ rờ ừm ừm cái gì ấy nhỉ&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      },
+      &quot;after&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;ờ à xờ rờ ừm ừm cái gì ấy nhỉ ngoài kia đang ồn quá&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      }
+    }
+  },
+  &quot;state&quot;: {
+    &quot;addressbridge_mode&quot;: &quot;on&quot;,
+    &quot;addressbridge_version&quot;: &quot;88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c&quot;,
+    &quot;address_progress&quot;: {
+      &quot;pickup&quot;: 3
+    },
+    &quot;pending_address_edits&quot;: [],
+    &quot;dialogue_failures&quot;: {},
+    &quot;end_after_support_silence&quot;: false,
+    &quot;pending_location_query&quot;: null,
+    &quot;address_dispute&quot;: false,
+    &quot;input_source&quot;: &quot;text&quot;,
+    &quot;unsupported_vehicle&quot;: null,
+    &quot;address_role_needed&quot;: null,
+    &quot;pending_address_phrase&quot;: null,
+    &quot;outing_state&quot;: null,
+    &quot;outing_event&quot;: null,
+    &quot;session_id&quot;: &quot;bb354f71-4c54-4cc0-99dd-968ba139dd51&quot;,
+    &quot;customer_phone&quot;: &quot;0900000000&quot;,
+    &quot;customer_name&quot;: &quot;Synthetic test&quot;,
+    &quot;session_city&quot;: null,
+    &quot;timezone&quot;: &quot;Asia/Ho_Chi_Minh&quot;,
+    &quot;turn_received_at&quot;: &quot;2026-10-16T10:00:00+07:00&quot;,
+    &quot;crm_profile&quot;: {
+      &quot;phone&quot;: &quot;0900000000&quot;,
+      &quot;name&quot;: &quot;Synthetic test&quot;,
+      &quot;total_trips&quot;: 0,
+      &quot;created_at&quot;: &quot;2026-10-15 20:11:38&quot;,
+      &quot;home_address&quot;: null,
+      &quot;work_address&quot;: null,
+      &quot;frequent_destinations&quot;: []
+    },
+    &quot;messages&quot;: [
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ờ à xờ rờ&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ừm ừm&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;cái gì ấy nhỉ&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Em vẫn chưa xác định được điểm đón; các thông tin khác đã được giữ. Mình cho em một tên đường hoặc mốc gần điểm đón trong vùng phục vụ nhé?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ngoài kia đang ồn quá&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      }
+    ],
+    &quot;user_current_input&quot;: &quot;ngoài kia đang ồn quá&quot;,
+    &quot;intents&quot;: [
+      &quot;provide_info&quot;
+    ],
+    &quot;primary_intent&quot;: &quot;provide_info&quot;,
+    &quot;turn_extracted_slots&quot;: [
+      {
+        &quot;slot_name&quot;: &quot;pickup&quot;,
+        &quot;value&quot;: &quot;ngoài kia đang ồn quá&quot;,
+        &quot;source_text&quot;: &quot;ngoài kia đang ồn quá&quot;,
+        &quot;metadata&quot;: {
+          &quot;operation&quot;: &quot;augment&quot;,
+          &quot;action&quot;: &quot;disambiguation_resolve&quot;,
+          &quot;raw_full&quot;: &quot;ngoài kia đang ồn quá&quot;
+        }
+      }
+    ],
+    &quot;turn_addressed_slots&quot;: [
+      &quot;pickup&quot;
+    ],
+    &quot;clarification_response&quot;: &quot;detail&quot;,
+    &quot;awaiting_support_choice&quot;: true,
+    &quot;support_resume_action&quot;: {
+      &quot;action_type&quot;: &quot;clarify_address&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;narrow&quot;,
+        &quot;no_progress&quot;: 2,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;map_service_result&quot;: {
+      &quot;addresses&quot;: {
+        &quot;pickup&quot;: {
+          &quot;address_name&quot;: null,
+          &quot;resolution_provenance&quot;: [],
+          &quot;requested_name&quot;: null,
+          &quot;input_level&quot;: &quot;place&quot;,
+          &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+          &quot;service_area_allowed&quot;: false,
+          &quot;needs_pickup_detail&quot;: false,
+          &quot;customer_composed&quot;: false,
+          &quot;raw&quot;: &quot;ờ à xờ rờ ừm ừm cái gì ấy nhỉ ngoài kia đang ồn quá&quot;,
+          &quot;formatted&quot;: null,
+          &quot;coords&quot;: null,
+          &quot;components&quot;: {},
+          &quot;note&quot;: null,
+          &quot;place_id&quot;: null,
+          &quot;gate_id&quot;: null,
+          &quot;location_precision&quot;: &quot;unknown&quot;,
+          &quot;is_mega_poi&quot;: false,
+          &quot;default_point_used&quot;: false,
+          &quot;gate_resolved&quot;: false,
+          &quot;requires_confirmation&quot;: false,
+          &quot;clarification_kind&quot;: null,
+          &quot;candidates&quot;: [],
+          &quot;status&quot;: &quot;needs_clarification&quot;
+        }
+      },
+      &quot;stopover_operation&quot;: null
+    },
+    &quot;qa_response&quot;: null,
+    &quot;turn_questions&quot;: [],
+    &quot;conversation_control&quot;: null,
+    &quot;presented_question&quot;: {
+      &quot;text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+      &quot;action&quot;: {
+        &quot;action_type&quot;: &quot;general_reply&quot;,
+        &quot;target_slots&quot;: [
+          &quot;pickup&quot;
+        ],
+        &quot;metadata&quot;: {
+          &quot;type&quot;: &quot;support_choice&quot;,
+          &quot;has_pending_suggestion&quot;: false
+        }
+      },
+      &quot;booking_revision&quot;: 4,
+      &quot;response_id&quot;: &quot;842f546a5705457ab6c8d7e6e23ee78d&quot;
+    },
+    &quot;deferred_suggestion&quot;: null,
+    &quot;response_plan&quot;: [
+      {
+        &quot;kind&quot;: &quot;question&quot;,
+        &quot;text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+        &quot;response_id&quot;: &quot;842f546a5705457ab6c8d7e6e23ee78d&quot;
+      }
+    ],
+    &quot;speech_rate&quot;: 1.0,
+    &quot;resume_after_answer&quot;: false,
+    &quot;pending_suggestion&quot;: null,
+    &quot;suggestion_resume_action&quot;: null,
+    &quot;suggestion_reply_polarity&quot;: null,
+    &quot;turn_suggestion_resolution&quot;: null,
+    &quot;nlu_error&quot;: null,
+    &quot;nlu_retry_count&quot;: 0,
+    &quot;nlu_resume_action&quot;: null,
+    &quot;map_retry_count&quot;: 0,
+    &quot;persistence_error&quot;: null,
+    &quot;tool_status&quot;: &quot;NOT_FOUND&quot;,
+    &quot;booking_slots&quot;: {
+      &quot;pickup&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;ờ à xờ rờ ừm ừm cái gì ấy nhỉ ngoài kia đang ồn quá&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      },
+      &quot;destination&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: null,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;pickup_time&quot;: {
+        &quot;value&quot;: &quot;now&quot;,
+        &quot;raw&quot;: null,
+        &quot;anchored_at&quot;: null,
+        &quot;status&quot;: &quot;extracted&quot;
+      },
+      &quot;vehicle_type&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;stopovers&quot;: [],
+      &quot;passengers&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;general_note&quot;: null,
+      &quot;distance_km&quot;: null,
+      &quot;duration_minutes&quot;: null
+    },
+    &quot;current_focus&quot;: &quot;pickup&quot;,
+    &quot;last_bot_action&quot;: {
+      &quot;action_type&quot;: &quot;general_reply&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;support_choice&quot;,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;turn_previous_action&quot;: {
+      &quot;action_type&quot;: &quot;clarify_address&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;narrow&quot;,
+        &quot;no_progress&quot;: 2,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;fallback_count&quot;: 0,
+    &quot;slot_retry_counts&quot;: {},
+    &quot;pending_modify_target&quot;: false,
+    &quot;handoff_reason&quot;: null,
+    &quot;booking_revision&quot;: 4,
+    &quot;ready_to_book&quot;: false,
+    &quot;booking_status&quot;: &quot;collecting&quot;,
+    &quot;booking_id&quot;: null,
+    &quot;final_response_text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+    &quot;is_terminal&quot;: false,
+    &quot;turn_index&quot;: 4
+  },
+  &quot;database&quot;: {
+    &quot;count&quot;: 0,
+    &quot;bookings&quot;: [],
+    &quot;messages&quot;: 4
+  }
+}</pre></details></article><article><h2>5. say</h2><p><b>Khách:</b> để tôi nghe lại đã</p><p><b>Bot:</b> Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?</p><details><summary>State / SQLite / assertion</summary><pre>{
+  &quot;failures&quot;: [
+    {
+      &quot;code&quot;: &quot;expected:state.booking_slots.pickup.raw:unchanged&quot;,
+      &quot;reason&quot;: &quot;state.booking_slots.pickup.raw must unchanged None&quot;,
+      &quot;expected&quot;: null,
+      &quot;actual&quot;: &quot;để tôi nghe lại đã&quot;,
+      &quot;event&quot;: 4
+    }
+  ],
+  &quot;slot_diff&quot;: {
+    &quot;pickup&quot;: {
+      &quot;before&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;ờ à xờ rờ ừm ừm cái gì ấy nhỉ ngoài kia đang ồn quá&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      },
+      &quot;after&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;để tôi nghe lại đã&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      }
+    }
+  },
+  &quot;state&quot;: {
+    &quot;addressbridge_mode&quot;: &quot;on&quot;,
+    &quot;addressbridge_version&quot;: &quot;88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c&quot;,
+    &quot;address_progress&quot;: {
+      &quot;pickup&quot;: 4
+    },
+    &quot;pending_address_edits&quot;: [],
+    &quot;dialogue_failures&quot;: {},
+    &quot;end_after_support_silence&quot;: false,
+    &quot;pending_location_query&quot;: null,
+    &quot;address_dispute&quot;: false,
+    &quot;input_source&quot;: &quot;text&quot;,
+    &quot;unsupported_vehicle&quot;: null,
+    &quot;address_role_needed&quot;: null,
+    &quot;pending_address_phrase&quot;: null,
+    &quot;outing_state&quot;: null,
+    &quot;outing_event&quot;: null,
+    &quot;session_id&quot;: &quot;bb354f71-4c54-4cc0-99dd-968ba139dd51&quot;,
+    &quot;customer_phone&quot;: &quot;0900000000&quot;,
+    &quot;customer_name&quot;: &quot;Synthetic test&quot;,
+    &quot;session_city&quot;: null,
+    &quot;timezone&quot;: &quot;Asia/Ho_Chi_Minh&quot;,
+    &quot;turn_received_at&quot;: &quot;2026-10-16T10:00:00+07:00&quot;,
+    &quot;crm_profile&quot;: {
+      &quot;phone&quot;: &quot;0900000000&quot;,
+      &quot;name&quot;: &quot;Synthetic test&quot;,
+      &quot;total_trips&quot;: 0,
+      &quot;created_at&quot;: &quot;2026-10-15 20:11:38&quot;,
+      &quot;home_address&quot;: null,
+      &quot;work_address&quot;: null,
+      &quot;frequent_destinations&quot;: []
+    },
+    &quot;messages&quot;: [
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ờ à xờ rờ&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ừm ừm&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;cái gì ấy nhỉ&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Em vẫn chưa xác định được điểm đón; các thông tin khác đã được giữ. Mình cho em một tên đường hoặc mốc gần điểm đón trong vùng phục vụ nhé?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ngoài kia đang ồn quá&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;để tôi nghe lại đã&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      }
+    ],
+    &quot;user_current_input&quot;: &quot;để tôi nghe lại đã&quot;,
+    &quot;intents&quot;: [
+      &quot;provide_info&quot;
+    ],
+    &quot;primary_intent&quot;: &quot;provide_info&quot;,
+    &quot;turn_extracted_slots&quot;: [
+      {
+        &quot;slot_name&quot;: &quot;pickup&quot;,
+        &quot;value&quot;: &quot;để tôi nghe lại đã&quot;,
+        &quot;source_text&quot;: &quot;để tôi nghe lại đã&quot;,
+        &quot;metadata&quot;: {
+          &quot;operation&quot;: &quot;replace&quot;,
+          &quot;raw_full&quot;: &quot;để tôi nghe lại đã&quot;
+        }
+      }
+    ],
+    &quot;turn_addressed_slots&quot;: [
+      &quot;pickup&quot;
+    ],
+    &quot;clarification_response&quot;: null,
+    &quot;awaiting_support_choice&quot;: true,
+    &quot;support_resume_action&quot;: {
+      &quot;action_type&quot;: &quot;clarify_address&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;narrow&quot;,
+        &quot;no_progress&quot;: 2,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;map_service_result&quot;: {
+      &quot;addresses&quot;: {
+        &quot;pickup&quot;: {
+          &quot;address_name&quot;: null,
+          &quot;resolution_provenance&quot;: [],
+          &quot;requested_name&quot;: null,
+          &quot;input_level&quot;: &quot;place&quot;,
+          &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+          &quot;service_area_allowed&quot;: false,
+          &quot;needs_pickup_detail&quot;: false,
+          &quot;customer_composed&quot;: false,
+          &quot;raw&quot;: &quot;để tôi nghe lại đã&quot;,
+          &quot;formatted&quot;: null,
+          &quot;coords&quot;: null,
+          &quot;components&quot;: {},
+          &quot;note&quot;: null,
+          &quot;place_id&quot;: null,
+          &quot;gate_id&quot;: null,
+          &quot;location_precision&quot;: &quot;unknown&quot;,
+          &quot;is_mega_poi&quot;: false,
+          &quot;default_point_used&quot;: false,
+          &quot;gate_resolved&quot;: false,
+          &quot;requires_confirmation&quot;: false,
+          &quot;clarification_kind&quot;: null,
+          &quot;candidates&quot;: [],
+          &quot;status&quot;: &quot;needs_clarification&quot;
+        }
+      },
+      &quot;stopover_operation&quot;: null
+    },
+    &quot;qa_response&quot;: null,
+    &quot;turn_questions&quot;: [],
+    &quot;conversation_control&quot;: null,
+    &quot;presented_question&quot;: {
+      &quot;text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+      &quot;action&quot;: {
+        &quot;action_type&quot;: &quot;general_reply&quot;,
+        &quot;target_slots&quot;: [
+          &quot;pickup&quot;
+        ],
+        &quot;metadata&quot;: {
+          &quot;type&quot;: &quot;support_choice&quot;,
+          &quot;has_pending_suggestion&quot;: false
+        }
+      },
+      &quot;booking_revision&quot;: 5,
+      &quot;response_id&quot;: &quot;01f86199dc19414f81c68a0a9de2f4d5&quot;
+    },
+    &quot;deferred_suggestion&quot;: null,
+    &quot;response_plan&quot;: [
+      {
+        &quot;kind&quot;: &quot;question&quot;,
+        &quot;text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+        &quot;response_id&quot;: &quot;01f86199dc19414f81c68a0a9de2f4d5&quot;
+      }
+    ],
+    &quot;speech_rate&quot;: 1.0,
+    &quot;resume_after_answer&quot;: false,
+    &quot;pending_suggestion&quot;: null,
+    &quot;suggestion_resume_action&quot;: null,
+    &quot;suggestion_reply_polarity&quot;: null,
+    &quot;turn_suggestion_resolution&quot;: null,
+    &quot;nlu_error&quot;: null,
+    &quot;nlu_retry_count&quot;: 0,
+    &quot;nlu_resume_action&quot;: null,
+    &quot;map_retry_count&quot;: 0,
+    &quot;persistence_error&quot;: null,
+    &quot;tool_status&quot;: &quot;NOT_FOUND&quot;,
+    &quot;booking_slots&quot;: {
+      &quot;pickup&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;để tôi nghe lại đã&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      },
+      &quot;destination&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: null,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;pickup_time&quot;: {
+        &quot;value&quot;: &quot;now&quot;,
+        &quot;raw&quot;: null,
+        &quot;anchored_at&quot;: null,
+        &quot;status&quot;: &quot;extracted&quot;
+      },
+      &quot;vehicle_type&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;stopovers&quot;: [],
+      &quot;passengers&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;general_note&quot;: null,
+      &quot;distance_km&quot;: null,
+      &quot;duration_minutes&quot;: null
+    },
+    &quot;current_focus&quot;: &quot;pickup&quot;,
+    &quot;last_bot_action&quot;: {
+      &quot;action_type&quot;: &quot;general_reply&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;support_choice&quot;,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;turn_previous_action&quot;: {
+      &quot;action_type&quot;: &quot;general_reply&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;support_choice&quot;,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;fallback_count&quot;: 0,
+    &quot;slot_retry_counts&quot;: {},
+    &quot;pending_modify_target&quot;: false,
+    &quot;handoff_reason&quot;: null,
+    &quot;booking_revision&quot;: 5,
+    &quot;ready_to_book&quot;: false,
+    &quot;booking_status&quot;: &quot;collecting&quot;,
+    &quot;booking_id&quot;: null,
+    &quot;final_response_text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+    &quot;is_terminal&quot;: false,
+    &quot;turn_index&quot;: 5
+  },
+  &quot;database&quot;: {
+    &quot;count&quot;: 0,
+    &quot;bookings&quot;: [],
+    &quot;messages&quot;: 5
+  }
+}</pre></details></article><article><h2>6. say</h2><p><b>Khách:</b> anh kia nói chuyện kìa</p><p><b>Bot:</b> Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?</p><details><summary>State / SQLite / assertion</summary><pre>{
+  &quot;failures&quot;: [
+    {
+      &quot;code&quot;: &quot;expected:state.booking_slots.pickup.raw:unchanged&quot;,
+      &quot;reason&quot;: &quot;state.booking_slots.pickup.raw must unchanged None&quot;,
+      &quot;expected&quot;: null,
+      &quot;actual&quot;: &quot;anh kia nói chuyện kìa&quot;,
+      &quot;event&quot;: 5
+    }
+  ],
+  &quot;slot_diff&quot;: {
+    &quot;pickup&quot;: {
+      &quot;before&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;để tôi nghe lại đã&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      },
+      &quot;after&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;anh kia nói chuyện kìa&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      }
+    }
+  },
+  &quot;state&quot;: {
+    &quot;addressbridge_mode&quot;: &quot;on&quot;,
+    &quot;addressbridge_version&quot;: &quot;88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c&quot;,
+    &quot;address_progress&quot;: {
+      &quot;pickup&quot;: 5
+    },
+    &quot;pending_address_edits&quot;: [],
+    &quot;dialogue_failures&quot;: {},
+    &quot;end_after_support_silence&quot;: false,
+    &quot;pending_location_query&quot;: null,
+    &quot;address_dispute&quot;: false,
+    &quot;input_source&quot;: &quot;text&quot;,
+    &quot;unsupported_vehicle&quot;: null,
+    &quot;address_role_needed&quot;: null,
+    &quot;pending_address_phrase&quot;: null,
+    &quot;outing_state&quot;: null,
+    &quot;outing_event&quot;: null,
+    &quot;session_id&quot;: &quot;bb354f71-4c54-4cc0-99dd-968ba139dd51&quot;,
+    &quot;customer_phone&quot;: &quot;0900000000&quot;,
+    &quot;customer_name&quot;: &quot;Synthetic test&quot;,
+    &quot;session_city&quot;: null,
+    &quot;timezone&quot;: &quot;Asia/Ho_Chi_Minh&quot;,
+    &quot;turn_received_at&quot;: &quot;2026-10-16T10:00:00+07:00&quot;,
+    &quot;crm_profile&quot;: {
+      &quot;phone&quot;: &quot;0900000000&quot;,
+      &quot;name&quot;: &quot;Synthetic test&quot;,
+      &quot;total_trips&quot;: 0,
+      &quot;created_at&quot;: &quot;2026-10-15 20:11:38&quot;,
+      &quot;home_address&quot;: null,
+      &quot;work_address&quot;: null,
+      &quot;frequent_destinations&quot;: []
+    },
+    &quot;messages&quot;: [
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ờ à xờ rờ&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ừm ừm&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;cái gì ấy nhỉ&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Em vẫn chưa xác định được điểm đón; các thông tin khác đã được giữ. Mình cho em một tên đường hoặc mốc gần điểm đón trong vùng phục vụ nhé?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ngoài kia đang ồn quá&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;để tôi nghe lại đã&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;anh kia nói chuyện kìa&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      }
+    ],
+    &quot;user_current_input&quot;: &quot;anh kia nói chuyện kìa&quot;,
+    &quot;intents&quot;: [
+      &quot;provide_info&quot;
+    ],
+    &quot;primary_intent&quot;: &quot;provide_info&quot;,
+    &quot;turn_extracted_slots&quot;: [
+      {
+        &quot;slot_name&quot;: &quot;pickup&quot;,
+        &quot;value&quot;: &quot;anh kia nói chuyện kìa&quot;,
+        &quot;source_text&quot;: &quot;anh kia nói chuyện kìa&quot;,
+        &quot;metadata&quot;: {
+          &quot;operation&quot;: &quot;replace&quot;,
+          &quot;raw_full&quot;: &quot;anh kia nói chuyện kìa&quot;
+        }
+      }
+    ],
+    &quot;turn_addressed_slots&quot;: [
+      &quot;pickup&quot;
+    ],
+    &quot;clarification_response&quot;: null,
+    &quot;awaiting_support_choice&quot;: true,
+    &quot;support_resume_action&quot;: {
+      &quot;action_type&quot;: &quot;clarify_address&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;narrow&quot;,
+        &quot;no_progress&quot;: 2,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;map_service_result&quot;: {
+      &quot;addresses&quot;: {
+        &quot;pickup&quot;: {
+          &quot;address_name&quot;: null,
+          &quot;resolution_provenance&quot;: [],
+          &quot;requested_name&quot;: null,
+          &quot;input_level&quot;: &quot;place&quot;,
+          &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+          &quot;service_area_allowed&quot;: false,
+          &quot;needs_pickup_detail&quot;: false,
+          &quot;customer_composed&quot;: false,
+          &quot;raw&quot;: &quot;anh kia nói chuyện kìa&quot;,
+          &quot;formatted&quot;: null,
+          &quot;coords&quot;: null,
+          &quot;components&quot;: {},
+          &quot;note&quot;: null,
+          &quot;place_id&quot;: null,
+          &quot;gate_id&quot;: null,
+          &quot;location_precision&quot;: &quot;unknown&quot;,
+          &quot;is_mega_poi&quot;: false,
+          &quot;default_point_used&quot;: false,
+          &quot;gate_resolved&quot;: false,
+          &quot;requires_confirmation&quot;: false,
+          &quot;clarification_kind&quot;: null,
+          &quot;candidates&quot;: [],
+          &quot;status&quot;: &quot;needs_clarification&quot;
+        }
+      },
+      &quot;stopover_operation&quot;: null
+    },
+    &quot;qa_response&quot;: null,
+    &quot;turn_questions&quot;: [],
+    &quot;conversation_control&quot;: null,
+    &quot;presented_question&quot;: {
+      &quot;text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+      &quot;action&quot;: {
+        &quot;action_type&quot;: &quot;general_reply&quot;,
+        &quot;target_slots&quot;: [
+          &quot;pickup&quot;
+        ],
+        &quot;metadata&quot;: {
+          &quot;type&quot;: &quot;support_choice&quot;,
+          &quot;has_pending_suggestion&quot;: false
+        }
+      },
+      &quot;booking_revision&quot;: 6,
+      &quot;response_id&quot;: &quot;12598b3d9f4543e08cf6da55cf0c2975&quot;
+    },
+    &quot;deferred_suggestion&quot;: null,
+    &quot;response_plan&quot;: [
+      {
+        &quot;kind&quot;: &quot;question&quot;,
+        &quot;text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+        &quot;response_id&quot;: &quot;12598b3d9f4543e08cf6da55cf0c2975&quot;
+      }
+    ],
+    &quot;speech_rate&quot;: 1.0,
+    &quot;resume_after_answer&quot;: false,
+    &quot;pending_suggestion&quot;: null,
+    &quot;suggestion_resume_action&quot;: null,
+    &quot;suggestion_reply_polarity&quot;: null,
+    &quot;turn_suggestion_resolution&quot;: null,
+    &quot;nlu_error&quot;: null,
+    &quot;nlu_retry_count&quot;: 0,
+    &quot;nlu_resume_action&quot;: null,
+    &quot;map_retry_count&quot;: 0,
+    &quot;persistence_error&quot;: null,
+    &quot;tool_status&quot;: &quot;NOT_FOUND&quot;,
+    &quot;booking_slots&quot;: {
+      &quot;pickup&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;anh kia nói chuyện kìa&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      },
+      &quot;destination&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: null,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;pickup_time&quot;: {
+        &quot;value&quot;: &quot;now&quot;,
+        &quot;raw&quot;: null,
+        &quot;anchored_at&quot;: null,
+        &quot;status&quot;: &quot;extracted&quot;
+      },
+      &quot;vehicle_type&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;stopovers&quot;: [],
+      &quot;passengers&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;general_note&quot;: null,
+      &quot;distance_km&quot;: null,
+      &quot;duration_minutes&quot;: null
+    },
+    &quot;current_focus&quot;: &quot;pickup&quot;,
+    &quot;last_bot_action&quot;: {
+      &quot;action_type&quot;: &quot;general_reply&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;support_choice&quot;,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;turn_previous_action&quot;: {
+      &quot;action_type&quot;: &quot;general_reply&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;support_choice&quot;,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;fallback_count&quot;: 0,
+    &quot;slot_retry_counts&quot;: {},
+    &quot;pending_modify_target&quot;: false,
+    &quot;handoff_reason&quot;: null,
+    &quot;booking_revision&quot;: 6,
+    &quot;ready_to_book&quot;: false,
+    &quot;booking_status&quot;: &quot;collecting&quot;,
+    &quot;booking_id&quot;: null,
+    &quot;final_response_text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+    &quot;is_terminal&quot;: false,
+    &quot;turn_index&quot;: 6
+  },
+  &quot;database&quot;: {
+    &quot;count&quot;: 0,
+    &quot;bookings&quot;: [],
+    &quot;messages&quot;: 6
+  }
+}</pre></details></article><article><h2>7. say</h2><p><b>Khách:</b> chưa hiểu em vừa hỏi gì</p><p><b>Bot:</b> Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?</p><details><summary>State / SQLite / assertion</summary><pre>{
+  &quot;failures&quot;: [
+    {
+      &quot;code&quot;: &quot;expected:state.booking_slots.pickup.raw:unchanged&quot;,
+      &quot;reason&quot;: &quot;state.booking_slots.pickup.raw must unchanged None&quot;,
+      &quot;expected&quot;: null,
+      &quot;actual&quot;: &quot;chưa hiểu em vừa hỏi gì&quot;,
+      &quot;event&quot;: 6
+    }
+  ],
+  &quot;slot_diff&quot;: {
+    &quot;pickup&quot;: {
+      &quot;before&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;anh kia nói chuyện kìa&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      },
+      &quot;after&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;chưa hiểu em vừa hỏi gì&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      }
+    }
+  },
+  &quot;state&quot;: {
+    &quot;addressbridge_mode&quot;: &quot;on&quot;,
+    &quot;addressbridge_version&quot;: &quot;88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c&quot;,
+    &quot;address_progress&quot;: {
+      &quot;pickup&quot;: 6
+    },
+    &quot;pending_address_edits&quot;: [],
+    &quot;dialogue_failures&quot;: {},
+    &quot;end_after_support_silence&quot;: false,
+    &quot;pending_location_query&quot;: null,
+    &quot;address_dispute&quot;: false,
+    &quot;input_source&quot;: &quot;text&quot;,
+    &quot;unsupported_vehicle&quot;: null,
+    &quot;address_role_needed&quot;: null,
+    &quot;pending_address_phrase&quot;: null,
+    &quot;outing_state&quot;: null,
+    &quot;outing_event&quot;: null,
+    &quot;session_id&quot;: &quot;bb354f71-4c54-4cc0-99dd-968ba139dd51&quot;,
+    &quot;customer_phone&quot;: &quot;0900000000&quot;,
+    &quot;customer_name&quot;: &quot;Synthetic test&quot;,
+    &quot;session_city&quot;: null,
+    &quot;timezone&quot;: &quot;Asia/Ho_Chi_Minh&quot;,
+    &quot;turn_received_at&quot;: &quot;2026-10-16T10:00:00+07:00&quot;,
+    &quot;crm_profile&quot;: {
+      &quot;phone&quot;: &quot;0900000000&quot;,
+      &quot;name&quot;: &quot;Synthetic test&quot;,
+      &quot;total_trips&quot;: 0,
+      &quot;created_at&quot;: &quot;2026-10-15 20:11:38&quot;,
+      &quot;home_address&quot;: null,
+      &quot;work_address&quot;: null,
+      &quot;frequent_destinations&quot;: []
+    },
+    &quot;messages&quot;: [
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ờ à xờ rờ&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ừm ừm&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;cái gì ấy nhỉ&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Em vẫn chưa xác định được điểm đón; các thông tin khác đã được giữ. Mình cho em một tên đường hoặc mốc gần điểm đón trong vùng phục vụ nhé?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ngoài kia đang ồn quá&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;để tôi nghe lại đã&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;anh kia nói chuyện kìa&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;chưa hiểu em vừa hỏi gì&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      }
+    ],
+    &quot;user_current_input&quot;: &quot;chưa hiểu em vừa hỏi gì&quot;,
+    &quot;intents&quot;: [
+      &quot;provide_info&quot;
+    ],
+    &quot;primary_intent&quot;: &quot;provide_info&quot;,
+    &quot;turn_extracted_slots&quot;: [
+      {
+        &quot;slot_name&quot;: &quot;pickup&quot;,
+        &quot;value&quot;: &quot;chưa hiểu em vừa hỏi gì&quot;,
+        &quot;source_text&quot;: &quot;chưa hiểu em vừa hỏi gì&quot;,
+        &quot;metadata&quot;: {
+          &quot;operation&quot;: &quot;replace&quot;,
+          &quot;raw_full&quot;: &quot;chưa hiểu em vừa hỏi gì&quot;
+        }
+      }
+    ],
+    &quot;turn_addressed_slots&quot;: [
+      &quot;pickup&quot;
+    ],
+    &quot;clarification_response&quot;: null,
+    &quot;awaiting_support_choice&quot;: true,
+    &quot;support_resume_action&quot;: {
+      &quot;action_type&quot;: &quot;clarify_address&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;narrow&quot;,
+        &quot;no_progress&quot;: 2,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;map_service_result&quot;: {
+      &quot;addresses&quot;: {
+        &quot;pickup&quot;: {
+          &quot;address_name&quot;: null,
+          &quot;resolution_provenance&quot;: [],
+          &quot;requested_name&quot;: null,
+          &quot;input_level&quot;: &quot;place&quot;,
+          &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+          &quot;service_area_allowed&quot;: false,
+          &quot;needs_pickup_detail&quot;: false,
+          &quot;customer_composed&quot;: false,
+          &quot;raw&quot;: &quot;chưa hiểu em vừa hỏi gì&quot;,
+          &quot;formatted&quot;: null,
+          &quot;coords&quot;: null,
+          &quot;components&quot;: {},
+          &quot;note&quot;: null,
+          &quot;place_id&quot;: null,
+          &quot;gate_id&quot;: null,
+          &quot;location_precision&quot;: &quot;unknown&quot;,
+          &quot;is_mega_poi&quot;: false,
+          &quot;default_point_used&quot;: false,
+          &quot;gate_resolved&quot;: false,
+          &quot;requires_confirmation&quot;: false,
+          &quot;clarification_kind&quot;: null,
+          &quot;candidates&quot;: [],
+          &quot;status&quot;: &quot;needs_clarification&quot;
+        }
+      },
+      &quot;stopover_operation&quot;: null
+    },
+    &quot;qa_response&quot;: null,
+    &quot;turn_questions&quot;: [],
+    &quot;conversation_control&quot;: null,
+    &quot;presented_question&quot;: {
+      &quot;text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+      &quot;action&quot;: {
+        &quot;action_type&quot;: &quot;general_reply&quot;,
+        &quot;target_slots&quot;: [
+          &quot;pickup&quot;
+        ],
+        &quot;metadata&quot;: {
+          &quot;type&quot;: &quot;support_choice&quot;,
+          &quot;has_pending_suggestion&quot;: false
+        }
+      },
+      &quot;booking_revision&quot;: 7,
+      &quot;response_id&quot;: &quot;be01ce61d6874946bc6e5da719ca6c8b&quot;
+    },
+    &quot;deferred_suggestion&quot;: null,
+    &quot;response_plan&quot;: [
+      {
+        &quot;kind&quot;: &quot;question&quot;,
+        &quot;text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+        &quot;response_id&quot;: &quot;be01ce61d6874946bc6e5da719ca6c8b&quot;
+      }
+    ],
+    &quot;speech_rate&quot;: 1.0,
+    &quot;resume_after_answer&quot;: false,
+    &quot;pending_suggestion&quot;: null,
+    &quot;suggestion_resume_action&quot;: null,
+    &quot;suggestion_reply_polarity&quot;: null,
+    &quot;turn_suggestion_resolution&quot;: null,
+    &quot;nlu_error&quot;: null,
+    &quot;nlu_retry_count&quot;: 0,
+    &quot;nlu_resume_action&quot;: null,
+    &quot;map_retry_count&quot;: 0,
+    &quot;persistence_error&quot;: null,
+    &quot;tool_status&quot;: &quot;NOT_FOUND&quot;,
+    &quot;booking_slots&quot;: {
+      &quot;pickup&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;chưa hiểu em vừa hỏi gì&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      },
+      &quot;destination&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: null,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;pickup_time&quot;: {
+        &quot;value&quot;: &quot;now&quot;,
+        &quot;raw&quot;: null,
+        &quot;anchored_at&quot;: null,
+        &quot;status&quot;: &quot;extracted&quot;
+      },
+      &quot;vehicle_type&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;stopovers&quot;: [],
+      &quot;passengers&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;general_note&quot;: null,
+      &quot;distance_km&quot;: null,
+      &quot;duration_minutes&quot;: null
+    },
+    &quot;current_focus&quot;: &quot;pickup&quot;,
+    &quot;last_bot_action&quot;: {
+      &quot;action_type&quot;: &quot;general_reply&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;support_choice&quot;,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;turn_previous_action&quot;: {
+      &quot;action_type&quot;: &quot;general_reply&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;support_choice&quot;,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;fallback_count&quot;: 0,
+    &quot;slot_retry_counts&quot;: {},
+    &quot;pending_modify_target&quot;: false,
+    &quot;handoff_reason&quot;: null,
+    &quot;booking_revision&quot;: 7,
+    &quot;ready_to_book&quot;: false,
+    &quot;booking_status&quot;: &quot;collecting&quot;,
+    &quot;booking_id&quot;: null,
+    &quot;final_response_text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+    &quot;is_terminal&quot;: false,
+    &quot;turn_index&quot;: 7
+  },
+  &quot;database&quot;: {
+    &quot;count&quot;: 0,
+    &quot;bookings&quot;: [],
+    &quot;messages&quot;: 7
+  }
+}</pre></details></article><article><h2>8. say</h2><p><b>Khách:</b> chờ một tẹo nhé</p><p><b>Bot:</b> Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?</p><details><summary>State / SQLite / assertion</summary><pre>{
+  &quot;failures&quot;: [
+    {
+      &quot;code&quot;: &quot;expected:state.booking_slots.pickup.raw:unchanged&quot;,
+      &quot;reason&quot;: &quot;state.booking_slots.pickup.raw must unchanged None&quot;,
+      &quot;expected&quot;: null,
+      &quot;actual&quot;: &quot;chờ một tẹo&quot;,
+      &quot;event&quot;: 7
+    }
+  ],
+  &quot;slot_diff&quot;: {
+    &quot;pickup&quot;: {
+      &quot;before&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;chưa hiểu em vừa hỏi gì&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      },
+      &quot;after&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;chờ một tẹo&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      }
+    }
+  },
+  &quot;state&quot;: {
+    &quot;addressbridge_mode&quot;: &quot;on&quot;,
+    &quot;addressbridge_version&quot;: &quot;88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c&quot;,
+    &quot;address_progress&quot;: {
+      &quot;pickup&quot;: 7
+    },
+    &quot;pending_address_edits&quot;: [],
+    &quot;dialogue_failures&quot;: {},
+    &quot;end_after_support_silence&quot;: false,
+    &quot;pending_location_query&quot;: null,
+    &quot;address_dispute&quot;: false,
+    &quot;input_source&quot;: &quot;text&quot;,
+    &quot;unsupported_vehicle&quot;: null,
+    &quot;address_role_needed&quot;: null,
+    &quot;pending_address_phrase&quot;: null,
+    &quot;outing_state&quot;: null,
+    &quot;outing_event&quot;: null,
+    &quot;session_id&quot;: &quot;bb354f71-4c54-4cc0-99dd-968ba139dd51&quot;,
+    &quot;customer_phone&quot;: &quot;0900000000&quot;,
+    &quot;customer_name&quot;: &quot;Synthetic test&quot;,
+    &quot;session_city&quot;: null,
+    &quot;timezone&quot;: &quot;Asia/Ho_Chi_Minh&quot;,
+    &quot;turn_received_at&quot;: &quot;2026-10-16T10:00:00+07:00&quot;,
+    &quot;crm_profile&quot;: {
+      &quot;phone&quot;: &quot;0900000000&quot;,
+      &quot;name&quot;: &quot;Synthetic test&quot;,
+      &quot;total_trips&quot;: 0,
+      &quot;created_at&quot;: &quot;2026-10-15 20:11:38&quot;,
+      &quot;home_address&quot;: null,
+      &quot;work_address&quot;: null,
+      &quot;frequent_destinations&quot;: []
+    },
+    &quot;messages&quot;: [
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ờ à xờ rờ&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ừm ừm&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;cái gì ấy nhỉ&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Em vẫn chưa xác định được điểm đón; các thông tin khác đã được giữ. Mình cho em một tên đường hoặc mốc gần điểm đón trong vùng phục vụ nhé?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ngoài kia đang ồn quá&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;để tôi nghe lại đã&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;anh kia nói chuyện kìa&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;chưa hiểu em vừa hỏi gì&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;chờ một tẹo nhé&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      }
+    ],
+    &quot;user_current_input&quot;: &quot;chờ một tẹo nhé&quot;,
+    &quot;intents&quot;: [
+      &quot;provide_info&quot;
+    ],
+    &quot;primary_intent&quot;: &quot;provide_info&quot;,
+    &quot;turn_extracted_slots&quot;: [
+      {
+        &quot;slot_name&quot;: &quot;pickup&quot;,
+        &quot;value&quot;: &quot;chờ một tẹo nhé&quot;,
+        &quot;source_text&quot;: &quot;chờ một tẹo nhé&quot;,
+        &quot;metadata&quot;: {
+          &quot;operation&quot;: &quot;replace&quot;,
+          &quot;raw_full&quot;: &quot;chờ một tẹo nhé&quot;
+        }
+      }
+    ],
+    &quot;turn_addressed_slots&quot;: [
+      &quot;pickup&quot;
+    ],
+    &quot;clarification_response&quot;: null,
+    &quot;awaiting_support_choice&quot;: true,
+    &quot;support_resume_action&quot;: {
+      &quot;action_type&quot;: &quot;clarify_address&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;narrow&quot;,
+        &quot;no_progress&quot;: 2,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;map_service_result&quot;: {
+      &quot;addresses&quot;: {
+        &quot;pickup&quot;: {
+          &quot;address_name&quot;: null,
+          &quot;resolution_provenance&quot;: [],
+          &quot;requested_name&quot;: null,
+          &quot;input_level&quot;: &quot;place&quot;,
+          &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+          &quot;service_area_allowed&quot;: false,
+          &quot;needs_pickup_detail&quot;: false,
+          &quot;customer_composed&quot;: false,
+          &quot;raw&quot;: &quot;chờ một tẹo&quot;,
+          &quot;formatted&quot;: null,
+          &quot;coords&quot;: null,
+          &quot;components&quot;: {},
+          &quot;note&quot;: null,
+          &quot;place_id&quot;: null,
+          &quot;gate_id&quot;: null,
+          &quot;location_precision&quot;: &quot;unknown&quot;,
+          &quot;is_mega_poi&quot;: false,
+          &quot;default_point_used&quot;: false,
+          &quot;gate_resolved&quot;: false,
+          &quot;requires_confirmation&quot;: false,
+          &quot;clarification_kind&quot;: null,
+          &quot;candidates&quot;: [],
+          &quot;status&quot;: &quot;needs_clarification&quot;
+        }
+      },
+      &quot;stopover_operation&quot;: null
+    },
+    &quot;qa_response&quot;: null,
+    &quot;turn_questions&quot;: [],
+    &quot;conversation_control&quot;: null,
+    &quot;presented_question&quot;: {
+      &quot;text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+      &quot;action&quot;: {
+        &quot;action_type&quot;: &quot;general_reply&quot;,
+        &quot;target_slots&quot;: [
+          &quot;pickup&quot;
+        ],
+        &quot;metadata&quot;: {
+          &quot;type&quot;: &quot;support_choice&quot;,
+          &quot;has_pending_suggestion&quot;: false
+        }
+      },
+      &quot;booking_revision&quot;: 8,
+      &quot;response_id&quot;: &quot;afd33f3621e2478c83d107c60f15b01f&quot;
+    },
+    &quot;deferred_suggestion&quot;: null,
+    &quot;response_plan&quot;: [
+      {
+        &quot;kind&quot;: &quot;question&quot;,
+        &quot;text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+        &quot;response_id&quot;: &quot;afd33f3621e2478c83d107c60f15b01f&quot;
+      }
+    ],
+    &quot;speech_rate&quot;: 1.0,
+    &quot;resume_after_answer&quot;: false,
+    &quot;pending_suggestion&quot;: null,
+    &quot;suggestion_resume_action&quot;: null,
+    &quot;suggestion_reply_polarity&quot;: null,
+    &quot;turn_suggestion_resolution&quot;: null,
+    &quot;nlu_error&quot;: null,
+    &quot;nlu_retry_count&quot;: 0,
+    &quot;nlu_resume_action&quot;: null,
+    &quot;map_retry_count&quot;: 0,
+    &quot;persistence_error&quot;: null,
+    &quot;tool_status&quot;: &quot;NOT_FOUND&quot;,
+    &quot;booking_slots&quot;: {
+      &quot;pickup&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;chờ một tẹo&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      },
+      &quot;destination&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: null,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;pickup_time&quot;: {
+        &quot;value&quot;: &quot;now&quot;,
+        &quot;raw&quot;: null,
+        &quot;anchored_at&quot;: null,
+        &quot;status&quot;: &quot;extracted&quot;
+      },
+      &quot;vehicle_type&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;stopovers&quot;: [],
+      &quot;passengers&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;general_note&quot;: null,
+      &quot;distance_km&quot;: null,
+      &quot;duration_minutes&quot;: null
+    },
+    &quot;current_focus&quot;: &quot;pickup&quot;,
+    &quot;last_bot_action&quot;: {
+      &quot;action_type&quot;: &quot;general_reply&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;support_choice&quot;,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;turn_previous_action&quot;: {
+      &quot;action_type&quot;: &quot;general_reply&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;support_choice&quot;,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;fallback_count&quot;: 0,
+    &quot;slot_retry_counts&quot;: {},
+    &quot;pending_modify_target&quot;: false,
+    &quot;handoff_reason&quot;: null,
+    &quot;booking_revision&quot;: 8,
+    &quot;ready_to_book&quot;: false,
+    &quot;booking_status&quot;: &quot;collecting&quot;,
+    &quot;booking_id&quot;: null,
+    &quot;final_response_text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+    &quot;is_terminal&quot;: false,
+    &quot;turn_index&quot;: 8
+  },
+  &quot;database&quot;: {
+    &quot;count&quot;: 0,
+    &quot;bookings&quot;: [],
+    &quot;messages&quot;: 8
+  }
+}</pre></details></article><article><h2>9. say</h2><p><b>Khách:</b> à chưa biết</p><p><b>Bot:</b> Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?</p><details><summary>State / SQLite / assertion</summary><pre>{
+  &quot;failures&quot;: [],
+  &quot;slot_diff&quot;: {},
+  &quot;state&quot;: {
+    &quot;addressbridge_mode&quot;: &quot;on&quot;,
+    &quot;addressbridge_version&quot;: &quot;88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c&quot;,
+    &quot;address_progress&quot;: {
+      &quot;pickup&quot;: 8
+    },
+    &quot;pending_address_edits&quot;: [],
+    &quot;dialogue_failures&quot;: {
+      &quot;clarify_address:pickup:narrow:8&quot;: 1
+    },
+    &quot;end_after_support_silence&quot;: false,
+    &quot;pending_location_query&quot;: null,
+    &quot;address_dispute&quot;: false,
+    &quot;input_source&quot;: &quot;text&quot;,
+    &quot;unsupported_vehicle&quot;: null,
+    &quot;address_role_needed&quot;: null,
+    &quot;pending_address_phrase&quot;: null,
+    &quot;outing_state&quot;: null,
+    &quot;outing_event&quot;: null,
+    &quot;session_id&quot;: &quot;bb354f71-4c54-4cc0-99dd-968ba139dd51&quot;,
+    &quot;customer_phone&quot;: &quot;0900000000&quot;,
+    &quot;customer_name&quot;: &quot;Synthetic test&quot;,
+    &quot;session_city&quot;: null,
+    &quot;timezone&quot;: &quot;Asia/Ho_Chi_Minh&quot;,
+    &quot;turn_received_at&quot;: &quot;2026-10-16T10:00:00+07:00&quot;,
+    &quot;crm_profile&quot;: {
+      &quot;phone&quot;: &quot;0900000000&quot;,
+      &quot;name&quot;: &quot;Synthetic test&quot;,
+      &quot;total_trips&quot;: 0,
+      &quot;created_at&quot;: &quot;2026-10-15 20:11:38&quot;,
+      &quot;home_address&quot;: null,
+      &quot;work_address&quot;: null,
+      &quot;frequent_destinations&quot;: []
+    },
+    &quot;messages&quot;: [
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ờ à xờ rờ&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ừm ừm&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;cái gì ấy nhỉ&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Em vẫn chưa xác định được điểm đón; các thông tin khác đã được giữ. Mình cho em một tên đường hoặc mốc gần điểm đón trong vùng phục vụ nhé?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ngoài kia đang ồn quá&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;để tôi nghe lại đã&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;anh kia nói chuyện kìa&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;chưa hiểu em vừa hỏi gì&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;chờ một tẹo nhé&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;à chưa biết&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      }
+    ],
+    &quot;user_current_input&quot;: &quot;à chưa biết&quot;,
+    &quot;intents&quot;: [
+      &quot;unclear&quot;
+    ],
+    &quot;primary_intent&quot;: &quot;unclear&quot;,
+    &quot;turn_extracted_slots&quot;: [],
+    &quot;turn_addressed_slots&quot;: [
+      &quot;pickup&quot;
+    ],
+    &quot;clarification_response&quot;: &quot;unknown&quot;,
+    &quot;awaiting_support_choice&quot;: true,
+    &quot;support_resume_action&quot;: {
+      &quot;action_type&quot;: &quot;clarify_address&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;narrow&quot;,
+        &quot;no_progress&quot;: 2,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;map_service_result&quot;: null,
+    &quot;qa_response&quot;: null,
+    &quot;turn_questions&quot;: [],
+    &quot;conversation_control&quot;: null,
+    &quot;presented_question&quot;: {
+      &quot;text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+      &quot;action&quot;: {
+        &quot;action_type&quot;: &quot;general_reply&quot;,
+        &quot;target_slots&quot;: [
+          &quot;pickup&quot;
+        ],
+        &quot;metadata&quot;: {
+          &quot;type&quot;: &quot;support_choice&quot;,
+          &quot;has_pending_suggestion&quot;: false
+        }
+      },
+      &quot;booking_revision&quot;: 8,
+      &quot;response_id&quot;: &quot;9f60b26e2cb14520ba83634cd429c871&quot;
+    },
+    &quot;deferred_suggestion&quot;: null,
+    &quot;response_plan&quot;: [
+      {
+        &quot;kind&quot;: &quot;question&quot;,
+        &quot;text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+        &quot;response_id&quot;: &quot;9f60b26e2cb14520ba83634cd429c871&quot;
+      }
+    ],
+    &quot;speech_rate&quot;: 1.0,
+    &quot;resume_after_answer&quot;: false,
+    &quot;pending_suggestion&quot;: null,
+    &quot;suggestion_resume_action&quot;: null,
+    &quot;suggestion_reply_polarity&quot;: null,
+    &quot;turn_suggestion_resolution&quot;: null,
+    &quot;nlu_error&quot;: null,
+    &quot;nlu_retry_count&quot;: 0,
+    &quot;nlu_resume_action&quot;: null,
+    &quot;map_retry_count&quot;: 0,
+    &quot;persistence_error&quot;: null,
+    &quot;tool_status&quot;: null,
+    &quot;booking_slots&quot;: {
+      &quot;pickup&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;chờ một tẹo&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      },
+      &quot;destination&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: null,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;pickup_time&quot;: {
+        &quot;value&quot;: &quot;now&quot;,
+        &quot;raw&quot;: null,
+        &quot;anchored_at&quot;: null,
+        &quot;status&quot;: &quot;extracted&quot;
+      },
+      &quot;vehicle_type&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;stopovers&quot;: [],
+      &quot;passengers&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;general_note&quot;: null,
+      &quot;distance_km&quot;: null,
+      &quot;duration_minutes&quot;: null
+    },
+    &quot;current_focus&quot;: &quot;pickup&quot;,
+    &quot;last_bot_action&quot;: {
+      &quot;action_type&quot;: &quot;general_reply&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;support_choice&quot;,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;turn_previous_action&quot;: {
+      &quot;action_type&quot;: &quot;general_reply&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;support_choice&quot;,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;fallback_count&quot;: 0,
+    &quot;slot_retry_counts&quot;: {},
+    &quot;pending_modify_target&quot;: false,
+    &quot;handoff_reason&quot;: null,
+    &quot;booking_revision&quot;: 8,
+    &quot;ready_to_book&quot;: false,
+    &quot;booking_status&quot;: &quot;collecting&quot;,
+    &quot;booking_id&quot;: null,
+    &quot;final_response_text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+    &quot;is_terminal&quot;: false,
+    &quot;turn_index&quot;: 9
+  },
+  &quot;database&quot;: {
+    &quot;count&quot;: 0,
+    &quot;bookings&quot;: [],
+    &quot;messages&quot;: 9
+  }
+}</pre></details></article><article><h2>10. say</h2><p><b>Khách:</b> ờ đang rối quá</p><p><b>Bot:</b> Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?</p><details><summary>State / SQLite / assertion</summary><pre>{
+  &quot;failures&quot;: [
+    {
+      &quot;code&quot;: &quot;expected:state.booking_slots.pickup.raw:unchanged&quot;,
+      &quot;reason&quot;: &quot;state.booking_slots.pickup.raw must unchanged None&quot;,
+      &quot;expected&quot;: null,
+      &quot;actual&quot;: &quot;ờ đang rối quá&quot;,
+      &quot;event&quot;: 9
+    }
+  ],
+  &quot;slot_diff&quot;: {
+    &quot;pickup&quot;: {
+      &quot;before&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;chờ một tẹo&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      },
+      &quot;after&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;ờ đang rối quá&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      }
+    }
+  },
+  &quot;state&quot;: {
+    &quot;addressbridge_mode&quot;: &quot;on&quot;,
+    &quot;addressbridge_version&quot;: &quot;88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c&quot;,
+    &quot;address_progress&quot;: {
+      &quot;pickup&quot;: 9
+    },
+    &quot;pending_address_edits&quot;: [],
+    &quot;dialogue_failures&quot;: {},
+    &quot;end_after_support_silence&quot;: false,
+    &quot;pending_location_query&quot;: null,
+    &quot;address_dispute&quot;: false,
+    &quot;input_source&quot;: &quot;text&quot;,
+    &quot;unsupported_vehicle&quot;: null,
+    &quot;address_role_needed&quot;: null,
+    &quot;pending_address_phrase&quot;: null,
+    &quot;outing_state&quot;: null,
+    &quot;outing_event&quot;: null,
+    &quot;session_id&quot;: &quot;bb354f71-4c54-4cc0-99dd-968ba139dd51&quot;,
+    &quot;customer_phone&quot;: &quot;0900000000&quot;,
+    &quot;customer_name&quot;: &quot;Synthetic test&quot;,
+    &quot;session_city&quot;: null,
+    &quot;timezone&quot;: &quot;Asia/Ho_Chi_Minh&quot;,
+    &quot;turn_received_at&quot;: &quot;2026-10-16T10:00:00+07:00&quot;,
+    &quot;crm_profile&quot;: {
+      &quot;phone&quot;: &quot;0900000000&quot;,
+      &quot;name&quot;: &quot;Synthetic test&quot;,
+      &quot;total_trips&quot;: 0,
+      &quot;created_at&quot;: &quot;2026-10-15 20:11:38&quot;,
+      &quot;home_address&quot;: null,
+      &quot;work_address&quot;: null,
+      &quot;frequent_destinations&quot;: []
+    },
+    &quot;messages&quot;: [
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ờ à xờ rờ&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ừm ừm&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;cái gì ấy nhỉ&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Em vẫn chưa xác định được điểm đón; các thông tin khác đã được giữ. Mình cho em một tên đường hoặc mốc gần điểm đón trong vùng phục vụ nhé?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ngoài kia đang ồn quá&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;để tôi nghe lại đã&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;anh kia nói chuyện kìa&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;chưa hiểu em vừa hỏi gì&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;chờ một tẹo nhé&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;à chưa biết&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ờ đang rối quá&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      }
+    ],
+    &quot;user_current_input&quot;: &quot;ờ đang rối quá&quot;,
+    &quot;intents&quot;: [
+      &quot;provide_info&quot;
+    ],
+    &quot;primary_intent&quot;: &quot;provide_info&quot;,
+    &quot;turn_extracted_slots&quot;: [
+      {
+        &quot;slot_name&quot;: &quot;pickup&quot;,
+        &quot;value&quot;: &quot;ờ đang rối quá&quot;,
+        &quot;source_text&quot;: &quot;ờ đang rối quá&quot;,
+        &quot;metadata&quot;: {
+          &quot;operation&quot;: &quot;replace&quot;,
+          &quot;raw_full&quot;: &quot;ờ đang rối quá&quot;
+        }
+      }
+    ],
+    &quot;turn_addressed_slots&quot;: [
+      &quot;pickup&quot;
+    ],
+    &quot;clarification_response&quot;: null,
+    &quot;awaiting_support_choice&quot;: true,
+    &quot;support_resume_action&quot;: {
+      &quot;action_type&quot;: &quot;clarify_address&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;narrow&quot;,
+        &quot;no_progress&quot;: 2,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;map_service_result&quot;: {
+      &quot;addresses&quot;: {
+        &quot;pickup&quot;: {
+          &quot;address_name&quot;: null,
+          &quot;resolution_provenance&quot;: [],
+          &quot;requested_name&quot;: null,
+          &quot;input_level&quot;: &quot;place&quot;,
+          &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+          &quot;service_area_allowed&quot;: false,
+          &quot;needs_pickup_detail&quot;: false,
+          &quot;customer_composed&quot;: false,
+          &quot;raw&quot;: &quot;ờ đang rối quá&quot;,
+          &quot;formatted&quot;: null,
+          &quot;coords&quot;: null,
+          &quot;components&quot;: {},
+          &quot;note&quot;: null,
+          &quot;place_id&quot;: null,
+          &quot;gate_id&quot;: null,
+          &quot;location_precision&quot;: &quot;unknown&quot;,
+          &quot;is_mega_poi&quot;: false,
+          &quot;default_point_used&quot;: false,
+          &quot;gate_resolved&quot;: false,
+          &quot;requires_confirmation&quot;: false,
+          &quot;clarification_kind&quot;: null,
+          &quot;candidates&quot;: [],
+          &quot;status&quot;: &quot;needs_clarification&quot;
+        }
+      },
+      &quot;stopover_operation&quot;: null
+    },
+    &quot;qa_response&quot;: null,
+    &quot;turn_questions&quot;: [],
+    &quot;conversation_control&quot;: null,
+    &quot;presented_question&quot;: {
+      &quot;text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+      &quot;action&quot;: {
+        &quot;action_type&quot;: &quot;general_reply&quot;,
+        &quot;target_slots&quot;: [
+          &quot;pickup&quot;
+        ],
+        &quot;metadata&quot;: {
+          &quot;type&quot;: &quot;support_choice&quot;,
+          &quot;has_pending_suggestion&quot;: false
+        }
+      },
+      &quot;booking_revision&quot;: 9,
+      &quot;response_id&quot;: &quot;34f23fb65fb049f6921747e118c423de&quot;
+    },
+    &quot;deferred_suggestion&quot;: null,
+    &quot;response_plan&quot;: [
+      {
+        &quot;kind&quot;: &quot;question&quot;,
+        &quot;text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+        &quot;response_id&quot;: &quot;34f23fb65fb049f6921747e118c423de&quot;
+      }
+    ],
+    &quot;speech_rate&quot;: 1.0,
+    &quot;resume_after_answer&quot;: false,
+    &quot;pending_suggestion&quot;: null,
+    &quot;suggestion_resume_action&quot;: null,
+    &quot;suggestion_reply_polarity&quot;: null,
+    &quot;turn_suggestion_resolution&quot;: null,
+    &quot;nlu_error&quot;: null,
+    &quot;nlu_retry_count&quot;: 0,
+    &quot;nlu_resume_action&quot;: null,
+    &quot;map_retry_count&quot;: 0,
+    &quot;persistence_error&quot;: null,
+    &quot;tool_status&quot;: &quot;NOT_FOUND&quot;,
+    &quot;booking_slots&quot;: {
+      &quot;pickup&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;ờ đang rối quá&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      },
+      &quot;destination&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: null,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;pickup_time&quot;: {
+        &quot;value&quot;: &quot;now&quot;,
+        &quot;raw&quot;: null,
+        &quot;anchored_at&quot;: null,
+        &quot;status&quot;: &quot;extracted&quot;
+      },
+      &quot;vehicle_type&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;stopovers&quot;: [],
+      &quot;passengers&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;general_note&quot;: null,
+      &quot;distance_km&quot;: null,
+      &quot;duration_minutes&quot;: null
+    },
+    &quot;current_focus&quot;: &quot;pickup&quot;,
+    &quot;last_bot_action&quot;: {
+      &quot;action_type&quot;: &quot;general_reply&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;support_choice&quot;,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;turn_previous_action&quot;: {
+      &quot;action_type&quot;: &quot;general_reply&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;support_choice&quot;,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;fallback_count&quot;: 0,
+    &quot;slot_retry_counts&quot;: {},
+    &quot;pending_modify_target&quot;: false,
+    &quot;handoff_reason&quot;: null,
+    &quot;booking_revision&quot;: 9,
+    &quot;ready_to_book&quot;: false,
+    &quot;booking_status&quot;: &quot;collecting&quot;,
+    &quot;booking_id&quot;: null,
+    &quot;final_response_text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+    &quot;is_terminal&quot;: false,
+    &quot;turn_index&quot;: 10
+  },
+  &quot;database&quot;: {
+    &quot;count&quot;: 0,
+    &quot;bookings&quot;: [],
+    &quot;messages&quot;: 10
+  }
+}</pre></details></article><article><h2>11. say</h2><p><b>Khách:</b> Tôi muốn tiếp tục, chọn xe 7 chỗ.</p><p><b>Bot:</b> Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?</p><details><summary>State / SQLite / assertion</summary><pre>{
+  &quot;failures&quot;: [],
+  &quot;slot_diff&quot;: {
+    &quot;vehicle_type&quot;: {
+      &quot;before&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;after&quot;: {
+        &quot;value&quot;: &quot;oto_7_cho&quot;,
+        &quot;status&quot;: &quot;extracted&quot;
+      }
+    }
+  },
+  &quot;state&quot;: {
+    &quot;addressbridge_mode&quot;: &quot;on&quot;,
+    &quot;addressbridge_version&quot;: &quot;88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c&quot;,
+    &quot;address_progress&quot;: {
+      &quot;pickup&quot;: 10
+    },
+    &quot;pending_address_edits&quot;: [],
+    &quot;dialogue_failures&quot;: {},
+    &quot;end_after_support_silence&quot;: false,
+    &quot;pending_location_query&quot;: null,
+    &quot;address_dispute&quot;: false,
+    &quot;input_source&quot;: &quot;text&quot;,
+    &quot;unsupported_vehicle&quot;: null,
+    &quot;address_role_needed&quot;: null,
+    &quot;pending_address_phrase&quot;: null,
+    &quot;outing_state&quot;: null,
+    &quot;outing_event&quot;: null,
+    &quot;session_id&quot;: &quot;bb354f71-4c54-4cc0-99dd-968ba139dd51&quot;,
+    &quot;customer_phone&quot;: &quot;0900000000&quot;,
+    &quot;customer_name&quot;: &quot;Synthetic test&quot;,
+    &quot;session_city&quot;: null,
+    &quot;timezone&quot;: &quot;Asia/Ho_Chi_Minh&quot;,
+    &quot;turn_received_at&quot;: &quot;2026-10-16T10:00:00+07:00&quot;,
+    &quot;crm_profile&quot;: {
+      &quot;phone&quot;: &quot;0900000000&quot;,
+      &quot;name&quot;: &quot;Synthetic test&quot;,
+      &quot;total_trips&quot;: 0,
+      &quot;created_at&quot;: &quot;2026-10-15 20:11:38&quot;,
+      &quot;home_address&quot;: null,
+      &quot;work_address&quot;: null,
+      &quot;frequent_destinations&quot;: []
+    },
+    &quot;messages&quot;: [
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ờ à xờ rờ&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ừm ừm&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;cái gì ấy nhỉ&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Em vẫn chưa xác định được điểm đón; các thông tin khác đã được giữ. Mình cho em một tên đường hoặc mốc gần điểm đón trong vùng phục vụ nhé?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ngoài kia đang ồn quá&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;để tôi nghe lại đã&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;anh kia nói chuyện kìa&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;chưa hiểu em vừa hỏi gì&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;chờ một tẹo nhé&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;à chưa biết&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ờ đang rối quá&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;Tôi muốn tiếp tục, chọn xe 7 chỗ.&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      }
+    ],
+    &quot;user_current_input&quot;: &quot;Tôi muốn tiếp tục, chọn xe 7 chỗ.&quot;,
+    &quot;intents&quot;: [
+      &quot;provide_info&quot;
+    ],
+    &quot;primary_intent&quot;: &quot;provide_info&quot;,
+    &quot;turn_extracted_slots&quot;: [
+      {
+        &quot;slot_name&quot;: &quot;vehicle_type&quot;,
+        &quot;value&quot;: &quot;oto_7_cho&quot;,
+        &quot;source_text&quot;: &quot;7 chỗ&quot;,
+        &quot;metadata&quot;: {
+          &quot;operation&quot;: &quot;replace&quot;
+        }
+      }
+    ],
+    &quot;turn_addressed_slots&quot;: [
+      &quot;vehicle_type&quot;
+    ],
+    &quot;clarification_response&quot;: null,
+    &quot;awaiting_support_choice&quot;: true,
+    &quot;support_resume_action&quot;: {
+      &quot;action_type&quot;: &quot;clarify_address&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;narrow&quot;,
+        &quot;no_progress&quot;: 2,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;map_service_result&quot;: null,
+    &quot;qa_response&quot;: null,
+    &quot;turn_questions&quot;: [],
+    &quot;conversation_control&quot;: null,
+    &quot;presented_question&quot;: {
+      &quot;text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+      &quot;action&quot;: {
+        &quot;action_type&quot;: &quot;general_reply&quot;,
+        &quot;target_slots&quot;: [
+          &quot;pickup&quot;
+        ],
+        &quot;metadata&quot;: {
+          &quot;type&quot;: &quot;support_choice&quot;,
+          &quot;has_pending_suggestion&quot;: false
+        }
+      },
+      &quot;booking_revision&quot;: 10,
+      &quot;response_id&quot;: &quot;dfdba042c0444599b0cc6791448fbf47&quot;
+    },
+    &quot;deferred_suggestion&quot;: null,
+    &quot;response_plan&quot;: [
+      {
+        &quot;kind&quot;: &quot;question&quot;,
+        &quot;text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+        &quot;response_id&quot;: &quot;dfdba042c0444599b0cc6791448fbf47&quot;
+      }
+    ],
+    &quot;speech_rate&quot;: 1.0,
+    &quot;resume_after_answer&quot;: false,
+    &quot;pending_suggestion&quot;: null,
+    &quot;suggestion_resume_action&quot;: null,
+    &quot;suggestion_reply_polarity&quot;: null,
+    &quot;turn_suggestion_resolution&quot;: null,
+    &quot;nlu_error&quot;: null,
+    &quot;nlu_retry_count&quot;: 0,
+    &quot;nlu_resume_action&quot;: null,
+    &quot;map_retry_count&quot;: 0,
+    &quot;persistence_error&quot;: null,
+    &quot;tool_status&quot;: null,
+    &quot;booking_slots&quot;: {
+      &quot;pickup&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;ờ đang rối quá&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      },
+      &quot;destination&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: null,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;pickup_time&quot;: {
+        &quot;value&quot;: &quot;now&quot;,
+        &quot;raw&quot;: null,
+        &quot;anchored_at&quot;: null,
+        &quot;status&quot;: &quot;extracted&quot;
+      },
+      &quot;vehicle_type&quot;: {
+        &quot;value&quot;: &quot;oto_7_cho&quot;,
+        &quot;status&quot;: &quot;extracted&quot;
+      },
+      &quot;stopovers&quot;: [],
+      &quot;passengers&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;general_note&quot;: null,
+      &quot;distance_km&quot;: null,
+      &quot;duration_minutes&quot;: null
+    },
+    &quot;current_focus&quot;: &quot;pickup&quot;,
+    &quot;last_bot_action&quot;: {
+      &quot;action_type&quot;: &quot;general_reply&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;support_choice&quot;,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;turn_previous_action&quot;: {
+      &quot;action_type&quot;: &quot;general_reply&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;support_choice&quot;,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;fallback_count&quot;: 0,
+    &quot;slot_retry_counts&quot;: {},
+    &quot;pending_modify_target&quot;: false,
+    &quot;handoff_reason&quot;: null,
+    &quot;booking_revision&quot;: 10,
+    &quot;ready_to_book&quot;: false,
+    &quot;booking_status&quot;: &quot;collecting&quot;,
+    &quot;booking_id&quot;: null,
+    &quot;final_response_text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+    &quot;is_terminal&quot;: false,
+    &quot;turn_index&quot;: 11
+  },
+  &quot;database&quot;: {
+    &quot;count&quot;: 0,
+    &quot;bookings&quot;: [],
+    &quot;messages&quot;: 11
+  }
+}</pre></details></article><article><h2>12. say</h2><p><b>Khách:</b> Có 3 người đi.</p><p><b>Bot:</b> Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?</p><details><summary>State / SQLite / assertion</summary><pre>{
+  &quot;failures&quot;: [],
+  &quot;slot_diff&quot;: {
+    &quot;passengers&quot;: {
+      &quot;before&quot;: {
+        &quot;value&quot;: null,
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;after&quot;: {
+        &quot;value&quot;: 3,
+        &quot;status&quot;: &quot;extracted&quot;
+      }
+    }
+  },
+  &quot;state&quot;: {
+    &quot;addressbridge_mode&quot;: &quot;on&quot;,
+    &quot;addressbridge_version&quot;: &quot;88dc207c7ba61d6a24e87b7634551d110ab9e45bab29d0733564971d813b681c&quot;,
+    &quot;address_progress&quot;: {
+      &quot;pickup&quot;: 11
+    },
+    &quot;pending_address_edits&quot;: [],
+    &quot;dialogue_failures&quot;: {},
+    &quot;end_after_support_silence&quot;: false,
+    &quot;pending_location_query&quot;: null,
+    &quot;address_dispute&quot;: false,
+    &quot;input_source&quot;: &quot;text&quot;,
+    &quot;unsupported_vehicle&quot;: null,
+    &quot;address_role_needed&quot;: null,
+    &quot;pending_address_phrase&quot;: null,
+    &quot;outing_state&quot;: null,
+    &quot;outing_event&quot;: null,
+    &quot;session_id&quot;: &quot;bb354f71-4c54-4cc0-99dd-968ba139dd51&quot;,
+    &quot;customer_phone&quot;: &quot;0900000000&quot;,
+    &quot;customer_name&quot;: &quot;Synthetic test&quot;,
+    &quot;session_city&quot;: null,
+    &quot;timezone&quot;: &quot;Asia/Ho_Chi_Minh&quot;,
+    &quot;turn_received_at&quot;: &quot;2026-10-16T10:00:00+07:00&quot;,
+    &quot;crm_profile&quot;: {
+      &quot;phone&quot;: &quot;0900000000&quot;,
+      &quot;name&quot;: &quot;Synthetic test&quot;,
+      &quot;total_trips&quot;: 0,
+      &quot;created_at&quot;: &quot;2026-10-15 20:11:38&quot;,
+      &quot;home_address&quot;: null,
+      &quot;work_address&quot;: null,
+      &quot;frequent_destinations&quot;: []
+    },
+    &quot;messages&quot;: [
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ờ à xờ rờ&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ừm ừm&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ địa điểm này thuộc tỉnh hoặc thành phố nào ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;cái gì ấy nhỉ&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Em vẫn chưa xác định được điểm đón; các thông tin khác đã được giữ. Mình cho em một tên đường hoặc mốc gần điểm đón trong vùng phục vụ nhé?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ngoài kia đang ồn quá&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;để tôi nghe lại đã&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;anh kia nói chuyện kìa&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;chưa hiểu em vừa hỏi gì&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;chờ một tẹo nhé&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;à chưa biết&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;ờ đang rối quá&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;Tôi muốn tiếp tục, chọn xe 7 chỗ.&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      },
+      {
+        &quot;role&quot;: &quot;user&quot;,
+        &quot;content&quot;: &quot;Có 3 người đi.&quot;
+      },
+      {
+        &quot;role&quot;: &quot;bot&quot;,
+        &quot;content&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;
+      }
+    ],
+    &quot;user_current_input&quot;: &quot;Có 3 người đi.&quot;,
+    &quot;intents&quot;: [
+      &quot;provide_info&quot;
+    ],
+    &quot;primary_intent&quot;: &quot;provide_info&quot;,
+    &quot;turn_extracted_slots&quot;: [
+      {
+        &quot;slot_name&quot;: &quot;passengers&quot;,
+        &quot;value&quot;: 3,
+        &quot;source_text&quot;: &quot;3 người&quot;,
+        &quot;metadata&quot;: {
+          &quot;operation&quot;: &quot;replace&quot;
+        }
+      }
+    ],
+    &quot;turn_addressed_slots&quot;: [
+      &quot;passengers&quot;
+    ],
+    &quot;clarification_response&quot;: null,
+    &quot;awaiting_support_choice&quot;: true,
+    &quot;support_resume_action&quot;: {
+      &quot;action_type&quot;: &quot;clarify_address&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;narrow&quot;,
+        &quot;no_progress&quot;: 2,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;map_service_result&quot;: null,
+    &quot;qa_response&quot;: null,
+    &quot;turn_questions&quot;: [],
+    &quot;conversation_control&quot;: null,
+    &quot;presented_question&quot;: {
+      &quot;text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+      &quot;action&quot;: {
+        &quot;action_type&quot;: &quot;general_reply&quot;,
+        &quot;target_slots&quot;: [
+          &quot;pickup&quot;
+        ],
+        &quot;metadata&quot;: {
+          &quot;type&quot;: &quot;support_choice&quot;,
+          &quot;has_pending_suggestion&quot;: false
+        }
+      },
+      &quot;booking_revision&quot;: 11,
+      &quot;response_id&quot;: &quot;74571fc55f9b4aa481b776e735a3f1f1&quot;
+    },
+    &quot;deferred_suggestion&quot;: null,
+    &quot;response_plan&quot;: [
+      {
+        &quot;kind&quot;: &quot;question&quot;,
+        &quot;text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+        &quot;response_id&quot;: &quot;74571fc55f9b4aa481b776e735a3f1f1&quot;
+      }
+    ],
+    &quot;speech_rate&quot;: 1.0,
+    &quot;resume_after_answer&quot;: false,
+    &quot;pending_suggestion&quot;: null,
+    &quot;suggestion_resume_action&quot;: null,
+    &quot;suggestion_reply_polarity&quot;: null,
+    &quot;turn_suggestion_resolution&quot;: null,
+    &quot;nlu_error&quot;: null,
+    &quot;nlu_retry_count&quot;: 0,
+    &quot;nlu_resume_action&quot;: null,
+    &quot;map_retry_count&quot;: 0,
+    &quot;persistence_error&quot;: null,
+    &quot;tool_status&quot;: null,
+    &quot;booking_slots&quot;: {
+      &quot;pickup&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: &quot;ờ đang rối quá&quot;,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;needs_clarification&quot;
+      },
+      &quot;destination&quot;: {
+        &quot;address_name&quot;: null,
+        &quot;resolution_provenance&quot;: [],
+        &quot;requested_name&quot;: null,
+        &quot;input_level&quot;: &quot;place&quot;,
+        &quot;coords_purpose&quot;: &quot;service_area_reference&quot;,
+        &quot;service_area_allowed&quot;: false,
+        &quot;needs_pickup_detail&quot;: false,
+        &quot;customer_composed&quot;: false,
+        &quot;raw&quot;: null,
+        &quot;formatted&quot;: null,
+        &quot;coords&quot;: null,
+        &quot;components&quot;: {},
+        &quot;note&quot;: null,
+        &quot;place_id&quot;: null,
+        &quot;gate_id&quot;: null,
+        &quot;location_precision&quot;: &quot;unknown&quot;,
+        &quot;is_mega_poi&quot;: false,
+        &quot;default_point_used&quot;: false,
+        &quot;gate_resolved&quot;: false,
+        &quot;requires_confirmation&quot;: false,
+        &quot;clarification_kind&quot;: null,
+        &quot;candidates&quot;: [],
+        &quot;status&quot;: &quot;empty&quot;
+      },
+      &quot;pickup_time&quot;: {
+        &quot;value&quot;: &quot;now&quot;,
+        &quot;raw&quot;: null,
+        &quot;anchored_at&quot;: null,
+        &quot;status&quot;: &quot;extracted&quot;
+      },
+      &quot;vehicle_type&quot;: {
+        &quot;value&quot;: &quot;oto_7_cho&quot;,
+        &quot;status&quot;: &quot;extracted&quot;
+      },
+      &quot;stopovers&quot;: [],
+      &quot;passengers&quot;: {
+        &quot;value&quot;: 3,
+        &quot;status&quot;: &quot;extracted&quot;
+      },
+      &quot;general_note&quot;: null,
+      &quot;distance_km&quot;: null,
+      &quot;duration_minutes&quot;: null
+    },
+    &quot;current_focus&quot;: &quot;pickup&quot;,
+    &quot;last_bot_action&quot;: {
+      &quot;action_type&quot;: &quot;general_reply&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;support_choice&quot;,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;turn_previous_action&quot;: {
+      &quot;action_type&quot;: &quot;general_reply&quot;,
+      &quot;target_slots&quot;: [
+        &quot;pickup&quot;
+      ],
+      &quot;metadata&quot;: {
+        &quot;type&quot;: &quot;support_choice&quot;,
+        &quot;has_pending_suggestion&quot;: false
+      }
+    },
+    &quot;fallback_count&quot;: 0,
+    &quot;slot_retry_counts&quot;: {},
+    &quot;pending_modify_target&quot;: false,
+    &quot;handoff_reason&quot;: null,
+    &quot;booking_revision&quot;: 11,
+    &quot;ready_to_book&quot;: false,
+    &quot;booking_status&quot;: &quot;collecting&quot;,
+    &quot;booking_id&quot;: null,
+    &quot;final_response_text&quot;: &quot;Dạ mình muốn chuyển máy cho tổng đài viên hỗ trợ, hay tiếp tục cuộc gọi và cung cấp thông tin chi tiết hơn ạ?&quot;,
+    &quot;is_terminal&quot;: false,
+    &quot;turn_index&quot;: 12
+  },
+  &quot;database&quot;: {
+    &quot;count&quot;: 0,
+    &quot;bookings&quot;: [],
+    &quot;messages&quot;: 12
+  }
+}</pre></details></article>

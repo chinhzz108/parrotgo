@@ -1,0 +1,67 @@
+name: Text robustness assessment
+
+on:
+  workflow_dispatch:
+    inputs:
+      profile:
+        description: Offline assessment profile
+        type: choice
+        options: [regression, stress]
+        default: regression
+      count:
+        description: Stress variants (at most 100000)
+        type: number
+        default: 100000
+      seed:
+        description: Reproducible mutation seed
+        type: number
+        default: 20261016
+
+permissions:
+  contents: read
+
+jobs:
+  assess:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      LLM_MODE: mock
+      MAP_MODE: mock
+      RAG_ENABLED: 'false'
+      ADDRESSBRIDGE_MODE: 'off'
+      PERSISTENT_DB_PATH: .tmp/ci/booking.sqlite3
+      ADMISSION_DB_PATH: .tmp/ci/admission.sqlite3
+      PROFILE: ${{ inputs.profile }}
+      CASE_COUNT: ${{ inputs.count }}
+      SEED: ${{ inputs.seed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install environment
+        run: |
+          python -m venv .venv
+          .venv/bin/python -m pip install -r requirements.txt
+          .venv/bin/python -m pip install -e . --no-deps
+          mkdir -p .tmp/ci reports/ci
+      - name: Assess offline corpus
+        run: |
+          .venv/bin/python -c 'import os; n=int(os.environ["CASE_COUNT"]); assert 0<n<=100000'
+          if [ "$PROFILE" = stress ]; then
+            .venv/bin/python -m src.testing.robustness.matrix --count "$CASE_COUNT" --seed "$SEED" --workers 2 --run-id stress --output reports/ci
+          else
+            set +e
+            .venv/bin/python -m src.testing.robustness run --profile regression --run-id regression --output reports/ci
+            result=$?
+            set -e
+            if [ "$result" -gt 2 ]; then exit "$result"; fi
+            .venv/bin/python -m src.testing.robustness compare --baseline src/testing/robustness/baseline.regression.v1.json --current reports/ci/regression --gate-safety
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: text-robustness-${{ github.run_id }}
+          path: reports/ci/

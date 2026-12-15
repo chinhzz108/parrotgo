@@ -1,0 +1,29 @@
+{
+  "phase": "ready",
+  "image": "parrotgo:favicon-transparent-20261016-2325",
+  "image_id": "sha256:8fd4d666e0c474a2c7db7cddd3da09925c27876635c5a55c8fbfea90bc9af893",
+  "base": "sha256:37d843100641158179acb0dfa3022d8bc1d360ee8e97b18d8babd854e85a7e1d",
+  "backup": "/home/nvuoc/parrotgo-backups/favicon-transparent-20261016-2325",
+  "public": {
+    "https://c4-app-t016.parrotgo.me/": {
+      "status": 200,
+      "sha256": "f7072b0f3993f80a2e9f67f2b0c3da28babfe0f1126461be5b752965672111d3"
+    },
+    "https://call.parrotgo.me/": {
+      "status": 200,
+      "sha256": "2fa8f1e5743ebc69a419f95e5431ffb04393c45b7a1a6b7275d9eef202e89de3"
+    },
+    "https://c4-app-t016.parrotgo.me/static/images/favicon.ico?v=20261016_transparent": {
+      "status": 200,
+      "sha256": "49623c283bf77bab12ddf1213c590712f62a5fb9b576569f3cb32064ca7635d9"
+    },
+    "https://c4-app-t016.parrotgo.me/static/images/parrotgo-logo.svg?v=20261016_transparent": {
+      "status": 200,
+      "sha256": "b309ebecd03e24385f97564c29f31170f788129bcbfd7d0df269170d7cc7d6c4"
+    }
+  },
+  "dashboard_status": 200,
+  "javascript_unchanged": true,
+  "agent_image": "sha256:c73189b415feccb841812e1c96c571506bae4b3e6501415c91bee92f12778e5d",
+  "web_health": "healthy"
+}

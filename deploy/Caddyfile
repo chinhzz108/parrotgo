@@ -1,0 +1,41 @@
+{$LANDING_DOMAIN:c4-app-t016.parrotgo.me} {
+    @landing path / /gioi-thieu
+    handle @landing {
+        rewrite * /gioi-thieu
+        reverse_proxy parrotgo-web:8000
+    }
+    @assets path /static/css/page-transition.css /static/js/page-transition.js /static/js/motion.js /static/css/landing.css /static/images/parrotgo-preview.svg /static/images/parrotgo-logo.svg /static/images/parrotgo-social-v1.png /static/images/favicon.ico /static/images/apple-touch-icon.png
+    handle @assets {
+        reverse_proxy parrotgo-web:8000
+    }
+    handle {
+        respond 404
+    }
+}
+{$CUSTOMER_DOMAIN} {
+    @operator path /dashboard /api/dashboard/* /api/auth/* /testing /api/testing/*
+    respond @operator 404
+    reverse_proxy parrotgo-web:8000 {
+        flush_interval -1
+    }
+}
+{$DASHBOARD_DOMAIN} {
+    handle / {
+        rewrite * /dashboard
+        reverse_proxy parrotgo-web:8000 {
+            flush_interval -1
+        }
+    }
+    handle /dashboard {
+        redir * / 302
+    }
+    @allowed path /api/dashboard/* /api/auth/* /static/*
+    handle @allowed {
+        reverse_proxy parrotgo-web:8000 {
+            flush_interval -1
+        }
+    }
+    handle {
+        respond 404
+    }
+}

@@ -1,0 +1,65 @@
+version: "3.8"
+
+services:
+  parrotgo-rag:
+    build: .
+    restart: unless-stopped
+    command: [uvicorn, src.rag_server:app, --host, 0.0.0.0, --port, '8002', --workers, '1', --no-access-log]
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+    environment:
+      RAG_SERVICE_URL: ''
+      RAG_SOURCE_PATH: /app/data/rag/policy_faqs.json
+      CHROMA_DATA_DIR: /app/data/chroma_data
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8002/ready', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 120s
+
+  parrotgo-web:
+    build: .
+    container_name: parrotgo-web
+    restart: unless-stopped
+    depends_on:
+      parrotgo-rag:
+        condition: service_healthy
+    command: ["uvicorn", "src.web.server:app", "--host", "0.0.0.0", "--port", "8000", "--no-proxy-headers"]
+    env_file:
+      - .env
+    environment:
+      RAG_SERVICE_URL: http://parrotgo-rag:8002
+      RAG_SOURCE_PATH: /app/data/rag/policy_faqs.json
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  parrotgo-agent:
+    build: .
+    container_name: parrotgo-voice-agent
+    restart: unless-stopped
+    depends_on:
+      parrotgo-rag:
+        condition: service_healthy
+    command: ["python", "-m", "src.livekit_agent", "start"]
+    env_file:
+      - .env
+    environment:
+      RAG_SERVICE_URL: http://parrotgo-rag:8002
+      RAG_SOURCE_PATH: /app/data/rag/policy_faqs.json
+    volumes:
+      - ./data:/app/data
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"

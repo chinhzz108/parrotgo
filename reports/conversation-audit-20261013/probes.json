@@ -1,0 +1,141 @@
+{
+  "two_questions_then_yes": [
+    {
+      "input": "Có 5 người thì đi xe nào?",
+      "response": "Dạ với 5 người, mình có thể đi ô tô bảy chỗ, tối đa 7 hành khách ạ. Dạ có phải mình muốn đón tại 120 Lê Duẩn, Hà Nội không ạ? Mình có muốn chọn ô tô bảy chỗ không ạ?",
+      "updates": []
+    },
+    {
+      "input": "Vâng",
+      "response": "Dạ mình đồng ý với phần xác nhận đang chờ hay với gợi ý vừa rồi ạ? Mình nói rõ nội dung giúp em ạ.",
+      "updates": []
+    }
+  ],
+  "repeat": [
+    {
+      "input": "Có 5 người thì đi xe nào?",
+      "response": "Dạ với 5 người, mình có thể đi ô tô bảy chỗ, tối đa 7 hành khách ạ. Dạ có phải mình muốn đón tại 120 Lê Duẩn, Hà Nội không ạ? Mình có muốn chọn ô tô bảy chỗ không ạ?",
+      "updates": []
+    },
+    {
+      "input": "Nói lại giúp tôi",
+      "response": "Dạ gần mình có mốc nào dễ tìm ạ?",
+      "updates": [
+        {
+          "slot_name": "pickup",
+          "value": "Nói lại",
+          "source_text": "Nói lại giúp tôi",
+          "metadata": {
+            "operation": "augment",
+            "action": "disambiguation_resolve",
+            "raw_full": "Nói lại"
+          }
+        }
+      ]
+    }
+  ],
+  "multiple_state_questions": [
+    {
+      "input": "Điểm đón ở đâu và giờ đón lúc mấy giờ?",
+      "response": "Dạ mình chưa cung cấp điểm đón ạ. Dạ mình cho em xin địa chỉ hoặc mốc cụ thể nơi đón ạ?",
+      "updates": []
+    }
+  ],
+  "multiple_domains": [
+    {
+      "input": "Xe 4 chỗ chở mấy người và chuyến đi mất bao lâu?",
+      "response": "Dạ ô tô bốn chỗ tối đa 4 hành khách ạ. Dạ mình cho em xin địa chỉ hoặc mốc cụ thể nơi đón ạ? Mình có muốn chọn ô tô bốn chỗ không ạ?",
+      "updates": []
+    }
+  ],
+  "question_mark_on_request": [
+    {
+      "input": "Chọn xe 7 chỗ, đón tôi tại Ga Hà Nội được không?",
+      "response": "Dạ hiện tại em chưa có thông tin đã xác nhận về quy định này ạ. Dạ mình cho em xin địa chỉ hoặc mốc cụ thể nơi đón ạ?",
+      "updates": [
+        {
+          "slot_name": "vehicle_type",
+          "value": "oto_7_cho",
+          "source_text": "Chọn xe 7 chỗ",
+          "metadata": {
+            "operation": "replace"
+          }
+        }
+      ]
+    }
+  ],
+  "passenger_statement_question": [
+    {
+      "input": "Tôi đi 5 người, xe nào phù hợp?",
+      "response": "Dạ tổng đài hỗ trợ ô tô bốn chỗ và ô tô bảy chỗ ạ. Dạ mình cho em xin địa chỉ hoặc mốc cụ thể nơi đón ạ? Mình có muốn chọn ô tô bảy chỗ không ạ?",
+      "updates": [
+        {
+          "slot_name": "passengers",
+          "value": 5,
+          "source_text": "Tôi đi 5 người",
+          "metadata": {
+            "operation": "replace"
+          }
+        }
+      ]
+    }
+  ],
+  "many_details": [
+    {
+      "input": "Đón tôi tại Ga Hà Nội, đến Bệnh viện E, chọn xe 7 chỗ, đi 5 người, đi ngay, ghi chú có vali, giá bao nhiêu?",
+      "response": "Dạ hiện tại em chưa có thông tin đã xác nhận về quy định này ạ. Dạ có phải mình muốn đón tại Lê Duẩn, Văn Miếu, Hà Nội không ạ?",
+      "updates": [
+        {
+          "slot_name": "vehicle_type",
+          "value": "oto_7_cho",
+          "source_text": "7 chỗ",
+          "metadata": {
+            "operation": "replace"
+          }
+        },
+        {
+          "slot_name": "passengers",
+          "value": 5,
+          "source_text": "5 người",
+          "metadata": {
+            "operation": "replace"
+          }
+        },
+        {
+          "slot_name": "pickup_time",
+          "value": "Đón tôi tại Ga Hà Nội, đến Bệnh viện E, chọn xe 7 chỗ, đi 5 người, đi ngay, ghi chú có vali",
+          "source_text": "Đón tôi tại Ga Hà Nội, đến Bệnh viện E, chọn xe 7 chỗ, đi 5 người, đi ngay, ghi chú có vali",
+          "metadata": {
+            "operation": "replace"
+          }
+        },
+        {
+          "slot_name": "general_note",
+          "value": "có vali",
+          "source_text": "ghi chú có vali",
+          "metadata": {
+            "operation": "replace"
+          }
+        },
+        {
+          "slot_name": "pickup",
+          "value": "Ga Hà Nội",
+          "source_text": "Ga Hà Nội",
+          "metadata": {
+            "operation": "replace",
+            "raw_full": "Ga Hà Nội"
+          }
+        },
+        {
+          "slot_name": "destination",
+          "value": "Bệnh viện E, chọn",
+          "source_text": "Bệnh viện E, chọn",
+          "metadata": {
+            "operation": "replace",
+            "raw_full": "Bệnh viện E, chọn"
+          }
+        }
+      ]
+    }
+  ]
+}

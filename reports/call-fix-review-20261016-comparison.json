@@ -1,0 +1,22 @@
+{
+  "baseline": "reports/robustness/regression-current-v11",
+  "current": "reports/robustness/call-fix-review-20261016-on",
+  "counts": {
+    "PASS": 861,
+    "FAIL": 139
+  },
+  "status_and_fingerprint_changed": [],
+  "missing": [],
+  "extra": [],
+  "failed_cases_with_unreached_prelude": 100,
+  "failed_cases_outside_that_group": 39,
+  "failure_group_counts": {
+    "context:not_reached:cancel_pending": 100,
+    "expected:state.booking_slots.pickup_time.value:eq": 4,
+    "expected:state.booking_slots.vehicle_type.value:eq": 19,
+    "expected:state.booking_slots.pickup:unchanged": 8,
+    "expected:state.booking_slots.destination:unchanged": 2,
+    "expected:state.booking_slots.pickup_time:unchanged": 10
+  },
+  "network_attempts": 0
+}

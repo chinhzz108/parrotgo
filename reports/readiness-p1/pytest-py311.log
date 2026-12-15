@@ -1,0 +1,27 @@
+Python 3.11.17
+fatal: not a git repository: /Users/dyerg/parrotgo-work/prod03/.git/worktrees/readiness-p1
+FAILED tests/test_address_eval.py::test_resolver_stage_end_to_end_on_mock_providers
+FAILED tests/test_check_secrets.py::test_integration_tree_is_clean - Assertio...
+FAILED tests/test_live_safety_gate.py::test_wrapper_check_only_validates_without_key_or_network
+FAILED tests/test_live_safety_gate.py::test_wrapper_check_only_rejects_flag_off_or_local_approval
+FAILED tests/test_rag_retrieval.py::test_explicit_fare_upgrade_restores_scoped_answers_without_overwriting_other_policy
+FAILED tests/test_vietmap_auth.py::test_auth_smoke_profile_dataset_and_check_only
+FAILED tests/test_vietmap_auth.py::test_wrapper_refuses_malformed_key_before_starting_the_evaluator["placeholderKEY0123456789abcdef"]
+FAILED tests/test_vietmap_auth.py::test_wrapper_refuses_malformed_key_before_starting_the_evaluator[placeholderKEY0123456789abcdef ]
+FAILED tests/test_vietmap_auth.py::test_wrapper_refuses_malformed_key_before_starting_the_evaluator[placeholderKEY0123456789abcdef\r]
+FAILED tests/test_vietmap_auth.py::test_wrapper_refuses_malformed_key_before_starting_the_evaluator[short]
+FAILED tests/test_vietmap_auth.py::test_wrapper_refuses_malformed_key_before_starting_the_evaluator[placeholderKEY0123456789abcdef#x]
+FAILED tests/test_vietmap_auth.py::test_old_development_approval_is_refused_for_the_smoke_run
+FAILED tests/test_wrapper_key_sources.py::test_keychain_source_with_stubbed_security
+ERROR tests/test_rag_retrieval.py::test_ingested_questions_retrieve_the_right_policy[Gi\xe1 c\u01b0\u1edbc-faq_fares_and_pricing]
+ERROR tests/test_rag_retrieval.py::test_ingested_questions_retrieve_the_right_policy[Gi\xe1 c\u01b0\u1edbc bao nhi\xeau m\u1ed7i km?-faq_fares_and_pricing]
+ERROR tests/test_rag_retrieval.py::test_ingested_questions_retrieve_the_right_policy[Gi\xe1 c\u01b0\u1edbc lo\u1ea1i xe n\xe0y th\u1ebf n\xe0o?-faq_fares_and_pricing]
+ERROR tests/test_rag_retrieval.py::test_ingested_questions_retrieve_the_right_policy[Xe 7 ch\u1ed7 bao nhi\xeau ti\u1ec1n m\u1ed9t km?-faq_fares_and_pricing]
+ERROR tests/test_rag_retrieval.py::test_ingested_questions_retrieve_the_right_policy[C\xf3 \u0111\u01b0\u1ee3c h\xfat thu\u1ed1c kh\xf4ng?-faq_smoking_policy]
+ERROR tests/test_rag_retrieval.py::test_ingested_questions_retrieve_the_right_policy[H\xfat thu\u1ed1c tr\xean xe \u0111\u01b0\u1ee3c kh\xf4ng?-faq_smoking_policy]
+ERROR tests/test_rag_retrieval.py::test_ingested_questions_retrieve_the_right_policy[C\xf3 nh\u1eefng lo\u1ea1i xe n\xe0o?-faq_supported_vehicles]
+ERROR tests/test_rag_retrieval.py::test_single_vehicle_fares_use_approved_scoped_answers[Xe 4 ch\u1ed7 gi\xe1 bao nhi\xeau m\u1ed7i km?-oto_4_cho-7 ch\u1ed7-18.000]
+ERROR tests/test_rag_retrieval.py::test_single_vehicle_fares_use_approved_scoped_answers[Xe 7 ch\u1ed7 bao nhi\xeau ti\u1ec1n m\u1ed9t km?-oto_7_cho-4 ch\u1ed7-24.000]
+ERROR tests/test_rag_retrieval.py::test_scoped_luggage_answer_does_not_recommend_another_vehicle
+ERROR tests/test_rag_retrieval.py::test_conversation_answers_fares_and_smoking_without_changing_booking
+13 failed, 1571 passed, 11 errors in 98.14s (0:01:38)

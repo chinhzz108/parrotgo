@@ -1,0 +1,194 @@
+[
+ {
+  "case_id": "cli-regional_word",
+  "expected": "clarify",
+  "before": {
+   "outcome": "correct_clarification",
+   "bot_status": "needs_clarification",
+   "kind": "distinguish",
+   "requests": 1
+  },
+  "after": {
+   "tool_status": "AMBIGUOUS",
+   "status": "needs_clarification",
+   "kind": "unverified_detail",
+   "formatted": null,
+   "candidates": [
+    "Phố Tôn Đức Thắng"
+   ],
+   "verification": "unverified",
+   "reason": "alley",
+   "requests": 2,
+   "calls": [
+    [
+     "autocomplete",
+     "hẻm 5 ngách 12 phố Tôn Đức Thắng, Hà Nội"
+    ],
+    [
+     "place",
+     "auto:RAkPYDcwcHd5XFBQVx9RA1ECGFZRAVAVBFZWB1AEAlVTCFMACwAGUFEEAQscBQoEBBkBVAVUT1MDDlAdU1IGCgMDBwJTW1MBVlQOYwuDjqMNMvHWXA3wpdTYhAFBYgrMi58LVV0OVAFLCARWBF0GB1pbDAsUXwtaCRwEABtbHlBZBFcWd1EJQQMOXQ"
+    ]
+   ],
+   "unrecorded_calls": [
+    [
+     "place",
+     "auto:RAkPYDcwcHd5XFBQVx9RA1ECGFZRAVAVBFZWB1AEAlVTCFMACwAGUFEEAQscBQoEBBkBVAVUT1MDDlAdU1IGCgMDBwJTW1MBVlQOYwuDjqMNMvHWXA3wpdTYhAFBYgrMi58LVV0OVAFLCARWBF0GB1pbDAsUXwtaCRwEABtbHlBZBFcWd1EJQQMOXQ"
+    ]
+   ]
+  }
+ },
+ {
+  "case_id": "cli-generic_chain",
+  "expected": "clarify",
+  "before": {
+   "outcome": "correct_clarification",
+   "bot_status": "needs_clarification",
+   "kind": "distinguish",
+   "requests": 1
+  },
+  "after": {
+   "tool_status": "AMBIGUOUS",
+   "status": "needs_clarification",
+   "kind": "distinguish",
+   "formatted": null,
+   "candidates": [
+    "Vincom Center Bà Triệu",
+    "Vincom Mega Mall Royal City"
+   ],
+   "verification": null,
+   "reason": null,
+   "requests": 0,
+   "calls": [],
+   "unrecorded_calls": []
+  }
+ },
+ {
+  "case_id": "cli-ambiguous_city",
+  "expected": "clarify",
+  "before": {
+   "outcome": "correct_clarification",
+   "bot_status": "needs_clarification",
+   "kind": "out_of_area",
+   "requests": 0
+  },
+  "after": {
+   "tool_status": "NOT_FOUND",
+   "status": "needs_clarification",
+   "kind": "not_found",
+   "formatted": null,
+   "candidates": [],
+   "verification": null,
+   "reason": null,
+   "requests": 1,
+   "calls": [
+    [
+     "autocomplete",
+     "đường Nguyễn Huệ"
+    ]
+   ],
+   "unrecorded_calls": [
+    [
+     "autocomplete",
+     "đường Nguyễn Huệ"
+    ]
+   ]
+  }
+ },
+ {
+  "case_id": "cli-building_floor",
+  "expected": "resolve",
+  "before": {
+   "outcome": "correct_resolution",
+   "bot_status": "extracted",
+   "kind": null,
+   "requests": 2
+  },
+  "after": {
+   "tool_status": "AMBIGUOUS",
+   "status": "needs_clarification",
+   "kind": "unverified_detail",
+   "formatted": null,
+   "candidates": [
+    "Lotte Mart Hà Nội Center Phố Liễu Giai"
+   ],
+   "verification": "unverified",
+   "reason": "entity",
+   "requests": 1,
+   "calls": [
+    [
+     "autocomplete",
+     "tầng 30 tòa Lotte Center, 54 Liễu Giai, Hà Nội"
+    ]
+   ],
+   "unrecorded_calls": []
+  }
+ },
+ {
+  "case_id": "cli-fake",
+  "expected": "not_found",
+  "before": {
+   "outcome": "false_confident_match",
+   "bot_status": "extracted",
+   "kind": null,
+   "requests": 3
+  },
+  "after": {
+   "tool_status": "NOT_FOUND",
+   "status": "needs_clarification",
+   "kind": "not_found",
+   "formatted": null,
+   "candidates": [],
+   "verification": "rejected",
+   "reason": "no_compatible_candidate",
+   "requests": 2,
+   "calls": [
+    [
+     "autocomplete",
+     "999999 đường Không Tồn Tại XYZ, Hà Nội"
+    ],
+    [
+     "autocomplete",
+     "đường Không Tồn Tại XYZ, Hà Nội"
+    ]
+   ],
+   "unrecorded_calls": [
+    [
+     "autocomplete",
+     "999999 đường Không Tồn Tại XYZ, Hà Nội"
+    ]
+   ]
+  }
+ },
+ {
+  "case_id": "cli-conflict",
+  "expected": "clarify",
+  "before": {
+   "outcome": "correct_clarification",
+   "bot_status": "needs_clarification",
+   "kind": "out_of_area",
+   "requests": 0
+  },
+  "after": {
+   "tool_status": "NOT_FOUND",
+   "status": "needs_clarification",
+   "kind": "out_of_area",
+   "formatted": null,
+   "candidates": [],
+   "verification": null,
+   "reason": null,
+   "requests": 1,
+   "calls": [
+    [
+     "autocomplete",
+     "sân bay Nội Bài"
+    ]
+   ],
+   "unrecorded_calls": [
+    [
+     "autocomplete",
+     "sân bay Nội Bài"
+    ]
+   ]
+  }
+ }
+]

@@ -1,0 +1,9 @@
+{
+  "image_id": "sha256:298c931387f9874bc616ba3b8219e0569d54fd78fe8faccfad0d04f176445333",
+  "containers": "parrotgo-production-parrotgo-agent-1 Up 6 minutes\nparrotgo-production-parrotgo-web-1 Up 6 minutes (healthy)\nparrotgo-production-parrotgo-rag-1 Up 7 minutes (healthy)\nparrotgo-production-redis-1 Up 8 hours (healthy)\nparrotgo-caddy-1 Up 11 days\nparrotgo-app-1 Up 11 days",
+  "memory": "total        used        free      shared  buff/cache   available\nMem:            3912        2318         160           4        1736        1593\nSwap:              0           0           0",
+  "customer_host": "call.parrotgo.me",
+  "source_policies": 30,
+  "audio": "OK: check-audio",
+  "autodeploy_timer": "inactive"
+}

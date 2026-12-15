@@ -1,0 +1,14 @@
+[
+  {
+    "street_id": "pilot-street-le-ngoc-han-hbt",
+    "official_street_name": "Lê Ngọc Hân",
+    "aliases": ["Le Ngoc Han"],
+    "normalized_name": "lê ngọc hân",
+    "historical_district": "Hai Bà Trưng",
+    "current_administrative_context": [],
+    "provider_ref_id": null,
+    "source": "addressbridge-owner-reviewed-pilot-gazetteer",
+    "source_version": "v1-2026-10-15",
+    "verification_status": "LIMITED_PILOT_INDEX_REQUIRES_SOURCE_REVIEW"
+  }
+]

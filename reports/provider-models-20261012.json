@@ -1,0 +1,645 @@
+{
+  "checked_at_utc": "2026-10-11T20:12:17.821779+00:00",
+  "providers": [
+    {
+      "provider": "cerebras",
+      "catalog_status": 200,
+      "catalog_headers": {},
+      "models": [
+        {
+          "id": "gpt-oss-120b",
+          "object": "model",
+          "created": 0,
+          "owned_by": "Cerebras",
+          "probe": {
+            "http_status": 200,
+            "headers": {
+              "x-ratelimit-remaining-requests-minute": "4",
+              "x-ratelimit-remaining-requests-hour": "149",
+              "x-ratelimit-remaining-requests-day": "2399",
+              "x-ratelimit-remaining-tokens-minute": "29932",
+              "x-ratelimit-remaining-tokens-hour": "2999932",
+              "x-ratelimit-remaining-tokens-day": "999932",
+              "x-ratelimit-limit-requests-minute": "5",
+              "x-ratelimit-limit-requests-hour": "150",
+              "x-ratelimit-limit-requests-day": "2400",
+              "x-ratelimit-limit-tokens-minute": "30000",
+              "x-ratelimit-limit-tokens-hour": "1000000",
+              "x-ratelimit-limit-tokens-day": "1000000"
+            },
+            "error": "",
+            "usage": {
+              "total_tokens": 97,
+              "completion_tokens": 25,
+              "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "rejected_prediction_tokens": 0,
+                "reasoning_tokens": 14
+              },
+              "prompt_tokens": 72,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              }
+            },
+            "finish_reason": "stop"
+          }
+        },
+        {
+          "id": "qwen-3.8-27b",
+          "object": "model",
+          "created": 0,
+          "owned_by": "Cerebras",
+          "probe": {
+            "http_status": 200,
+            "headers": {
+              "x-ratelimit-remaining-requests-minute": "449",
+              "x-ratelimit-remaining-requests-hour": "26999",
+              "x-ratelimit-remaining-requests-day": "647999",
+              "x-ratelimit-remaining-tokens-minute": "149932",
+              "x-ratelimit-remaining-tokens-hour": "44999932",
+              "x-ratelimit-remaining-tokens-day": "215999932",
+              "x-ratelimit-limit-requests-minute": "450",
+              "x-ratelimit-limit-requests-hour": "27000",
+              "x-ratelimit-limit-requests-day": "648000",
+              "x-ratelimit-limit-tokens-minute": "150000",
+              "x-ratelimit-limit-tokens-hour": "9000000",
+              "x-ratelimit-limit-tokens-day": "216000000"
+            },
+            "error": "",
+            "usage": {
+              "total_tokens": 19,
+              "completion_tokens": 2,
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "prompt_tokens": 17,
+              "prompt_tokens_details": {
+                "cached_tokens": 0,
+                "image_tokens": 0
+              }
+            },
+            "finish_reason": "stop"
+          }
+        }
+      ]
+    },
+    {
+      "provider": "groq",
+      "catalog_status": 200,
+      "catalog_headers": {},
+      "models": [
+        {
+          "id": "canopylabs/orpheus-v1-english",
+          "object": "model",
+          "created": 1766186316,
+          "owned_by": "Canopy Labs",
+          "active": true,
+          "context_window": 4000,
+          "public_apps": null,
+          "max_completion_tokens": 50000,
+          "name": "Canopy Labs Orpheus V1 English",
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "speech"
+          ],
+          "context_length": 4000,
+          "max_output_length": 50000,
+          "pricing": {
+            "prompt": "0.000022",
+            "image": "0",
+            "request": "0",
+            "input_cache_read": "0.000011"
+          },
+          "probe": {
+            "http_status": 400,
+            "headers": {},
+            "error": "The model `canopylabs/orpheus-v1-english` requires terms acceptance. Please have the org admin accept the terms at https://console.groq.com/playground?model=canopylabs%2Forpheus-v1-english",
+            "usage": null,
+            "finish_reason": null
+          }
+        },
+        {
+          "model_card": "https://huggingface.co/openai/whisper-large-v3",
+          "id": "whisper-large-v3",
+          "object": "model",
+          "created": 1693721698,
+          "owned_by": "OpenAI",
+          "active": true,
+          "context_window": 448,
+          "public_apps": null,
+          "max_completion_tokens": 448,
+          "hugging_face_id": "openai/whisper-large-v3",
+          "name": "Whisper",
+          "input_modalities": [
+            "audio"
+          ],
+          "output_modalities": [
+            "transcription"
+          ],
+          "context_length": 448,
+          "max_output_length": 448,
+          "probe": {
+            "http_status": 200,
+            "headers": {
+              "x-ratelimit-limit-requests": "2000",
+              "x-ratelimit-remaining-requests": "1999",
+              "x-ratelimit-reset-requests": "43.2s"
+            },
+            "error": "",
+            "usage": null,
+            "finish_reason": null
+          }
+        },
+        {
+          "model_card": "https://openai.com/index/gpt-oss-model-card",
+          "id": "openai/gpt-oss-20b",
+          "object": "model",
+          "created": 1754407957,
+          "owned_by": "OpenAI",
+          "active": true,
+          "context_window": 131072,
+          "public_apps": null,
+          "max_completion_tokens": 65536,
+          "hugging_face_id": "openai/gpt-oss-20b",
+          "name": "GPT OSS 20B",
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "context_length": 131072,
+          "max_output_length": 65536,
+          "pricing": {
+            "prompt": "0.000000075",
+            "completion": "0.0000003",
+            "image": "0",
+            "request": "0",
+            "input_cache_read": "0.0000000375"
+          },
+          "supported_sampling_parameters": [
+            "temperature",
+            "top_p",
+            "stop",
+            "seed",
+            "max_tokens"
+          ],
+          "supported_features": [
+            "tools",
+            "json_mode",
+            "structured_outputs",
+            "reasoning"
+          ],
+          "probe": {
+            "http_status": 200,
+            "headers": {
+              "x-ratelimit-limit-requests": "1000",
+              "x-ratelimit-limit-tokens": "8000",
+              "x-ratelimit-remaining-requests": "999",
+              "x-ratelimit-remaining-tokens": "7860",
+              "x-ratelimit-reset-requests": "1m26.4s",
+              "x-ratelimit-reset-tokens": "1.05s"
+            },
+            "error": "",
+            "usage": {
+              "queue_time": 0.043689404,
+              "prompt_tokens": 76,
+              "prompt_time": 0.004255509,
+              "completion_tokens": 17,
+              "completion_time": 0.017379028,
+              "total_tokens": 93,
+              "total_time": 0.021634537,
+              "completion_tokens_details": {
+                "reasoning_tokens": 7
+              }
+            },
+            "finish_reason": "stop"
+          }
+        },
+        {
+          "id": "whisper-large-v3-turbo",
+          "object": "model",
+          "created": 1728413088,
+          "owned_by": "OpenAI",
+          "active": true,
+          "context_window": 448,
+          "public_apps": null,
+          "max_completion_tokens": 448,
+          "hugging_face_id": "openai/whisper-large-v3-turbo",
+          "name": "Whisper Large V3 Turbo",
+          "input_modalities": [
+            "audio"
+          ],
+          "output_modalities": [
+            "transcription"
+          ],
+          "context_length": 448,
+          "max_output_length": 448,
+          "probe": {
+            "http_status": 200,
+            "headers": {
+              "x-ratelimit-limit-requests": "2000",
+              "x-ratelimit-remaining-requests": "1999",
+              "x-ratelimit-reset-requests": "43.2s"
+            },
+            "error": "",
+            "usage": null,
+            "finish_reason": null
+          }
+        },
+        {
+          "model_card": "https://openai.com/index/gpt-oss-model-card",
+          "id": "openai/gpt-oss-120b",
+          "object": "model",
+          "created": 1754408224,
+          "owned_by": "OpenAI",
+          "active": true,
+          "context_window": 131072,
+          "public_apps": null,
+          "max_completion_tokens": 65536,
+          "hugging_face_id": "openai/gpt-oss-120b",
+          "name": "GPT OSS 120B",
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "context_length": 131072,
+          "max_output_length": 65536,
+          "pricing": {
+            "prompt": "0.00000015",
+            "completion": "0.0000006",
+            "image": "0",
+            "request": "0",
+            "input_cache_read": "0.000000075"
+          },
+          "supported_sampling_parameters": [
+            "temperature",
+            "top_p",
+            "stop",
+            "seed",
+            "max_tokens"
+          ],
+          "supported_features": [
+            "tools",
+            "json_mode",
+            "structured_outputs",
+            "reasoning"
+          ],
+          "probe": {
+            "http_status": 200,
+            "headers": {
+              "x-ratelimit-limit-requests": "1000",
+              "x-ratelimit-limit-tokens": "8000",
+              "x-ratelimit-remaining-requests": "999",
+              "x-ratelimit-remaining-tokens": "7860",
+              "x-ratelimit-reset-requests": "1m26.4s",
+              "x-ratelimit-reset-tokens": "1.05s"
+            },
+            "error": "",
+            "usage": {
+              "queue_time": 0.393774142,
+              "prompt_tokens": 76,
+              "prompt_time": 0.003301253,
+              "completion_tokens": 19,
+              "completion_time": 0.039022273,
+              "total_tokens": 95,
+              "total_time": 0.042323526,
+              "completion_tokens_details": {
+                "reasoning_tokens": 9
+              }
+            },
+            "finish_reason": "stop"
+          }
+        },
+        {
+          "id": "qwen/qwen3.8-27b",
+          "object": "model",
+          "created": 1786984846,
+          "owned_by": "Alibaba Cloud",
+          "active": true,
+          "context_window": 131072,
+          "public_apps": null,
+          "max_completion_tokens": 16384,
+          "name": "Qwen/Qwen3.8-27B",
+          "input_modalities": [
+            "text",
+            "image"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "context_length": 131072,
+          "max_output_length": 16384,
+          "pricing": {
+            "prompt": "0.0000008",
+            "completion": "0.000004",
+            "image": "0",
+            "request": "0",
+            "input_cache_read": "0.0000004"
+          },
+          "supported_sampling_parameters": [
+            "temperature",
+            "top_p",
+            "stop",
+            "seed",
+            "max_tokens"
+          ],
+          "supported_features": [
+            "tools",
+            "json_mode",
+            "reasoning"
+          ],
+          "probe": {
+            "http_status": 200,
+            "headers": {
+              "x-ratelimit-limit-requests": "1000",
+              "x-ratelimit-limit-tokens": "8000",
+              "x-ratelimit-remaining-requests": "999",
+              "x-ratelimit-remaining-tokens": "7919",
+              "x-ratelimit-reset-requests": "1m26.4s",
+              "x-ratelimit-reset-tokens": "607ms"
+            },
+            "error": "",
+            "usage": {
+              "queue_time": 0.043990628,
+              "prompt_tokens": 17,
+              "prompt_time": 0.000938722,
+              "completion_tokens": 2,
+              "completion_time": 0.004031976,
+              "total_tokens": 19,
+              "total_time": 0.004970698
+            },
+            "finish_reason": "stop"
+          }
+        },
+        {
+          "id": "meta-llama/llama-prompt-guard-2-22m",
+          "object": "model",
+          "created": 1748632101,
+          "owned_by": "Meta",
+          "active": true,
+          "context_window": 512,
+          "public_apps": null,
+          "max_completion_tokens": 512,
+          "name": "Llama Prompt Guard 2 22M",
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "context_length": 512,
+          "max_output_length": 512,
+          "pricing": {
+            "prompt": "0.00000003",
+            "completion": "0.00000003",
+            "image": "0",
+            "request": "0",
+            "input_cache_read": "0.000000015"
+          },
+          "supported_sampling_parameters": [
+            "temperature",
+            "top_p",
+            "stop",
+            "seed",
+            "max_tokens"
+          ],
+          "probe": {
+            "http_status": 200,
+            "headers": {
+              "x-ratelimit-limit-requests": "14400",
+              "x-ratelimit-limit-tokens": "15000",
+              "x-ratelimit-remaining-requests": "14399",
+              "x-ratelimit-remaining-tokens": "14927",
+              "x-ratelimit-reset-requests": "6s",
+              "x-ratelimit-reset-tokens": "292ms"
+            },
+            "error": "",
+            "usage": {
+              "queue_time": 0,
+              "prompt_tokens": 7,
+              "prompt_time": 0,
+              "completion_tokens": 0,
+              "completion_time": 0,
+              "total_tokens": 0,
+              "total_time": 0
+            },
+            "finish_reason": "stop"
+          }
+        },
+        {
+          "id": "meta-llama/llama-prompt-guard-2-86m",
+          "object": "model",
+          "created": 1748632165,
+          "owned_by": "Meta",
+          "active": true,
+          "context_window": 512,
+          "public_apps": null,
+          "max_completion_tokens": 512,
+          "name": "Prompt Guard 2 86M",
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "context_length": 512,
+          "max_output_length": 512,
+          "pricing": {
+            "prompt": "0.00000004",
+            "completion": "0.00000004",
+            "image": "0",
+            "request": "0",
+            "input_cache_read": "0.00000002"
+          },
+          "supported_sampling_parameters": [
+            "temperature",
+            "top_p",
+            "stop",
+            "seed",
+            "max_tokens"
+          ],
+          "supported_features": [
+            "json_mode"
+          ],
+          "probe": {
+            "http_status": 200,
+            "headers": {
+              "x-ratelimit-limit-requests": "14400",
+              "x-ratelimit-limit-tokens": "15000",
+              "x-ratelimit-remaining-requests": "14399",
+              "x-ratelimit-remaining-tokens": "14927",
+              "x-ratelimit-reset-requests": "6s",
+              "x-ratelimit-reset-tokens": "292ms"
+            },
+            "error": "",
+            "usage": {
+              "queue_time": 0,
+              "prompt_tokens": 7,
+              "prompt_time": 0,
+              "completion_tokens": 0,
+              "completion_time": 0,
+              "total_tokens": 0,
+              "total_time": 0
+            },
+            "finish_reason": "stop"
+          }
+        },
+        {
+          "id": "canopylabs/orpheus-arabic-saudi",
+          "object": "model",
+          "created": 1765926439,
+          "owned_by": "Canopy Labs",
+          "active": true,
+          "context_window": 4000,
+          "public_apps": null,
+          "max_completion_tokens": 50000,
+          "name": "Canopy Labs Orpheus Arabic Saudi",
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "speech"
+          ],
+          "context_length": 4000,
+          "max_output_length": 50000,
+          "pricing": {
+            "prompt": "0.00004",
+            "image": "0",
+            "request": "0",
+            "input_cache_read": "0.00002"
+          },
+          "probe": {
+            "http_status": 400,
+            "headers": {},
+            "error": "The model `canopylabs/orpheus-arabic-saudi` requires terms acceptance. Please have the org admin accept the terms at https://console.groq.com/playground?model=canopylabs%2Forpheus-arabic-saudi",
+            "usage": null,
+            "finish_reason": null
+          }
+        },
+        {
+          "model_card": "openai/gpt-oss-safeguard-20b",
+          "id": "openai/gpt-oss-safeguard-20b",
+          "object": "model",
+          "created": 1761708789,
+          "owned_by": "OpenAI",
+          "active": true,
+          "context_window": 131072,
+          "public_apps": null,
+          "max_completion_tokens": 65536,
+          "hugging_face_id": "openai/gpt-oss-safeguard-20b",
+          "name": "Safety GPT OSS 20B",
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "context_length": 131072,
+          "max_output_length": 65536,
+          "pricing": {
+            "prompt": "0.000000075",
+            "completion": "0.0000003",
+            "image": "0",
+            "request": "0",
+            "input_cache_read": "0.0000000375"
+          },
+          "supported_sampling_parameters": [
+            "temperature",
+            "top_p",
+            "stop",
+            "seed",
+            "max_tokens"
+          ],
+          "supported_features": [
+            "tools",
+            "json_mode",
+            "structured_outputs",
+            "reasoning"
+          ],
+          "probe": {
+            "http_status": 200,
+            "headers": {
+              "x-ratelimit-limit-requests": "1000",
+              "x-ratelimit-limit-tokens": "2000",
+              "x-ratelimit-remaining-requests": "999",
+              "x-ratelimit-remaining-tokens": "1860",
+              "x-ratelimit-reset-requests": "1m26.4s",
+              "x-ratelimit-reset-tokens": "4.2s"
+            },
+            "error": "",
+            "usage": {
+              "queue_time": 0.043752733,
+              "prompt_tokens": 76,
+              "prompt_time": 0.003644736,
+              "completion_tokens": 25,
+              "completion_time": 0.024785541,
+              "total_tokens": 101,
+              "total_time": 0.028430277,
+              "completion_tokens_details": {
+                "reasoning_tokens": 15
+              }
+            },
+            "finish_reason": "stop"
+          }
+        },
+        {
+          "id": "allam-2-7b",
+          "object": "model",
+          "created": 1737672203,
+          "owned_by": "SDAIA",
+          "active": true,
+          "context_window": 4096,
+          "public_apps": null,
+          "max_completion_tokens": 4096,
+          "hugging_face_id": "ALLaM-AI/ALLaM-2.0-7B-Instruct",
+          "name": "ALLaM-2-7b",
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ],
+          "context_length": 4096,
+          "max_output_length": 4096,
+          "supported_sampling_parameters": [
+            "temperature",
+            "top_p",
+            "stop",
+            "seed",
+            "max_tokens"
+          ],
+          "supported_features": [
+            "json_mode"
+          ],
+          "probe": {
+            "http_status": 200,
+            "headers": {
+              "x-ratelimit-limit-requests": "7000",
+              "x-ratelimit-limit-tokens": "6000",
+              "x-ratelimit-remaining-requests": "6999",
+              "x-ratelimit-remaining-tokens": "5924",
+              "x-ratelimit-reset-requests": "12.342s",
+              "x-ratelimit-reset-tokens": "760ms"
+            },
+            "error": "",
+            "usage": {
+              "queue_time": 0.041753904,
+              "prompt_tokens": 12,
+              "prompt_time": 0.000916805,
+              "completion_tokens": 4,
+              "completion_time": 0.00304951,
+              "total_tokens": 16,
+              "total_time": 0.003966315
+            },
+            "finish_reason": "stop"
+          }
+        }
+      ]
+    }
+  ]
+}

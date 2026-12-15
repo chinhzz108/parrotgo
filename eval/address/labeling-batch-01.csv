@@ -1,0 +1,31 @@
+case_id,utterance,role,address_group,dataset_split,expected_action,expected_place_name,expected_place_id,expected_coordinates,tolerance_m,expected_house_number,expected_entrance,expected_category,evidence_source,evidence_ref,reviewer,reviewed_at,label_status,reviewer_notes,source_type,consent_scope
+cli-house,"12 Cầu Giấy, Hà Nội",pickup,house_number,development,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-alley,"số 8 ngách 12 ngõ 68 Cầu Giấy, Hà Nội",pickup,house_number,development,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-fraction,"12/3A Nguyễn Trãi, Hà Nội",pickup,house_number,holdout,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-typo,"12 Cầu Giấyy, Hà Nọi",pickup,house_number,development,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-range_house,"số 12-14 Cầu Giấy, Hà Nội",pickup,house_number,development,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-regional_word,"hẻm 5 ngách 12 phố Tôn Đức Thắng, Hà Nội",pickup,house_number,development,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-industrial,"cổng số 2 khu công nghiệp Bắc Thăng Long, Hà Nội",pickup,entrance,development,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-airport,sảnh A tầng 2 nhà ga T2 sân bay Nội Bài,pickup,entrance,development,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-hospital,"cổng cấp cứu Bệnh viện Bạch Mai, Hà Nội",pickup,entrance,holdout,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-university,cổng Trần Đại Nghĩa Đại học Bách Khoa Hà Nội,pickup,entrance,development,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-apartment,"sảnh R1 Royal City, 72A Nguyễn Trãi, Hà Nội",pickup,entrance,development,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-park,"cổng phía Trần Nhân Tông công viên Thống Nhất, Hà Nội",pickup,entrance,development,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-old_admin,"15 Tràng Tiền, quận Hoàn Kiếm, Hà Nội",pickup,admin_old,development,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-new_admin,"15 Tràng Tiền, phường Hoàn Kiếm, Hà Nội",pickup,admin_old,development,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-old_province,"thành phố Bắc Giang, tỉnh Bắc Giang",pickup,admin_old,holdout,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-historical_alias,"Big C Thăng Long, Hà Nội",pickup,admin_old,development,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-generic_chain,Vincom,pickup,duplicate_name,development,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-coffee_chain,"Highlands Coffee, Hà Nội",pickup,duplicate_name,holdout,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-ambiguous_city,đường Nguyễn Huệ,pickup,duplicate_name,development,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-duplicate_ward,xã Tân Phú,pickup,duplicate_name,development,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-hospital_branch,"Bệnh viện K cơ sở Tân Triều, Hà Nội",pickup,poi,development,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-number_name,"bệnh viện 108, Hà Nội",pickup,poi,holdout,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-bus_station,"bến xe Mỹ Đình, Hà Nội",pickup,poi,development,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-mall,Vincom Mega Mall Royal City,pickup,poi,development,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-building_floor,"tầng 30 tòa Lotte Center, 54 Liễu Giai, Hà Nội",pickup,poi,development,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-lake,Hồ Gươm,pickup,landmark,development,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-relative,"đối diện cổng Bệnh viện Việt Đức, Hà Nội",pickup,landmark,development,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-intersection,"ngã tư Nguyễn Trãi và Khuất Duy Tiến, Hà Nội",pickup,landmark,holdout,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-fake,"số 999999 đường Không Tồn Tại XYZ, Hà Nội",pickup,other,development,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
+cli-conflict,"sân bay Nội Bài, Thành phố Hồ Chí Minh",pickup,other,development,,,,,,,,,,,,,unlabeled,,cli_audit_input,none_synthetic
